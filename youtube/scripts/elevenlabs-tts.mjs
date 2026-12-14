@@ -48,7 +48,7 @@ const SPEECH_RULES = [
   [/\bLOGSIEM\b/g, 'Logsiem'],
   [/\bACKLOG\b/g, 'Eklog'],
   [/\bMCP\b/g, 'em si pi'],
-  [/\bSIEM\b/g, 'sim'],
+  [/\bSIEM\b/g, 'siyem'], // kullanıcı 14.12: "sim" değil "siyem"
   [/\bIT\b/g, 'ay ti'],
   [/\bregex/gi, 'rejeks'],
   [/\bbackup/gi, 'bekap'],
