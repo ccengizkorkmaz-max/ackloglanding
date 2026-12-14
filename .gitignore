@@ -51,3 +51,8 @@ google-indexer-key.json
 /acklog-scout/reports/
 /acklog-scout/acklog-scout-report.html
 
+# YouTube video studio pipeline artifacts
+/youtube/node_modules/
+/youtube/output/
+/youtube/youtube-oauth-*.json
+
