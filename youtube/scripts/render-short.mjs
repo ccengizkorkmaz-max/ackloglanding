@@ -3,7 +3,7 @@ import { spawn, execFileSync } from 'child_process';
 import fs from 'fs';
 import path from 'path';
 import { short01 } from './short-01-script.mjs';
-import { synthesizeGeminiSpeech } from './gemini-tts.mjs';
+import { synthesizeSpeech, VOICE_LABEL } from './elevenlabs-tts.mjs';
 
 const WIDTH = 1080;
 const HEIGHT = 1920;
@@ -54,21 +54,18 @@ function getDuration(filePath) {
   return parseFloat(out.trim());
 }
 
-function getVoiceArg() {
-  const args = process.argv.slice(2);
-  const idx = args.indexOf('--voice');
-  return idx >= 0 && args[idx + 1] ? args[idx + 1] : script.voice;
-}
-
 async function generateAudio() {
-  const voice = getVoiceArg();
-  console.log(`Using Gemini 2.5 Flash TTS voice: ${voice}`);
+  const voice = VOICE_LABEL;
+  console.log(`Seslendirme: ${voice}`);
   const manifestScenes = [];
   let cursor = 0;
-  for (const scene of script.scenes) {
+  for (const [i, scene] of script.scenes.entries()) {
     console.log(`Synthesizing ${scene.id}...`);
     const mp3Path = path.join(audioDir, `${scene.id}.mp3`);
-    await synthesizeGeminiSpeech(scene.narration, mp3Path, voice);
+    await synthesizeSpeech(scene.narration, mp3Path, {
+      previousText: script.scenes[i - 1]?.narration ?? '',
+      nextText: script.scenes[i + 1]?.narration ?? '',
+    });
     const speechDuration = getDuration(mp3Path);
     const padAfter = scene.type === 'cta' ? 0.9 : 0.25;
     const duration = +(speechDuration + padAfter).toFixed(3);
@@ -81,7 +78,6 @@ async function generateAudio() {
     });
     cursor += duration;
     console.log(`  -> ${scene.id}: ${speechDuration.toFixed(2)}s`);
-    await new Promise((r) => setTimeout(r, 700));
   }
   const manifest = { voice, totalDuration: +cursor.toFixed(3), scenes: manifestScenes };
   fs.writeFileSync(path.join(audioDir, 'manifest.json'), JSON.stringify(manifest, null, 2));
@@ -473,7 +469,7 @@ async function main() {
     `[voice][bed]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[outa]`;
 
   const masterAudio = path.join(baseOutDir, 'master-audio.m4a');
-  execFileSync('ffmpeg', ['-y', ...inputs, '-filter_complex', fc, '-map', '[outa]', '-c:a', 'aac', '-b:a', '192k', masterAudio], { stdio: 'inherit' });
+  execFileSync('ffmpeg', ['-y', ...inputs, '-filter_complex', fc, '-map', '[outa]', '-c:a', 'aac', '-ar', '48000', '-b:a', '192k', masterAudio], { stdio: 'inherit' });
 
   // Render 1080x1920 30fps MP4
   const finalMp4 = path.join(baseOutDir, `${script.id}.mp4`);

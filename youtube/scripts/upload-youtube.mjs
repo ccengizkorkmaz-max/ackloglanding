@@ -16,6 +16,8 @@ import { createRequire } from 'module';
 import fs from 'fs';
 import path from 'path';
 import http from 'http';
+import { utm } from './utm.mjs';
+import { short01 } from './short-01-script.mjs';
 
 const require = createRequire(path.resolve(process.cwd(), 'package.json'));
 const { google } = require('googleapis');
@@ -41,8 +43,8 @@ ACKLOG'a gelen doğrudan MCP (Model Context Protocol) desteği ile karmaşık so
 ✅ Yedekleme (Backup) Başarı ve Hata Takibi
 ✅ CPU, Bellek ve Disk Performans Darboğazları
 
-👉 ACKLOG MCP Detayları ve Canlı Demo: https://logsiem.com/mcp
-👉 Ücretsiz Araçlar & Rehberler: https://logsiem.com
+👉 ACKLOG MCP Detayları ve Canlı Demo: ${utm('https://logsiem.com/mcp', { campaign: 'video-01' })}
+👉 Ücretsiz Araçlar & Rehberler: ${utm('https://logsiem.com/', { campaign: 'video-01' })}
 
 ⏱️ Video Bölümleri:
 00:00 Karmaşık SIEM Sorguları Devri Bitti
@@ -66,21 +68,9 @@ ACKLOG'a gelen doğrudan MCP (Model Context Protocol) desteği ile karmaşık so
   },
   'short-01': {
     file: 'youtube/output/short-01-backup-mcp/short-01-backup-mcp.mp4',
-    title: 'Başarısız Yedeklemeleri 1 Cümlede Nasıl Buldum? 😱 #ACKLOG #MCP #Shorts',
-    description: `Sabah işe geldiğinizde tüm sunucuların yedekleme loglarını tek tek kontrol etmek için saatler harcamayın!
-
-ACKLOG MCP (Model Context Protocol) ile karmaşık sorgular yazmadan sadece konuşur gibi sorun:
-"Dün gece başarısız olan yedeklemeleri ve neden düştüklerini özetle."
-
-1 saniyeden kısa sürede kök neden ve çözüm önerisi önünüzde! 🚀
-
-👉 Canlı ACKLOG MCP Demosu: https://logsiem.com/mcp
-
-#ACKLOG #Logsiem #MCP #SIEM #ITOperasyon #Backup #Yedekleme #SiberGüvenlik #Shorts`,
-    tags: [
-      'acklog', 'acklog mcp', 'logsiem', 'yedekleme', 'backup hatası',
-      'siem', 'it operasyon', 'mcp', 'model context protocol', 'shorts', 'siber güvenlik',
-    ],
+    title: short01.uploadTitle,
+    description: short01.uploadDescription,
+    tags: short01.tags.split(',').map((t) => t.trim()),
     categoryId: '28',
   },
 };

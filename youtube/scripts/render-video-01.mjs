@@ -821,6 +821,7 @@ function buildFullAudioAndSrt() {
     '-filter_complex', filterComplex,
     '-map', '[outa]',
     '-c:a', 'aac',
+    '-ar', '48000',
     '-b:a', '192k',
     mixedAudioPath,
   ], { stdio: 'inherit' });

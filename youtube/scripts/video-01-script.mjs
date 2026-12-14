@@ -1,7 +1,6 @@
 export const video01 = {
   id: 'video-01-acklog-mcp',
   title: 'Loglarınızla Konuşun: ACKLOG MCP ile Karmaşık Sorgulara Son! (SIEM + IT Operasyon Asistanı)',
-  voice: 'Kore',
   scenes: [
     {
       id: '01-hook',

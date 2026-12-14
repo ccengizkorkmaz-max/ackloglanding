@@ -11,7 +11,6 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@napi-rs/canvas": "^1.2.1",
-    "msedge-tts": "^2.1.1"
+    "@napi-rs/canvas": "^1.2.1"
   }
 }

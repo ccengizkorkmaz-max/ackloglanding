@@ -1,6 +1,9 @@
+import { utm } from './utm.mjs';
+
+const UTM = { campaign: 'short-01', medium: 'shorts' };
+
 export const short01 = {
   id: 'short-01-backup-mcp',
-  voice: 'Kore',
   uploadTitle: 'Başarısız Yedeklemeleri 1 Cümlede Nasıl Buldum? 😱 #ACKLOG #MCP #Shorts',
   uploadDescription: `Sabah işe geldiğinizde tüm sunucuların yedekleme loglarını tek tek kontrol etmek için saatler harcamayın!
 
@@ -9,7 +12,7 @@ ACKLOG MCP (Model Context Protocol) ile karmaşık sorgular yazmadan sadece konu
 
 1 saniyeden kısa sürede kök neden ve çözüm önerisi önünüzde! 🚀
 
-👉 Canlı ACKLOG MCP Demosu: https://logsiem.com/mcp
+👉 Canlı ACKLOG MCP Demosu: ${utm('https://logsiem.com/mcp', UTM)}
 
 #ACKLOG #Logsiem #MCP #SIEM #ITOperasyon #Backup #Yedekleme #SiberGüvenlik #Shorts`,
   tags: 'acklog, acklog mcp, logsiem, yedekleme, backup hatası, siem, it operasyon, mcp, model context protocol, shorts, siber güvenlik',
