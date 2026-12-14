@@ -219,8 +219,8 @@ export const programmaticRegulations: Record<string, SEOData> = {
     ]
   },
   "5651-log-saklama-sureleri": {
-    title: "5651 Log Saklama Süreleri ve Yasal Gereksinimler | ACKLOG",
-    description: "5651 Sayılı Kanun uyarınca internet loglarının saklanma süresi, zaman damgası standartları ve cezai sorumluluklar rehberi.",
+    title: "5651 Log Saklama ve TÜBİTAK Zaman Damgalı Arşivleme Çözümü | ACKLOG",
+    description: "5651 mevzuatına göre 2 yıllık log arşivleme maliyetini %80 sıkıştırmayla düşürün. Otomatik KamuSM zaman damgası ve değiştirilemez (WORM) log saklama çözümü.",
     badge: "Hukuki Mevzuat",
     heroTitle: "5651 Log Saklama Süreleri",
     heroSubtitle: "5651 Yasası kapsamında logların saklanma süreleri, adli geçerlilik ve ceza limitleri.",

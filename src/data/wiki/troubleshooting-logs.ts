@@ -1,36 +1,37 @@
 export const troubleshootingLogsArticles = {
   "windows-event-id-4624-analizi-nasil-yapilir": {
-    title: "Windows Event ID 4624 Analizi: Başarılı Oturum Açma İzleri",
-    description: "Windows siber güvenlik loglarının en kritiği olan Event ID 4624 (Logon) detaylı analizi ve Logon Type anlamları.",
+    title: "Event ID 4624 Nedir? Logon Type (2, 3, 10) Tablosu ve Analiz Rehberi",
+    description: "Windows Event ID 4624 nedir? Başarılı oturum açma loglarında Logon Type 2, 3, 5 ve 10 (RDP) anlamları, şüpheli giriş tespiti ve SIEM filtreleme rehberi.",
     content: `
-      <h2>Adli Analiz: Event ID 4624 Nedir?</h2>
+      <h2>Adli Analiz: Windows Event ID 4624 Nedir?</h2>
       <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
         *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
       </blockquote>
-      <p>Windows Event ID 4624, bir kullanıcının sisteme başarıyla giriş yaptığını (Success Logon) belirtir. Ancak sadece "girdi" bilgisi yeterli değildir. Bir saldırganın sistemde olup olmadığını anlamak için bu logun içindeki 'Logon Type' bilgisini okumanız gerekir.</p>
+      <p><strong>Windows Event ID 4624</strong>, bir kullanıcının veya servisin Windows sisteminde <strong>başarıyla oturum açtığını (An account was successfully logged on)</strong> gösteren en kritik güvenlik olayıdır. Ancak tek başına giriş kaydı yeterli değildir; bir saldırganın mı yoksa yetkili kullanıcının mı girdiğini anlamak için mutlaka <strong>Logon Type</strong>, <strong>Source Network Address</strong> ve <strong>Account Name</strong> alanlarını birlikte analiz etmeniz gerekir.</p>
       
-      <h3>Logon Type (Oturum Tipi) Sözlüğü</h3>
-      <ul class="list-disc pl-6 space-y-4 mb-6">
-        <li><strong>Logon Type 2 (Interactive):</strong> Kullanıcı bilgisayarın başındadır, fiziksel olarak klavyeden giriş yapmıştır.</li>
-        <li><strong>Logon Type 3 (Network):</strong> Bir paylaşıma (Shared Folder) erişim veya ağ üzerinden bir servis bağlantısı.</li>
-        <li><strong>Logon Type 10 (RemoteInteractive):</strong> En sevilen hacker girişidir. Uzak Masaüstü (RDP) ile yapılan bağlantıyı simgeler.</li>
-        <li><strong>Logon Type 4 (Batch):</strong> Planlanmış görevler (Scheduled Tasks) tarafından kullanılır.</li>
+      <h3>Event ID 4624 Logon Type (Oturum Tipi) Tablosu</h3>
+      <ul class="list-disc pl-6 space-y-3 mb-6">
+        <li><strong>Logon Type 2 (Interactive):</strong> Kullanıcı bilgisayarın başındadır, fiziksel klavye/ekran üzerinden giriş yapmıştır. Sunucularda beklenmedik Type 2 kayıtları dikkatle incelenmelidir.</li>
+        <li><strong>Logon Type 3 (Network):</strong> Ağ üzerinden paylaşılan klasör (SMB), yazıcı veya uzak servis bağlantısıdır. Lateral movement (yanal hareket) analizinde kritiktir.</li>
+        <li><strong>Logon Type 4 (Batch):</strong> Zamanlanmış görevler (Scheduled Tasks) tarafından oluşturulan oturumlardır.</li>
+        <li><strong>Logon Type 5 (Service):</strong> Windows servislerinin (Service Control Manager) başlarken açtığı oturumlardır.</li>
+        <li><strong>Logon Type 7 (Unlock):</strong> Kilitli ekranın şifre girilerek açılmasıdır.</li>
+        <li><strong>Logon Type 10 (RemoteInteractive):</strong> En kritik saldırı vektörlerinden biri olan <strong>Uzak Masaüstü (RDP)</strong> bağlantısını simgeler.</li>
       </ul>
 
       <div class="bg-red-500/10 p-6 rounded-xl my-8 border border-red-500/20">
-        <h4 class="text-red-400 font-bold mb-2">Tehlike Sinyali:</h4>
-        <p>Normalde sadece ofis saatlerinde çalışan bir personelin gece yarısı "Logon Type 10" (RDP) kaydı oluşturması, hesabın ele geçirildiğinin %99 kanıtıdır. ACKLOG UEBA modülü bu mesai dışı sapmaları anında yakalar.</p>
+        <h4 class="text-red-400 font-bold mb-2">Kritik Tehlike Sinyali (4625 + 4624 Korelasyonu):</h4>
+        <p>Çok sayıda başarısız oturum denemesinin (<a href="/event-id/4625-basarisiz-oturum-acma" class="text-blue-400 hover:underline font-semibold">Event ID 4625</a>) hemen ardından mesai dışı saatlerde bir <strong>Logon Type 10 (RDP)</strong> veya dış IP kaynaklı <strong>Event ID 4624</strong> görülmesi, kaba kuvvet saldırısının başarılı olduğunun en net göstergesidir. Teknik alan örnekleri için <a href="/event-id/4624-basarili-oturum-acma" class="text-blue-400 hover:underline font-semibold">Event ID 4624 Teknik Referans</a> sayfamıza da göz atabilirsiniz.</p>
       </div>
 
       <h3>Problem Çözme: Neden Çok Fazla 4624 Logu Var?</h3>
-      <p>Sunucularda saniyede yüzlerce 4624 görebilirsiniz. Çoğu sistem servislerinin (SYSTEM, NETWORK SERVICE) kendi iç haberleşmesidir. SIEM üzerinde 'Noise Reduction' yaparak sadece gerçek kullanıcı loginlerini filtrelemek performansınız için kritiktir.</p>
+      <p>Active Directory ve uygulama sunucularında saniyede yüzlerce 4624 kaydı oluşabilir. Bunların büyük kısmı <code>SYSTEM</code>, <code>ANONYMOUS LOGON</code> veya makine hesaplarının (<code>$</code> ile biten) iç haberleşmesidir. SIEM üzerinde gürültü azaltma (Noise Reduction) uygulayarak gerçek kullanıcı oturumlarına odaklanmak hayati önem taşır.</p>
 
-      <p><strong>ACKLOG Insight:</strong> ACKLOG, bu devasa log yığınını otomotik süzerek size sadece 'Gerçek Kişi' oturumlarını ve şüpheli kaynak IP'leri dashboardda gösterir. Manuel 4624 takibi imkansızdır, ACKLOG ile odaklanın.</p>
-    
+      <p><strong>ACKLOG MCP Farkı:</strong> Karmaşık filtreler yazmadan <a href="/mcp" class="text-blue-400 hover:underline font-semibold">ACKLOG MCP Asistanına</a> <em>"Son 24 saatte mesai dışı Logon Type 10 (RDP) ile başarılı giriş yapan kullanıcıları listele"</em> diye konuşur gibi sorup saniyeler içinde temizlenmiş analitik rapor alabilirsiniz.</p>
 
-<h3 class="text-xl font-bold mt-8 mb-4">Sıkça Sorulan Sorular</h3>
-<p><strong>Soru:</strong> Kurulum süreci ne kadar zaman alır?<br/><strong>Cevap:</strong> Geleneksel sistemlerin aksine yeni nesil mimarilerde temel kurulum ve ilk log akışı aynı gün içinde tamamlanmaktadır.</p>
-<p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
+<h3 class="text-xl font-bold mt-8 mb-4">Event ID 4624 Sıkça Sorulan Sorular</h3>
+<p><strong>Soru:</strong> Event ID 4624 ve Event ID 4625 arasındaki fark nedir?<br/><strong>Cevap:</strong> Event ID 4624 başarılı oturum açma işlemlerini, Event ID 4625 ise hatalı şifre veya yetkisiz erişim nedeniyle başarısız olan oturum açma denemelerini kaydeder.</p>
+<p><strong>Soru:</strong> En riskli Logon Type hangisidir?<br/><strong>Cevap:</strong> Özellikle dış IP'lerden veya mesai dışı saatlerde gelen Logon Type 10 (RDP) ve beklenmedik sunucular arası Logon Type 3 (SMB/Ağ) bağlantıları siber saldırı tespiti açısından en yüksek öncelikle izlenmelidir.</p>`
   },
   "loglar-diskte-cok-yer-kapliyor-ne-yapmaliyim": {
     title: "Loglar Diskte Çok Yer Kaplıyor! Disk Doluluk Sorunu ve Çözümü",

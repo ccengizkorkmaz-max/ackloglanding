@@ -1,28 +1,34 @@
 export const threatWebSecurityArticles = {
   "bilgisayarima-casus-yazilim-bulastigini-nasil-anlarim": {
-    title: "Bilgisayarıma Casus Yazılım Bulaştığını Nasıl Anlarım? (Spyware Tespiti)",
-    description: "Spyware, Trojan ve RAT saldırılarını saptama, donanım belirtileri ve ağ trafiği analizi.",
+    title: "Bilgisayarıma Casus Yazılım Bulaştığını Nasıl Anlarım? 10 Net Belirti (2026)",
+    description: "Bilgisayarınızda casus yazılım (spyware, keylogger veya RAT) olup olmadığını 5 dakikada anlayın: 10 kesin belirti, Görev Yöneticisi kontrolü ve temizleme adımları.",
     content: `
       <h2>Casus Yazılım İzlerini Sürmek: Görünmez Düşmanı Yakalayın</h2>
       <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
         *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
       </blockquote>
-      <p>Casus yazılımlar (Spyware), kendilerini gizlemek üzerine tasarlanmıştır. Ancak ne kadar gizlenirlerse gizlensinler, işletim sisteminde ve ağ trafiğinde mutlaka "fiziksel" izler bırakırlar. Bilgisayarınızın kamerasının aniden açılması veya şifrenizi girerken tarayıcının donması sadece bir "bug" olmayabilir.</p>
+      <p>Casus yazılımlar (Spyware, Keylogger ve RAT), kendilerini gizlemek üzerine tasarlanmıştır. Ancak ne kadar gizlenirlerse gizlensinler, işletim sisteminde, Görev Yöneticisi'nde ve ağ trafiğinde mutlaka somut izler bırakırlar. Kameranızın kendi kendine açılması, fanın boşta yüksek devirde çalışması veya tarayıcının beklenmedik sayfalara yönlenmesi kritik uyarı işaretleridir.</p>
       
-      <h3>10 Temel Belirti</h3>
+      <h3>Bilgisayarda Casus Yazılım Olduğunu Gösteren 10 Net Belirti</h3>
       <ul class="list-disc pl-6 space-y-2 mb-6">
-        <li><strong>Sıra dışı Ağ Trafiği:</strong> Bilgisayarınız siz işlem yapmazken internete sürekli veri mi gönderiyor?</li>
-        <li><strong>Fantom İşlemler:</strong> Task Manager'da (Görev Yöneticisi) hiç duymadığınız isimli süreçlerin CPU tüketmesi.</li>
-        <li><strong>Antivirüsün Kapanması:</strong> Zararlı yazılımlar ilk olarak güvenlik kalkanlarını devre dışı bırakmaya çalışır.</li>
-        <li><strong>Klavye ve Fare Gecikmesi:</strong> Tuş vuruşu kaydediciler (Keylogger) yazma hızınızı yavaşlatabilir.</li>
+        <li><strong>1. Sıra Dışı Ağ Trafiği:</strong> Siz hiçbir işlem yapmazken bilgisayarınız sürekli dış IP'lere veri gönderiyorsa (Görev Yöneticisi → Performans → Ağ sekmesinden kontrol edilebilir).</li>
+        <li><strong>2. Tanımsız Arka Plan İşlemleri:</strong> Görev Yöneticisi'nde (Task Manager) imzasız veya garip isimli süreçlerin yüksek CPU/RAM tüketmesi.</li>
+        <li><strong>3. Antivirüs ve Windows Defender'ın Kapanması:</strong> Güvenlik duvarı veya antivirüsün kendi kendine devre dışı kalması ya da güncelleme alamaması.</li>
+        <li><strong>4. Klavye ve Fare Gecikmesi:</strong> Tuş kaydediciler (Keylogger) yazı yazarken belirgin takılmalara yol açabilir.</li>
+        <li><strong>5. Tarayıcı Ana Sayfa ve Eklenti Değişiklikleri:</strong> Sizin kurmadığınız eklentiler, yeni arama motorları ve açılır reklam pencereleri.</li>
+        <li><strong>6. Web Kamerası veya Mikrofon Işığının Aniden Yanması:</strong> RAT (Uzaktan Erişim Truva Atı) yazılımlarının tipik belirtisidir.</li>
+        <li><strong>7. Başlangıçta (Startup) Bilinmeyen Programlar:</strong> Sistem açılışında otomatik çalışan ve dijital imzası olmayan uygulamalar.</li>
+        <li><strong>8. Beklenmedik Hesap Giriş Uyarıları:</strong> E-posta veya sosyal medya hesaplarınıza tanımadığınız cihazlardan giriş bildirimleri gelmesi.</li>
+        <li><strong>9. Disk Alanının Sebepsiz Dolması ve Yavaşlama:</strong> Gizli ekran görüntüsü/ses kaydı tutan spyware'ler disk ve işlemciyi yorar.</li>
+        <li><strong>10. Güvenlik Sitelerine Erişim Engeli:</strong> Antivirüs üreticilerinin web sitelerine girerken bağlantı hatası alınması (hosts dosyası manipülasyonu).</li>
       </ul>
 
-      <p><strong>Manuel Tespit Yerine SIEM:</strong> Bir casus yazılımı manuel bulmak için günlerce 'Process Explorer' incelemeniz gerekir. ACKLOG Endpoint Monitoring, her bir cihazın "normal" hareket profilini çıkarır. Hiç kullanılmamış bir porta veri gönderen bir bilgisayarı saniseler içinde yakalar. Tüm bu manuel kontroller yerine bir SIEM çözümü kullanarak, bu tür olayları gerçekleştiği anda cep telefonunuza bildirim alarak durdurabilirsiniz.</p>
-    
+      <h3>Kurumsal Ağlarda Manuel Kontrol Yerine SIEM &amp; MCP</h3>
+      <p>Yüzlerce kurumsal bilgisayarda tek tek Görev Yöneticisi kontrolü yapmak imkansızdır. <strong>ACKLOG</strong>, uç nokta ve firewall loglarını sürekli analiz ederek hiç kullanılmamış bir porta veri gönderen veya şüpheli süreç başlatan cihazı saniyeler içinde yakalar; <a href="/mcp" class="text-blue-400 hover:underline font-semibold">ACKLOG MCP</a> ile doğal dilde şüpheli uç nokta aktivitelerini anında sorgulayabilirsiniz.</p>
 
-<h3 class="text-xl font-bold mt-8 mb-4">Sıkça Sorulan Sorular</h3>
-<p><strong>Soru:</strong> Kurulum süreci ne kadar zaman alır?<br/><strong>Cevap:</strong> Geleneksel sistemlerin aksine yeni nesil mimarilerde temel kurulum ve ilk log akışı aynı gün içinde tamamlanmaktadır.</p>
-<p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
+<h3 class="text-xl font-bold mt-8 mb-4">Casus Yazılım Tespiti Sıkça Sorulan Sorular</h3>
+<p><strong>Soru:</strong> Bilgisayarımda casus yazılım olduğundan şüpheleniyorsam ilk ne yapmalıyım?<br/><strong>Cevap:</strong> Öncelikle internet bağlantısını kesin, önemli hesap şifrelerinizi başka güvenli bir cihazdan değiştirin ve güncel bir antivirüs/anti-malware aracıyla tam sistem taraması yapın.</p>
+<p><strong>Soru:</strong> Format atmadan casus yazılım temizlenir mi?<br/><strong>Cevap:</strong> Basit reklam ve tarayıcı zararlıları temizlenebilir; ancak sistem çekirdeğine yerleşen gelişmiş RAT veya rootkit şüphelerinde temiz kurulum (format) en güvenli yöntemdir.</p>`
   },
   "sirket-maillerinin-hacklendigi-nasil-anlasilir": {
     title: "Şirket Maillerinin Hacklendiği Nasıl Anlaşılır? (BEC Saldırısı Rehberi)",

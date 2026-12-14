@@ -159,8 +159,8 @@ export const articles: Record<string, { title: string; description?: string; con
     `
   },
   "5651-log-yonetimi-rehberi": {
-    title: "5651 Sayılı Kanun Log Tutma Rehberi (2026)",
-    description: "5651 sayılı kanun nedir? Belediyeler, oteller ve fabrikalar için log tutma zorunluluğu. Cezai yaptırımlar ve ACKLOG ile otomatik çözüm rehberi.",
+    title: "5651 Sayılı Kanun Log Yönetimi ve Kurulum Rehberi (2026)",
+    description: "5651 sayılı kanun kapsamında kimler log tutmak zorunda? Şirket, otel, belediye ve kurumlar için adım adım 5651 loglama, TÜBİTAK zaman damgası ve uyumluluk rehberi.",
     author: {
       name: "Mustafa Yılmaz",
       title: "Yasal Uyum Danışmanı",
@@ -181,7 +181,7 @@ export const articles: Record<string, { title: string; description?: string; con
       </div>
 
       <p class="mb-6 bg-blue-50/5 p-4 rounded-lg border border-blue-500/10 text-sm">
-        ℹ️ <strong>Bilgi:</strong> Bu makale, yasal uyumluluk odaklıdır. Teknik detaylar için <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline">Kapsamlı SIEM Rehberi</a>'ne göz atabilirsiniz.
+        ℹ️ <strong>Bilgi:</strong> Bu makale genel 5651 uygulama rehberidir. Sadece yasal saklama süreleri ve 2 yıl kuralı için <a href="/wiki/5651-sayili-kanun-log-tutma-suresi" class="text-blue-400 hover:underline font-semibold">5651 Log Saklama Süresi</a> rehberimize, teknik arşivleme çözümü için <a href="/regulasyon/5651-log-saklama-sureleri" class="text-blue-400 hover:underline">5651 Arşivleme Çözümü</a> sayfamıza göz atabilirsiniz.
       </p>
 
       <h2 id="5651-nedir">1. 5651 Sayılı Kanun Nedir?</h2>

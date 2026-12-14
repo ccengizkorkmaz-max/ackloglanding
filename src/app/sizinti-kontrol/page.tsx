@@ -2,10 +2,23 @@ import { Metadata } from 'next'
 import EmailLeakChecker from '@/components/email-leak-checker'
 
 export const metadata: Metadata = {
-    title: 'E-Posta Sızıntı Kontrolü (Email Leak Checker) | ACKLog',
-    description: 'Kurumsal e-posta adresinizin Dark Web sızıntı veritabanlarında olup olmadığını saniyeler içinde kontrol edin.',
+    title: 'Ücretsiz Mail Sızıntı Kontrolü | E-Posta & Şifre İhlali Sorgulama',
+    description: 'Ücretsiz mail sızıntı kontrol aracı ile e-posta adresinizin ve şifrelerinizin Dark Web veri ihlallerinde yer alıp almadığını kayıt tutmadan saniyeler içinde sorgulayın.',
+    keywords: [
+        'mail sızıntı kontrol',
+        'e-posta sızıntı sorgulama',
+        'şifre sızıntısı kontrol',
+        'dark web mail kontrol',
+        'veri ihlali sorgulama',
+    ],
     alternates: {
-        canonical: '/sizinti-kontrol',
+        canonical: 'https://logsiem.com/sizinti-kontrol',
+    },
+    openGraph: {
+        title: 'Ücretsiz Mail Sızıntı Kontrolü | E-Posta İhlali Sorgulama',
+        description: 'E-posta adresinizin Dark Web ve veri sızıntı listelerinde olup olmadığını kayıt tutmadan anında test edin.',
+        url: 'https://logsiem.com/sizinti-kontrol',
+        type: 'website',
     },
 }
 

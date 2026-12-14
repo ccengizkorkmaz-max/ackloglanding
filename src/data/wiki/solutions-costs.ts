@@ -1,7 +1,7 @@
 export const solutionsCostsArticles = {
   "yerli-siem-yazilimlari-listesi": {
-    title: "Yerli SIEM Yazılımları Listesi 2026: Hangi Ürün Sizin İhtiyacınızı Karşılar?",
-    description: "Türkiye'nin en kapsamlı yerli SIEM yazılımları listesi. Ürünlerin performans, maliyet ve mevzuat uyumu açısından detaylı karşılaştırması.",
+    title: "Yerli SIEM Yazılımları Listesi 2026: Özellik, Hız ve Maliyet Karşılaştırması",
+    description: "2026 Türkiye yerli SIEM yazılımları karşılaştırması: ACKLOG (MCP destekli), Logsign, Cryptosim ve diğer çözümlerin performans, 5651 uyumu ve lisans maliyeti analizi.",
     content: `
       <h2>Yerli SIEM Yazılımları Listesi ve Pazarın Yeni Oyuncuları</h2>
       <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">

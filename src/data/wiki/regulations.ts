@@ -1,7 +1,7 @@
 export const regulationArticles = {
   "5651-sayili-kanun-log-tutma-suresi": {
-    title: "5651 Sayılı Kanun Log Tutma Süresi: Denetimde Ceza Almamak İçin Bilmeniz Gerekenler",
-    description: "5651 sayılı kanun log tutma süresi 2026 güncel rehberi. Eksik log nedeniyle ceza alan şirketlerin düştüğü hatalar ve yasal saklama süreleri.",
+    title: "5651 Log Saklama Süresi Ne Kadar? (2026 Güncel Kanun ve Cezalar)",
+    description: "5651 sayılı kanuna göre internet logları ne kadar saklanır? 2 yıl (24 ay) yasal saklama süresi, zaman damgası zorunluluğu ve 2026 denetim cezaları rehberi.",
     content: `
       <h2><a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> Sayılı Kanun Log Tutma Süresi ve Şirketlerin Düştüğü Kritik Hatalar</h2>
       <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
@@ -22,8 +22,8 @@ export const regulationArticles = {
         <p><strong>Vaka Analizi:</strong> Bir otel işletmesi, siber suç şüphesiyle incelenirken loglarını sundu. Ancak DHCP loglarındaki zaman kayması nedeniyle fail tespit edilemedi ve kurum "log bütünlüğünü sağlayamadığı" için ağır idari para cezasına çarptırıldı.</p>
       </blockquote>
 
-      <h3>Denetim Öncesi Checklist</h3>
-      <p>Loglarınızın 5651'e uygun olup olmadığını anlamak için web sitemizdeki <strong>"5651 Uyumluluk Testi"</strong> aracını ücretsiz kullanabilirsiniz.</p>
+      <h3>Denetim Öncesi Checklist ve Detaylı Rehber</h3>
+      <p>Loglarınızın 5651'e uygun olup olmadığını kontrol etmek için <a href="/araclar/5651-checklist" class="text-blue-400 hover:underline font-semibold">5651 Uyumluluk Kontrol Listesi</a> aracımızı ücretsiz kullanabilir, kurum türüne göre kurulum adımları için <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-semibold">5651 Log Yönetimi ve Kurulum Rehberi</a>'ne göz atabilirsiniz.</p>
 
       <p>
         <strong>ACKLOG SIEM</strong>, bu süreci tamamen otomatiğe bağlar. Verilerinizi %80 sıkıştırarak <strong>5651 sayılı kanun log tutma süresi</strong> boyunca en ekonomik şekilde saklamanızı sağlar.

@@ -19,14 +19,12 @@ import { competitorMigrationPages } from '@/data/pseo/competitor-migrations';
 import { partnerPages } from '@/data/pseo/partner-pages';
 import { siemUseCasesData } from '@/data/siem-use-cases';
 
-const LIMIT = 5000;
-
 function getAllRoutes(): MetadataRoute.Sitemap {
     const baseUrl = 'https://logsiem.com';
 
     // Sabit bir tarih kullan - new Date() Googlebot'a her ziyarette "yeni güncelleme" sinyali verir
     // Bu durum Google'ın güvenini sarsar ve "Discovered - currently not indexed" sorununa yol açar
-    const lastBuildDate = new Date('2026-06-01');
+    const lastBuildDate = new Date('2026-12-14');
 
     // Ana sayfalar - yüksek öncelik
     const mainRoutes = [
@@ -221,18 +219,6 @@ function getAllRoutes(): MetadataRoute.Sitemap {
     ];
 }
 
-export async function generateSitemaps() {
-    const allRoutes = getAllRoutes();
-    const numSitemaps = Math.ceil(allRoutes.length / LIMIT);
-    return Array.from({ length: numSitemaps }, (_, i) => ({ id: i }));
-}
-
-export default async function sitemap(props: { id?: number } = {}): Promise<MetadataRoute.Sitemap> {
-    const allRoutes = getAllRoutes();
-    if (props.id === undefined) {
-        return allRoutes;
-    }
-    const start = props.id * LIMIT;
-    const end = start + LIMIT;
-    return allRoutes.slice(start, end);
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+    return getAllRoutes();
 }

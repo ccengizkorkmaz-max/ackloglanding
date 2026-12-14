@@ -342,8 +342,8 @@ export const firewallCareerArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "siber-guvenlik-uzmani-maaslari-2026": {
-    title: "Siber Güvenlik Uzmanı Maaşları 2026: Kariyer ve Finansal Beklentiler",
-    description: "Sektördeki güncel maaş aralıkları, uzmanlık seviyelerine göre kazanç tablosu ve gelecek öngörüleri.",
+    title: "Siber Güvenlik Uzmanı Maaşları 2026: Junior, Mid ve Senior Güncel Tablo",
+    description: "2026 Türkiye siber güvenlik uzmanı ve SOC analisti maaşları ne kadar? Junior (45-70 bin TL), Mid (80-140 bin TL) ve Senior (160-350 bin TL+) güncel maaş aralıkları.",
     content: `
       <h2>Kariyer Planlama: Siber Güvenlik Ekonomisi 2026</h2>
       <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">

@@ -17,9 +17,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
     if (!data) return { title: "Sayfa Bulunamadı" };
 
-    // Description: önce data.description, yoksa içerikten çıkart
-    const description = (data as any).description 
-        || data.content.substring(0, 160).replace(/<[^>]*>?/g, '').trim() + "...";
+    // Description: önce data.description, yoksa HTML etiketlerini temizleyip 155 karakterde kes
+    const plainTextFallback = data.content
+        .replace(/<[^>]*>?/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+    const description = (data as any).description
+        || (plainTextFallback.length > 155 ? plainTextFallback.substring(0, 155).trim() + "..." : plainTextFallback);
 
     return {
         title: `${data.title} | ACKLOG Wiki`,

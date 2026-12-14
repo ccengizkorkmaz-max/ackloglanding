@@ -2,8 +2,8 @@ import { SEOData } from '../programmatic-seo';
 
 export const eventIdPages: Record<string, SEOData> = {
   "4624-basarili-oturum-acma": {
-    title: "Windows Event ID 4624 – Başarılı Oturum Açma Analizi | ACKLOG",
-    description: "Windows Event ID 4624 başarılı oturum açma olayının detaylı analizi, güvenlik etkileri ve SIEM ile izleme yöntemleri.",
+    title: "Event ID 4624 Teknik Referans: Logon Type Kodları ve Örnek Log | ACKLOG",
+    description: "Windows Event ID 4624 teknik referans: Logon Type 2, 3, 5, 10 anlamları, örnek ham log çıktısı ve SIEM korelasyon kuralları.",
     badge: "Event ID Referans",
     heroTitle: "Event ID 4624: Başarılı Oturum Açma",
     heroSubtitle: "Windows güvenlik loglarında en sık karşılaşılan olay. Her başarılı giriş bu Event ID ile kaydedilir.",
@@ -266,8 +266,8 @@ Network Information:
     ]
   },
   "4663-dosya-erisim-girisimi": {
-    title: "Windows Event ID 4663 – Dosya Erişim Girişimi ve Veri Sızıntısı Tespiti | ACKLOG",
-    description: "Event ID 4663 dosya erişim izleme, hassas veri sızıntısı tespiti ve DLP entegrasyonu.",
+    title: "Event ID 4663 Nedir? Dosya Erişim Logu ve Veri Sızıntısı Analizi | ACKLOG",
+    description: "Windows Event ID 4663 nedir, nasıl etkinleştirilir? SACL dosya/klasör erişim izleme, toplu dosya kopyalama ve iç tehdit (DLP) tespit kuralları.",
     badge: "Event ID Referans",
     heroTitle: "Event ID 4663: Dosya Erişim İzleme",
     heroSubtitle: "Denetlenen bir dosya veya klasöre erişildiğinde oluşur. Veri sızıntısı önleme (DLP) için temel olaydır.",
