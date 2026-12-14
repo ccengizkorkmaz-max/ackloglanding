@@ -2,52 +2,64 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Shield, Lock, Terminal, BarChart, Check } from "lucide-react";
+import { Shield, ServerCog, Terminal, BarChart, Check } from "lucide-react";
 
 const tabs = [
+    { id: "itops", label: "IT Operasyon & Sistem Ekipleri İçin" },
     { id: "soc", label: "SOC Analistleri İçin" },
     { id: "manager", label: "Bilgi İşlem Yöneticileri İçin" },
     { id: "compliance", label: "Uyum & Denetim İçin" },
 ];
 
 const content = {
-    soc: {
-        title: "Tehdit Avcılığında Hız Kazanın",
-        description: "Geleneksel SIEM'lerin yavaş sorgularıyla vakit kaybetmeyin. ACKLOG'un in-memory veritabanı ile petabytelarca veriyi saniyeler içinde tarayın.",
+    itops: {
+        title: "IT Operasyonlarınız İçin 7/24 Akıllı Asistan",
+        description: "ACKLOG MCP ile karmaşık sorgu dilleri yazmadan konuşur gibi sorular sorun; operasyonel loglarınız üzerinden sistem sağlığını anlık denetleyin ve arıza çözüm süresini (MTTR) dramatik biçimde kısaltın.",
         points: [
-            "Custom Query Language (AQL) ile esnek arama.",
+            "Sistem ve servis hatalarının kök nedenini saniyeler içinde tespit.",
+            "Eksik veya hatalı konfigürasyonların (config drift) anlık raporlanması.",
+            "Başarısız ya da geciken yedekleme işlerinin otomatik takibi.",
+            "CPU, RAM, disk I/O ve ağ performans darboğazlarının erken tespiti."
+        ],
+        icon: ServerCog
+    },
+    soc: {
+        title: "MCP & Hızlı Analiz ile Tehdit Avcılığında Öne Geçin",
+        description: "Geleneksel SIEM'lerin yavaş ve karmaşık sorgularıyla vakit kaybetmeyin. ACKLOG MCP ile doğal dilde tehdit avcılığı yapın, petabytelarca veriyi saniyeler içinde korele edin.",
+        points: [
+            "MCP ile doğal dilde anında derin tehdit sorgulama ve özetleme.",
             "MITRE ATT&CK framework entegrasyonu.",
-            "Otomatik olay ilişkilendirme (Correlation).",
-            "Tek tıkla PCAP analizi."
+            "Otomatik olay ilişkilendirme (Correlation) ve kök neden haritası.",
+            "Gelişmiş arama dili (AQL) ve tek tıkla olay inceleme."
         ],
         icon: Terminal
     },
     manager: {
-        title: "Maliyetleri ve Riski Yönetin",
-        description: "Lisans maliyetlerini düşürürken operasyonel verimliliği artırın. Tek platformda tüm güvenlik operasyonlarını izleyin.",
+        title: "Hem Güvenliği Hem IT Verimliliğini Yönetin",
+        description: "Lisans maliyetlerini düşürürken güvenlik ve sistem ekiplerinizin sorun çözüm hızını katlayın. Tek platformda hem SOC hem IT operasyonlarını izleyin.",
         points: [
-            "Kullanıcı bazlı lisanslama yok (EPS tabanlı).",
-            "Düşük donanım kaynağı tüketimi.",
-            "Rol tabanlı erişim yönetimi (RBAC).",
-            "Özelleştirilebilir yönetim raporları."
+            "Tek yatırımla hem SIEM hem de AI destekli IT operasyon asistanı.",
+            "Düşük donanım kaynağı tüketimi ve %80 sıkıştırma.",
+            "Rol tabanlı erişim yönetimi (RBAC) ile güvenli MCP kullanımı.",
+            "Özelleştirilebilir yönetim raporları ve anlık durum özetleri."
         ],
         icon: BarChart
     },
     compliance: {
         title: "Denetimlere Her An Hazır Olun",
-        description: "KVKK, 5651, GDPR, ISO 27001 gibi regülasyonlar için hazır rapor şablonları ve log imzalama.",
+        description: "KVKK, 5651, GDPR, ISO 27001 gibi regülasyonlar için hazır rapor şablonları, log imzalama ve MCP ile anlık uyumluluk sorgulamaları.",
         points: [
             "TÜBİTAK Zaman Damgası entegrasyonu.",
             "Değiştirilemez log mimarisi (Immutability).",
             "Uzun süreli arşivleme ve sıkıştırma.",
-            "Denetçi erişim modu."
+            "Denetçi erişim modu ve hızlı kanıt toplama."
         ],
         icon: Shield
     }
 };
 
 export function UseCases() {
-    const [activeTab, setActiveTab] = useState("soc");
+    const [activeTab, setActiveTab] = useState("itops");
 
     return (
         <section className="py-24 bg-slate-950">
@@ -110,11 +122,33 @@ export function UseCases() {
                                     <div className="absolute inset-0 bg-gradient-to-tr from-primary/10 via-transparent to-accent/5" />
 
                                     {/* Mock Content based on Tab */}
+                                    {activeTab === 'itops' && (
+                                        <div className="p-5 font-mono text-xs space-y-2.5 h-full flex flex-col justify-center">
+                                            <div className="text-cyan-300">
+                                                {`> MCP Soru: "Son 24 saatte yedekleme veya disk performans sorunu yaşayan sunucular?"`}
+                                            </div>
+                                            <div className="text-slate-400">
+                                                {`> ACKLOG MCP: 14.2M operasyonel log analiz edildi (0.4s)`}
+                                            </div>
+                                            <div className="text-amber-300">
+                                                {`! DB-PROD-02: VSS yedekleme hatası + disk %96 dolu`}
+                                            </div>
+                                            <div className="text-emerald-400">
+                                                {`✓ Çözüm önerisi ve etkilenen servisler hazırlandı.`}
+                                            </div>
+                                        </div>
+                                    )}
                                     {activeTab === 'soc' && (
-                                        <div className="p-4 font-mono text-xs text-green-400 opacity-80">
-                                            {`> SELECT * FROM logs WHERE severity = 'CRITICAL'`} <br />
-                                            {`> Scanning 12TB... Done in 0.4s`} <br />
-                                            {`> 3 Threats Found.`}
+                                        <div className="p-5 font-mono text-xs space-y-2.5 h-full flex flex-col justify-center">
+                                            <div className="text-cyan-300">
+                                                {`> MCP Soru: "Mesai dışı başarısız oturum sonrası başarılı giriş yapan hesapları korele et"`}
+                                            </div>
+                                            <div className="text-slate-400">
+                                                {`> ACKLOG MCP: 12TB veri tarandı... 0.4s`}
+                                            </div>
+                                            <div className="text-green-400">
+                                                {`> 3 Kritik Tehdit Tespit Edildi (MITRE T1110 / T1078).`}
+                                            </div>
                                         </div>
                                     )}
                                     {activeTab === 'manager' && (

@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { Hero } from "@/components/hero";
 import { TrustStrip } from "@/components/trust-strip";
+import { McpShowcase } from "@/components/mcp-showcase";
 import { ProblemSolution } from "@/components/problem-solution";
 import { FeatureGrid } from "@/components/feature-grid";
 import { TechnicalSpecs } from "@/components/technical-specs";
@@ -12,8 +13,8 @@ import { Footer } from "@/components/footer";
 import { JsonLd, productSchema } from "@/components/seo/json-ld";
 
 export const metadata: Metadata = {
-  title: "SIEM Log Analizi & Yerli SIEM Log Yönetimi Platformu | ACKLOG",
-  description: "ACKLOG, yerli ve milli imkanlarla geliştirilmiş yüksek performanslı SIEM, Log Yönetimi, UEBA ve SOAR platformudur. QRadar ve Logsign alternatifi yerli çözüm.",
+  title: "ACKLOG | MCP Destekli SIEM, Log Analizi & IT Operasyon Asistanı",
+  description: "ACKLOG MCP desteği ile karmaşık sorgular yazmadan konuşur gibi sorular sorarak derin analitik yanıtlar alın. Siber güvenlik, sistem hataları, konfigürasyon eksikleri, yedekleme ve performans analizi tek platformda.",
   alternates: {
     canonical: "https://logsiem.com",
     languages: {
@@ -29,6 +30,7 @@ export default function Home() {
       <JsonLd data={productSchema} />
       <Hero />
       <TrustStrip />
+      <McpShowcase />
       <ProblemSolution />
       <FeatureGrid />
       <TechnicalSpecs />

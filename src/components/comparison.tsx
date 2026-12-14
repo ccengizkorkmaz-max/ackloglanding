@@ -3,8 +3,10 @@
 import { Check, X } from "lucide-react";
 
 const comparisonData = [
+    { feature: "Sorgulama & Analitik", acklog: "MCP ile Doğal Dil (Konuşur Gibi)", traditional: "Karmaşık Sorgu Dili & Regex" },
+    { feature: "Operasyonel Kapsam", acklog: "Güvenlik + IT Operasyon Asistanı", traditional: "Sadece Güvenlik Logları" },
+    { feature: "Sorun Tespiti (MTTD)", acklog: "Saniyeler İçinde Kök Neden", traditional: "Saatler Süren Manuel İnceleme" },
     { feature: "Kurulum Süresi", acklog: "15 Dakika", traditional: "Haftalar / Aylar" },
-    { feature: "Sorgu Hızı (1TB)", acklog: "< 1 Saniye", traditional: "Dakikalar" },
     { feature: "Log Formatı Desteği", acklog: "Otomatik (No-Code)", traditional: "Karmaşık Parser Yazılımı" },
     { feature: "Lisanslama Modeli", acklog: "Veri Boyutu (Şeffaf)", traditional: "EPS + Kullanıcı + Modül" },
     { feature: "KVKK İmzalaması", acklog: "Dahili (Ücretsiz)", traditional: "Ek Modül / Ücret" },
@@ -35,12 +37,12 @@ export function Comparison() {
                             <div className="font-medium pl-4 flex items-center gap-2">
                                 {item.feature}
                             </div>
-                            <div className="text-center font-bold text-white flex items-center justify-center gap-2 bg-primary/10 py-1 rounded">
-                                {item.acklog === "15 Dakika" || item.acklog === "< 1 Saniye" ? <Check className="w-4 h-4 text-green-400" /> : null}
+                            <div className="text-center font-bold text-white flex items-center justify-center gap-2 bg-primary/10 py-1.5 px-2 rounded text-sm">
+                                {item.acklog.includes("MCP") || item.acklog.includes("IT Operasyon") || item.acklog.includes("Saniyeler") || item.acklog === "15 Dakika" ? <Check className="w-4 h-4 text-green-400 shrink-0" /> : null}
                                 {item.acklog}
                             </div>
-                            <div className="text-center text-muted-foreground/60 flex items-center justify-center gap-2">
-                                {item.traditional.includes("Pahalı") || item.traditional.includes("Karmaşık") ? <X className="w-4 h-4 text-red-500/50" /> : null}
+                            <div className="text-center text-muted-foreground/60 flex items-center justify-center gap-2 text-sm px-2">
+                                {item.traditional.includes("Pahalı") || item.traditional.includes("Karmaşık") || item.traditional.includes("Saatler") || item.traditional.includes("Sadece") ? <X className="w-4 h-4 text-red-500/50 shrink-0" /> : null}
                                 {item.traditional}
                             </div>
                         </div>

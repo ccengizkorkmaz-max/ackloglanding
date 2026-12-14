@@ -1,14 +1,28 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Zap, Shield, Search, BarChart3, Lock, Cpu } from "lucide-react";
+import { Zap, Shield, Sparkles, BarChart3, Cpu, ServerCog } from "lucide-react";
 
 const features = [
+    {
+        title: "MCP Doğal Dil & AI Analitik Asistanı",
+        description: "Karmaşık sorgu dilleri yazmadan konuşur gibi sorular sorun. Güvenlik tehditlerinden sistem hatalarına, yedeklemelerden performans değerlerine kadar tüm loglarınızdan saniyeler içinde derin analitik yanıtlar alın.",
+        icon: Sparkles,
+        className: "lg:col-span-2 lg:row-span-2 bg-gradient-to-br from-cyan-500/20 via-primary/20 to-indigo-500/20 border-cyan-500/30",
+        iconColor: "text-cyan-400"
+    },
+    {
+        title: "IT Operasyon & Sağlık İzleme",
+        description: "Sistem hataları, konfigürasyon eksikleri, başarısız yedeklemeler ve CPU/disk performans darboğazlarını anında yakalayın.",
+        icon: ServerCog,
+        className: "bg-secondary/50",
+        iconColor: "text-emerald-400"
+    },
     {
         title: "Gerçek Zamanlı Tehdit Tespiti",
         description: "Saniyeler içinde korelasyon kuralları çalıştırın ve siber tehditleri yayılmadan engelleyin.",
         icon: Zap,
-        className: "lg:col-span-2 lg:row-span-2 bg-gradient-to-br from-primary/20 to-secondary/50",
+        className: "bg-secondary/50",
         iconColor: "text-yellow-400"
     },
     {
@@ -19,18 +33,11 @@ const features = [
         iconColor: "text-primary"
     },
     {
-        title: "No-Code Log Parsing",
-        description: "Regex yazmadan sürükle-bırak ile log formatlarını tanımlayın.",
-        icon: Cpu,
+        title: "No-Code Parsing & Sınırsız Ölçek",
+        description: "Regex yazmadan sürükle-bırak ile log formatlarını tanımlayın, cluster mimarisiyle petabyte ölçeğinde analiz yapın.",
+        icon: BarChart3,
         className: "bg-secondary/50",
         iconColor: "text-purple-400"
-    },
-    {
-        title: "Sınırsız Ölçeklenebilirlik",
-        description: "Cluster mimarisi ile Petabyte ölçeğinde veriyi analiz edin.",
-        icon: BarChart3,
-        className: "lg:col-span-2 bg-secondary/50",
-        iconColor: "text-green-400"
     },
 ];
 
@@ -40,10 +47,10 @@ export function FeatureGrid() {
             <div className="container mx-auto px-4">
                 <div className="text-center max-w-2xl mx-auto mb-16">
                     <h2 className="text-3xl md:text-5xl font-bold mb-6">
-                        Güvenlik Operasyonlarınız İçin <span className="text-gradient">Eksiksiz Güç</span>
+                        Güvenlik ve IT Operasyonlarınız İçin <span className="text-gradient">Eksiksiz Güç</span>
                     </h2>
                     <p className="text-muted-foreground text-lg">
-                        Geleneksel SIEM çözümlerinin hantallığını unutun. ACKLOG, modern SOC ekipleri için tasarlandı.
+                        Geleneksel SIEM çözümlerinin hantallığını ve karmaşık sorgu dillerini unutun. ACKLOG, hem SOC hem de IT operasyon ekipleri için tasarlandı.
                     </p>
                 </div>
 

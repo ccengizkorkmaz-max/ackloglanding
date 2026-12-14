@@ -4,16 +4,18 @@ import { motion } from "framer-motion";
 
 // Placeholder names since I don't have logo SVGs yet.
 const logos = [
+    "MCP (Model Context Protocol)",
     "Fortinet",
     "Palo Alto Networks",
-    "Checkpoint",
     "Windows Server",
+    "VMware & Veeam",
     "RHEL / Ubuntu",
+    "SQL & Oracle",
     "Cisco",
-    "Sophos",
+    "Checkpoint",
     "Office 365",
-    "AWS CloudTrail",
-    "Azure Sentinel"
+    "Kubernetes",
+    "AWS & Azure"
 ];
 
 export function TrustStrip() {
@@ -21,7 +23,7 @@ export function TrustStrip() {
         <div className="w-full bg-[#020617] border-y border-white/5 py-8 overflow-hidden">
             <div className="container mx-auto px-4 text-center mb-6">
                 <p className="text-sm text-muted-foreground font-mono uppercase tracking-widest">
-                    "Sınırsız" Entegrasyon ve Veri Kaynağı Desteği
+                    Güvenlik ve IT Operasyon Loglarınızda &quot;Sınırsız&quot; Veri Kaynağı &amp; MCP Entegrasyonu
                 </p>
             </div>
 

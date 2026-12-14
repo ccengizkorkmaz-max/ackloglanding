@@ -46,6 +46,9 @@ export const organizationSchema: WithContext<Organization> = {
     },
     "foundingDate": "2020",
     "knowsAbout": [
+        "MCP (Model Context Protocol)",
+        "Conversational Log Analytics",
+        "IT Operations Assistant",
         "SIEM",
         "Log Yönetimi",
         "Siber Güvenlik",
@@ -85,7 +88,7 @@ export const productSchema: WithContext<SoftwareApplication> = {
     "applicationCategory": "SecurityApplication",
     "applicationSubCategory": "SIEM & Log Management",
     "operatingSystem": "Linux, Windows Server",
-    "description": "Logsiem.com, ACKLOG yerli SIEM platformunun resmi ürün sitesidir. ACKLOG, BTPROSES tarafından geliştirilen yerli SIEM ve log yönetimi çözümüdür. In-Memory teknolojisiyle yüksek performans sunar.",
+    "description": "ACKLOG, doğrudan MCP (Model Context Protocol) desteği ile karmaşık sorgular yazmadan konuşur gibi derin güvenlik ve IT operasyon analizi sunan yeni nesil SIEM ve log yönetimi platformudur. Sistem hataları, konfigürasyon eksikleri, yedeklemeler ve performans değerlerini anında sorgular.",
     "offers": {
         "@type": "Offer",
         "price": "0",
@@ -100,7 +103,7 @@ export const productSchema: WithContext<SoftwareApplication> = {
         "bestRating": "5",
         "worstRating": "1"
     },
-    "featureList": "Real-time Threat Detection, No-Code Parsing, KVKK Compliance Log Signing, In-Memory Analysis, UEBA, SOAR Integration, MITRE ATT&CK Mapping"
+    "featureList": "Native MCP (Model Context Protocol) Support, Natural Language Log Analytics, IT Operations Assistant (System Errors, Config Gaps, Backups, Performance), Real-time Threat Detection, No-Code Parsing, KVKK Compliance Log Signing, In-Memory Analysis, UEBA, SOAR Integration, MITRE ATT&CK Mapping"
 };
 
 // Dynamic Article Schema with verified E-E-A-T Person Author

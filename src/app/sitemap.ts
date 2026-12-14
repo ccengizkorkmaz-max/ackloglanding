@@ -31,6 +31,7 @@ function getAllRoutes(): MetadataRoute.Sitemap {
     // Ana sayfalar - yüksek öncelik
     const mainRoutes = [
         { path: '', priority: 1.0, changeFrequency: 'weekly' as const },
+        { path: '/mcp', priority: 0.95, changeFrequency: 'weekly' as const },
         { path: '/ozellikler', priority: 0.9, changeFrequency: 'weekly' as const },
         { path: '/wiki', priority: 0.9, changeFrequency: 'daily' as const },
         { path: '/siem-use-cases', priority: 0.9, changeFrequency: 'weekly' as const },

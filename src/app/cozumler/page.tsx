@@ -1,22 +1,37 @@
 import { Metadata } from 'next';
-import { Shield, Lock, Activity, Users, DollarSign, Search, CheckCircle, AlertTriangle, FileText, Server } from 'lucide-react';
+import { Shield, Lock, Activity, Users, DollarSign, Search, CheckCircle, AlertTriangle, FileText, Server, Sparkles } from 'lucide-react';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: 'SIEM Kullanım Senaryoları | Fidye Yazılımı, KVKK ve Tehdit Avcılığı',
-    description: 'ACKLOG SIEM ile fidye yazılımı engelleme, KVKK loglama, içeriden gelen tehditleri tespit etme ve log yönetimi maliyetlerini düşürme çözümleri.',
+    title: 'ACKLOG Çözümleri | MCP IT Operasyon Asistanı, Fidye Yazılımı, KVKK ve Tehdit Avcılığı',
+    description: 'ACKLOG MCP ile IT operasyon analizi (sistem hataları, konfigürasyon eksikleri, yedeklemeler, performans), fidye yazılımı engelleme, KVKK loglama ve tehdit avcılığı çözümleri.',
     alternates: {
         canonical: 'https://logsiem.com/cozumler',
     },
     openGraph: {
-        title: 'SIEM Kullanım Senaryoları | ACKLOG',
-        description: 'ACKLOG SIEM ile fidye yazılımı engelleme, KVKK loglama, içeriden gelen tehditleri tespit etme ve log yönetimi maliyetlerini düşürme çözümleri.',
+        title: 'ACKLOG Güvenlik ve IT Operasyon Çözümleri',
+        description: 'MCP desteği ile konuşur gibi log sorgulama, IT operasyon asistanı, fidye yazılımı engelleme, KVKK loglama ve tehdit avcılığı çözümleri.',
         url: 'https://logsiem.com/cozumler',
         type: 'website',
     },
 };
 
 const solutions = [
+    {
+        id: 'mcp-itops',
+        title: 'MCP ile AI & IT Operasyon Asistanı',
+        icon: Sparkles,
+        color: 'text-cyan-400',
+        bg: 'bg-cyan-400/10',
+        description: 'Karmaşık sorgular yazmadan konuşur gibi sorular sorun. Operasyonel ve güvenlik loglarından anında kök neden ve çözüm önerisi alarak MTTR süresini kısaltın.',
+        link: '/mcp',
+        features: [
+            'Sistem Hataları & Kök Neden Tespiti',
+            'Konfigürasyon Eksikleri & Drift Kontrolü',
+            'Yedekleme (Backup) Başarı ve Hata Takibi',
+            'Performans Değerleri & Darboğaz Analizi'
+        ]
+    },
     {
         id: 'compliance',
         title: 'Kanuni Uyumluluk (Compliance)',
@@ -121,7 +136,7 @@ export default function SolutionsPage() {
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400">Gerçek Çözümler</span>
                     </h1>
                     <p className="text-xl text-slate-400 max-w-2xl mx-auto mb-10">
-                        ACKLOG sadece log toplamaz; işletmenizi yasal risklerden, siber saldırılardan ve gereksiz maliyetlerden korur.
+                        ACKLOG artık sadece log toplayan bir güvenlik aracı değil; MCP desteğiyle sistem hatalarından yedekleme ve performans sorunlarına kadar IT operasyonlarınızda da anında çözüm üreten akıllı asistanınızdır.
                     </p>
                     <div className="flex flex-wrap justify-center gap-4">
                         <Link href="/zafiyet-tarama" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-bold transition-all">

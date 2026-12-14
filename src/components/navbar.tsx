@@ -10,6 +10,7 @@ import { DemoModal } from "./demo-modal";
 
 const navLinks = [
     { name: "Ana Sayfa", href: "/", homeOnly: false, subOnly: true },
+    { name: "MCP AI", href: "/mcp", isNew: true },
     { name: "Özellikler", href: "/ozellikler" },
     { name: "Çözümler", href: "/cozumler" },
     { name: "SIEM Use Cases", href: "/siem-use-cases" },
@@ -92,9 +93,18 @@ export function Navbar() {
                         <Link
                             key={link.name}
                             href={link.href}
-                            className="text-base font-semibold text-gray-300 hover:text-white transition-colors"
+                            className={`text-base font-semibold transition-colors inline-flex items-center gap-1.5 ${
+                                link.isNew
+                                    ? "text-cyan-300 hover:text-cyan-200"
+                                    : "text-gray-300 hover:text-white"
+                            }`}
                         >
                             {link.name}
+                            {link.isNew && (
+                                <span className="px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-400/40">
+                                    YENİ
+                                </span>
+                            )}
                         </Link>
                     ))}
 
@@ -186,9 +196,16 @@ export function Navbar() {
                             key={link.name}
                             href={link.href}
                             onClick={() => setIsOpen(false)}
-                            className="text-lg font-semibold text-gray-300 hover:text-white py-2 border-b border-white/5"
+                            className={`text-lg font-semibold py-2 border-b border-white/5 flex items-center gap-2 ${
+                                link.isNew ? "text-cyan-300" : "text-gray-300 hover:text-white"
+                            }`}
                         >
                             {link.name}
+                            {link.isNew && (
+                                <span className="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-400/40">
+                                    YENİ
+                                </span>
+                            )}
                         </Link>
                     ))}
 

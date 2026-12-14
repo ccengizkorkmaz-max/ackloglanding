@@ -3,7 +3,7 @@
 import { Footer } from "@/components/footer";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { Zap, Radio, Calendar, LayoutDashboard, Server, FileCheck, Activity, Box, Users, Database, Search, Target, Scale, Siren, Settings, Eye, ListFilter, PieChart, Layers, Shield, Cpu, RefreshCw, BarChart, FileText, CheckCircle, ShieldAlert, Bot, Globe } from "lucide-react";
+import { Zap, Radio, Calendar, LayoutDashboard, Server, FileCheck, Activity, Box, Users, Database, Search, Target, Scale, Siren, Settings, Eye, ListFilter, PieChart, Layers, Shield, Cpu, RefreshCw, BarChart, FileText, CheckCircle, ShieldAlert, Bot, Globe, Sparkles } from "lucide-react";
 import { useState } from "react";
 import { DemoModal } from "@/components/demo-modal";
 
@@ -22,23 +22,65 @@ export function FeaturesClient() {
                             <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
                         </span>
                         <span className="text-xs font-medium text-blue-400">
-                            ACKLOG Birleşik Güvenlik Operasyonları Platformu (USO)
+                            ACKLOG MCP Destekli Güvenlik &amp; IT Operasyon Platformu
                         </span>
                     </div>
                     <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-b from-white to-white/60 mb-6">
-                        Siber Dayanıklılığı Artırın. <br />
-                        Riskleri Azaltın. Kaosu Engelleyin.
+                        Loglarınızla Konuşun. <br />
+                        Güvenlik ve IT Operasyonlarını Hızlandırın.
                     </h1>
-                    <p className="mx-auto max-w-[800px] text-gray-400 md:text-xl mb-10 leading-relaxed">
-                        ACKLOG, kuruluşların siber dayanıklılığını artırmak için tüm veri toplama, tehdit algılama, inceleme ve olay müdahale yeteneklerini tek bir bütünsel platformda birleştirir. Karmaşık güvenlik araçlarını yönetmek yerine, ACKLOG ile tam uyumluluk ve hızlı yanıt kapasitesi elde edersiniz.
+                    <p className="mx-auto max-w-[820px] text-gray-400 md:text-xl mb-10 leading-relaxed">
+                        ACKLOG, doğrudan MCP (Model Context Protocol) desteği sayesinde karmaşık sorgular yazmadan konuşur gibi derin analitik bilgi almanızı sağlar. Sadece siber güvenlikte değil; sistem hataları, konfigürasyon eksikleri, yedeklemeler ve performans değerleri dahil tüm IT operasyonlarınızda sorun tespiti ve çözüm süresini saniyelere indirir.
                     </p>
-                    <div className="flex justify-center gap-4">
+                    <div className="flex flex-wrap justify-center gap-4">
                         <Button
                             onClick={() => setIsModalOpen(true)}
                             className="inline-flex h-12 items-center justify-center rounded-xl bg-blue-600 px-8 text-sm font-medium text-white shadow transition-all hover:bg-blue-700 hover:scale-105"
                         >
                             Hemen Başlayın
                         </Button>
+                        <Link
+                            href="/mcp"
+                            className="inline-flex h-12 items-center justify-center rounded-xl border border-cyan-500/30 bg-cyan-500/10 px-8 text-sm font-medium text-cyan-300 transition-all hover:bg-cyan-500/20"
+                        >
+                            MCP Özelliğini İncele
+                        </Link>
+                    </div>
+                </div>
+            </section>
+
+            {/* MCP Feature Spotlight */}
+            <section className="py-20 bg-gradient-to-r from-cyan-950/30 via-slate-950 to-indigo-950/30 border-b border-cyan-500/20">
+                <div className="container mx-auto px-4 md:px-6">
+                    <div className="grid gap-10 lg:grid-cols-2 items-center">
+                        <div className="space-y-5">
+                            <div className="inline-flex items-center gap-2 rounded-lg bg-cyan-500/10 px-3 py-1 text-sm font-semibold text-cyan-300 border border-cyan-500/30">
+                                <Sparkles className="w-4 h-4" />
+                                YENİ: 00. MCP (Model Context Protocol) &amp; IT Operasyon Asistanı
+                            </div>
+                            <h2 className="text-3xl font-bold text-white">
+                                Sorgu Dili Yazmadan Konuşur Gibi Derin Analitik
+                            </h2>
+                            <p className="text-gray-300 leading-relaxed">
+                                ACKLOG'un doğrudan MCP desteği ile yapay zeka asistanınız üzerinden doğal Türkçe sorular sorarak saniyeler içinde kök neden analizi ve özet raporlar alın. ACKLOG, sadece güvenlik ekibinin değil tüm IT operasyon ekiplerinin en güçlü asistanına dönüşür.
+                            </p>
+                        </div>
+                        <div className="grid gap-4 sm:grid-cols-2">
+                            {[
+                                { title: "Sistem Hataları", desc: "Çöken servisler ve kritik olay loglarının kök nedenini anında tespit." },
+                                { title: "Konfigürasyon Eksikleri", desc: "Hatalı kurallar, eksik politikalar ve config drift bulgularını tek soruda yakalama." },
+                                { title: "Yedekleme Takibi", desc: "Başarısız veya eksik yedeklemeleri nedenleriyle birlikte saniyeler içinde listeleme." },
+                                { title: "Performans Değerleri", desc: "CPU, bellek, disk I/O ve gecikme darboğazlarını proaktif olarak sorgulama." }
+                            ].map((item, i) => (
+                                <div key={i} className="p-5 rounded-xl border border-cyan-500/20 bg-slate-900/70">
+                                    <h4 className="font-bold text-white text-sm mb-1.5 flex items-center gap-2">
+                                        <CheckCircle className="w-4 h-4 text-cyan-400 shrink-0" />
+                                        {item.title}
+                                    </h4>
+                                    <p className="text-xs text-gray-400 leading-relaxed">{item.desc}</p>
+                                </div>
+                            ))}
+                        </div>
                     </div>
                 </div>
             </section>

@@ -2,23 +2,25 @@ import { Metadata } from "next";
 import { FeaturesClient } from "./features-client";
 
 export const metadata: Metadata = {
-    title: "ACKLOG SIEM Özellikleri | Tehdit Algılama, UEBA ve SOAR",
-    description: "ACKLOG teknik yetenekleri: Gerçek zamanlı log yönetimi, MITRE uyumlu tehdit algılama, UEBA ve otomatik olay müdahalesi (SOAR) ile tam koruma.",
+    title: "ACKLOG Özellikleri | MCP Doğal Dil Analizi, SIEM, UEBA ve IT Operasyon Asistanı",
+    description: "ACKLOG teknik yetenekleri: Doğrudan MCP (Model Context Protocol) desteği ile konuşur gibi log sorgulama, IT operasyon analitiği (sistem hataları, konfig eksikleri, yedeklemeler, performans), MITRE tehdit algılama, UEBA ve SOAR.",
     keywords: [
+        "ACKLOG MCP",
         "SIEM özellikleri",
+        "doğal dille log sorgulama",
+        "IT operasyon asistanı",
         "UEBA nedir",
         "SOAR platformu",
         "MITRE ATT&CK korelasyon",
         "log yönetimi teknik özellikler",
-        "siber tehdit algılama",
         "KVKK raporlama araçları"
     ],
     alternates: {
         canonical: "/ozellikler",
     },
     openGraph: {
-        title: "ACKLOG SIEM & USO Teknik Yetenekleri",
-        description: "Siber dayanıklılığınızı artıran yeni nesil SIEM özelliklerini inceleyin.",
+        title: "ACKLOG MCP, SIEM & IT Operasyon Yetenekleri",
+        description: "MCP ile karmaşık sorgular yazmadan güvenlik ve IT operasyon loglarından anında derin analitik bilgi alın.",
         url: "https://logsiem.com/ozellikler",
         type: "website",
     }

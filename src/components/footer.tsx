@@ -29,13 +29,14 @@ export function Footer({ }: FooterProps) {
                             />
                         </Link>
                         <p className="text-muted-foreground text-sm leading-relaxed">
-                            Logsiem.com, ACKLOG yerli SIEM platformunun resmi ürün sitesidir. ACKLOG, BTPROSES tarafından geliştirilen yerli SIEM ve log yönetimi çözümüdür. SOC operasyonlarınızı modernize edin.
+                            ACKLOG, doğrudan MCP (Model Context Protocol) desteğiyle konuşur gibi log analizi sunan yeni nesil SIEM ve IT operasyon asistanıdır. Hem siber güvenlikte hem sistem operasyonlarında anında kök neden tespiti sağlar.
                         </p>
                     </div>
 
                     <div>
                         <h4 className="font-bold mb-6">Ürün</h4>
                         <ul className="space-y-4 text-sm text-muted-foreground">
+                            <li><Link href="/mcp" className="text-cyan-400 hover:text-cyan-300 font-semibold transition-colors">ACKLOG MCP Asistanı (Yeni)</Link></li>
                             <li><Link href="/ozellikler" className="hover:text-primary transition-colors">Özellikler</Link></li>
                             <li><Link href="/sizinti-kontrol" className="hover:text-primary transition-colors">Sızıntı Kontrolü</Link></li>
                             <li><Link href="/zafiyet-tarama" className="hover:text-primary transition-colors">Zafiyet Tarama</Link></li>

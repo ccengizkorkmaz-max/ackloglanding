@@ -15,21 +15,21 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "ACKLOG | Yerli SIEM & USO Platformu",
+    default: "ACKLOG | MCP Destekli SIEM & IT Operasyon Asistanı",
     template: "%s"
   },
-  description: "Logsiem.com, ACKLOG yerli SIEM platformunun resmi ürün sitesidir. ACKLOG, BTPROSES tarafından geliştirilen yerli SIEM, log yönetimi, UEBA ve SOAR çözümüdür. QRadar ve Logsign alternatifi yerli platform.",
+  description: "ACKLOG, doğrudan MCP (Model Context Protocol) desteği ile karmaşık sorgular yazmadan konuşur gibi derin log analizi sunan yeni nesil SIEM ve IT operasyon asistanı platformudur. Sistem hataları, konfigürasyon eksikleri, yedeklemeler, performans ve siber tehditlerde anında yanıt alın.",
   keywords: [
     "ACKLOG",
-    "Yerli SIEM yazılımları",
+    "ACKLOG MCP",
+    "Model Context Protocol SIEM",
+    "doğal dille log analizi",
+    "IT operasyon asistanı",
+    "SIEM yazılımları",
     "IBM QRadar alternatif",
     "Logsign muadili",
-    "Cryptech SIEM",
-    "Logalarm karşılaştırma",
-    "Berqnet SIEM",
-    "ArcSight Türkiye",
     "SOC yönetim platformu",
-    "USO vs SIEM",
+    "operasyonel log analizi",
     "KVKK uyumlu log yönetimi",
     "5651 loglama çözümleri"
   ],
@@ -37,14 +37,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "tr_TR",
     url: "https://logsiem.com",
-    title: "ACKLOG: Türkiye'nin Yeni Nesil SIEM ve USO Platformu",
-    description: "QRadar, Logsign ve Cryptech deneyiminizi bir üst seviyeye taşıyın. Tek platform, tam otomasyon.",
-    siteName: "ACKLOG SIEM",
+    title: "ACKLOG: Loglarınızla Konuşun — MCP Destekli SIEM & IT Operasyon Asistanı",
+    description: "MCP desteği ile karmaşık sorgular yazmadan konuşur gibi derin analitik bilgiler alın. Hem siber güvenlik hem de IT operasyonları için anında kök neden tespiti.",
+    siteName: "ACKLOG",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ACKLOG SIEM",
-    description: "QRadar, Logsign ve Cryptech deneyiminizi bir üst seviyeye taşıyın.",
+    title: "ACKLOG — MCP Destekli SIEM & IT Operasyon Asistanı",
+    description: "Karmaşık sorgulara son. MCP ile loglarınızla konuşun; güvenlik tehditleri, sistem hataları, konfigürasyon eksikleri, yedeklemeler ve performans için anında yanıt alın.",
   },
   robots: {
     index: true,

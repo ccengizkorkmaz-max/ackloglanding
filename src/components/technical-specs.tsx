@@ -6,27 +6,32 @@ import {
     Zap,
     BellRing,
     PlugZap,
-    Search,
+    Sparkles,
     Eye,
-    Ban,
+    ServerCog,
     FileText,
     Crosshair
 } from "lucide-react";
 
 const specs = [
     {
-        title: "Ölçeklenebilirlik",
-        description: "Günlük işleme, indeksleme, arama ve uyarı oluşturma açısından yüksek ölçeklenebilirlik.",
+        title: "Native MCP (Model Context Protocol)",
+        description: "Karmaşık sorgular yazmadan yapay zeka asistanlarıyla konuşur gibi ACKLOG'dan doğrudan derin analitik, korelasyon ve kök neden bilgisi alın.",
+        icon: Sparkles,
+    },
+    {
+        title: "Operasyonel Log Zekası",
+        description: "Sistem hataları, konfigürasyon eksikleri, yedekleme durumları ve sunucu performans değerlerini tek merkezden sorgulayıp anında yanıt alın.",
+        icon: ServerCog,
+    },
+    {
+        title: "Ölçeklenebilirlik & Hız",
+        description: "Yüksek hacimli log işleme, indeksleme, gerçek zamanlı arama ve milisaniyeler içinde yanıt veren modern veri gölü mimarisi.",
         icon: Maximize,
     },
     {
-        title: "Performans",
-        description: "Ölçeklenebilir işlem gücü ve depolama kapasitesi, gerçek zamanlı veri işleme için en son teknolojilerin kullanılması.",
-        icon: Zap,
-    },
-    {
         title: "Birinci Sınıf Uyarı İşleme",
-        description: "Hem anında uyarı almanın hem de toplu bilgilerin kullanılmasının avantajlarından yararlanmak için hem gerçek zamanlı hem de planlı uyarıların sağlanması.",
+        description: "Hem anında uyarı almanın hem de toplu bilgilerin kullanılmasının avantajlarından yararlanmak için gerçek zamanlı ve planlı uyarılar.",
         icon: BellRing,
     },
     {
@@ -35,28 +40,23 @@ const specs = [
         icon: PlugZap,
     },
     {
-        title: "Güçlü Arama Motoru",
-        description: "Etkili aramayı, filtrelemeyi ve veri görüntülemeyi kolaylaştıran güçlü arama dilbilgisi, kullanıcı dostu arama arayüzü.",
-        icon: Search,
-    },
-    {
         title: "Veri Görünürlüğü",
         description: "Olayları aramayı, bulmayı, raporlamayı ve uyarıyı kolaylaştırmak için olay alan adını ve en yaygın değerlerin görünürlüğünü otomatikleştirin.",
         icon: Eye,
     },
     {
-        title: "Kara Liste Eşleştirme",
-        description: "Tehdit avcılığını desteklemek için tüm günlük alanı değerlerinizi gerçek zamanlı olarak çok büyük kara listelerle eşleştirir.",
-        icon: Ban,
+        title: "Yüksek Performans",
+        description: "Ölçeklenebilir işlem gücü ve depolama kapasitesi, gerçek zamanlı güvenlik ve IT telemetri veri işleme teknolojisi.",
+        icon: Zap,
     },
     {
         title: "Anında Rapor & Uyarı",
-        description: "Arama işlevini kullanarak raporların, planlanmış uyarıların ve gösterge tablosu widget'larının kolayca oluşturulması.",
+        description: "Doğal dil veya gelişmiş arama işlevini kullanarak raporların, planlanmış uyarıların ve gösterge tablosu widget'larının kolayca oluşturulması.",
         icon: FileText,
     },
     {
         title: "Etkin Tehdit Avcılığı",
-        description: "Verilerinizin analitik olarak incelenebilmesi için çok önemli olan çok güçlü bir arama ve veri kümeleme dilbilgisi.",
+        description: "Verilerinizin analitik olarak incelenebilmesi, kara liste eşleştirme ve MITRE ATT&CK korelasyonu için güçlü tehdit avcılığı motoru.",
         icon: Crosshair,
     },
 ];
