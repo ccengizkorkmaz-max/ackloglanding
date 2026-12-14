@@ -40,19 +40,17 @@ function apiKey() {
 }
 
 // Okunuşlar: yazım altyazıda kalır, ses bu biçimi okur. Yeni terimde tahmin etme, örnek üretip sor.
-// Kullanıcı 14.12: ACKLOG "Eklog"; Logsiem Türkçe yazıldığı gibi, .com İngilizce "kom".
+// Kullanıcı 14.12: aslı İngilizce olan kelimeler İngilizce okunur. ACKLOG "Eklog"; Logsiem Türkçe
+// yazıldığı gibi, .com İngilizce "kom". firewall, CPU, RAM ve "Model Context Protocol" yazıldığı gibi
+// gönderildiğinde İngilizce okunuyor (dinlenip seçildi), kural gerekmez.
 const SPEECH_RULES = [
   [/\blogsiem\.com\b/gi, 'logsiem nokta kom'],
   [/\bLOGSIEM\b/g, 'Logsiem'],
   [/\bACKLOG\b/g, 'Eklog'],
-  [/\bModel Context Protocol\b/g, 'model kontekst protokol'],
   [/\bMCP\b/g, 'em si pi'],
   [/\bSIEM\b/g, 'sim'],
   [/\bIT\b/g, 'ay ti'],
-  [/\bCPU\b/g, 'si pi yu'],
-  [/\bRAM\b/g, 'ram'],
   [/\bregex/gi, 'rejeks'],
-  [/\bfirewall/gi, 'fayırvol'],
   [/\bbackup/gi, 'bekap'],
 ];
 
@@ -109,12 +107,14 @@ function trimAndTempo(raw, out) {
 /**
  * Metni seslendirip outPath'e (mp3) yazar.
  * previousText / nextText: komşu sahnelerin metni (yazım hâliyle verilir, okunuşa burada çevrilir).
+ * verbatim: true ise okunuş kuralları uygulanmaz, metin olduğu gibi gider (okunuş denemeleri için).
  */
-export async function synthesizeSpeech(text, outPath, { previousText = '', nextText = '' } = {}) {
+export async function synthesizeSpeech(text, outPath, { previousText = '', nextText = '', verbatim = false } = {}) {
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
-  const parts = text.split('[ES]').map((s) => speech(s)).filter(Boolean);
-  const prev = speech(previousText.replace(/\[ES\]/g, ''));
-  const next = speech(nextText.replace(/\[ES\]/g, ''));
+  const say = verbatim ? (s) => s.replace(/\s+/g, ' ').trim() : speech;
+  const parts = text.split('[ES]').map((s) => say(s)).filter(Boolean);
+  const prev = say(previousText.replace(/\[ES\]/g, ''));
+  const next = say(nextText.replace(/\[ES\]/g, ''));
 
   const partFiles = [];
   for (let i = 0; i < parts.length; i++) {

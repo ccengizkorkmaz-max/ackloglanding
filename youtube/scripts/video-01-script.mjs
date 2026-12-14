@@ -1,6 +1,14 @@
 export const video01 = {
   id: 'video-01-acklog-mcp',
   title: 'Loglarınızla Konuşun: ACKLOG MCP ile Karmaşık Sorgulara Son! (SIEM + IT Operasyon Asistanı)',
+  // YouTube bölümleri: zamanlar render sonrası ses manifest'inden hesaplanır (chapters.mjs), her biri >= 10 sn.
+  chapters: [
+    { from: '01-hook', title: 'ACKLOG MCP Nedir? Karmaşık SIEM Sorgularına Son' },
+    { from: '03-before-after', title: 'Eski Yöntem vs ACKLOG MCP' },
+    { from: '04-beyond-security', title: 'IT Operasyon Asistanı: Sistem Hataları ve Kök Neden' },
+    { from: '06-config-gaps', title: 'Konfigürasyon, Yedekleme ve Performans Örnekleri' },
+    { from: '09-mttr-impact', title: 'Sonuç ve Canlı MCP Demosu' },
+  ],
   scenes: [
     {
       id: '01-hook',

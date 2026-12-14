@@ -18,6 +18,8 @@ import path from 'path';
 import http from 'http';
 import { utm } from './utm.mjs';
 import { short01 } from './short-01-script.mjs';
+import { video01 } from './video-01-script.mjs';
+import { buildChapters } from './chapters.mjs';
 
 const require = createRequire(path.resolve(process.cwd(), 'package.json'));
 const { google } = require('googleapis');
@@ -33,7 +35,9 @@ const PRESETS = {
     file: 'youtube/output/video-01/video-01-acklog-mcp.mp4',
     thumbnail: 'youtube/assets/video-01-thumbnail.jpg',
     title: 'Loglarınızla Konuşun: ACKLOG MCP ile Karmaşık Sorgulara Son! (SIEM + IT Operasyon Asistanı)',
-    description: `Hâlâ bir sistem hatasını ya da siber tehdidi bulmak için karmaşık SIEM sorguları ve regex'ler mi yazıyorsunuz? Artık buna gerek yok!
+    // Getter: bölüm zamanları yükleme anında güncel ses manifest'inden okunur.
+    get description() {
+      return `Hâlâ bir sistem hatasını ya da siber tehdidi bulmak için karmaşık SIEM sorguları ve regex'ler mi yazıyorsunuz? Artık buna gerek yok!
 
 ACKLOG'a gelen doğrudan MCP (Model Context Protocol) desteği ile karmaşık sorgu dilleri yazmadan, konuşur gibi doğal Türkçe sorular sorarak saniyeler içinde derin analitik bilgiler alabilirsiniz.
 
@@ -47,18 +51,10 @@ ACKLOG'a gelen doğrudan MCP (Model Context Protocol) desteği ile karmaşık so
 👉 Ücretsiz Araçlar & Rehberler: ${utm('https://logsiem.com/', { campaign: 'video-01' })}
 
 ⏱️ Video Bölümleri:
-00:00 Karmaşık SIEM Sorguları Devri Bitti
-00:10 ACKLOG MCP (Model Context Protocol) Nedir?
-00:24 Eski Yöntem vs ACKLOG MCP Karşılaştırması
-00:39 Sadece Güvenlik Değil: IT Operasyon Asistanı
-00:50 Örnek 1: Sistem Hataları & Kök Neden
-00:58 Örnek 2: Konfigürasyon Eksikleri
-01:07 Örnek 3: Yedekleme (Backup) Takibi
-01:15 Örnek 4: Performans Değerleri & Darboğazlar
-01:23 Sonuç: Saatlerden Saniyelere İnen Çözüm Süresi
-01:32 Canlı MCP Demosu ve Abone Olun
+${buildChapters(path.resolve(process.cwd(), 'youtube/output/video-01/audio/manifest.json'), video01.chapters)}
 
-#ACKLOG #Logsiem #MCP #ModelContextProtocol #SIEM #SiberGüvenlik #ITOperasyon #LogYönetimi #YapayZeka`,
+#ACKLOG #Logsiem #MCP #ModelContextProtocol #SIEM #SiberGüvenlik #ITOperasyon #LogYönetimi #YapayZeka`;
+    },
     tags: [
       'acklog', 'acklog mcp', 'logsiem', 'model context protocol', 'siem',
       'log yönetimi', 'doğal dille log analizi', 'it operasyon asistanı',
