@@ -2,6 +2,7 @@
 
 import { GvmBridge } from '@/lib/gvm-bridge'
 import { Resend } from 'resend'
+import { attributionEmailHtml, getLeadAttribution } from '@/lib/lead-attribution'
 
 const resend = new Resend(process.env.RESEND_API_KEY || "re_123")
 
@@ -78,6 +79,8 @@ export async function saveScannerLead(data: {
 }) {
     console.log("Saving Scanner Lead:", data)
 
+    const attribution = await getLeadAttribution()
+
     try {
         if (process.env.RESEND_API_KEY) {
             // Admin Notification
@@ -91,6 +94,7 @@ export async function saveScannerLead(data: {
                     <p><strong>Firma:</strong> ${data.company}</p>
                     <p><strong>E-posta:</strong> ${data.email}</p>
                     <p><strong>Taranan Hedef:</strong> ${data.target}</p>
+                    ${attributionEmailHtml(attribution)}
                 `
             })
 

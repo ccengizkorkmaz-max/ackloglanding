@@ -62,6 +62,7 @@ export const metadata: Metadata = {
 
 import { JsonLd, organizationSchema, websiteSchema } from "@/components/seo/json-ld";
 import { Navbar } from "@/components/navbar";
+import { AttributionTracker } from "@/components/attribution-tracker";
 
 export default function RootLayout({
   children,
@@ -90,6 +91,7 @@ export default function RootLayout({
         {/* Global Structured Data - Organization + WebSite schemas for AI/Search engines */}
         <JsonLd data={organizationSchema} />
         <JsonLd data={websiteSchema} />
+        <AttributionTracker />
         <Navbar />
         {children}
       </body>

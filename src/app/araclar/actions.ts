@@ -1,6 +1,7 @@
 'use server'
 
 import { Resend } from 'resend'
+import { attributionEmailHtml, getLeadAttribution } from '@/lib/lead-attribution'
 
 const resend = new Resend(process.env.RESEND_API_KEY || "re_123")
 
@@ -19,6 +20,8 @@ interface RoiLeadData {
 export async function saveRoiLead(data: RoiLeadData) {
     console.log('Saving ROI Lead Data:', data)
 
+    const attribution = await getLeadAttribution()
+
     const dbData = {
         full_name: data.name,
         company: data.company || '',
@@ -32,7 +35,8 @@ export async function saveRoiLead(data: RoiLeadData) {
             acklogCost: data.acklogCost,
             savings: data.savings,
             currency: data.currency,
-            calculator: 'siem-roi'
+            calculator: 'siem-roi',
+            attribution
         }
     }
 
@@ -120,6 +124,7 @@ export async function saveRoiLead(data: RoiLeadData) {
                         <p><strong>Mevcut SIEM Maliyeti:</strong> ${formattedCurrent}</p>
                         <p><strong>ACKLOG SIEM Maliyeti:</strong> ${formattedAcklog}</p>
                         <p><strong>Yıllık Tasarruf:</strong> ${formattedSavings}</p>
+                        ${attributionEmailHtml(attribution)}
                     `
                 })
             } catch (adminError) {
@@ -172,6 +177,8 @@ interface SocLeadData {
 export async function saveSocLead(data: SocLeadData) {
     console.log('Saving SOC Cost Lead Data:', data)
 
+    const attribution = await getLeadAttribution()
+
     const dbData = {
         full_name: data.name,
         company: data.company || '',
@@ -187,7 +194,8 @@ export async function saveSocLead(data: SocLeadData) {
             acklogMsspTotal: data.acklogMsspTotal,
             savings: data.savings,
             currency: data.currency,
-            calculator: 'soc-cost'
+            calculator: 'soc-cost',
+            attribution
         }
     }
 
@@ -281,6 +289,7 @@ export async function saveSocLead(data: SocLeadData) {
                         <p><strong>Kurum İçi SOC Maliyeti:</strong> ${formattedInHouse}</p>
                         <p><strong>ACKLOG + MSSP Maliyeti:</strong> ${formattedAcklogMssp}</p>
                         <p><strong>Yıllık Tasarruf:</strong> ${formattedSavings}</p>
+                        ${attributionEmailHtml(attribution)}
                     `
                 })
             } catch (adminError) {
@@ -329,6 +338,8 @@ interface PartnerLeadData {
 export async function savePartnerLead(data: PartnerLeadData) {
     console.log('Saving Partner Lead Data:', data)
 
+    const attribution = await getLeadAttribution()
+
     const dbData = {
         full_name: data.name,
         company: data.company,
@@ -340,7 +351,8 @@ export async function savePartnerLead(data: PartnerLeadData) {
             website: data.website || '',
             city: data.city || '',
             message: data.message || '',
-            calculator: 'partner-registration'
+            calculator: 'partner-registration',
+            attribution
         }
     }
 
@@ -403,6 +415,7 @@ export async function savePartnerLead(data: PartnerLeadData) {
                         <p><strong>Web Sitesi:</strong> ${data.website || 'Belirtilmedi'}</p>
                         <p><strong>Şehir:</strong> ${data.city || 'Belirtilmedi'}</p>
                         <p><strong>Mesaj:</strong> ${data.message || 'Belirtilmedi'}</p>
+                        ${attributionEmailHtml(attribution)}
                     `
                 })
             } catch (adminError) {
@@ -454,6 +467,8 @@ interface PartnerRoiData {
 export async function savePartnerRoiLead(data: PartnerRoiData) {
     console.log('Saving Partner ROI Lead Data:', data)
 
+    const attribution = await getLeadAttribution()
+
     const dbData = {
         full_name: data.name,
         company: data.company,
@@ -468,7 +483,8 @@ export async function savePartnerRoiLead(data: PartnerRoiData) {
             partnerRevenue: data.partnerRevenue,
             totalRevenue: data.totalRevenue,
             currency: data.currency,
-            calculator: 'partner-roi'
+            calculator: 'partner-roi',
+            attribution
         }
     }
 
@@ -565,6 +581,7 @@ export async function savePartnerRoiLead(data: PartnerRoiData) {
                         <p><strong>Ortaklik Seviyesi:</strong> ${data.tier.toUpperCase()}</p>
                         <p><strong>Hesaplanan Partner Geliri:</strong> ${formattedPartnerRevenue}</p>
                         <p><strong>Toplam Olusturulan Ciro:</strong> ${formattedTotalRevenue}</p>
+                        ${attributionEmailHtml(attribution)}
                     `
                 })
             } catch (adminError) {

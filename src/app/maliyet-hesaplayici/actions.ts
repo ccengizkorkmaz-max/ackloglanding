@@ -1,6 +1,7 @@
 'use server'
 
 import { Resend } from 'resend'
+import { attributionEmailHtml, getLeadAttribution } from '@/lib/lead-attribution'
 
 const resend = new Resend(process.env.RESEND_API_KEY || "re_123")
 
@@ -15,6 +16,8 @@ export async function sendCostAnalysisEmail(data: {
     recommendedHardware: string
 }) {
     console.log("Sending Cost Analysis Email for:", data.email)
+
+    const attribution = await getLeadAttribution()
 
     try {
         if (!process.env.RESEND_API_KEY) {
@@ -39,6 +42,7 @@ export async function sendCostAnalysisEmail(data: {
                 <p><strong>Saklama Süresi:</strong> ${data.retentionMonths} Ay</p>
                 <p><strong>Önerilen Donanım:</strong> ${data.recommendedHardware}</p>
                 <p><strong>Tahmini Bütçe:</strong> ${data.estimatedBudget}</p>
+                ${attributionEmailHtml(attribution)}
             `
         })
 

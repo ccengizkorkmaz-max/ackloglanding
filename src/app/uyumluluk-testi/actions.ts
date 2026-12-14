@@ -1,6 +1,7 @@
 'use server'
 
 import { Resend } from 'resend'
+import { attributionEmailHtml, getLeadAttribution } from '@/lib/lead-attribution'
 
 // Initialize Resend safely
 const resend = new Resend(process.env.RESEND_API_KEY || "re_123")
@@ -9,6 +10,7 @@ export async function handleSaveLead(prevState: any, formData: FormData) {
     const rawFormData = Object.fromEntries(formData.entries())
     const answers = JSON.parse(rawFormData.answers as string || '{}')
     const score = parseInt(rawFormData.score as string || '0')
+    const attribution = await getLeadAttribution()
 
     const data = {
         full_name: rawFormData.full_name,
@@ -16,7 +18,7 @@ export async function handleSaveLead(prevState: any, formData: FormData) {
         title: rawFormData.title,
         email: rawFormData.email,
         score: score,
-        answers: answers
+        answers: { ...answers, attribution }
     }
 
     console.log('Received Lead Data:', data)
@@ -99,6 +101,7 @@ export async function handleSaveLead(prevState: any, formData: FormData) {
                         <p><strong>Skor:</strong> ${score}</p>
                         <p><strong>Risk:</strong> ${riskLevel}</p>
                         <pre>${JSON.stringify(answers, null, 2)}</pre>
+                        ${attributionEmailHtml(attribution)}
                     `
                 })
             } catch (adminError) {

@@ -2,6 +2,7 @@
 
 import { SecurityAnalyzer, SecurityAnalysisResults } from '@/lib/security-analyzer';
 import { Resend } from 'resend';
+import { attributionEmailHtml, getLeadAttribution } from '@/lib/lead-attribution';
 
 const resend = new Resend(process.env.RESEND_API_KEY || "re_123");
 const analyzer = new SecurityAnalyzer();
@@ -23,6 +24,8 @@ export async function saveAnalysisLead(data: {
     target: string;
 }) {
     console.log("Saving Analysis Lead:", data);
+
+    const attribution = await getLeadAttribution()
     try {
         if (process.env.RESEND_API_KEY) {
             // Admin Notification
@@ -35,6 +38,7 @@ export async function saveAnalysisLead(data: {
                     <p><strong>Ad Soyad:</strong> ${data.name}</p>
                     <p><strong>E-posta:</strong> ${data.email}</p>
                     <p><strong>Analiz Edilen Hedef:</strong> ${data.target}</p>
+                    ${attributionEmailHtml(attribution)}
                 `
             });
 
@@ -73,6 +77,8 @@ export async function requestSolutionSupport(data: {
     context?: string;
 }) {
     console.log("Requesting Solution Support:", data);
+
+    const attribution = await getLeadAttribution()
     try {
         if (process.env.RESEND_API_KEY) {
             // Admin Notification
@@ -88,6 +94,7 @@ export async function requestSolutionSupport(data: {
                         <p><strong>İlgili Hedef:</strong> ${data.target}</p>
                         <p><strong>İlgilenilen Zafiyet:</strong> <span style="color: #22d3ee; font-weight: bold;">${data.vulnerability}</span></p>
                         ${data.context ? `<p><strong>Ek Bilgi:</strong> ${data.context}</p>` : ''}
+                        ${attributionEmailHtml(attribution)}
                         <div style="margin-top: 20px; padding: 15px; background: #1e293b; border-radius: 8px;">
                             <p style="margin: 0; font-size: 14px; color: #94a3b8;">
                                 Bu kullanıcı, tespit edilen zafiyetin ACKLog üzerinden nasıl izlenebileceği ve kural yapılandırması hakkında teknik destek talep ediyor.
