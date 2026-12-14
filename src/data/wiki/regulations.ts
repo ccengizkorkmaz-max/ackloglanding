@@ -1,26 +1,23 @@
 export const regulationArticles = {
   "5651-sayili-kanun-log-tutma-suresi": {
-    title: "5651 Log Saklama Süresi Ne Kadar? (2026 Güncel Kanun ve Cezalar)",
-    description: "5651 sayılı kanuna göre internet logları ne kadar saklanır? 2 yıl (24 ay) yasal saklama süresi, zaman damgası zorunluluğu ve 2026 denetim cezaları rehberi.",
+    title: "5651 Log Saklama Süresi Ne Kadar? (2026 Güncel Kanun ve Yaptırımlar)",
+    description: "5651 sayılı kanuna göre internet logları ne kadar saklanır? Toplu kullanım sağlayıcılar için 2 yıl (24 ay) saklama süresi, saklanacak kayıtlar ve 2026'daki yetki değişikliği.",
     content: `
       <h2><a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> Sayılı Kanun Log Tutma Süresi ve Şirketlerin Düştüğü Kritik Hatalar</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK 5651 teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>
-        Sektör tecrübemiz gösteriyor ki, birçok BT yöneticisi <strong>5651 sayılı kanun log tutma süresi</strong> konusunu sadece "yedek almak" olarak görüyor. Ancak bir siber suç durumunda savcılık kapınızı çaldığında, elinizdeki logun yasal geçerliliği yoksa bu durum şirketinizi haksız duruma düşürebilir.
+        İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik, toplu kullanım sağlayıcılardan erişim kayıtlarını elektronik ortamda, kendi sistemlerinde <strong>iki yıl</strong> saklamasını ister. Kanun ayrıca yer sağlayıcılar için 1 ile 2 yıl, erişim sağlayıcılar için 6 ay ile 2 yıl arasında saklama öngörür; kesin süreyi ilgili yönetmelik belirler.
+        31 Temmuz 2026'da yürürlüğe giren 7590 sayılı Kanunla 5651'deki görevler Siber Güvenlik Başkanlığına geçti; yeni düzenleme çıkana kadar mevcut yönetmelikler uygulanıyor.
+      </p>
+      <p>
+        Birçok BT yöneticisi <strong>5651 sayılı kanun log tutma süresi</strong> konusunu sadece "yedek almak" olarak görüyor. Oysa asıl test şu sorudur: "Şu IP adresi ve port, şu tarihte, şu saatte kimdeydi?" Kayıt zincirinin bir halkası eksikse bu soru cevapsız kalır.
       </p>
 
       <h3>Denetimde Sınıfta Bırakan 3 Hata</h3>
       <ul class="list-disc pl-6 space-y-2 mb-6">
-        <li><strong>Süreyi Yanlış Hesaplamak:</strong> Kanunen <strong>en az 2 yıl</strong> saklanması gereken logların 6 ayda bir silinmesi.</li>
-        <li><strong>Zaman Damgasız Kayıtlar:</strong> Logların döküman olarak sunulması ama üzerinde TÜBİTAK zaman damgasının bulunmaması.</li>
-        <li><strong>Eksik Veri Kaynağı:</strong> Sadece Firewall logu tutup, DHCP (IP dağıtım) loglarını unutmak.</li>
+        <li><strong>Süreyi Yanlış Hesaplamak:</strong> İki yıl saklanması gereken kayıtların daha erken silinmesi; örneğin disk dolunca en eski kaydı silen bir sistem kuralı sessizce çiğner.</li>
+        <li><strong>Bütünlüğü Kanıtlayamamak:</strong> Kayıtların sonradan değiştirilmediğini gösterecek günlük bir bütünlük değerinin (hash) üretilmemesi. Bu değer ticari amaçlı toplu kullanım sağlayıcılar için yönetmelikte yazılı bir şarttır; zaman damgası ise herkes için yazılı bir zorunluluk değil, güçlü bir kanıt yöntemidir.</li>
+        <li><strong>Eksik Veri Kaynağı:</strong> Sadece firewall'da engellenen trafiği tutup DHCP (IP dağıtım), izin verilen trafik ve NAT port kayıtlarını unutmak; cihaz saatlerini NTP ile eşitlememek.</li>
       </ul>
-
-      <blockquote>
-        <p><strong>Vaka Analizi:</strong> Bir otel işletmesi, siber suç şüphesiyle incelenirken loglarını sundu. Ancak DHCP loglarındaki zaman kayması nedeniyle fail tespit edilemedi ve kurum "log bütünlüğünü sağlayamadığı" için ağır idari para cezasına çarptırıldı.</p>
-      </blockquote>
 
       <h3>Denetim Öncesi Checklist ve Detaylı Rehber</h3>
       <p>Loglarınızın 5651'e uygun olup olmadığını kontrol etmek için <a href="/araclar/5651-checklist" class="text-blue-400 hover:underline font-semibold">5651 Uyumluluk Kontrol Listesi</a> aracımızı ücretsiz kullanabilir, kurum türüne göre kurulum adımları için <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-semibold">5651 Log Yönetimi ve Kurulum Rehberi</a>'ne göz atabilirsiniz.</p>
@@ -241,29 +238,45 @@ export const regulationArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "loglarin-zaman-damgasi-ile-imzalanmasi": {
-    title: "Logların Zaman Damgası İle İmzalanması: Mahkemede Tek Geçerli Kanıt",
-    description: "Şirket verilerinizin yasal geçerliliğini koruyun. Logların zaman damgası ile imzalanması neden kritiktir? Dijital delil kanunu analizi.",
+    title: "Logların Zaman Damgası ile İmzalanması: 5651'de Zorunlu mu, Nasıl Doğrulanır?",
+    description: "5651 mevzuatında zaman damgası kimin için açıkça yazılı? Hash, imza ve zaman damgası arasındaki fark ve imzalı bir logun adım adım doğrulanması.",
     content: `
-      <h2>Dijital Adalet: Logların Zaman Damgası İle İmzalanması ve Önemi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
+      <h2>Logların Zaman Damgası ile İmzalanması Ne İşe Yarar?</h2>
       <p>
-        Mahkemede bir logun "delil" olarak kabul edilmesi için o logun değişmediğinin ispat edilmesi gerekir. <strong>Logların zaman damgası ile imzalanması</strong>, o belgenin orijinal halini dondurur ve siber suçla mücadelede en güçlü silahınız olur.
+        Bir denetimde ya da adli bir süreçte iki yıl önceki bir günün internet erişim kayıtları istendiğinde, dosyayı vermek yetmez; dosyanın o günden beri değişmediğini de gösterebilmeniz gerekir. <strong>Logların zaman damgası ile imzalanması</strong> tam olarak bu soruya cevap verir: kayıt o tarihte vardı ve o günden beri değişmedi.
       </p>
 
-      <h3>Zaman Damgası Olmazsa Ne Olur?</h3>
+      <h3>Mevzuat Ne Diyor?</h3>
+      <ul>
+        <li><strong>5651 sayılı Kanun:</strong> 5. madde yer sağlayıcıdan, 6. madde erişim sağlayıcıdan trafik bilgilerinin doğruluğunu, bütünlüğünü ve gizliliğini sağlamasını ister; bunun yöntemini yazmaz. Kanun metninde zaman damgası ya da hash ifadesi geçmez.</li>
+        <li><strong>İnternet Ortamında Yapılan Yayınların Düzenlenmesine Dair Usul ve Esaslar Hakkında Yönetmelik:</strong> 7. ve 8. maddeler, yer sağlayıcıdan ve kullanıcılarına vekil sunucu hizmeti sunan erişim sağlayıcıdan trafik bilgisinin dosya bütünlük değerlerini <strong>zaman damgası ile birlikte</strong> saklamasını ister.</li>
+        <li><strong>İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik (2017):</strong> Bütün toplu kullanım sağlayıcılar erişim kayıtlarını elektronik ortamda iki yıl saklar. Ticari amaçlı olanlar ayrıca kayıtların bütünlüğünü teyit eden değeri her gün kaydeder; bu metinde zaman damgası kelimesi geçmez, değerin yöntemi de yazmaz.</li>
+      </ul>
       <p>
-        Zaman damgası bulunmayan bir log dosyası, "üzerinde oynanabilir bir metin dosyası" hükmündedir. Bir avukatın "bu logu yöneticiniz saniyeler önce değiştirdi" iddiasını çürütemezsiniz. Bu yüzden <strong>logların zaman damgası ile imzalanması</strong> opsiyonel değil, bir zorunluluktur.
+        Bu yüzden "zaman damgası herkese zorunlu" demek metinle örtüşmez. Ama zaman damgası, kayıtların o tarihte var olduğunu bağımsız bir tarafla kanıtlamanın en güçlü yoludur. 31 Temmuz 2026'da yürürlüğe giren 7590 sayılı Kanunla 5651'deki görevler Siber Güvenlik Başkanlığına geçti; yeni ikincil düzenleme çıkana kadar mevcut yönetmelikler uygulanıyor.
       </p>
 
-      <blockquote>
-        <p><strong>Profesyonel Tavsiye:</strong> Sitenizde <strong>"Zaman Damgası Kontrol Paneli"</strong> bulundurarak kurumunuzun ne kadar şeffaf ve güvenilir olduğunu müşterilerinize gösterebilirsiniz.</p>
-      </blockquote>
+      <h3>Hash, İmza ve Zaman Damgası Farkı</h3>
+      <ul>
+        <li><strong>Hash:</strong> Dosyanın parmak izidir. SHA-256, dosyada tek bayt değişse tamamen değişen 64 karakterlik bir değer üretir. Tek başına yetmez; dosyayı değiştirebilen biri hash'i de yeniden hesaplayabilir.</li>
+        <li><strong>İmza:</strong> Hash'i bir özel anahtarla imzalar; hash'in sonradan değiştirilmediğini ve kimin ürettiğini gösterir.</li>
+        <li><strong>Zaman damgası:</strong> 5070 sayılı Elektronik İmza Kanununa göre bir elektronik sertifika hizmet sağlayıcısının verdiği, verinin o zamanda var olduğunu gösteren kayıttır. TÜBİTAK bünyesindeki Kamu SM bunlardan biridir. Süreç RFC 3161 ile işler: yalnız dosyanın hash'i gönderilir, log verisinin kendisi gönderilmez.</li>
+      </ul>
+
+      <h3>İmzalı Bir Log Nasıl Doğrulanır?</h3>
+      <ol>
+        <li><strong>Hash:</strong> Dosyanın bugünkü SHA-256 değeri kayıtlı değerle birebir aynı mı?</li>
+        <li><strong>İmza:</strong> İmza, imzalayan sertifikanın açık anahtarıyla doğrulanıyor mu?</li>
+        <li><strong>Zaman damgası:</strong> Damganın içindeki hash bu dosyaya mı ait; damganın imzası ve sertifika zinciri geçerli mi?</li>
+      </ol>
+      <p>
+        Sonunda kısa bir tutanak tutun: hangi dosyayı, kim, ne zaman doğruladı ve sonuç ne oldu. Doğrulama başarısız olursa nedenleri için <a href="/wiki/zaman-damgasi-dogrulamasi-basarisiz-hatasi-cozumu" class="text-blue-400 hover:underline">zaman damgası doğrulaması başarısız</a> rehberimize bakın.
+      </p>
 
       <p>
-        <strong>ACKLOG</strong>, yerleşik zaman damgası modülüyle sizi ek bir donanım veya yazılım maliyetinden kurtararak tam koruma sağlar.
+        <strong>ACKLOG</strong>, 5651 için log dosyalarını kendi imzasıyla imzalar ve SHA-256 hash değerini hesaplar. TÜBİTAK Kamu SM zaman damgası isteğe bağlıdır ve kendi Kamu SM hesabınızla kullanılır.
       </p>
+      <p class="text-sm text-muted-foreground">Bu yazı hukuki görüş değildir; kendi durumunuz için hukuk danışmanınıza da danışın.</p>
     `
   },
   "kisisel-verilerin-korunmasi-kanunu-log-kayitlari": {

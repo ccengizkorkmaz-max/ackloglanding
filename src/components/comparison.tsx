@@ -9,7 +9,7 @@ const comparisonData = [
     { feature: "Kurulum Süresi", acklog: "15 Dakika", traditional: "Haftalar / Aylar" },
     { feature: "Log Formatı Desteği", acklog: "Otomatik (No-Code)", traditional: "Karmaşık Parser Yazılımı" },
     { feature: "Lisanslama Modeli", acklog: "Veri Boyutu (Şeffaf)", traditional: "EPS + Kullanıcı + Modül" },
-    { feature: "KVKK İmzalaması", acklog: "Dahili (Ücretsiz)", traditional: "Ek Modül / Ücret" },
+    { feature: "5651 Log İmzalama", acklog: "Dahili (Ücretsiz)", traditional: "Ek Modül / Ücret" },
     { feature: "Cluster Desteği", acklog: "Sınırsız Yatay", traditional: "Zorlu & Pahalı" },
 ];
 

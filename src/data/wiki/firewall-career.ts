@@ -289,12 +289,13 @@ export const firewallCareerArticles = {
       
       <h3>Güvenli Wi-Fi Şartları</h3>
       <ul class="list-disc pl-6 space-y-2 mb-6 text-muted-foreground">
-        <li><strong>SMS Onaylı Giriş (Hotspot):</strong> Kullanıcının telefon numarasını doğrulaması.</li>
+        <li><strong>SMS Onaylı Giriş (Hotspot):</strong> Kullanıcının telefon numarasını doğrulaması. Kamuya açık alanlarda internet veriyorsanız yönetmelik kullanıcıları kısa mesaj ve benzeri yöntemlerle tanımlamanızı ister.</li>
         <li><strong>Trafik Izolasyonu:</strong> Misafir ağının şirket ağından (VLAN ile) tamamen ayrılması.</li>
-        <li><strong>Zaman Damgalı Log:</strong> Misafirin MAC adresi ve aldığı IP'nin <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> uyumlu saklanması.</li>
+        <li><strong>Erişim Kaydı:</strong> <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> kapsamında misafire verilen iç IP adresi ve kullanım zamanı, cihazın MAC adresi, bağlandığı hedef IP adresi ve NAT yapılıyorsa gerçek IP ve port bilgisi; elektronik ortamda, kendi sisteminizde iki yıl.</li>
       </ul>
+      <p>Misafirine belli bir yerde belli bir süre internet veren herkes toplu kullanım sağlayıcı tanımına girer; tanımda ücret, sektör ya da işletme büyüklüğü şartı yoktur. Kayıtların bütünlüğünü her gün kanıtlama şartı ise yönetmelikte ticari amaçlı toplu kullanım sağlayıcılar (internet salonu ve benzeri) için yazılıdır.</p>
 
-      <p><strong>ACKLOG Hotspot Entegrasyonu:</strong> ACKLOG, piyasadaki Wi-Fi sistemleriyle entegre çalışarak misafir loglarınızı 2 yıl boyunca imzalı saklar. Manuel olarak şifre vermeyin, ACKLOG ile güvenli ve yasal hotspot hizmeti sunun.</p>
+      <p><strong>ACKLOG Hotspot Entegrasyonu:</strong> ACKLOG; hotspot, DHCP ve firewall loglarını kaynak ve biçim ne olursa olsun toplar, log dosyalarını kendi imzasıyla imzalar ve SHA-256 hash değerini hesaplar. TÜBİTAK Kamu SM zaman damgası isteğe bağlıdır. Saklama süresini iki yıla göre siz ayarlarsınız; bir kaynaktan log gelmezse ACKLOG alarm üretir.</p>
     
 
 <h3 class="text-xl font-bold mt-8 mb-4">Operasyonel SSS</h3>

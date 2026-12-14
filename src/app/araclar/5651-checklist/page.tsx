@@ -15,12 +15,13 @@ interface ChecklistItem {
 
 export default function FiftySixFiftyOneChecklistPage() {
   const [items, setItems] = useState<ChecklistItem[]>([
-    { id: "internet_trafigi", text: "İç IP dağıtım (DHCP) logları ile kullanıcı eşleştirmesi", weight: 20 },
-    { id: "nat_loglari", text: "Dış IP ve kaynak port (NAT) loglarının eksiksiz toplanması", weight: 20 },
-    { id: "zaman_damgasi", text: "TÜBİTAK/KamuSM uyumlu zaman damgasıyla günlük mühürleme", weight: 20 },
-    { id: "retention", text: "Zaman damgalı logların en az 2 yıl boyunca saklanması", weight: 15 },
-    { id: "degistirilemezlik", text: "Logların manuel müdahaleye kapalı şifreli dizinlerde saklanması", weight: 15 },
-    { id: "dogrulama", text: "Zaman damgası bütünlüğünün düzenli asenkron kontrol edilmesi", weight: 10 }
+    { id: "internet_trafigi", text: "İç ağda dağıtılan IP adresi, kullanım başlangıç ve bitiş zamanı ile cihazın MAC adresi kaydediliyor (DHCP)", weight: 20 },
+    { id: "hedef_ip", text: "Kullanıcının bağlandığı hedef IP adresi kaydediliyor (firewall'da yalnız engellenen değil, izin verilen trafik de loglanıyor)", weight: 15 },
+    { id: "nat_loglari", text: "NAT yapılıyorsa kullanıcıya düşen gerçek IP ve port bilgisi kaydediliyor", weight: 15 },
+    { id: "retention", text: "Erişim kayıtları elektronik ortamda, kendi sistemlerinizde iki yıl saklanıyor", weight: 20 },
+    { id: "butunluk", text: "Kayıtların bütünlüğünü teyit eden değer (ör. SHA-256 hash) her gün üretilip iki yıl saklanıyor (ticari toplu kullanım sağlayıcılar için yönetmelik şartı)", weight: 10 },
+    { id: "filtre_tanimlama", text: "İçerik filtreleme kullanılıyor; kamuya açık alanlarda kullanıcılar kısa mesaj ve benzeri yöntemlerle tanımlanıyor", weight: 10 },
+    { id: "tatbikat", text: "Cihaz saatleri NTP ile eşit ve \"bu IP o saatte kimdeydi?\" tatbikatı düzenli yapılıyor", weight: 10 }
   ]);
 
   const [checkedIds, setCheckedIds] = useState<string[]>([]);
@@ -41,9 +42,9 @@ export default function FiftySixFiftyOneChecklistPage() {
   }, 0);
 
   const getEvaluation = (score: number) => {
-    if (score === 100) return { title: "Yasal Uyum Tam", desc: "5651 Sayılı Kanunun teknik gerekliliklerini eksiksiz uyguluyorsunuz. Yasal denetimlerde güvendesiniz.", color: "text-green-400 border-green-500/20 bg-green-500/5" };
-    if (score >= 60) return { title: "Hukuki Risk Var", desc: "Zaman damgası eksik veya DHCP/NAT eşleştirmeleriniz yetersiz. Tespit durumunda yasal sorumluluk doğabilir.", color: "text-yellow-400 border-yellow-500/20 bg-yellow-500/5" };
-    return { title: "Yüksek Cezai Risk", desc: "İnternet trafik loglarınız yasal standartlarda tutulmuyor. 5651 kapsamında idari ve cezai işlem riski çok yüksektir.", color: "text-red-400 border-red-500/20 bg-red-500/5" };
+    if (score === 100) return { title: "Temel Kalemler Tamam", desc: "Yönetmelikteki erişim kaydı kalemlerini ve saklama şartını karşılıyorsunuz. Kayıtların gerçekten işe yaradığını \"bu IP kimdeydi?\" tatbikatıyla düzenli olarak test etmeye devam edin.", color: "text-green-400 border-green-500/20 bg-green-500/5" };
+    if (score >= 60) return { title: "Eksik Kalemler Var", desc: "Bazı kayıt kalemleri eksik. Zincirin tek bir halkası eksikse, bir IP adresi sorulduğunda o işlemin hangi cihazdan çıktığını gösteremezsiniz.", color: "text-yellow-400 border-yellow-500/20 bg-yellow-500/5" };
+    return { title: "Ciddi Eksikler Var", desc: "Erişim kayıtlarının önemli bir kısmı tutulmuyor ya da saklanmıyor. 5651 sayılı Kanun ve İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik kapsamındaki yükümlülüklerinizi gözden geçirin.", color: "text-red-400 border-red-500/20 bg-red-500/5" };
   };
 
   const evalResult = getEvaluation(totalScore);
@@ -60,13 +61,13 @@ export default function FiftySixFiftyOneChecklistPage() {
         <header className="mb-12">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-green-500/10 border border-green-500/20 text-xs font-bold text-green-400 uppercase tracking-wider mb-4">
             <FileCheck className="w-3.5 h-3.5" />
-            5651 Kanun Denetimi
+            5651 Kontrol Listesi
           </span>
           <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight mb-4">
-            5651 Sayılı Kanun Uyum Denetimi
+            5651 Sayılı Kanun Kontrol Listesi
           </h1>
           <p className="text-slate-400 text-lg max-w-3xl leading-relaxed">
-            İnternet toplu kullanım sağlayıcıları için 5651 sayılı kanunun gerektirdiği teknik log imzalama kriterlerinizi interaktif denetleyin.
+            İnternet toplu kullanım sağlayıcıları için yönetmeliğin istediği erişim kaydı kalemlerini ve saklama şartlarını interaktif olarak kontrol edin.
           </p>
         </header>
 
@@ -132,12 +133,12 @@ export default function FiftySixFiftyOneChecklistPage() {
             <div className="p-6 rounded-2xl bg-slate-900/40 border border-slate-800 backdrop-blur-sm space-y-4">
               <h4 className="text-sm font-bold text-white mb-2">ACKLOG 5651 Otomasyonu</h4>
               <p className="text-xs text-slate-400 leading-relaxed">
-                ACKLOG, entegre hot-spot ve DHCP log parser'ları sayesinde iç ağ IP/MAC ve port bazlı dış IP (NAT) loglarını toplar, günlük olarak KamuSM (TÜBİTAK) zaman damgasıyla otomatik mühürler. Yasal denetimlerde log geçerliliği garantidir.
+                ACKLOG; firewall, DHCP ve hotspot loglarını kaynak ve biçim ne olursa olsun toplar ve bir kaynaktan log gelmezse alarm üretir. 5651 için log dosyalarını kendi imzasıyla imzalar ve SHA-256 hash değerini hesaplar. TÜBİTAK Kamu SM zaman damgası isteğe bağlıdır; kendi Kamu SM hesabınızla kullanılır.
               </p>
               <div className="p-4 rounded-xl bg-green-500/5 border border-green-500/10 text-xs text-slate-400 leading-relaxed flex gap-2">
                 <Info className="w-4 h-4 text-green-400 shrink-0 mt-0.5" />
                 <span>
-                  <strong>%100 Otomatik İmzalama:</strong> Zaman damgası mühürleme ve arşivleme işlemleri asenkron olarak arka planda yürütülür.
+                  <strong>Dayanak:</strong> 5651 sayılı Kanun ve İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik (RG 11.04.2017). 7590 sayılı Kanunla (RG 31.07.2026) yetki Siber Güvenlik Başkanlığına geçti; yeni düzenleme çıkana kadar mevcut yönetmelik uygulanıyor. Bu liste hukuki görüş değildir.
                 </span>
               </div>
 

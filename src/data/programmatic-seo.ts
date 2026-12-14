@@ -70,7 +70,7 @@ export const programmaticSectors: Record<string, SEOData> = {
     shortAnswer: "Üniversitelerde binlerce öğrenci ve akademisyenin ortak kullandığı eduroam ve Wi-Fi ağları devasa log üretir. ACKLOG, yüksek EPS (saniye başı olay) kapasitesine sahip Big Data mimarisiyle bu logları donanım darboğazı olmadan toplar, 5651 Sayılı Kanuna uygun olarak zaman damgalar ve saklar.",
     technicalSummary: [
       "Eduroam, Radius ve misafir Wi-Fi ağ loglarının tek merkezde toplanması.",
-      "5651 Sayılı Kanun gereği logların 2 yıl boyunca otomatik KamuSM ile imzalanması.",
+      "5651 kapsamında erişim kayıtlarının 2 yıl saklanması; log dosyalarının imzalanması ve SHA-256 ile bütünlüğünün kanıtlanması (KamuSM zaman damgası isteğe bağlı).",
       "Yüksek veri hacminde donanım bütçesini %80 düşüren sıkıştırma teknolojisi.",
       "Kampüs ağındaki siber saldırıların (DDoS, port tarama vb.) anlık tespiti."
     ],
@@ -102,7 +102,7 @@ export const programmaticSectors: Record<string, SEOData> = {
       <p>Belediyeler, hem geniş bir ağ altyapısına sahiptir hem de binlerce vatandaşın kişisel verilerini işler. Bu durum KVKK yükümlülüğünü kritik hale getirir. Ayrıca ücretsiz sunulan belediye Wi-Fi ağlarının logları 5651 Sayılı Kanun uyarınca zaman damgasıyla saklanmalıdır. ACKLOG, belediye bütçelerine uygun lisanslama modelleriyle tüm bunları tek panelde çözer.</p>
     `,
     faqs: [
-      { question: "Ücretsiz belediye Wi-Fi logları KamuSM ile nasıl imzalanıyor?", answer: "ACKLOG, Wi-Fi gateway sistemlerinden gelen logları otomatik olarak derler ve KamuSM (TÜBİTAK) zaman damgasıyla mühürleyerek yasal süre boyunca saklar." }
+      { question: "Ücretsiz belediye Wi-Fi logları KamuSM ile nasıl imzalanıyor?", answer: "ACKLOG, Wi-Fi gateway sistemlerinden gelen logları toplar, log dosyalarını kendi imzasıyla imzalar ve SHA-256 hash değerini hesaplar. TÜBİTAK Kamu SM zaman damgası isteğe bağlıdır; belediyenin kendi Kamu SM hesabıyla kullanılır." }
     ]
   },
   "e-ticaret-icin-siem": {
@@ -198,43 +198,45 @@ export const programmaticSectors: Record<string, SEOData> = {
 export const programmaticRegulations: Record<string, SEOData> = {
   "5651-uyumlu-log-yonetimi": {
     title: "5651 Sayılı Kanun Uyumlu Log Yönetim Çözümleri | ACKLOG",
-    description: "İnternet toplu kullanım sağlayıcıları için logların zaman damgasıyla (KamuSM/TÜBİTAK) değiştirilemez saklanması rehberi.",
+    description: "İnternet toplu kullanım sağlayıcıları için erişim kayıtlarının toplanması, 2 yıl saklanması ve imza, hash ve isteğe bağlı KamuSM zaman damgasıyla bütünlüğünün kanıtlanması.",
     badge: "Yasal Mevzuat",
     heroTitle: "5651 Uyumlu Log Yönetimi",
-    heroSubtitle: "5651 Sayılı İnternet Yasası loglama zorunluluğunda KamuSM entegrasyonuyla tam hukuki koruma.",
-    shortAnswer: "5651 Sayılı Kanun gereğince, internet erişimi sunan tüm kurumlar kullanıcı bağlantı kayıtlarını (IP, MAC, port ve zaman damgası) en az 2 yıl saklamak zorundadır. ACKLOG, bu logları otomatik olarak KamuSM (TÜBİTAK) API'leri ile imzalayarak değiştirilemezliğini yasal delil niteliğinde garanti altına alır.",
+    heroSubtitle: "5651 kapsamında erişim kayıtlarını toplama, iki yıl saklama ve bütünlüğünü kanıtlama.",
+    shortAnswer: "İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik gereğince, kişilere belli bir yerde ve belli bir süre internet veren kurumlar erişim kayıtlarını (iç IP ve kullanım zamanı, MAC adresi, hedef IP, NAT'ta gerçek IP ve port) elektronik ortamda 2 yıl saklamak zorundadır. ACKLOG bu logları toplar, kendi imzasıyla imzalar ve SHA-256 hash değerini hesaplar; TÜBİTAK Kamu SM zaman damgası isteğe bağlıdır.",
     technicalSummary: [
       "İç IP DHCP dağıtım logları ile dış IP NAT port loglarının otomatik eşleştirilmesi.",
-      "TÜBİTAK KamuSM zaman damgası entegrasyonu ile otomatik günlük imzalama.",
+      "Log dosyalarının günlük imzalanması ve SHA-256 hash; isteğe bağlı TÜBİTAK Kamu SM zaman damgası entegrasyonu.",
       "Log bütünlüğünün (hash geçerliliği) günlük asenkron denetimi.",
       "Yasal saklama süresi olan 2 yıl boyunca logları %80 sıkıştırarak depolama."
     ],
-    resultParagraph: "Kısacası, 5651 log yönetimi kapsamında ACKLOG, yasal denetimlerde ceza almamanızı sağlayan tam otomasyonlu ve adli olarak geçerli tek yerli çözümdür.",
+    resultParagraph: "Kısacası ACKLOG, 5651 kapsamındaki erişim kayıtlarını toplamayı, iki yıl saklamayı ve sonradan değiştirilmediğini kanıtlamayı tek platformda yönetmenizi sağlar.",
     content: `
       <h2>5651 Sayılı Kanun Nedir ve Ne Gerektirir?</h2>
-      <p>5651 Sayılı Kanun, internet ortamında yapılan yayınların düzenlenmesi ve bu yayınlar yoluyla işlenen suçlarla mücadele edilmesini amaçlar. İşletmeler, misafirlerine veya çalışanlarına sundukları internet erişim kayıtlarını (IP, port, MAC, zaman damgası) en az 2 yıl saklamak zorundadır.</p>
+      <p>5651 Sayılı Kanun, internet ortamında yapılan yayınların düzenlenmesi ve bu yayınlar yoluyla işlenen suçlarla mücadele edilmesini amaçlar. Kişilere belli bir yerde ve belli bir süre internet veren işletmeler toplu kullanım sağlayıcıdır ve erişim kayıtlarını (iç IP ve kullanım zamanı, MAC adresi, hedef IP, NAT'ta gerçek IP ve port) elektronik ortamda, kendi sistemlerinde 2 yıl saklamak zorundadır. 31 Temmuz 2026'dan beri 5651'deki görevler Siber Güvenlik Başkanlığında; yeni düzenleme çıkana kadar 2017 yönetmeliği uygulanıyor.</p>
     `,
     faqs: [
-      { question: "5651 imzalı logları nerede depoluyoruz?", answer: "Kendi sunucunuzda (On-premise) veya ACKLOG'un şifreli yerel bulut disklerinde tamamen güvenli bir şekilde saklayabilirsiniz." }
+      { question: "5651 imzalı logları nerede depoluyoruz?", answer: "Yönetmelik erişim kayıtlarının kendi sistemlerinizde tutulmasını ister; ACKLOG'u kendi sunucunuzda (on-premise) çalıştırarak imzalı logları kendi altyapınızda saklarsınız." }
     ]
   },
   "5651-log-saklama-sureleri": {
     title: "5651 Log Saklama ve TÜBİTAK Zaman Damgalı Arşivleme Çözümü | ACKLOG",
-    description: "5651 mevzuatına göre 2 yıllık log arşivleme maliyetini %80 sıkıştırmayla düşürün. Otomatik KamuSM zaman damgası ve değiştirilemez (WORM) log saklama çözümü.",
+    description: "5651 mevzuatına göre 2 yıllık log arşivleme maliyetini %80 sıkıştırmayla düşürün. Log imzalama, SHA-256 bütünlük kontrolü, isteğe bağlı KamuSM zaman damgası ve değiştirilemez (WORM) log saklama.",
     badge: "Hukuki Mevzuat",
     heroTitle: "5651 Log Saklama Süreleri",
-    heroSubtitle: "5651 Yasası kapsamında logların saklanma süreleri, adli geçerlilik ve ceza limitleri.",
-    shortAnswer: "5651 Sayılı Kanun uyarınca internet trafik ve erişim loglarının **en az 2 yıl (24 ay)** boyunca saklanması zorunludur. ACKLOG, 2 yıllık saklama süresince oluşacak disk maliyetini %80 sıkıştırma teknolojisiyle en aza indirir ve logların KamuSM zaman damgasıyla yasal adli delil olarak saklanmasını sağlar.",
+    heroSubtitle: "5651 kapsamında hangi kayıtların ne kadar saklandığı ve bütünlüklerinin nasıl kanıtlandığı.",
+    shortAnswer: "İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik uyarınca toplu kullanım sağlayıcılar erişim kayıtlarını elektronik ortamda, kendi sistemlerinde **2 yıl (24 ay)** saklamak zorundadır. ACKLOG, 2 yıllık saklama süresince oluşacak disk maliyetini %80 sıkıştırma teknolojisiyle en aza indirir; log dosyalarını kendi imzasıyla imzalar ve SHA-256 hash değerini hesaplar. TÜBİTAK Kamu SM zaman damgası isteğe bağlıdır.",
     technicalSummary: [
-      "Log saklama süresinin yasal olarak en az 24 ay (2 yıl) olarak uygulanması.",
-      "TÜBİTAK/KamuSM zaman damgasının milisaniyelik hassasiyetle vurulması.",
+      "Erişim kayıtlarının yönetmelikte yazdığı gibi 2 yıl (24 ay) saklanması.",
+      "Log dosyalarının imzalanması ve SHA-256 hash ile bütünlüğünün kanıtlanması; isteğe bağlı Kamu SM zaman damgası (UTC ile en fazla 1 saniye sapma).",
       "İç/dış ağ NAT eşleştirmelerinin yasal süre boyunca kayıpsız tutulması.",
       "Sıkıştırma sayesinde 2 yıllık log depolamasında büyük bütçe tasarrufu."
     ],
-    resultParagraph: "Özetle, 5651 saklama sürelerine tam uyum sağlayan ACKLOG, yasal denetimlerde ve adli soruşturmalarda kurumlara tam hukuki güvence sağlar.",
+    resultParagraph: "Özetle ACKLOG, 2 yıllık erişim kaydı saklamayı ve kayıtların sonradan değiştirilmediğini kanıtlamayı tek platformda yönetmenizi sağlar.",
     content: `
       <h2>Yasal Saklama Süresi Kriterleri</h2>
-      <p>5651 Sayılı Kanun'un en kritik maddelerinden biri log saklama süreleridir. Trafik verisi ve kullanıcı doğrulama (SMS, T.C. No) bilgileri 2 yıl boyunca değiştirilemeyecek şekilde mühürlü saklanmalıdır. Zaman damgasız veya 2 yıldan az saklanan loglar denetimlerde geçersiz sayılır ve idari para cezalarına yol açar.</p>
+      <p>İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik, toplu kullanım sağlayıcılardan erişim kayıtlarını (iç IP adresi ve kullanım zamanı, cihazın MAC adresi, hedef IP adresi, NAT yapılıyorsa gerçek IP ve port) elektronik ortamda 2 yıl saklamasını ister. Ticari amaçlı toplu kullanım sağlayıcılar ayrıca kayıtların doğruluğunu, bütünlüğünü ve gizliliğini teyit eden değeri her gün kaydeder ve onu da 2 yıl saklar.</p>
+      <p>Yönetmelik bu değerin hangi yöntemle üretileceğini yazmaz; zaman damgası herkes için yazılı bir zorunluluk değildir. Ama zaman damgası, kaydın o tarihte var olduğunu bağımsız bir tarafla kanıtlamanın güçlü bir yoludur. Kanun, yer sağlayıcılar için 1 ile 2 yıl, erişim sağlayıcılar için 6 ay ile 2 yıl arasında saklama öngörür; kesin süreyi ilgili yönetmelik belirler.</p>
+      <p>31 Temmuz 2026'da yürürlüğe giren 7590 sayılı Kanunla 5651'deki görevler Siber Güvenlik Başkanlığına geçti; Başkanlık yeni düzenleme çıkarana kadar mevcut yönetmelikler uygulanıyor.</p>
     `,
     faqs: [
       { question: "Logların 2 yıl sonra otomatik silinmesi sağlanabilir mi?", answer: "Evet, ACKLOG otomatik 'retention policy' kuralları ile 24 ayı dolduran logları sistemden güvenle temizleyerek disk alanını boşaltır." }

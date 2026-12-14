@@ -103,26 +103,25 @@ export const troubleshootingLogsArticles = {
   },
   "zaman-damgasi-dogrulamasi-basarisiz-hatasi-cozumu": {
     title: "Zaman Damgası Doğrulaması Başarısız Hatası ve Çözümü",
-    description: "5651 Sayılı kanun uyumu için kullanılan zaman damgası mühürleme hatalarının teknik analizi.",
+    description: "İmzalı ve zaman damgalı bir log doğrulanamıyorsa neden? Hash, damga, sertifika zinciri ve eksik gün kontrolleriyle 5651 log doğrulama hatalarının çözümü.",
     content: `
-      <h2>Yasal Risk: Geçersiz Zaman Damgası</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
-      <p>Zaman damgası, logun o tarihte var olduğunun ispatıdır. Eğer doğrulama (validation) başarısız oluyorsa, o log mahkemede delil olarak kabul edilmez.</p>
-      
+      <h2>Zaman Damgası Doğrulaması Neden Başarısız Olur?</h2>
+      <p>Zaman damgası, kaydın o tarihte var olduğunu bağımsız bir tarafla kanıtlar. Doğrulama üç kontrolden oluşur: dosyanın bugünkü SHA-256 değeri kayıtlı değerle aynı mı, imza imzalayan sertifikanın açık anahtarıyla doğrulanıyor mu, damganın içindeki hash bu dosyaya mı ait ve damganın imzası ile sertifika zinciri geçerli mi? Doğrulama başarısızsa, o günün kaydının değişmediğini gösteremezsiniz; nedeni bulup aynı gün kayda geçirin.</p>
+
       <h3>Hatanın Kaynakları</h3>
       <ol class="list-decimal pl-6 space-y-2 mb-6">
-        <li><strong>Sistem Saati (NTP):</strong> SIEM cihazınızın saati ile Türkiye saati (TRT) arasında fark varsa damgalama hatalı olur.</li>
-        <li><strong>Kontör Bitmesi:</strong> KamuSM veya diğer sağlayıcılardaki zaman damgası kontörünüz bitmiş olabilir.</li>
-        <li><strong>Sertifika Güncelliği:</strong> Kullanılan mühürleme sertifikasının süresi dolmuş olabilir.</li>
+        <li><strong>Hash tutmuyor:</strong> Dosya değişmiştir ya da yanlış dosyayı kontrol ediyorsunuzdur.</li>
+        <li><strong>Damgadaki hash farklı:</strong> Damga başka bir dosyaya aittir; dosya ile damga eşleştirmesini kontrol edin.</li>
+        <li><strong>Sertifika zinciri kurulamıyor:</strong> Doğrulama yapılan makinede kök ya da ara sertifika eksiktir.</li>
+        <li><strong>O güne ait damga hiç yok:</strong> Damga alınamamıştır; Kamu SM kontörünüz bitmiş, ağ erişimi kesilmiş ya da hesap parolası değişmiş olabilir.</li>
+        <li><strong>O güne ait dosya hiç yok:</strong> Sorun daha önce başlamıştır; kaynak o gün log göndermemiştir.</li>
       </ol>
 
-      <p><strong>ACKLOG Auto-Sync:</strong> ACKLOG, NTP sunucularıyla her dakika senkronize olur ve kontörünüz bitmeden 1 ay önce size haber verir. Manuel damgalama takibiyle yasal riske girmeyin, ACKLOG ile %100 güvende kalın.</p>
-    
+      <p><strong>ACKLOG:</strong> 5651 için log dosyalarını kendi imzasıyla imzalar ve SHA-256 hash değerini hesaplar; TÜBİTAK Kamu SM zaman damgası isteğe bağlıdır ve kendi Kamu SM hesabınızla kullanılır. Bir kaynaktan log gelmezse alarm ürettiği için "o güne ait dosya yok" durumunu kayıt istendiğinde değil, kaynak sustuğunda fark edersiniz.</p>
+
 
 <h3 class="text-xl font-bold mt-8 mb-4">Sektörel Sorular</h3>
-<p><strong>Soru:</strong> KVKK ve <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> için logların değiştirilemezliği nasıl ispatlanıyor?<br/><strong>Cevap:</strong> Toplanan loglar TÜBİTAK tabanlı zaman damgası (Time Stamp) ve SHA-256 Hashing algoritmaları ile mühürlenir.</p>
+<p><strong>Soru:</strong> <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> için logların değiştirilmediği nasıl ispatlanıyor?<br/><strong>Cevap:</strong> Log dosyalarının SHA-256 hash değeri hesaplanır ve imzalanır; isteğe bağlı olarak Kamu SM gibi bir elektronik sertifika hizmet sağlayıcısından zaman damgası alınır. Doğrulamada hash, imza ve damga ayrı ayrı kontrol edilir.</p>
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "sql-injection-saldirisi-loglarda-nasil-gorunur": {

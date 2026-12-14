@@ -13,8 +13,8 @@ const questions = [
     {
         id: 1,
         title: "5651 Sayılı Kanun (Yasal Zorunluluklar)",
-        question: "Zaman Damgalı Loglama",
-        description: "Şirketinizdeki internet çıkış logları (DHCP ve NAT logları), TÜBİTAK veya yetkili makamların zaman damgasıyla imzalanarak değiştirilemez şekilde saklanıyor mu?",
+        question: "Log Bütünlüğü (İmza ve Hash)",
+        description: "İnternet erişim kayıtlarınızın (DHCP, firewall ve NAT logları) sonradan değiştirilmediğini gösterebiliyor musunuz? Örneğin her gün hash üretip imzalıyor ya da zaman damgası alıyor musunuz? (Günlük bütünlük değeri, ticari toplu kullanım sağlayıcılar için yönetmelikte yazılı bir şarttır.)",
         points: 10
     },
     {
@@ -160,7 +160,7 @@ export default function ComplianceTest() {
                             5651 ve KVKK Log Uyumluluğunuzu 2 Dakikada Test Edin
                         </h1>
                         <p className="text-sm md:text-base text-slate-400 leading-relaxed max-w-3xl mx-auto">
-                            Şirketinizin dijital varlıkları yasal mevzuata ne kadar hazır? ACKLog tarafından geliştirilen interaktif Log Uyumluluk Analizi ile; 5651 Sayılı Kanun ve KVKK Teknik Tedbirler Rehberi kapsamındaki eksiklerinizi anında tespit edin. Zaman damgalı loglamadan veri erişim güvenliğine kadar 10 kritik noktada altyapınızı sorgulayın, olası bir denetimde karşılaşabileceğiniz riskleri minimize edin. Karmaşık siber güvenlik raporları yerine, size özel hazırlanan anlaşılır Risk Skorunuzu hemen görün ve yasal uyumluluk sürecinde bir adım öne geçin.
+                            Şirketinizin dijital varlıkları yasal mevzuata ne kadar hazır? ACKLog tarafından geliştirilen interaktif Log Uyumluluk Analizi ile; 5651 Sayılı Kanun ve KVKK Teknik Tedbirler Rehberi kapsamındaki eksiklerinizi anında tespit edin. Log bütünlüğünden veri erişim güvenliğine kadar 10 kritik noktada altyapınızı sorgulayın, olası bir denetimde karşılaşabileceğiniz riskleri minimize edin. Karmaşık siber güvenlik raporları yerine, size özel hazırlanan anlaşılır Risk Skorunuzu hemen görün ve yasal uyumluluk sürecinde bir adım öne geçin.
                         </p>
                     </div>
                 )}
@@ -342,7 +342,7 @@ export default function ComplianceTest() {
                                 <ul className="space-y-3 text-sm text-slate-300">
                                     <li className="flex items-start">
                                         <CheckCircle2 className="h-4 w-4 text-blue-500 mr-2 mt-0.5 shrink-0" />
-                                        <span>TÜBİTAK zaman damgalı loglama ile 5651 yasal uyumluluğunu otomatikleştirin.</span>
+                                        <span>5651 erişim kayıtlarını toplayın, imzalayın ve SHA-256 ile bütünlüğünü kanıtlayın; TÜBİTAK Kamu SM zaman damgası isteğe bağlı.</span>
                                     </li>
                                     <li className="flex items-start">
                                         <CheckCircle2 className="h-4 w-4 text-blue-500 mr-2 mt-0.5 shrink-0" />

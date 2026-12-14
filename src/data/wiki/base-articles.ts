@@ -175,8 +175,9 @@ export const articles: Record<string, { title: string; description?: string; con
         <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 mt-4 text-sm text-muted-foreground">
             <li><a href="#5651-nedir" class="hover:text-blue-400 transition-colors">1. 5651 Nedir?</a></li>
             <li><a href="#kimler-zorunlu" class="hover:text-blue-400 transition-colors">2. Kimler Log Tutmak Zorunda?</a></li>
-            <li><a href="#cezalar" class="hover:text-blue-400 transition-colors">3. Cezai Yaptırımlar Neler?</a></li>
-            <li><a href="#acklog-otomasyon" class="hover:text-blue-400 transition-colors">4. Acklog Süreci Nasıl Otomatiğe Bağlıyor?</a></li>
+            <li><a href="#kayitlar" class="hover:text-blue-400 transition-colors">3. Hangi Kayıtlar, Kaç Yıl Saklanır?</a></li>
+            <li><a href="#cezalar" class="hover:text-blue-400 transition-colors">4. Yaptırımlar Neler?</a></li>
+            <li><a href="#acklog-otomasyon" class="hover:text-blue-400 transition-colors">5. ACKLOG Süreci Nasıl Kolaylaştırıyor?</a></li>
         </ul>
       </div>
 
@@ -187,15 +188,18 @@ export const articles: Record<string, { title: string; description?: string; con
       <h2 id="5651-nedir">1. 5651 Sayılı Kanun Nedir?</h2>
       <p>
         Kamuoyunda "İnternet Yasası" olarak da bilinen <strong>5651 Sayılı Kanun</strong>, internet ortamında yapılan yayınların düzenlenmesi ve bu yayınlar yoluyla işlenen suçlarla mücadele edilmesi hakkındaki kanundur.
-        2007 yılında yürürlüğe giren bu kanunun temel amacı, internet üzerinden işlenen siber suçların baş sorumlusunu tespit edebilmektir.
+        2007 yılında yürürlüğe giren kanun; içerik, yer, erişim ve toplu kullanım sağlayıcılarının yükümlülüklerini düzenler. Toplu kullanım sağlayıcılar için ayrıntılar, 11 Nisan 2017 tarihli Resmî Gazete'de yayımlanan <strong>İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik</strong>te yazılıdır.
       </p>
       <p>
-         Özetle devlet şunu söyler: <strong>"Senin internet hattın üzerinden bir suç işlenirse (dolandırıcılık, terör propagandası vb.), o an o IP adresini kimin kullandığını ispatlamak zorundasın."</strong>
-         İspatlayamazsanız, suçu siz işlemiş gibi yargılanabilirsiniz.
+         Pratikteki soru şudur: <strong>"Ağınızdaki bir IP adresi, belli bir tarih ve saatte hangi cihazdaydı?"</strong>
+         Erişim kayıtları tutulmuyorsa bu soruya cevap veremez, o işlemin hangi cihazdan çıktığını gösteremezsiniz.
+      </p>
+      <p class="mb-6 bg-blue-50/5 p-4 rounded-lg border border-blue-500/10 text-sm">
+        <strong>2026 değişikliği:</strong> 31 Temmuz 2026 tarihli Resmî Gazete'de yayımlanan 7590 sayılı Kanunla 5651'deki görevler Bilgi Teknolojileri ve İletişim Kurumundan (BTK) <strong>Siber Güvenlik Başkanlığına</strong> geçti. Geçiş hükmüne göre Başkanlık yeni ikincil düzenlemeleri çıkarana kadar mevcut yönetmelikler uygulanmaya devam ediyor; yani bugün geçerli kurallar 2017 yönetmeliğindeki kurallardır. Aynı Kanunla trafik bilgisi tanımına kaynak ve hedef port bilgisi de eklendi.
       </p>
 
       <h2 id="kimler-zorunlu">2. Kimler Log Tutmak Zorunda?</h2>
-      <p>Kanun, "Toplu Kullanım Sağlayıcılar" için log tutma zorunluluğu getirir. Bu kapsama giren başlıca kurumlar şunlardır:</p>
+      <p>Kanuna göre <strong>toplu kullanım sağlayıcı</strong>, kişilere belli bir yerde ve belli bir süre internet ortamı kullanım olanağı sağlayan gerçek veya tüzel kişidir. Tanımda ücret, sektör, işletme büyüklüğü ya da kullanıcı sayısı şartı yoktur. Bu kapsama giren başlıca kurumlar şunlardır:</p>
       <ul class="list-disc pl-6 space-y-2 mb-6 text-muted-foreground">
         <li><strong>Oteller ve Pansiyonlar:</strong> Müşterilerine internet hizmeti sunan tüm konaklama tesisleri.</li>
         <li><strong>Kafe ve Restoranlar:</strong> Müşterilerine Wi-Fi hizmeti veren işletmeler.</li>
@@ -203,47 +207,62 @@ export const articles: Record<string, { title: string; description?: string; con
         <li><strong>Yurtlar ve Eğitim Kurumları:</strong> Öğrencilerine internet sağlayan kurumlar.</li>
         <li><strong>Belediyeler:</strong> Halka açık alanlarda (park, meydan vb.) ücretsiz internet hizmeti veren belediyeler.</li>
       </ul>
+      <p>Yönetmelik iki grup tanımlar. <strong>Genel grup</strong>, belli bir yerde belli bir süre internet veren herkestir. <strong>Ticari amaçlı toplu kullanım sağlayıcılar</strong> ise internet salonu ve benzeri umuma açık yerlerde ücret karşılığı internet verenlerdir; bunlar ayrıca izin belgesi alır, mülki idare amirliğindeki denetleme komisyonunca denetlenir ve kayıtlarının bütünlüğünü her gün kanıtlamak zorundadır.</p>
 
-      <h2 id="cezalar">3. Cezai Yaptırımlar Neler?</h2>
+      <h2 id="kayitlar">3. Hangi Kayıtlar Tutulur, Kaç Yıl Saklanır?</h2>
+      <p>Yönetmelik erişim kaydını tek tek sayar:</p>
+      <ul class="list-disc pl-6 space-y-2 mb-6 text-muted-foreground">
+        <li>İç ağda dağıtılan IP adresi ve bu adresin kullanılmaya başlandığı ve bittiği zaman,</li>
+        <li>O adresi kullanan cihazın MAC adresi,</li>
+        <li>Kullanıcının bağlandığı hedef IP adresi,</li>
+        <li>Dış IP adresi portlar aracılığıyla paylaştırılıyorsa (NAT), kullanıcıya düşen gerçek IP ve port bilgisi.</li>
+      </ul>
       <p>
-        5651 sayılı kanuna uygun log tutmamanın ciddi yaptırımları vardır. Bir siber suç işlendiğinde ve siz IP-Kullanıcı eşleşmesini (log kayıtlarını) ibraz edemediğinizde:
+        Bu kayıtlar elektronik ortamda, kendi sistemlerinizde <strong>iki yıl</strong> saklanır. Aynı madde içerik filtreleme sistemi kullanmayı ve kamuya açık alanlarda kullanıcıları kısa mesaj ve benzeri yöntemlerle tanımlamayı da ister.
+        Ticari amaçlı toplu kullanım sağlayıcılar bunlara ek olarak kayıtların doğruluğunu, bütünlüğünü ve gizliliğini teyit eden değeri <strong>her gün</strong> kaydeder ve onu da iki yıl saklar. Yönetmelik bu değerin hangi yöntemle üretileceğini yazmaz; zaman damgası ifadesi bu yönetmelikte geçmez.
+      </p>
+
+      <h2 id="cezalar">4. Yaptırımlar Neler?</h2>
+      <p>
+        Kanunun 7. maddesi, ticari amaçlı toplu kullanım sağlayıcılar için mülki amire uyarma, idari para cezası ya da üç güne kadar faaliyeti durdurma yetkisi verir. Yönetmelik bunu basamaklandırır:
       </p>
       <div class="grid gap-6 md:grid-cols-2 my-8">
         <div class="p-6 bg-red-900/10 rounded-lg border border-red-500/20">
-            <h4 class="font-bold text-red-400 mt-0">💰 İdari Para Cezası</h4>
-            <p class="text-sm text-gray-400">Log tutmama veya eksik tutma durumunda 15.000 TL'den 100.000 TL'ye varan idari para cezaları uygulanabilir.</p>
+            <h4 class="font-bold text-red-400 mt-0">⚖️ Ticari İşletmelerde Yaptırım Basamakları</h4>
+            <p class="text-sm text-gray-400">İlk ihlalde yazılı uyarı, ihlal sürerse üç güne kadar kapatma, tekrarında idari para cezası. İzin almadan açılan işyeri mühürlenip kapatılır. İdari para cezaları Kabahatler Kanunu gereği her yıl yeniden değerleme oranıyla güncellendiğinden burada tutar vermiyoruz.</p>
         </div>
         <div class="p-6 bg-red-900/10 rounded-lg border border-red-500/20">
-            <h4 class="font-bold text-red-400 mt-0">⚖️ Hukuki Sorumluluk</h4>
-            <p class="text-sm text-gray-400">Suçu işleyen gerçek kişi bulunamazsa, hat sahibi olarak suça iştirak etmiş veya yardım/yataklık yapmış muamelesi görebilirsiniz.</p>
+            <h4 class="font-bold text-red-400 mt-0">📋 Ticari Değilseniz</h4>
+            <p class="text-sm text-gray-400">7. maddenin ikinci fıkrasına göre ticari olsun olmasın bütün toplu kullanım sağlayıcılar erişim kayıtlarını tutmakla yükümlüdür. Bir gün ağınızdaki bir IP adresi sorulduğunda kayıt yoksa, o işlemin hangi cihazdan çıktığını gösteremezsiniz.</p>
         </div>
       </div>
+      <p class="text-sm text-muted-foreground">Bu yazı hukuki görüş değildir; kendi durumunuz için hukuk danışmanınıza da danışın.</p>
 
-      <h2 id="acklog-otomasyon">4. Acklog Süreci Nasıl Otomatiğe Bağlıyor?</h2>
+      <h2 id="acklog-otomasyon">5. ACKLOG Süreci Nasıl Kolaylaştırıyor?</h2>
       <p>
-        ACKLOG, 5651 uyumluluğunu sizin için tamamen otomatik hale getirir. Teknik bilgiye ihtiyaç duymadan yasal güvende kalmanızı sağlar:
+        Yönetmelik bir ürün ya da yöntem dayatmaz, neyin kaydedileceğini söyler. ACKLOG bu zincirin toplama ve kanıt tarafını üstlenir:
       </p>
-      
+
       <div class="space-y-4 my-8">
           <div class="flex items-start gap-4 p-4 border rounded-lg bg-slate-900/50 border-slate-800">
-            <span class="text-2xl">⏰</span>
+            <span class="text-2xl">📥</span>
             <div>
-                <strong class="text-white block mb-1">Otomatik Zaman Damgası (Time Stamping)</strong>
-                <p class="text-sm text-gray-400 m-0">Log dosyalarınızı TÜBİTAK Zaman Damgası ile otomatik olarak imzalar. Bu imza, logların mahkemede delil olarak kabul edilmesini sağlar.</p>
+                <strong class="text-white block mb-1">Log Toplama ve Susan Kaynak Alarmı</strong>
+                <p class="text-sm text-gray-400 m-0">Firewall, DHCP ya da hotspot; kaynak ve biçim ne olursa olsun logları toplar, syslog ve NetFlow dahil. Bir kaynaktan log gelmezse alarm üretir; boşluğu kayıt istendiğinde değil, kaynak sustuğunda fark edersiniz.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4 p-4 border rounded-lg bg-slate-900/50 border-slate-800">
+            <span class="text-2xl">🔏</span>
+            <div>
+                <strong class="text-white block mb-1">5651 Log İmzalama</strong>
+                <p class="text-sm text-gray-400 m-0">Log dosyalarını kendi imzasıyla imzalar ve SHA-256 hash değerini hesaplar. TÜBİTAK Kamu SM zaman damgası isteğe bağlıdır; kendi Kamu SM hesabınızla kullanılır.</p>
             </div>
           </div>
           <div class="flex items-start gap-4 p-4 border rounded-lg bg-slate-900/50 border-slate-800">
             <span class="text-2xl">🔍</span>
             <div>
-                <strong class="text-white block mb-1">Kolay Arama (User Interface)</strong>
-                <p class="text-sm text-gray-400 m-0">Gelişmiş arayüzü ile "Bu tarihte bu IP'yi kim kullanıyordu?" sorusuna saniyeler içinde cevap verin.</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-4 p-4 border rounded-lg bg-slate-900/50 border-slate-800">
-            <span class="text-2xl">🛡️</span>
-            <div>
-                <strong class="text-white block mb-1">Dosya Bütünlük Kontrolü</strong>
-                <p class="text-sm text-gray-400 m-0">Saklanan log dosyalarının bozulmadığını veya değiştirilmediğini sürekli denetler.</p>
+                <strong class="text-white block mb-1">"Bu IP Kimdeydi?" Araması</strong>
+                <p class="text-sm text-gray-400 m-0">NAT, DHCP ve hotspot kayıtlarını aynı yerde arayarak "şu IP ve port, şu tarihte, şu saatte kimdeydi?" sorusunun zincirini kurarsınız. Bu tatbikatı yılda birkaç kez, aylar önceki bir tarih için yapın.</p>
             </div>
           </div>
       </div>
