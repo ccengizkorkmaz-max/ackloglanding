@@ -592,7 +592,7 @@ function renderDemoCard(ctx, scene, localT) {
   ctx.textAlign = 'left';
   ctx.font = '600 18px Consolas, monospace';
   ctx.fillStyle = '#94a3b8';
-  ctx.fillText('ACKLOG MCP Asistanı — Canlı Operasyonel Sorgu', wx + 115, wy + 35);
+  ctx.fillText('ACKLOG MCP Asistanı — Örnek Senaryo (temsili veriler)', wx + 115, wy + 35);
   ctx.restore();
 
   // 1. User Prompt Bubble (Typewriter)

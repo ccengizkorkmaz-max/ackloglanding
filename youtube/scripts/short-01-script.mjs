@@ -10,7 +10,7 @@ export const short01 = {
 ACKLOG MCP (Model Context Protocol) ile karmaşık sorgular yazmadan sadece konuşur gibi sorun:
 "Dün gece başarısız olan yedeklemeleri ve neden düştüklerini özetle."
 
-1 saniyeden kısa sürede kök neden ve çözüm önerisi önünüzde! 🚀
+Tek soruda kök neden ve çözüm önerisi önünüzde! 🚀
 
 👉 Canlı ACKLOG MCP Demosu: ${utm('https://logsiem.com/mcp', UTM)}
 
@@ -47,7 +47,7 @@ ACKLOG MCP (Model Context Protocol) ile karmaşık sorgular yazmadan sadece konu
       badge: 'ACKLOG MCP',
       headline: 'Sorgu Yazma, Sadece Sor!',
       prompt: 'Dün gece başarısız olan yedeklemeleri ve neden düştüklerini özetle.',
-      tool: 'acklog_mcp.verify_backups("24h")',
+      tool: 'acklog_search("NodeName=VEEAM* Result=Failed")',
       narration:
         'ACKLOG MCP ile tek satır sorgu yazmadan sadece soruyorsunuz: Dün gece başarısız olan yedeklemeleri ve neden düştüklerini özetle.',
       subtitle:
@@ -56,7 +56,7 @@ ACKLOG MCP (Model Context Protocol) ile karmaşık sorgular yazmadan sadece konu
     {
       id: 's04-result',
       type: 'result',
-      badge: '0.42 SANİYEDE YANIT',
+      badge: 'TEK SORUDA YANIT',
       headline: '48/50 Başarılı • 2 Kritik Hata',
       rows: [
         { host: 'DB-PROD-02', detail: 'VSS Snapshot hatası — Disk %96 dolu', tag: 'KRİTİK' },
@@ -64,9 +64,9 @@ ACKLOG MCP (Model Context Protocol) ile karmaşık sorgular yazmadan sadece konu
       ],
       action: 'Disk temizliği + yetki yenileme önerisi hazır!',
       narration:
-        'Yarım saniyeden kısa sürede iki kritik hatayı, disk doluluğunu ve çözüm önerisini anında önünüze getiriyor.',
+        'Tek soruda iki kritik hatayı, disk doluluğunu ve çözüm önerisini önünüze getiriyor.',
       subtitle:
-        'Yarım saniyeden kısa sürede iki kritik hatayı, disk doluluğunu ve çözüm önerisini anında önünüze getiriyor.',
+        'Tek soruda iki kritik hatayı, disk doluluğunu ve çözüm önerisini önünüze getiriyor.',
     },
     {
       id: 's05-cta',
@@ -78,7 +78,7 @@ ACKLOG MCP (Model Context Protocol) ile karmaşık sorgular yazmadan sadece konu
       narration:
         'ACKLOG artık sadece güvenlik değil, IT operasyonlarınızın en hızlı asistanı. Canlı demo için [ES] logsiem.com.',
       subtitle:
-        'ACKLOG artık sadece güvenlik değil, IT operasyonlarınızın en hızlı asistanı. Canlı demo için; logsiem.com.',
+        'ACKLOG artık sadece güvenlik değil, IT operasyonlarınızın en hızlı asistanı. Canlı demo için: logsiem.com.',
     },
   ],
 };

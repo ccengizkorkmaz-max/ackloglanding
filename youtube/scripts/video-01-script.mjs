@@ -62,8 +62,8 @@ export const video01 = {
       accent: '#fb7185',
       title: 'Sistem Hataları & Kök Neden',
       prompt: 'Son 2 saatte en çok kritik hata üreten servisler ve kök nedenleri neler?',
-      tool: 'acklog_mcp.analyze_errors(window="2h")',
-      resultTitle: '2 Kritik Servis Tespit Edildi (0.38 sn)',
+      tool: 'acklog_search("Severity=[Error, Critical] | agg count by Hostname, ServiceName | sort - count")',
+      resultTitle: '2 Kritik Servis Tespit Edildi',
       rows: [
         { host: 'APP-GATEWAY-01', detail: 'Connection pool tükendi — 1.284 adet HTTP 503', tag: 'KRİTİK' },
         { host: 'SQL-PROD-01', detail: 'Job #412 kaynaklı kilitlenme (deadlock) saptandı', tag: 'YÜKSEK' },
@@ -81,13 +81,13 @@ export const video01 = {
       accent: '#fbbf24',
       title: 'Konfigürasyon Eksikleri',
       prompt: 'Konfigürasyon eksiği veya politika dışı kural olan cihazları listele.',
-      tool: 'acklog_mcp.audit_configurations(baseline="cis")',
-      resultTitle: '3 Acil Konfigürasyon Bulundu (0.49 sn)',
+      tool: 'acklog_search("NodeName=FW* PolicyName=*ANY* | agg count, dc(SourceIP) by NodeName, PolicyID | sort - count")',
+      resultTitle: '2 Politika Dışı Bulgu',
       rows: [
-        { host: 'FW-BRANCH-04', detail: 'Any-to-Any geçici kural 14 gündür açık ve loglanmıyor', tag: 'KRİTİK' },
-        { host: 'WEB-PROD-03', detail: 'TLS 1.1 aktif, HSTS güvenlik başlığı eksik', tag: 'YÜKSEK' },
+        { host: 'FW-BRANCH-04', detail: 'Geçici ANY-ANY kuralı (policy 37) 14 gündür trafik geçiriyor: 18.402 oturum', tag: 'KRİTİK' },
+        { host: 'FW-HQ-01', detail: 'Mesai dışında 3 konfigürasyon değişikliği (kullanıcı: ext_vendor)', tag: 'YÜKSEK' },
       ],
-      action: 'Öneri: Geçici firewall kuralını daraltın ve TLS 1.3 şablonuna geçin.',
+      action: 'Öneri: Geçici kuralı kapatın, konfigürasyon değişikliklerini onay sürecine bağlayın.',
       narration:
         'Konfigürasyon eksiği, açık kalan firewall kuralı ya da politika dışı ayarları saniyeler içinde tespit edip raporlayabilirsiniz.',
       subtitle:
@@ -100,8 +100,8 @@ export const video01 = {
       accent: '#38bdf8',
       title: 'Yedekleme (Backup) Takibi',
       prompt: 'Dün geceki yedeklemelerden hangileri başarısız oldu, neden düştü?',
-      tool: 'acklog_mcp.verify_backups(range="24h")',
-      resultTitle: '48/50 Başarılı — 2 Kritik Hata (0.42 sn)',
+      tool: 'acklog_search("NodeName=VEEAM* Result=Failed | agg count by JobName, Reason")',
+      resultTitle: '48/50 Başarılı — 2 Kritik Hata',
       rows: [
         { host: 'DB-PROD-02', detail: 'VSS Snapshot zaman aşımı (03:14) — Disk %96 dolu', tag: 'KRİTİK' },
         { host: 'FILE-SRV-01', detail: 'NAS paylaşım erişim reddi (Error 0x80070005)', tag: 'YÜKSEK' },
@@ -119,13 +119,13 @@ export const video01 = {
       accent: '#34d399',
       title: 'Performans Değerleri',
       prompt: 'CPU, bellek veya disk darboğazı yaşayan kritik servisleri sırala.',
-      tool: 'acklog_mcp.performance_bottlenecks(range="today")',
-      resultTitle: '2 Kaynak Darboğazı Tespit Edildi (0.35 sn)',
+      tool: 'acklog_search("EventID=[833, 2013] | agg count by Hostname, EventID | sort - count")',
+      resultTitle: '2 Kaynak Darboğazı Tespit Edildi',
       rows: [
-        { host: 'SQL-CLUSTER-01', detail: 'Disk okuma gecikmesi 48ms (normal: <8ms)', tag: 'YÜKSEK' },
-        { host: 'ESXI-HOST-03', detail: 'RAM kullanımı %93 seviyesinde, ballooning aktif', tag: 'YÜKSEK' },
+        { host: 'SQL-CLUSTER-01', detail: "MSSQL olay 833: 15 saniyeyi aşan disk I/O beklemesi, bugün 37 kez", tag: 'YÜKSEK' },
+        { host: 'FILE-SRV-02', detail: 'Olay 2013: D: sürücüsü kapasitesine çok yakın (%97 dolu)', tag: 'YÜKSEK' },
       ],
-      action: 'Öneri: SQL indeks bakımını mesai dışına alın, 2 VM i DRS ile taşıyın.',
+      action: "Öneri: SQL indeks bakımını mesai dışına alın, D: sürücüsündeki eski arşivleri taşıyın.",
       narration:
         'CPU, RAM ve disk performans darboğazlarını kullanıcılarınız şikayet etmeden önce anında yakalayabilirsiniz.',
       subtitle:
@@ -135,10 +135,10 @@ export const video01 = {
       id: '09-mttr-impact',
       type: 'impact',
       badge: 'SONUÇ • ÖLÇÜLEBİLİR HIZ',
-      headline: 'Sorun Tespiti ve Çözüm Süresi Saatlerden Saniyelere İniyor',
+      headline: 'Sorun Tespiti ve Kök Neden Analizi Saatlerden Dakikalara İniyor',
       stats: [
         { value: '0 Satır', label: 'Karmaşık Sorgu Kodu' },
-        { value: '< 1 sn', label: 'Anında Kök Neden' },
+        { value: 'Güvenli', label: 'Salt Okunur MCP Erişimi' },
         { value: 'SIEM + IT', label: 'Tek AI Asistan' },
       ],
       narration:
@@ -156,7 +156,7 @@ export const video01 = {
       narration:
         'Loglarınızla konuşmaya bugün başlayın. ACKLOG MCP canlı demo için [ES] logsiem.com adresini ziyaret edin ve kanala abone olmayı unutmayın.',
       subtitle:
-        'Loglarınızla konuşmaya bugün başlayın. ACKLOG MCP canlı demo için; logsiem.com adresini ziyaret edin ve kanala abone olmayı unutmayın.',
+        'Loglarınızla konuşmaya bugün başlayın. ACKLOG MCP canlı demo için logsiem.com adresini ziyaret edin ve kanala abone olmayı unutmayın.',
     },
   ],
 };

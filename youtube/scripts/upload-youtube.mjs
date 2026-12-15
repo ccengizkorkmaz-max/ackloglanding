@@ -27,6 +27,7 @@ const { google } = require('googleapis');
 const CLIENT_PATH = path.resolve(process.cwd(), 'youtube/youtube-oauth-client.json');
 const TOKEN_PATH = path.resolve(process.cwd(), 'youtube/youtube-oauth-token.json');
 const SCOPES = ['https://www.googleapis.com/auth/youtube.upload', 'https://www.googleapis.com/auth/youtube.readonly'];
+const LOGSIEM_CHANNEL_ID = 'UC227cFWQl-WMGzI0PQKJSdw'; // @logsiem; başka kanala yükleme yapılmaz
 const LOOPBACK_PORT = 8787;
 const REDIRECT_URI = `http://127.0.0.1:${LOOPBACK_PORT}/oauth2callback`;
 
@@ -81,6 +82,7 @@ function parseArgs() {
     preset: get('--video', 'video-01'),
     privacy: get('--privacy', 'public'),
     code: get('--code', ''),
+    dryRun: args.includes('--dry-run'),
   };
 }
 
@@ -150,9 +152,15 @@ async function authorize(cliCode) {
 }
 
 async function main() {
-  const { preset, privacy, code } = parseArgs();
+  const { preset, privacy, code, dryRun } = parseArgs();
   const cfg = PRESETS[preset];
   if (!cfg) throw new Error(`Unknown preset "${preset}". Use: ${Object.keys(PRESETS).join(', ')}`);
+
+  // --print: yetki istemeden yükleme bilgilerini yazar (Studio'dan elle yükleme için)
+  if (process.argv.includes('--print')) {
+    console.log(JSON.stringify({ file: cfg.file, thumbnail: cfg.thumbnail, title: cfg.title, description: cfg.description, tags: cfg.tags }, null, 2));
+    return;
+  }
 
   const auth = await authorize(code);
   const youtube = google.youtube({ version: 'v3', auth });
@@ -162,8 +170,16 @@ async function main() {
   const channelTitle = ch.data.items?.[0]?.snippet?.title;
   const channelId = ch.data.items?.[0]?.id;
   console.log(`Authenticated channel: ${channelTitle} (${channelId})`);
+  if (channelId !== LOGSIEM_CHANNEL_ID) {
+    throw new Error(`Yetki ${channelTitle} (${channelId}) kanalına ait, LOGSIEM (${LOGSIEM_CHANNEL_ID}) değil. Yükleme durduruldu.`);
+  }
 
   const videoPath = path.resolve(process.cwd(), cfg.file);
+  if (!fs.existsSync(videoPath)) throw new Error(`Video dosyası yok: ${videoPath}`);
+  if (dryRun) {
+    console.log(`\n[dry-run] ${videoPath} (${privacy})\nBaşlık: ${cfg.title}\nEtiketler: ${cfg.tags.join(', ')}\n\n${cfg.description}`);
+    return;
+  }
   console.log(`Uploading ${videoPath} (${privacy})...`);
   const res = await youtube.videos.insert({
     part: ['snippet', 'status'],
@@ -179,6 +195,7 @@ async function main() {
       status: {
         privacyStatus: privacy,
         selfDeclaredMadeForKids: false,
+        containsSyntheticMedia: true, // seslendirme yapay zekâ (ElevenLabs) ile üretildi
       },
     },
     media: {

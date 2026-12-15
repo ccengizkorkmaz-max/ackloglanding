@@ -1,0 +1,81 @@
+export default {
+  id: 's03a-mcp-nedir',
+  kind: 'short',
+  week: 3,
+  publishDate: '2027-01-07',
+  title: "MCP sunucusu nedir, SIEM'de ne işe yarar? #Shorts",
+  landing: 'https://logsiem.com/mcp',
+  secondary: { label: 'Canlı demo talebi', url: 'https://logsiem.com/demo-talep' },
+  description: `MCP (Model Context Protocol), yapay zekâ uygulamalarını veri kaynaklarına ve araçlara bağlayan açık bir standart. SIEM tarafında çalışan bir MCP sunucusu sayesinde loglara sorgu dili bilmeden, Türkçe soru sorabilirsiniz. ACKLOG MCP araçları yalnız veri okur; anahtar süreli ve IP kısıtlıdır, tek tıkla iptal edilir, her çağrı loglanır.
+
+{{LINKS}}
+
+{{SOURCES}}`,
+  hashtags: '#MCP #SIEM #ACKLOG #Shorts',
+  tags: [
+    'mcp',
+    'mcp nedir',
+    'mcp sunucusu',
+    'model context protocol',
+    'siem mcp',
+    'claude mcp',
+    'yapay zeka siem',
+    'acklog',
+    'logsiem',
+    'siem',
+    'log analizi',
+    'shorts',
+  ],
+  pinnedComment: 'MCP ile loglarınıza Türkçe soru sormayı canlı görmek için:',
+  sources: [
+    { label: 'Anthropic: Introducing the Model Context Protocol (25.11.2024)', url: 'https://www.anthropic.com/news/model-context-protocol' },
+    { label: 'modelcontextprotocol.io: What is MCP?', url: 'https://modelcontextprotocol.io/docs/getting-started/intro' },
+    { label: 'modelcontextprotocol.io: Architecture overview', url: 'https://modelcontextprotocol.io/docs/learn/architecture' },
+  ],
+  terms: ['SIEM', 'MCP', 'Model Context Protocol', 'Anthropic', 'Claude', 'ChatGPT', 'ACKLOG', 'IP', 'logsiem.com'],
+  scenes: [
+    {
+      id: '01-hook',
+      type: 'hook',
+      badge: 'MCP · 45 SANİYEDE',
+      headline: "Yapay zekâ SIEM'inize nasıl soru sorar?",
+      narration: `Bir yapay zekâ asistanı, SIEM'inizdeki loglara nasıl soru sorar? Cevap üç harf: MCP.`,
+    },
+    {
+      id: '02-tanim',
+      type: 'point',
+      headline: 'Model Context Protocol',
+      text: 'Yapay zekâ uygulamalarını veri ve araçlara bağlayan açık standart',
+      narration: `MCP, yani Model Context Protocol, yapay zekâ uygulamalarını veri kaynaklarına ve araçlara bağlayan açık bir standart. Anthropic 2024'te duyurdu; bugün Claude, ChatGPT ve birçok araç destekliyor.`,
+    },
+    {
+      id: '03-nasil',
+      type: 'list',
+      headline: 'Nasıl çalışır?',
+      items: ['Sunucu araçlarını bildirir', 'Model uygun aracı seçer', 'Araç gerçek veriyi getirir', 'Model Türkçe özetler'],
+      narration: `SIEM tarafında bir MCP sunucusu çalışır ve araçlarını bildirir. Siz Türkçe sorarsınız; model uygun aracı seçer, sorguyu çalıştırır ve sonucu size özetler.`,
+    },
+    {
+      id: '04-fayda',
+      type: 'point',
+      headline: "SIEM'de ne işe yarar?",
+      text: '"Dün gece kaç hatalı giriş oldu?" Sorgu dili bilmeden.',
+      narration: `Böylece sorgu dilini ve alan adlarını bilmeyen bir ekip arkadaşınız da, dün gece kaç hatalı giriş oldu diye sorabilir.`,
+    },
+    {
+      id: '05-guvenlik',
+      type: 'list',
+      headline: 'ACKLOG MCP güvenliği',
+      items: ['Araçlar yalnız veri okur', 'Süreli, IP kısıtlı anahtar', 'Tek tıkla iptal', 'Her çağrı loglanır'],
+      narration: `ACKLOG'da MCP araçları yalnız veri okur, ayar değiştirmez. Anahtar süreli ve IP kısıtlıdır, tek tıkla iptal edilir; her çağrı da loglanır.`,
+    },
+    {
+      id: '06-cta',
+      type: 'cta',
+      headline: 'Loglarınıza Türkçe sorun',
+      url: 'logsiem.com/mcp',
+      subline: 'Canlı ACKLOG MCP demosu',
+      narration: `Canlı demo için logsiem.com adresindeki MCP sayfasına bakın.`,
+    },
+  ],
+};

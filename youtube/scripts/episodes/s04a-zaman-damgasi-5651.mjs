@@ -1,0 +1,88 @@
+export default {
+  id: 's04a-zaman-damgasi-5651',
+  kind: 'short',
+  week: 4,
+  publishDate: '2027-01-14',
+  title: 'Zaman damgası olmadan 5651 olur mu? #Shorts',
+  landing: 'https://logsiem.com/wiki/loglarin-zaman-damgasi-ile-imzalanmasi',
+  secondary: { label: '5651 Uyumluluk Testi', url: 'https://logsiem.com/uyumluluk-testi' },
+  description: `Zaman damgası olmadan 5651'e uyum olur mu? 5651 sayılı Kanun kayıtların doğruluğunu, bütünlüğünü ve gizliliğini ister ama yöntem yazmaz. Zaman damgası, Usul ve Esaslar Yönetmeliğinde yer sağlayıcı ve vekil sunucu trafik bilgisi için açıkça geçer. İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik ise ticari olanlardan bütünlüğü teyit eden bir değeri her gün kaydetmesini ister. Bu video hukuki danışmanlık değildir; mevzuat bilgileri Aralık 2026 itibarıyladır.
+
+{{LINKS}}
+
+{{SOURCES}}`,
+  hashtags: '#5651 #ZamanDamgası #ACKLOG #Shorts',
+  tags: [
+    '5651 zaman damgası',
+    'zaman damgası zorunlu mu',
+    '5651 log imzalama',
+    'log imzalama',
+    'toplu kullanım sağlayıcı',
+    'yer sağlayıcı',
+    'kamu sm zaman damgası',
+    '5651 sayılı kanun',
+    'acklog',
+    'logsiem',
+    'shorts',
+  ],
+  pinnedComment: 'Kaynak maddeler açıklamada. Kendi durumunuzu kontrol etmek için 5651 uyumluluk testi:',
+  sources: [
+    { label: '5651 sayılı Kanun, madde 5 ve 6 (mevzuat.gov.tr)', url: 'https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5651&MevzuatTur=1&MevzuatTertip=5' },
+    { label: 'Usul ve Esaslar Hakkında Yönetmelik, madde 7/1-c ve 8/1-e (mevzuat.gov.tr)', url: 'https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11746&MevzuatTur=7&MevzuatTertip=5' },
+    { label: 'İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik, madde 4 ve 5 (mevzuat.gov.tr)', url: 'https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23501&MevzuatTur=7&MevzuatTertip=5' },
+    { label: '5070 sayılı Elektronik İmza Kanunu, madde 3 (mevzuat.gov.tr)', url: 'https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5070&MevzuatTur=1&MevzuatTertip=5' },
+  ],
+  terms: ['hash', 'SHA-256', 'ACKLOG', 'TÜBİTAK', 'Kamu SM', 'logsiem.com'],
+  scenes: [
+    {
+      id: '01-hook',
+      type: 'hook',
+      badge: '5651 · MEVZUAT',
+      headline: 'Zaman damgası olmadan 5651 olur mu?',
+      narration: `Zaman damgası olmadan 5651'e uyum olur mu? Cevap, hangi rolde olduğunuza bağlı.`,
+    },
+    {
+      id: '02-kanun',
+      type: 'point',
+      headline: 'Kanun',
+      text: 'Doğruluk, bütünlük, gizlilik ister. Yöntem yazmaz.',
+      narration: `5651 sayılı Kanun, yer ve erişim sağlayıcılardan kayıtların doğruluğunu, bütünlüğünü ve gizliliğini ister; yöntemini yazmaz.`,
+    },
+    {
+      id: '03-acikca',
+      type: 'point',
+      headline: 'Açıkça yazan yer',
+      text: 'Yer sağlayıcı ve vekil sunucu trafik bilgisi: "zaman damgası ile birlikte"',
+      narration: `Zaman damgası, 2007 tarihli Usul ve Esaslar Yönetmeliğinde açıkça geçer: yer sağlayıcı ve vekil sunucu hizmeti veren erişim sağlayıcı, dosya bütünlük değerlerini zaman damgasıyla saklar.`,
+    },
+    {
+      id: '04-toplu',
+      type: 'point',
+      headline: 'Toplu kullanım',
+      text: 'Ticari olanlar: bütünlüğü teyit eden değer, her gün. Zaman damgası kelimesi yok.',
+      narration: `Toplu kullanım sağlayıcıların yönetmeliği ise ticari olanlardan bütünlüğü teyit eden bir değeri her gün kaydetmesini ister; zaman damgası kelimesi geçmez.`,
+    },
+    {
+      id: '05-neden',
+      type: 'point',
+      headline: 'Yine de neden?',
+      text: 'Kendi imzanız "kim"i, bağımsız zaman damgası "ne zaman"ı kanıtlar.',
+      narration: `Yine de bağımsız bir zaman damgası, dosyanın o tarihte var olduğunu üçüncü bir tarafla kanıtlar; kendi imzanız bunu tek başına yapamaz.`,
+    },
+    {
+      id: '06-acklog',
+      type: 'point',
+      headline: 'ACKLOG',
+      text: 'Kendi imzası + SHA-256. Kamu SM zaman damgası isteğe bağlı.',
+      narration: `ACKLOG log dosyalarını kendi imzasıyla imzalar ve SHA-256 hash hesaplar; TÜBİTAK Kamu SM zaman damgası isteğe bağlıdır ve kendi hesabınızla kullanılır.`,
+    },
+    {
+      id: '07-cta',
+      type: 'cta',
+      headline: 'Rolünüze göre kontrol edin',
+      url: 'logsiem.com/uyumluluk-testi',
+      subline: 'Kaynak maddeler açıklamada',
+      narration: `Kaynak maddeler açıklamada; uyumluluk testi logsiem.com adresinde.`,
+    },
+  ],
+};

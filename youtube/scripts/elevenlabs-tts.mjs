@@ -52,6 +52,10 @@ const SPEECH_RULES = [
   [/\bIT\b/g, 'ay ti'],
   [/\bregex/gi, 'rejeks'],
   [/\bbackup/gi, 'bekap'],
+  // MCP araç adları (acklog_search, get_llm_report...): alt çizgi okunmaz, ekranda adı olduğu gibi kalır
+  [/\backlog_/g, 'Eklog '],
+  [/_llm_/g, ' LLM '],
+  [/(?<=[a-z])_(?=[a-z])/g, ' '],
 ];
 
 export function speech(text) {
@@ -77,11 +81,20 @@ async function fetchRaw(text, previousText, nextText) {
   fs.mkdirSync(CACHE_DIR, { recursive: true });
   const url = `https://api.elevenlabs.io/v1/text-to-speech/${VOICE_ID}?output_format=mp3_44100_128`;
   for (let attempt = 1; attempt <= 4; attempt++) {
-    const res = await fetch(url, {
-      method: 'POST',
-      headers: { 'xi-api-key': apiKey(), 'Content-Type': 'application/json', Accept: 'audio/mpeg' },
-      body: JSON.stringify(body),
-    });
+    let res;
+    try {
+      res = await fetch(url, {
+        method: 'POST',
+        headers: { 'xi-api-key': apiKey(), 'Content-Type': 'application/json', Accept: 'audio/mpeg' },
+        body: JSON.stringify(body),
+      });
+    } catch (e) {
+      // DNS / bağlantı kopması gibi geçici ağ hataları
+      if (attempt === 4) throw e;
+      console.log(`  ElevenLabs ağ hatası (${e.cause?.code || e.message}), ${attempt * 10} sn sonra tekrar...`);
+      await new Promise((r) => setTimeout(r, attempt * 10000));
+      continue;
+    }
     if (res.ok) {
       fs.writeFileSync(raw, Buffer.from(await res.arrayBuffer()));
       return raw;
