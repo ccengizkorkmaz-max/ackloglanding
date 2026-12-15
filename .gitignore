@@ -56,3 +56,7 @@ google-indexer-key.json
 /youtube/output/
 /youtube/youtube-oauth-*.json
 
+
+# API token files (never commit)
+/censysAPITOKEN.txt
+*APITOKEN*.txt
