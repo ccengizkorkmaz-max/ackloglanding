@@ -32,6 +32,7 @@ import {
 } from "@/components/ui/dialog";
 import { jsPDF } from "jspdf";
 import { saveRoiLead } from "../actions";
+import { trackLead } from "@/lib/track-lead";
 
 
 type Competitor = "splunk" | "qradar" | "sentinel" | "other";
@@ -259,6 +260,7 @@ export default function SiemRoiCalculatorPage() {
       });
 
       if (res.success) {
+        trackLead("siem-roi");
         setSubmitSuccess(true);
         generatePDF();
         

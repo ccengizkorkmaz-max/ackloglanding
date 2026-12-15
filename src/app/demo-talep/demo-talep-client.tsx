@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Send, CheckCircle2, Loader2, Phone, Mail, User, ShieldCheck, Lock, Activity } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { trackLead } from "@/lib/track-lead";
 
 export function DemoTalepClient() {
     const [formData, setFormData] = useState({
@@ -28,6 +29,7 @@ export function DemoTalepClient() {
             });
 
             if (response.ok) {
+                trackLead("demo-request");
                 setStatus("success");
                 setResponseMessage("Talebiniz başarıyla alındı. Uzman ekibimiz en kısa sürede sizinle iletişime geçecektir.");
                 setFormData({ name: "", email: "", phone: "", company: "", message: "" });

@@ -30,6 +30,7 @@ import {
   DialogDescription,
 } from "@/components/ui/dialog";
 import { savePartnerLead } from "@/app/araclar/actions";
+import { trackLead } from "@/lib/track-lead";
 
 interface PartnerSeoTemplateProps {
   data: {
@@ -79,6 +80,7 @@ export function PartnerSeoTemplate({ data, backUrl = "/is-ortakligi", backText =
       });
 
       if (res.success) {
+        trackLead("partner-nfr");
         setSubmitSuccess(true);
         setTimeout(() => {
           setShowNfrModal(false);

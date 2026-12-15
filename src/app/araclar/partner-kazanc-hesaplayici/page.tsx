@@ -29,6 +29,7 @@ import {
 } from "@/components/ui/dialog";
 import { jsPDF } from "jspdf";
 import { savePartnerRoiLead } from "../actions";
+import { trackLead } from "@/lib/track-lead";
 
 type Tier = "standard" | "gold" | "platinum";
 
@@ -217,6 +218,7 @@ export default function PartnerRoiCalculatorPage() {
       });
 
       if (res.success) {
+        trackLead("partner-roi");
         setSubmitSuccess(true);
         generatePDF();
         

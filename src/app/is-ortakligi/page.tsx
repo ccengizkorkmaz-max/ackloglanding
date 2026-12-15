@@ -22,6 +22,7 @@ import {
   ArrowRight
 } from "lucide-react";
 import { savePartnerLead } from "../araclar/actions";
+import { trackLead } from "@/lib/track-lead";
 
 export default function IsOrtakligiPage() {
   const [formData, setFormData] = useState({
@@ -45,6 +46,7 @@ export default function IsOrtakligiPage() {
       const res = await savePartnerLead(formData);
 
       if (res.success) {
+        trackLead("partner-registration");
         setStatus("success");
         setResponseMessage(res.message);
         setFormData({

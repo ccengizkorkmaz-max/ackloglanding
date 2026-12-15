@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog"
 import { saveAnalysisLead } from '@/app/analiz/actions'
+import { trackLead } from '@/lib/track-lead'
 import { checkEmailLeak } from '@/app/sizinti-kontrol/actions'
 
 interface Breach {
@@ -207,7 +208,8 @@ export default function EmailLeakChecker() {
         e.preventDefault()
         setIsSubmitting(true)
         try {
-            await saveAnalysisLead({ name: leadData.name, email: email, target: leadData.company })
+            const res = await saveAnalysisLead({ name: leadData.name, email: email, target: leadData.company })
+            if (res?.success) trackLead('leak-check')
             setShowSuccessModal(true)
             setShowLeadModal(false)
         } catch (error) {

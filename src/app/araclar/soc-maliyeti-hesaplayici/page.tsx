@@ -26,6 +26,7 @@ import {
 } from "@/components/ui/dialog";
 import { jsPDF } from "jspdf";
 import { saveSocLead } from "../actions";
+import { trackLead } from "@/lib/track-lead";
 
 
 export default function SocCostCalculatorPage() {
@@ -170,6 +171,7 @@ export default function SocCostCalculatorPage() {
       });
 
       if (res.success) {
+        trackLead("soc-cost");
         setSubmitSuccess(true);
         generatePDF();
         

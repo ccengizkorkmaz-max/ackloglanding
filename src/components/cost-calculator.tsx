@@ -19,6 +19,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { HardDrive, Server, Zap, ChevronRight, FileText, ArrowRight, PiggyBank } from 'lucide-react'
 import { cn } from "@/lib/utils"
 import { sendCostAnalysisEmail } from '@/app/maliyet-hesaplayici/actions'
+import { trackLead } from '@/lib/track-lead'
 
 export default function CostCalculator() {
     const [dailyLogGB, setDailyLogGB] = useState(50)
@@ -89,6 +90,7 @@ export default function CostCalculator() {
             })
 
             if (result.success) {
+                trackLead('cost-analysis')
                 setShowSuccessModal(true) // Open modal instead of alert
                 setShowForm(false)
             } else {

@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 import { CheckCircle2, AlertTriangle, XCircle, ArrowRight, Loader2, BookOpen } from 'lucide-react'
 import { handleSaveLead } from '@/app/uyumluluk-testi/actions'
+import { trackLead } from '@/lib/track-lead'
 import { DemoModal } from './demo-modal'
 
 // Questions Data
@@ -133,6 +134,7 @@ export default function ComplianceTest() {
         const result = await handleSaveLead(null, data)
 
         if (result?.success) {
+            trackLead('compliance-test')
             setShowForm(false)
             setShowResult(true)
         } else {

@@ -36,6 +36,7 @@ import {
 } from "@/components/ui/dialog"
 import { cn } from "@/lib/utils"
 import { runSecurityAnalysis, saveAnalysisLead, requestSolutionSupport } from '@/app/analiz/actions'
+import { trackLead } from '@/lib/track-lead'
 import { SecurityAnalysisResults } from '@/lib/security-analyzer'
 
 interface SolutionContent {
@@ -127,6 +128,7 @@ export default function SecurityAnalyzerComponent() {
         try {
             const res = await saveAnalysisLead({ ...leadData, target })
             if (res.success) {
+                trackLead('security-analysis')
                 setSuccessMessage({
                     title: 'Talebiniz Alındı',
                     message: "Rapor talebiniz başarıyla alındı. E-posta adresinizi kontrol edin."
@@ -157,6 +159,7 @@ export default function SecurityAnalyzerComponent() {
                 context: solutionContent?.scenario
             })
             if (res.success) {
+                trackLead('solution-support')
                 setSuccessMessage({
                     title: 'Destek Talebi Başarılı',
                     message: "Destek talebiniz alındı. Mühendislerimiz sizinle iletişime geçecektir."

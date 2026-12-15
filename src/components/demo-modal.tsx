@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Send, CheckCircle2, Loader2, Phone, Mail, User } from "lucide-react";
 import { Button } from "./ui/button";
+import { trackLead } from "@/lib/track-lead";
 
 interface DemoModalProps {
     isOpen: boolean;
@@ -31,6 +32,7 @@ export function DemoModal({ isOpen, onClose }: DemoModalProps) {
             });
 
             if (response.ok) {
+                trackLead("demo-request");
                 setStatus("success");
                 setMessage("Talebiniz başarıyla alındı. En kısa sürede sizinle iletişime geçeceğiz.");
                 setTimeout(() => {
