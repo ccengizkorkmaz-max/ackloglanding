@@ -672,5 +672,90 @@ Error Code:             0xC000006A</code></pre>
       { question: "Event ID 4776 neden IP adresi göstermiyor?", answer: "4776 yalnızca kimlik bilgisinin doğrulandığını kaydeder ve istemcinin kendi bildirdiği bilgisayar adını (Source Workstation) içerir. İsteğin geldiği IP adresi, oturumun açıldığı makinedeki 4624 veya 4625 kaydından bulunur." },
       { question: "Event ID 4776 ile 4624 arasındaki fark nedir?", answer: "4776 kimlik bilgisinin doğrulanmasıdır ve doğrulamayı yapan bilgisayarda (çoğunlukla Domain Controller) oluşur. 4624 ise oturumun açıldığı makinede oluşur ve kaynak IP, oturum türü gibi bilgileri içerir." }
     ]
+  },
+  "41-6008-1074-sunucu-yeniden-baslatma": {
+    title: "Sunucu Neden Yeniden Başladı? Event ID 1074, 6008, 41 | ACKLOG",
+    description: "Windows sunucu neden yeniden başladı? Event ID 1074 (planlı), 6008 ve 41 (beklenmedik kapanış), Reason Code, BugcheckCode ve PowerShell sorgusu.",
+    badge: "Event ID Referans",
+    heroTitle: "Event ID 1074, 6008 ve 41: Sunucu Neden Yeniden Başladı?",
+    heroSubtitle: "Planlı yeniden başlatmayı beklenmedik kapanıştan ayıran üç kayıt. Üçü de Security logunda değil, System logundadır.",
+    shortAnswer: "Bir Windows sunucunun neden yeniden başladığını System logundaki üç kayıt anlatır. Event ID 1074 (User32), kapatmayı veya yeniden başlatmayı bir süreç ya da kullanıcı başlattığında yazılır; hangi programın, kimin adına ve hangi nedenle istediğini gösterir. Event ID 6008, önceki kapanışın beklenmedik olduğunu bir sonraki açılışta kaydeder. Event ID 41 (Kernel-Power) ise sistemin temiz kapanmadan yeniden başladığını gösterir; BugcheckCode ve PowerButtonTimestamp alanları nedeni daraltır.",
+    technicalSummary: [
+      "Event ID 1074 (User32): Yeniden başlatmayı isteyen süreç, kullanıcı, neden, Reason Code, kapatma türü ve yorum.",
+      "Reason Code 0x80020011 = planlı bayrağı + işletim sistemi + hotfix. Planlı bayrağı isteği yapanın beyanıdır.",
+      "Event ID 6008 ve 41: Beklenmedik kapanış, bir sonraki açılışta kaydedilir.",
+      "BugcheckCode ondalık yazılır (159 = 0x9F). Sıfırdan farklıysa stop hatası, tüm alanlar sıfırsa güç kaybı ya da donma."
+    ],
+    resultParagraph: "Sunucunun neden yeniden başladığı sorusunun cevabı System logundadır. Merkezde yalnızca Security kanalı toplanıyorsa bu kayıtlar hiç görünmez ve sıfır sonuç yanıltıcı olur. System kanalı ACKLOG'un toplama kapsamına alındığında 41 ve 6008 için bildirim kurulabilir ve aynı soru tüm sunucular için tek seferde sorulabilir.",
+    content: `
+      <h2>Üç Kayıt, Üç Farklı Cevap</h2>
+      <p>Bir sunucu gece yeniden başladığında ilk soru şudur: Biri mi yaptı, yoksa kendiliğinden mi oldu? Windows bu sorunun cevabını System logunda üç kayıtla verir.</p>
+<table><thead><tr><th>Olay</th><th>Kaynak (Source)</th><th>Ne zaman yazılır?</th><th>Ne anlatır?</th></tr></thead><tbody><tr><td>1074</td><td>User32</td><td>Kapatma veya yeniden başlatma istendiği anda</td><td>Bir süreç ya da kullanıcı kapatmayı başlattı: hangi program, kimin adına, hangi nedenle</td></tr><tr><td>6008</td><td>EventLog</td><td>Bir sonraki açılışta</td><td>Önceki kapanış beklenmedikti</td></tr><tr><td>41</td><td>Microsoft-Windows-Kernel-Power</td><td>Bir sonraki açılışta</td><td>Sistem temiz kapanmadan yeniden başladı (Critical düzeyinde)</td></tr></tbody></table>
+<p>Bunların yanında iki yardımcı kayıt vardır: <strong>6005</strong> açılış (startup) olayıdır, <strong>6006</strong> ise temiz kapanış olayıdır. Kayıtları sırayla okumak çoğu zaman cevabı verir:</p>
+<ul><li><strong>1074, ardından 6006, ardından 6005:</strong> Yeniden başlatma istenmiş ve temiz tamamlanmış.</li><li><strong>1074 var, 6006 yok, açılışta 6008 veya 41:</strong> Yeniden başlatma istenmiş ama kapanış temiz tamamlanmamış.</li><li><strong>1074 ve 6006 yok, açılışta 6008 veya 41:</strong> Kimse yeniden başlatma istememiş. Neden 41 kaydının alanlarındadır.</li></ul>
+<h2>Event ID 1074: Yeniden Başlatmayı Kim İstedi?</h2>
+<p>1074, kapatma ya da yeniden başlatma bir süreç veya kullanıcı tarafından başlatıldığında yazılır. Kayıt şu bilgileri taşır: kapatmayı başlatan süreç, adına işlem yapılan kullanıcı, neden (reason) metni, neden kodu (Reason Code), kapatma türü (Shutdown Type) ve varsa yorum (Comment).</p>
+<pre><code>Log Name:   System
+Source:     User32
+Event ID:   1074
+Level:      Information
+
+The process C:\\Windows\\system32\\shutdown.exe (SRV-APP01) has initiated the restart of computer SRV-APP01 on behalf of user CORP\\it.admin for the following reason: Operating System: Hot fix (Planned)
+ Reason Code: 0x80020011
+ Shutdown Type: restart
+ Comment: Aylık güncelleme bakımı</code></pre>
+<p>Bu örnekte yönetici sunucuyu <strong>shutdown /r /d p:2:17 /c "Aylık güncelleme bakımı"</strong> komutuyla yeniden başlatmıştır. Güncelleme servisleri ve yönetim araçları da aynı kaydı üretir. Süreç alanı, kapatmayı doğrudan başlatan programı gösterir.</p>
+<h3>Süreç wmiprvse.exe ise</h3>
+<p>Süreç alanında <strong>C:\\Windows\\system32\\wbem\\wmiprvse.exe</strong> görünüyorsa yeniden başlatma isteği WMI üzerinden, WMIPrvSE süreci aracılığıyla gelmiştir. Bu durumda isteği asıl gönderen program 1074 kaydından anlaşılmaz. Microsoft, çağıranı bulmak için WMI-Activity izlemesini (trace) açmayı ve Process Monitor kullanmayı öneriyor.</p>
+<h2>Reason Code Nasıl Okunur?</h2>
+<p>Reason Code birkaç değerin toplamıdır: bayraklar, ana neden (major) ve alt neden (minor). Sık görülen parçalar:</p>
+<table><thead><tr><th>Değer</th><th>Anlamı</th></tr></thead><tbody><tr><td>0x80000000</td><td>Planlı (planned) bayrağı</td></tr><tr><td>0x40000000</td><td>Kullanıcı tanımlı (user-defined) neden</td></tr><tr><td>0x00020000</td><td>Ana neden: İşletim sistemi</td></tr><tr><td>0x00060000</td><td>Ana neden: Güç</td></tr><tr><td>0x00000011</td><td>Alt neden: Hotfix</td></tr></tbody></table>
+<p>Örnekteki <strong>0x80020011</strong>, 0x80000000 (planlı) + 0x00020000 (işletim sistemi) + 0x00000011 (hotfix) demektir. Komuttaki <strong>p:2:17</strong> ifadesi de aynı şeyi söyler: planlı, ana neden 2, alt neden 17 (onaltılık 0x11).</p>
+<p><strong>Dikkat:</strong> Planlı bayrağı, yeniden başlatmayı isteyen kişinin ya da programın beyanıdır. "Planned" yazan bir kayıt, işin onaylı bir bakım penceresinde yapıldığını tek başına kanıtlamaz; bunu değişiklik kayıtlarınızla karşılaştırmak gerekir.</p>
+<h2>Event ID 6008: Önceki Kapanış Beklenmedikti</h2>
+<p>6008, sunucu açılırken önceki kapanışın temiz yapılmadığını tespit ettiğinde yazılır. Kayıt kapanış anında değil, bir sonraki açılışta oluşur. Bu yüzden kaydın zamanı sunucunun yeniden açıldığı anı gösterir; önceki kapanışın zamanı mesajın içinde yazar.</p>
+<pre><code>Log Name:   System
+Source:     EventLog
+Event ID:   6008
+Level:      Error
+
+The previous system shutdown at 3:12:45 AM on 12/14/2026 was unexpected.</code></pre>
+<h2>Event ID 41 (Kernel-Power): Temiz Kapanmadan Yeniden Başladı</h2>
+<p>41, Critical düzeyinde ve Microsoft-Windows-Kernel-Power kaynağıyla yazılır. Mesajı, sistemin önce temiz kapanmadan yeniden başladığını söyler ve 6008 gibi bir sonraki açılışta kaydedilir. Asıl bilgi, Olay Görüntüleyicisi'nin Ayrıntılar (Details) sekmesindeki alanlardadır.</p>
+<pre><code>Log Name:   System
+Source:     Microsoft-Windows-Kernel-Power
+Event ID:   41
+Level:      Critical
+
+The system has rebooted without cleanly shutting down first. This error could be caused if the system stopped responding, crashed, or lost power unexpectedly.
+
+Event Data:
+    BugcheckCode            159
+    SleepInProgress         0
+    PowerButtonTimestamp    0</code></pre>
+<p><strong>BugcheckCode ondalık (decimal) yazılır.</strong> Örnekteki 159, onaltılık 0x9F değerine (DRIVER_POWER_STATE_FAILURE) karşılık gelir. Stop kodlarının belgeleri onaltılık değerle arandığı için önce çevirmek gerekir.</p>
+<table><thead><tr><th>Alanlar</th><th>Ne anlama gelir?</th><th>Sonraki adım</th></tr></thead><tbody><tr><td>BugcheckCode sıfırdan farklı</td><td>Sistem bir stop hatasıyla (mavi ekran) yeniden başladı</td><td>System logundaki 1001 (BugCheck) kaydına ve bellek dökümüne (dump) bakın</td></tr><tr><td>BugcheckCode 0, PowerButtonTimestamp sıfırdan farklı</td><td>Güç düğmesine basılı tutularak kapatıldı</td><td>Zorla kapatmayı kimin yaptığını ve öncesinde sunucunun yanıt verip vermediğini araştırın</td></tr><tr><td>Tüm alanlar 0</td><td>Güç kesintisi, arızalı ya da gücü yetersiz güç kaynağı veya sistemin yanıt vermez hale gelmesi</td><td>UPS ve güç kaynağı kayıtlarını kontrol edin; sanal sunucularda sanallaştırma platformunun kayıtlarına da bakın</td></tr></tbody></table>
+<h2>PowerShell ile Tek Sunucuda Sorgulama</h2>
+<p>Son 30 gündeki yeniden başlatma ve kapanış kayıtlarını tek komutla listelemek için:</p>
+<pre><code>Get-WinEvent -FilterHashtable @{ LogName='System'; Id=1074,6005,6006,6008,41,1001; StartTime=(Get-Date).AddDays(-30) } |
+  Select-Object TimeCreated, Id, ProviderName, Message |
+  Format-Table -AutoSize -Wrap</code></pre>
+<ul><li><strong>FilterHashtable</strong> süzmeyi log okunurken yapar. Tüm kayıtları çekip <strong>Where-Object</strong> ile süzmekten çok daha hızlıdır.</li><li><strong>Get-EventLog</strong> yalnızca klasik logları (System, Application, Security gibi) okur. Get-WinEvent hem klasik logları hem de yeni nesil olay kanallarını okur.</li></ul>
+<h2>En Önemli Ders: Bu Kayıtlar Security Logunda Değil</h2>
+<p>1074, 6005, 6006, 6008, 41 ve 1001 kayıtlarının hepsi <strong>System</strong> logundadır. Pek çok kurumda SIEM'e yalnızca Security kanalı gönderilir. Bu durumda "son 30 günde yeniden başlayan sunucular" sorgusu sıfır sonuç döner; ama bu sıfır "yeniden başlama yok" değil, "bilinmiyor" demektir. Sonuca güvenmeden önce aynı sunucudan merkeze herhangi bir System kaydı gelip gelmediğini kontrol edin.</p>
+<h2>ACKLOG ile Tüm Sunucularda</h2>
+<ul><li><strong>Ajansız toplama:</strong> ACKLOG, Windows sunuculardaki logları ajan kurmadan WMI ile toplayabilir. Toplama kapsamına System kanalı da eklendiğinde bu sayfadaki kayıtlar tüm sunucular için tek yerde olur.</li><li><strong>Log göndermeyi bırakan kaynak:</strong> Bir sunucudan log gelmesi kesildiğinde ACKLOG uyarı üretir. Kapalı kalan ya da log toplaması bozulan bir sunucu böylece fark edilir.</li><li><strong>41 ve 6008 için bildirim:</strong> Bu iki kayıt için gerçek zamanlı kural ve bildirim tanımlanabilir. Kayıtlar sunucu yeniden açıldığında yazıldığı için bildirim de o anda gelir; bu kayıtlarla bir çöküşü önceden haber vermek mümkün değildir.</li><li><strong>Türkçe soru:</strong> <a href="/mcp">ACKLOG MCP</a> ile "son 30 günde hangi sunucular beklenmedik şekilde yeniden başladı?" sorusunu düz Türkçe sorabilirsiniz. MCP araçları yalnızca okur, ACKLOG'da değişiklik yapmaz.</li></ul>
+<h2>ACKLOG'da Sorgu Örnekleri</h2>
+<p>Seçilen dönemde beklenmedik şekilde yeniden başlayan sunucular:</p><pre><code>EventID=[41, 6008] | table EventTime, Hostname, EventID</code></pre>
+<p>Sunucu başına planlı (1074) ve beklenmedik (6008, 41) yeniden başlatma sayıları:</p><pre><code>EventID=[1074, 6008, 41] | agg count by Hostname, EventID | sort - count</code></pre>
+<h2>İlişkili Olay Kimlikleri</h2><ul><li><a href="/event-id/7045-yeni-servis-kurulumu">Event ID 7045 (yeni servis)</a>: System logundaki bir başka önemli kayıt.</li><li><a href="/event-id/1102-audit-log-temizleme">Event ID 1102 (log temizleme)</a>: Bir makineden log gelmesinin kesilmesi neden ayrı bir sinyaldir.</li><li><a href="/wiki/windows-server-sistem-hatalari-ve-cozumleri">Windows Server sistem hataları ve çözümleri</a>: Servis ve disk hataları gibi diğer sistem kayıtları.</li><li><a href="/log-kaynagi/windows-event-log">Windows olay loglarını merkezde toplama</a>: WEF, WMI ve ajan seçenekleri.</li></ul>
+<h2>Kaynaklar</h2><ul><li><a href="https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/event-id-41-restart" target="_blank" rel="noopener noreferrer">Microsoft Learn: Event ID 41 "The system has rebooted without cleanly shutting down first"</a></li><li><a href="https://learn.microsoft.com/en-us/troubleshoot/windows-server/system-management-components/identify-cause-of-wmi-shutdown" target="_blank" rel="noopener noreferrer">Microsoft Learn: Identify the cause of unexpected WMI shutdowns</a></li><li><a href="https://learn.microsoft.com/en-us/windows/win32/shutdown/system-shutdown-reason-codes" target="_blank" rel="noopener noreferrer">Microsoft Learn: System Shutdown Reason Codes</a></li><li><a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-2000-server/bb742446(v=technet.10)" target="_blank" rel="noopener noreferrer">Microsoft Learn: Monitoring Reliability and Availability (6005, 6006, 6008)</a></li><li><a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2003/cc759722(v=ws.10)" target="_blank" rel="noopener noreferrer">Microsoft Learn: How Shutdown Event Tracker Works</a></li><li><a href="https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/troubleshoot-stop-errors-best-practices-dump-configuration-recommendations" target="_blank" rel="noopener noreferrer">Microsoft Learn: Troubleshoot stop errors (Event ID 1001)</a></li><li><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent" target="_blank" rel="noopener noreferrer">Microsoft Learn: Get-WinEvent</a></li></ul>
+    `,
+    faqs: [
+      { question: "Event ID 41 ile 6008 arasındaki fark nedir?", answer: "İkisi de bir sonraki açılışta yazılır ve önceki kapanışın temiz olmadığını gösterir. 6008 (EventLog) yalnızca önceki kapanışın beklenmedik olduğunu ve zamanını söyler. 41 (Kernel-Power) ise BugcheckCode ve PowerButtonTimestamp alanlarıyla nedeni daraltır: stop hatası, güç düğmesiyle zorla kapatma ya da güç kaybı veya donma." },
+      { question: "1074 kaydında \"Planned\" yazıyorsa yeniden başlatma onaylı mıdır?", answer: "Hayır. Planlı bayrağı (0x80000000), yeniden başlatmayı isteyen kişinin ya da programın beyanıdır. Onaylı olup olmadığını isteği yapan kullanıcıya, yorum alanına ve değişiklik kayıtlarınıza bakarak anlarsınız." },
+      { question: "BugcheckCode 159 ne demek?", answer: "BugcheckCode ondalık yazılır; 159 onaltılık 0x9F'dir (DRIVER_POWER_STATE_FAILURE). Sıfırdan farklı her değer, sistemin bir stop hatasıyla yeniden başladığını gösterir. Ayrıntı için System logundaki 1001 (BugCheck) kaydına ve bellek dökümüne bakılır." },
+      { question: "SIEM'de bu kayıtları arıyorum ama hiç sonuç çıkmıyor, neden?", answer: "1074, 6008 ve 41 System logundadır. SIEM'e yalnızca Security kanalı gönderiliyorsa sorgu sıfır sonuç döner. Bu, sunucuların yeniden başlamadığı anlamına gelmez; yalnızca bilinmediği anlamına gelir. Önce System kanalının toplandığını doğrulayın." }
+    ]
   }
 };
