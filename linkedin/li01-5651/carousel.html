@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>5651: 2 yıl, 4 parça, 1 soru</title>
+<style>
+  @page { size: 1080px 1350px; margin: 0; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body { margin: 0; padding: 0; background: #020617; }
+  body { font-family: "Segoe UI", sans-serif; color: #f8fafc; }
+
+  .slide {
+    width: 1080px; height: 1350px; position: relative; overflow: hidden;
+    break-after: page; page-break-after: always;
+    padding: 92px 88px 170px; display: flex; flex-direction: column;
+    background:
+      radial-gradient(900px 720px at 105% -5%, rgba(56, 189, 248, 0.20), transparent 62%),
+      radial-gradient(820px 720px at -5% 105%, rgba(129, 140, 248, 0.18), transparent 62%),
+      #020617;
+  }
+  .slide::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.055) 1px, transparent 1px);
+    background-size: 54px 54px;
+  }
+  .slide > * { position: relative; }
+
+  .kicker {
+    align-self: flex-start; display: inline-flex; align-items: center; gap: 14px;
+    padding: 12px 28px; border-radius: 999px;
+    border: 2px solid rgba(56, 189, 248, 0.5); background: rgba(15, 23, 42, 0.85);
+    box-shadow: 0 0 34px rgba(56, 189, 248, 0.25);
+    font-weight: 700; font-size: 28px; letter-spacing: 0.06em; color: #7dd3fc; text-transform: uppercase;
+  }
+  h1 { font-weight: 900; font-size: 96px; line-height: 1.02; margin: 46px 0 0; letter-spacing: -0.01em; }
+  h2 { font-weight: 900; font-size: 76px; line-height: 1.06; margin: 40px 0 0; letter-spacing: -0.01em; }
+  .accent { color: #38bdf8; text-shadow: 0 0 40px rgba(56, 189, 248, 0.45); }
+  .lead { font-size: 37px; line-height: 1.42; color: #cbd5e1; margin: 34px 0 0; }
+  .src { font-size: 26px; color: #64748b; margin-top: 22px; }
+  .mono { font-family: Consolas, monospace; }
+
+  .card {
+    background: rgba(15, 23, 42, 0.9); border: 2px solid rgba(56, 189, 248, 0.28);
+    border-radius: 28px; padding: 34px 38px;
+  }
+  .card h3 { margin: 0 0 12px; font-size: 36px; font-weight: 800; color: #f8fafc; }
+  .card p { margin: 0; font-size: 32px; line-height: 1.4; color: #cbd5e1; }
+  .card .tag { font-size: 24px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; margin-bottom: 10px; }
+
+  .footer {
+    position: absolute; left: 88px; right: 88px; bottom: 62px;
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 26px; border-top: 2px solid rgba(148, 163, 184, 0.18);
+    font-size: 28px; color: #94a3b8;
+  }
+  .brand { font-weight: 800; letter-spacing: 0.1em; color: #e2e8f0; }
+  .brand i { font-style: normal; color: #38bdf8; }
+  .pg { font-family: Consolas, monospace; color: #64748b; margin-left: 22px; }
+
+  /* 1 kapak */
+  .trio { margin-top: auto; display: flex; flex-direction: column; gap: 26px; }
+  .trio div { display: flex; align-items: center; gap: 36px; }
+  .trio b {
+    width: 170px; font-size: 168px; line-height: 1; font-weight: 900; text-align: center;
+    color: #38bdf8; text-shadow: 0 0 50px rgba(56, 189, 248, 0.55);
+  }
+  .trio span { font-size: 52px; font-weight: 800; color: #f8fafc; }
+  .trio small { display: block; font-size: 30px; font-weight: 500; color: #94a3b8; margin-top: 4px; }
+  .swipe { color: #7dd3fc; font-weight: 700; }
+
+  /* 2 kapsam */
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 40px; }
+  .tile {
+    display: flex; align-items: center; gap: 20px; padding: 20px 28px; border-radius: 24px;
+    background: rgba(15, 23, 42, 0.9); border: 2px solid rgba(129, 140, 248, 0.3);
+    font-size: 33px; font-weight: 700;
+  }
+  .tile .dot { width: 18px; height: 18px; border-radius: 50%; background: #38bdf8; box-shadow: 0 0 18px #38bdf8; flex: none; }
+  .quote {
+    margin-top: 38px; padding: 30px 36px; border-left: 8px solid #38bdf8; border-radius: 0 24px 24px 0;
+    background: rgba(56, 189, 248, 0.08); font-size: 32px; line-height: 1.42; color: #e2e8f0;
+  }
+
+  /* 3 süre */
+  .big { font-size: 250px; font-weight: 900; line-height: 0.9; margin-top: 40px; color: #38bdf8; text-shadow: 0 0 70px rgba(56, 189, 248, 0.55); }
+  .big small { font-size: 96px; color: #f8fafc; text-shadow: none; margin-left: 18px; }
+  .stack { display: flex; flex-direction: column; gap: 22px; margin-top: 44px; }
+  .formula {
+    margin-top: auto; padding: 26px 32px; border-radius: 22px; background: rgba(2, 6, 23, 0.9);
+    border: 2px dashed rgba(251, 191, 36, 0.55); font-size: 31px; color: #fde68a; line-height: 1.4;
+  }
+
+  /* 4 parçalar */
+  .parts { display: flex; flex-direction: column; gap: 24px; margin-top: 48px; }
+  .part {
+    display: flex; align-items: center; gap: 32px; padding: 28px 34px; border-radius: 28px;
+    background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(56, 189, 248, 0.28);
+  }
+  .num {
+    flex: none; width: 92px; height: 92px; border-radius: 50%; display: grid; place-items: center;
+    font-size: 50px; font-weight: 900; color: #020617; background: linear-gradient(135deg, #38bdf8, #818cf8);
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.45);
+  }
+  .part p { margin: 0; font-size: 37px; line-height: 1.3; font-weight: 700; }
+  .part p small { display: block; font-size: 28px; font-weight: 500; color: #94a3b8; margin-top: 6px; }
+
+  /* 5 kaynaklar */
+  .rows { display: flex; flex-direction: column; gap: 18px; margin-top: 46px; }
+  .row {
+    display: grid; grid-template-columns: 330px 1fr; gap: 26px; align-items: center;
+    padding: 24px 30px; border-radius: 24px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(148, 163, 184, 0.18);
+  }
+  .row .k { font-size: 33px; font-weight: 800; color: #38bdf8; }
+  .row .v { font-size: 30px; line-height: 1.35; color: #e2e8f0; }
+  .row .v b { color: #f8fafc; }
+  .pill { display: inline-block; min-width: 46px; padding: 2px 12px; margin-right: 6px; border-radius: 999px; background: rgba(56, 189, 248, 0.18); color: #7dd3fc; font-weight: 800; font-size: 26px; text-align: center; }
+
+  /* 6 soru */
+  .term {
+    margin-top: 44px; border-radius: 26px; overflow: hidden; border: 2px solid rgba(56, 189, 248, 0.35);
+    background: rgba(2, 6, 23, 0.95); box-shadow: 0 0 60px rgba(56, 189, 248, 0.18);
+  }
+  .term .bar { display: flex; gap: 12px; padding: 18px 24px; background: rgba(15, 23, 42, 0.95); }
+  .term .bar i { width: 18px; height: 18px; border-radius: 50%; display: block; }
+  .term .body { padding: 30px 36px 34px; font-family: Consolas, monospace; font-size: 40px; line-height: 1.45; }
+  .term .body .q { color: #fbbf24; }
+  .chain { display: flex; flex-direction: column; align-items: stretch; margin-top: 38px; }
+  .link {
+    padding: 20px 30px; border-radius: 22px; background: rgba(15, 23, 42, 0.92);
+    border: 2px solid rgba(129, 140, 248, 0.38); font-size: 34px; font-weight: 800; text-align: center;
+  }
+  .via { text-align: center; font-size: 26px; color: #94a3b8; padding: 8px 0; }
+  .via::before { content: "↓  "; color: #38bdf8; font-weight: 900; }
+
+  /* 7 hatalar */
+  .errs { display: flex; flex-direction: column; gap: 26px; margin-top: 50px; }
+  .err { display: flex; gap: 30px; padding: 32px 36px; border-radius: 28px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(248, 113, 113, 0.35); }
+  .x { flex: none; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; font-size: 44px; font-weight: 900; color: #fff; background: #ef4444; box-shadow: 0 0 26px rgba(239, 68, 68, 0.5); }
+  .err h3 { margin: 4px 0 10px; font-size: 38px; font-weight: 800; }
+  .err p { margin: 0; font-size: 30px; line-height: 1.4; color: #cbd5e1; }
+
+  .test { display: flex; gap: 30px; margin-top: auto; padding: 32px 36px; border-radius: 28px; background: rgba(34, 197, 94, 0.08); border: 2px dashed rgba(110, 231, 183, 0.55); }
+  .ok { flex: none; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; font-size: 44px; font-weight: 900; color: #022c22; background: #6ee7b7; box-shadow: 0 0 26px rgba(110, 231, 183, 0.45); }
+  .test h3 { margin: 4px 0 10px; font-size: 38px; font-weight: 800; color: #6ee7b7; }
+  .test p { margin: 0; font-size: 31px; line-height: 1.4; color: #d1fae5; }
+
+  /* 8 kapanış */
+  .note { margin-top: 40px; border-color: rgba(251, 191, 36, 0.5); }
+  .note .tag { color: #fbbf24; }
+  .cta {
+    margin-top: auto; padding: 40px 42px; border-radius: 30px;
+    background: linear-gradient(135deg, #0284c7, #4f46e5); box-shadow: 0 0 70px rgba(56, 189, 248, 0.35);
+  }
+  .cta h3 { margin: 0; font-size: 50px; font-weight: 900; }
+  .cta p { margin: 14px 0 0; font-size: 32px; line-height: 1.4; color: #e0f2fe; }
+  .cta .url { margin-top: 22px; font-family: Consolas, monospace; font-size: 36px; font-weight: 700; color: #fff; }
+  .legal { font-size: 25px; color: #64748b; margin-top: 24px; }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide">
+  <div class="kicker">5651 · Log Yönetimi · 2026</div>
+  <h1>İnternet erişim loglarınız <span class="accent">denetime hazır mı?</span></h1>
+  <div class="trio">
+    <div><b>2</b><span>yıl saklama<small>Yönetmelikteki süre</small></span></div>
+    <div><b>4</b><span>parçalı kayıt<small>"Erişim kaydı" tanımı</small></span></div>
+    <div><b>1</b><span>denetim sorusu<small>Cevaplayabiliyor musunuz?</small></span></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span class="swipe">Kaydırın →</span></div>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="kicker">Kim kapsamda?</div>
+  <h2>İnternet veriyorsanız muhtemelen <span class="accent">siz de.</span></h2>
+  <div class="tiles">
+    <div class="tile"><span class="dot"></span>Şirketler</div>
+    <div class="tile"><span class="dot"></span>Oteller</div>
+    <div class="tile"><span class="dot"></span>Hastaneler</div>
+    <div class="tile"><span class="dot"></span>Okullar ve yurtlar</div>
+    <div class="tile"><span class="dot"></span>Kafe ve restoranlar</div>
+    <div class="tile"><span class="dot"></span>Misafir Wi-Fi ağları</div>
+  </div>
+  <div class="quote">Toplu kullanım sağlayıcı: "Kişilere belli bir yerde ve belli bir süre internet ortamı kullanım olanağı sağlayan gerçek ve tüzel kişiler."<div class="src">İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik, md. 3</div></div>
+  <p class="lead" style="font-size:33px;margin-top:28px">Çalışanına ya da misafirine internet veren kurumlar genellikle kapsamda değerlendirilir. İnternet salonu gibi <b>ücretli</b> hizmet verenlerin ek yükümlülükleri vardır.</p>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">2 / 8</span></span></div>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="kicker">Ne kadar saklanır?</div>
+  <div class="big">2<small>yıl</small></div>
+  <div class="stack">
+    <div class="card"><div class="tag">Tüm toplu kullanım sağlayıcılar · md. 4</div><p>Erişim kayıtları elektronik ortamda, <b>kendi sistemlerinizde</b> iki yıl saklanır.</p></div>
+    <div class="card"><div class="tag">Ticari amaçlılara ek · md. 5</div><p>Kayıtların doğruluğunu, bütünlüğünü ve gizliliğini teyit eden değer <b>her gün</b> kaydedilir ve o da iki yıl saklanır.</p></div>
+  </div>
+  <div class="formula">Sistem her an son iki yılı eksiksiz tutmalı.<br>Depolama ≥ günlük log hacmi × 730 gün</div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">3 / 8</span></span></div>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="kicker">Erişim kaydı nedir?</div>
+  <h2>Tek bir log değil, <span class="accent" style="white-space:nowrap">4 parça.</span></h2>
+  <div class="parts">
+    <div class="part"><div class="num">1</div><p>İç IP adresi<small>Kullanıma başlama ve bitiş zamanıyla</small></p></div>
+    <div class="part"><div class="num">2</div><p>MAC adresi<small>O IP adresini kullanan cihazın</small></p></div>
+    <div class="part"><div class="num">3</div><p>Hedef IP adresi<small>Cihazın bağlandığı adres</small></p></div>
+    <div class="part"><div class="num">4</div><p>Gerçek IP ve port<small>NAT ile kullanıcıya tahsis edilen</small></p></div>
+  </div>
+  <p class="src">Kaynak: İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik, md. 3</p>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">4 / 8</span></span></div>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="kicker">Hangi parça nereden gelir?</div>
+  <h2>Parçalar <span class="accent">farklı cihazlarda.</span></h2>
+  <div class="rows">
+    <div class="row"><div class="k">DHCP sunucusu</div><div class="v"><span class="pill">1</span><span class="pill">2</span> İç IP, zaman ve MAC eşleşmesi</div></div>
+    <div class="row"><div class="k">Firewall trafik logu</div><div class="v"><span class="pill">3</span> Hedef IP. <b>İzin verilen</b> trafik dahil.</div></div>
+    <div class="row"><div class="k">Firewall NAT kaydı</div><div class="v"><span class="pill">4</span> Dışarı çıkılan gerçek IP ve port</div></div>
+    <div class="row"><div class="k">Hotspot girişi</div><div class="v">Kamuya açık ağlarda kullanıcının kim olduğu (SMS vb.)</div></div>
+    <div class="row"><div class="k">NTP</div><div class="v">Tüm cihazlarda aynı saat. Yoksa kayıtlar birleşmez.</div></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">5 / 8</span></span></div>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="kicker">Denetimin tek sorusu</div>
+  <div class="term">
+    <div class="bar"><i style="background:#ef4444"></i><i style="background:#eab308"></i><i style="background:#22c55e"></i></div>
+    <div class="body">203.0.113.10 : 40312<br>14 Mart · 14:32<br><span class="q">→ Bu bağlantı hangi cihazdandı?</span></div>
+  </div>
+  <div class="chain">
+    <div class="link">Gerçek IP + port</div>
+    <div class="via">NAT kaydı</div>
+    <div class="link">İç IP adresi</div>
+    <div class="via">DHCP kaydı</div>
+    <div class="link">MAC adresi, yani cihaz</div>
+    <div class="via">Hotspot kaydı (kamuya açık ağlarda)</div>
+    <div class="link">Kullanıcı</div>
+  </div>
+  <p class="lead" style="margin-top:30px">Halkalardan biri eksikse <b>cevap yok.</b></p>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">6 / 8</span></span></div>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="kicker">Denetimde en sık 3 hata</div>
+  <div class="errs">
+    <div class="err"><div class="x">1</div><div><h3>Disk dolunca eskiyi silmek</h3><p>Döngüsel depolama, iki yıl dolmadan kayıtları sessizce siler.</p></div></div>
+    <div class="err"><div class="x">2</div><div><h3>Yalnız engellenen trafiği loglamak</h3><p>İzin verilen trafik ve NAT port bilgisi olmadan kişi tespit edilemez.</p></div></div>
+    <div class="err"><div class="x">3</div><div><h3>Saatleri eşitlememek</h3><p>DHCP ve firewall saatleri farklıysa kayıtlar birbirine bağlanamaz.</p></div></div>
+  </div>
+  <div class="test"><div class="ok">✓</div><div><h3>2 dakikalık test</h3><p>Tam iki yıl önceki bir günün DHCP ve firewall kayıtlarını bugün açabiliyor musunuz?</p></div></div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">7 / 8</span></span></div>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="kicker">2026'da ne değişti?</div>
+  <div class="card note">
+    <div class="tag">7590 sayılı Kanun · Temmuz 2026</div>
+    <p>5651'deki yetkiler <b>Siber Güvenlik Başkanlığına</b> geçti. Başkanlık yeni düzenleme çıkarana kadar mevcut yönetmelik uygulanıyor.</p>
+  </div>
+  <p class="lead">Süre, erişim kaydının tanımı ve kayıtların toplandığı yerler bugün için aynı.</p>
+  <div class="cta">
+    <h3>Ücretsiz 5651 Kontrol Listesi</h3>
+    <p>Loglarınızın eksik halkasını birkaç dakikada görün. Konuyu birincil kaynaklardan anlatan video da ilk yorumda.</p>
+    <div class="url">logsiem.com/araclar/5651-checklist</div>
+  </div>
+  <p class="legal">Bu içerik bilgilendirme amaçlıdır, hukuki görüş değildir.</p>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">8 / 8</span></span></div>
+</section>
+
+<script>
+  // ?p=3 → yalnız o sayfayı göster (PNG önizleme için)
+  const p = new URLSearchParams(location.search).get('p');
+  if (p) document.querySelectorAll('.slide').forEach((s, i) => { if (String(i + 1) !== p) s.style.display = 'none'; });
+</script>
+</body>
+</html>

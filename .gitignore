@@ -54,6 +54,7 @@ google-indexer-key.json
 # YouTube video studio pipeline artifacts
 /youtube/node_modules/
 /youtube/output/
+/linkedin/*/out/
 /youtube/youtube-oauth-*.json
 
 

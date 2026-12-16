@@ -50,6 +50,8 @@ const SPEECH_RULES = [
   [/\bMCP\b/g, 'em si pi'],
   [/\bSIEM\b/g, 'siyem'], // kullanıcı 14.12: "sim" değil "siyem"
   [/\bIT\b/g, 'ay ti'],
+  // Kullanıcı 16.12: kanun numarası ikişer okunur, "beş bin altı yüz elli bir" değil. 5651'e -> "elli bire".
+  [/\b5651\b/g, 'elli altı elli bir'],
   [/\bregex/gi, 'rejeks'],
   [/\bbackup/gi, 'bekap'],
   // MCP araç adları (acklog_search, get_llm_report...): alt çizgi okunmaz, ekranda adı olduğu gibi kalır
