@@ -42,12 +42,12 @@ export const serverCloudAdminArticles = {
       
       <h3>Sık Karşılaşılan Hatalar</h3>
       <ul class="list-disc pl-6 space-y-2 mb-6 text-muted-foreground">
-        <li><strong>Event ID 41 (Kernel-Power):</strong> Sistemin beklenmedik şekilde kapanması.</li>
+        <li><strong>Event ID 41 (Kernel-Power):</strong> Sistemin temiz kapanmadan yeniden başlaması. Planlı yeniden başlatmayı (1074) beklenmedik kapanıştan (6008, 41) ayırmak için <a href="/event-id/41-6008-1074-sunucu-yeniden-baslatma">Event ID 1074, 6008 ve 41 rehberine</a> bakın.</li>
         <li><strong>Event ID 7034 (Service Control Manager):</strong> Kritik bir servisin aniden durması.</li>
         <li><strong>Disk Errors (ID 7, 11, 55):</strong> Depolama ünitesinde fiziksel arıza başlangıcı.</li>
       </ul>
 
-      <p><strong>ACKLOG Dashboard:</strong> Tüm bu hataları tek tek sunuculardan toplamak yerine ACKLOG ile tek ekranda "Kritik Hata Raporu" olarak görün. Bir sunucu kapanmadan 5 dakika önce ACKLOG size uyarısını göndersin. Manuel kontroller veri kurtarmaz, ACKLOG proaktif çözüm sunar.</p>
+      <p><strong>ACKLOG Dashboard:</strong> Tüm bu hataları tek tek sunuculardan toplamak yerine ACKLOG ile tek ekranda "Kritik Hata Raporu" olarak görün. ACKLOG bir sunucunun ne zaman çökeceğini önceden bilemez; ancak sunucu yeniden açıldığında yazılan Event ID 41 ve 6008 kayıtları merkeze ulaştığı anda size bildirim gönderebilir, bir sunucudan log gelmesi kesildiğinde de uyarı üretir.</p>
     `
   },
   "linux-sunucu-guvenlik-sikilastirma-hardening": {
