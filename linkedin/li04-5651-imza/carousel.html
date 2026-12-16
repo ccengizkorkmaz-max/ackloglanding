@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>İki yıl önceki logun değişmediğini nasıl kanıtlarsınız?</title>
+<style>
+  @page { size: 1080px 1350px; margin: 0; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body { margin: 0; padding: 0; background: #020617; }
+  body { font-family: "Segoe UI", sans-serif; color: #f8fafc; }
+
+  .slide {
+    width: 1080px; height: 1350px; position: relative; overflow: hidden;
+    break-after: page; page-break-after: always;
+    padding: 92px 88px 170px; display: flex; flex-direction: column;
+    background:
+      radial-gradient(900px 720px at 105% -5%, rgba(56, 189, 248, 0.20), transparent 62%),
+      radial-gradient(820px 720px at -5% 105%, rgba(129, 140, 248, 0.18), transparent 62%),
+      #020617;
+  }
+  .slide::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.055) 1px, transparent 1px);
+    background-size: 54px 54px;
+  }
+  .slide > * { position: relative; }
+
+  .kicker {
+    align-self: flex-start; display: inline-flex; align-items: center; gap: 14px;
+    padding: 12px 28px; border-radius: 999px;
+    border: 2px solid rgba(56, 189, 248, 0.5); background: rgba(15, 23, 42, 0.85);
+    box-shadow: 0 0 34px rgba(56, 189, 248, 0.25);
+    font-weight: 700; font-size: 28px; letter-spacing: 0.06em; color: #7dd3fc; text-transform: uppercase;
+  }
+  h1 { font-weight: 900; font-size: 96px; line-height: 1.02; margin: 46px 0 0; letter-spacing: -0.01em; }
+  h2 { font-weight: 900; font-size: 76px; line-height: 1.06; margin: 40px 0 0; letter-spacing: -0.01em; }
+  .accent { color: #38bdf8; text-shadow: 0 0 40px rgba(56, 189, 248, 0.45); }
+  .lead { font-size: 37px; line-height: 1.42; color: #cbd5e1; margin: 34px 0 0; }
+  .src { font-size: 26px; color: #64748b; margin-top: 22px; }
+  .mono { font-family: Consolas, monospace; }
+
+  .card {
+    background: rgba(15, 23, 42, 0.9); border: 2px solid rgba(56, 189, 248, 0.28);
+    border-radius: 28px; padding: 34px 38px;
+  }
+  .card h3 { margin: 0 0 12px; font-size: 36px; font-weight: 800; color: #f8fafc; }
+  .card p { margin: 0; font-size: 32px; line-height: 1.4; color: #cbd5e1; }
+  .card .tag { font-size: 24px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; margin-bottom: 10px; }
+
+  .footer {
+    position: absolute; left: 88px; right: 88px; bottom: 62px;
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 26px; border-top: 2px solid rgba(148, 163, 184, 0.18);
+    font-size: 28px; color: #94a3b8;
+  }
+  .brand { font-weight: 800; letter-spacing: 0.1em; color: #e2e8f0; }
+  .brand i { font-style: normal; color: #38bdf8; }
+  .pg { font-family: Consolas, monospace; color: #64748b; margin-left: 22px; }
+
+  /* 1 kapak */
+  .trio { margin-top: auto; display: flex; flex-direction: column; gap: 26px; }
+  .trio div { display: flex; align-items: center; gap: 36px; }
+  .trio b {
+    width: 170px; font-size: 168px; line-height: 1; font-weight: 900; text-align: center;
+    color: #38bdf8; text-shadow: 0 0 50px rgba(56, 189, 248, 0.55);
+  }
+  .trio span { font-size: 52px; font-weight: 800; color: #f8fafc; }
+  .trio small { display: block; font-size: 30px; font-weight: 500; color: #94a3b8; margin-top: 4px; }
+  .swipe { color: #7dd3fc; font-weight: 700; }
+
+  /* 2 kapsam */
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 40px; }
+  .tile {
+    display: flex; align-items: center; gap: 20px; padding: 20px 28px; border-radius: 24px;
+    background: rgba(15, 23, 42, 0.9); border: 2px solid rgba(129, 140, 248, 0.3);
+    font-size: 33px; font-weight: 700;
+  }
+  .tile .dot { width: 18px; height: 18px; border-radius: 50%; background: #38bdf8; box-shadow: 0 0 18px #38bdf8; flex: none; }
+  .quote {
+    margin-top: 38px; padding: 30px 36px; border-left: 8px solid #38bdf8; border-radius: 0 24px 24px 0;
+    background: rgba(56, 189, 248, 0.08); font-size: 32px; line-height: 1.42; color: #e2e8f0;
+  }
+
+  /* 3 süre */
+  .big { font-size: 250px; font-weight: 900; line-height: 0.9; margin-top: 40px; color: #38bdf8; text-shadow: 0 0 70px rgba(56, 189, 248, 0.55); }
+  .big small { font-size: 96px; color: #f8fafc; text-shadow: none; margin-left: 18px; }
+  .stack { display: flex; flex-direction: column; gap: 22px; margin-top: 44px; }
+  .formula {
+    margin-top: auto; padding: 26px 32px; border-radius: 22px; background: rgba(2, 6, 23, 0.9);
+    border: 2px dashed rgba(251, 191, 36, 0.55); font-size: 31px; color: #fde68a; line-height: 1.4;
+  }
+
+  /* 4 parçalar */
+  .parts { display: flex; flex-direction: column; gap: 24px; margin-top: 48px; }
+  .part {
+    display: flex; align-items: center; gap: 32px; padding: 28px 34px; border-radius: 28px;
+    background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(56, 189, 248, 0.28);
+  }
+  .num {
+    flex: none; width: 92px; height: 92px; border-radius: 50%; display: grid; place-items: center;
+    font-size: 50px; font-weight: 900; color: #020617; background: linear-gradient(135deg, #38bdf8, #818cf8);
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.45);
+  }
+  .part p { margin: 0; font-size: 37px; line-height: 1.3; font-weight: 700; }
+  .part p small { display: block; font-size: 28px; font-weight: 500; color: #94a3b8; margin-top: 6px; }
+
+  /* 5 kaynaklar */
+  .rows { display: flex; flex-direction: column; gap: 18px; margin-top: 46px; }
+  .row {
+    display: grid; grid-template-columns: 330px 1fr; gap: 26px; align-items: center;
+    padding: 24px 30px; border-radius: 24px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(148, 163, 184, 0.18);
+  }
+  .row .k { font-size: 33px; font-weight: 800; color: #38bdf8; }
+  .row .v { font-size: 30px; line-height: 1.35; color: #e2e8f0; }
+  .row .v b { color: #f8fafc; }
+  .pill { display: inline-block; min-width: 46px; padding: 2px 12px; margin-right: 6px; border-radius: 999px; background: rgba(56, 189, 248, 0.18); color: #7dd3fc; font-weight: 800; font-size: 26px; text-align: center; }
+
+  /* 6 soru */
+  .term {
+    margin-top: 44px; border-radius: 26px; overflow: hidden; border: 2px solid rgba(56, 189, 248, 0.35);
+    background: rgba(2, 6, 23, 0.95); box-shadow: 0 0 60px rgba(56, 189, 248, 0.18);
+  }
+  .term .bar { display: flex; gap: 12px; padding: 18px 24px; background: rgba(15, 23, 42, 0.95); }
+  .term .bar i { width: 18px; height: 18px; border-radius: 50%; display: block; }
+  .term .body { padding: 30px 36px 34px; font-family: Consolas, monospace; font-size: 40px; line-height: 1.45; }
+  .term .body .q { color: #fbbf24; }
+  .chain { display: flex; flex-direction: column; align-items: stretch; margin-top: 38px; }
+  .link {
+    padding: 20px 30px; border-radius: 22px; background: rgba(15, 23, 42, 0.92);
+    border: 2px solid rgba(129, 140, 248, 0.38); font-size: 34px; font-weight: 800; text-align: center;
+  }
+  .via { text-align: center; font-size: 26px; color: #94a3b8; padding: 8px 0; }
+  .via::before { content: "↓  "; color: #38bdf8; font-weight: 900; }
+
+  /* 7 hatalar */
+  .errs { display: flex; flex-direction: column; gap: 26px; margin-top: 50px; }
+  .err { display: flex; gap: 30px; padding: 32px 36px; border-radius: 28px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(248, 113, 113, 0.35); }
+  .x { flex: none; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; font-size: 44px; font-weight: 900; color: #fff; background: #ef4444; box-shadow: 0 0 26px rgba(239, 68, 68, 0.5); }
+  .err h3 { margin: 4px 0 10px; font-size: 38px; font-weight: 800; }
+  .err p { margin: 0; font-size: 30px; line-height: 1.4; color: #cbd5e1; }
+
+  .test { display: flex; gap: 30px; margin-top: auto; padding: 32px 36px; border-radius: 28px; background: rgba(34, 197, 94, 0.08); border: 2px dashed rgba(110, 231, 183, 0.55); }
+  .ok { flex: none; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; font-size: 44px; font-weight: 900; color: #022c22; background: #6ee7b7; box-shadow: 0 0 26px rgba(110, 231, 183, 0.45); }
+  .test h3 { margin: 4px 0 10px; font-size: 38px; font-weight: 800; color: #6ee7b7; }
+  .test p { margin: 0; font-size: 31px; line-height: 1.4; color: #d1fae5; }
+
+  /* 8 kapanış */
+  .note { margin-top: 40px; border-color: rgba(251, 191, 36, 0.5); }
+  .note .tag { color: #fbbf24; }
+  .cta {
+    margin-top: auto; padding: 40px 42px; border-radius: 30px;
+    background: linear-gradient(135deg, #0284c7, #4f46e5); box-shadow: 0 0 70px rgba(56, 189, 248, 0.35);
+  }
+  .cta h3 { margin: 0; font-size: 50px; font-weight: 900; }
+  .cta p { margin: 14px 0 0; font-size: 32px; line-height: 1.4; color: #e0f2fe; }
+  .cta .url { margin-top: 22px; font-family: Consolas, monospace; font-size: 36px; font-weight: 700; color: #fff; }
+  .legal { font-size: 25px; color: #64748b; margin-top: 24px; }
+
+  /* li02 ekleri */
+  .slide > * { flex-shrink: 0; } /* sığmayan içerik sessizce ezilmesin, taşma önizlemede görünsün */
+  h2.one { font-size: 68px; }
+  .trio b { font-size: 150px; }
+  .codes .row { grid-template-columns: 290px 1fr; padding: 20px 30px; }
+  .codes .row .k { font-family: Consolas, monospace; font-size: 34px; }
+  .codes .row.hot { border-color: rgba(56, 189, 248, 0.55); background: rgba(56, 189, 248, 0.08); }
+  .status { margin-top: 30px; font-size: 31px; line-height: 1.4; color: #cbd5e1; }
+  .status b { font-family: Consolas, monospace; color: #fde68a; }
+  .types { gap: 18px; margin-top: 40px; }
+  .types .part { padding: 22px 32px; }
+  .types .num { font-size: 46px; }
+  .pat { border-color: rgba(251, 191, 36, 0.4); }
+  .pat .x { background: linear-gradient(135deg, #f59e0b, #ef4444); box-shadow: 0 0 26px rgba(245, 158, 11, 0.45); font-size: 38px; }
+  .pat h3 small { font-size: 26px; font-weight: 600; color: #fbbf24; margin-left: 10px; }
+  .term .body.sm { font-size: 31px; }
+  .term .body .ok2 { color: #6ee7b7; }
+  .sum { display: flex; flex-direction: column; gap: 18px; margin-top: 44px; }
+  .sum .row { grid-template-columns: 210px 1fr; }
+  .cta .url.sm { font-size: 29px; }
+
+  /* li03 ekleri */
+  .chat { margin-top: auto; display: flex; flex-direction: column; gap: 22px; }
+  .bubble {
+    align-self: flex-start; max-width: 860px; padding: 28px 34px; border-radius: 30px 30px 30px 8px;
+    background: rgba(56, 189, 248, 0.14); border: 2px solid rgba(56, 189, 248, 0.45);
+    font-size: 38px; line-height: 1.35; font-weight: 700; color: #f8fafc;
+  }
+  .bubble small { display: block; font-size: 24px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; margin-bottom: 10px; }
+  .term.q2 .body { font-size: 30px; }
+  .term .body .dim { color: #64748b; }
+  .roles { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-top: 34px; }
+  .role { padding: 22px 22px; border-radius: 22px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(129, 140, 248, 0.35); }
+  .role b { display: block; font-size: 30px; color: #38bdf8; }
+  .role span { display: block; font-size: 25px; line-height: 1.35; color: #cbd5e1; margin-top: 6px; }
+  .flow .part { padding: 22px 30px; }
+  .flow .part p { font-size: 34px; }
+  .cmp { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 40px; }
+  .cmp .card h3 { font-size: 34px; }
+  .cmp .card p { font-size: 28px; }
+  .cmp .card .who { margin-top: 18px; font-size: 26px; font-weight: 800; color: #fbbf24; }
+  .qa { display: flex; flex-direction: column; gap: 18px; margin-top: 36px; }
+  .qa .bad { border-color: rgba(248, 113, 113, 0.45); }
+  .qa .bad .tag { color: #fca5a5; }
+  .qa .good { border-color: rgba(110, 231, 183, 0.5); }
+  .qa .good .tag { color: #6ee7b7; }
+  .qa .card p { font-size: 30px; }
+  .qa mark { background: none; color: #fbbf24; font-weight: 800; }
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+  .legend span { padding: 8px 18px; border-radius: 999px; background: rgba(251, 191, 36, 0.12); border: 2px solid rgba(251, 191, 36, 0.4); font-size: 25px; font-weight: 700; color: #fde68a; }
+  .checks { display: flex; flex-direction: column; gap: 16px; margin-top: 40px; }
+  .chk { display: flex; align-items: center; gap: 26px; padding: 22px 30px; border-radius: 24px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(110, 231, 183, 0.3); }
+  .chk .ok { width: 62px; height: 62px; font-size: 34px; }
+  .chk p { margin: 0; font-size: 33px; font-weight: 700; line-height: 1.3; }
+  .chk p small { display: block; font-size: 26px; font-weight: 500; color: #94a3b8; margin-top: 4px; }
+  .errs.notes { gap: 20px; margin-top: 40px; }
+  .notes .err { padding: 26px 32px; }
+  .notes .err h3 { font-size: 34px; }
+  .notes .err p { font-size: 28px; }
+  .notes .x { width: 66px; height: 66px; font-size: 36px; background: linear-gradient(135deg, #f59e0b, #ef4444); }
+  .notes .err { border-color: rgba(251, 191, 36, 0.35); }
+  .vid { margin-top: 40px; display: flex; gap: 30px; align-items: center; padding: 30px 34px; border-radius: 28px; background: rgba(239, 68, 68, 0.1); border: 2px solid rgba(248, 113, 113, 0.45); }
+  .vid .play { flex: none; width: 96px; height: 96px; border-radius: 26px; background: #ef4444; display: grid; place-items: center; box-shadow: 0 0 34px rgba(239, 68, 68, 0.45); }
+  .vid .play i { width: 0; height: 0; border-left: 34px solid #fff; border-top: 21px solid transparent; border-bottom: 21px solid transparent; margin-left: 8px; }
+  .vid h3 { margin: 0; font-size: 38px; font-weight: 900; }
+  .vid p { margin: 8px 0 0; font-size: 29px; line-height: 1.38; color: #fecaca; }
+  /* li04 ekleri */
+  h1.h1s { font-size: 84px; }
+  .lead.sm { font-size: 33px; }
+  .tree .body { font-size: 33px; line-height: 1.55; white-space: pre; }
+  .tree .f { color: #f8fafc; font-weight: 700; }
+  .tree .b { color: #475569; }
+  .tree .e { color: #38bdf8; }
+  .tree .q { color: #fbbf24; }
+  .law .row { grid-template-columns: 300px 1fr; }
+  .law .row .k { font-size: 30px; line-height: 1.25; }
+  .law .row .k small { display: block; font-size: 24px; font-weight: 600; color: #94a3b8; margin-top: 4px; }
+  .law .row .v { font-size: 29px; }
+  .who .row { grid-template-columns: 1fr 1fr; padding: 17px 28px; }
+  .rows.who { margin-top: 34px; gap: 14px; }
+  .who .row .k { font-size: 29px; line-height: 1.3; color: #f8fafc; }
+  .who .row .v { font-size: 28px; }
+  .who .yes { color: #6ee7b7; font-weight: 800; }
+  .who .mid { color: #fde68a; font-weight: 800; }
+  .who .no { color: #94a3b8; font-weight: 800; }
+  .who .row.hd { background: none; border: none; padding: 0 28px; }
+  .who .row.hd .k, .who .row.hd .v { font-size: 23px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; }
+  .quote.sm { font-size: 29px; margin-top: 30px; }
+  .three .part { padding: 24px 30px; align-items: flex-start; }
+  .three .num { width: 80px; height: 80px; font-size: 40px; }
+  .three .part p { font-size: 35px; }
+  .three .part p em { font-style: normal; color: #38bdf8; }
+  .three .part p small { font-size: 27px; line-height: 1.38; }
+  .chain.ts .link { font-size: 31px; padding: 18px 26px; }
+  .chain.ts .link small { display: block; font-size: 25px; font-weight: 500; color: #94a3b8; margin-top: 4px; }
+  .chain.ts .link.hot { border-color: rgba(110, 231, 183, 0.5); }
+  .term .body.xs { font-size: 27px; line-height: 1.5; padding: 26px 32px 30px; white-space: pre-wrap; }
+  .term .body .c { color: #64748b; }
+  .term .body .p { color: #7dd3fc; }
+  .fails .row { grid-template-columns: 330px 1fr; padding: 20px 28px; }
+  .fails .row .k { font-size: 30px; line-height: 1.25; color: #fca5a5; }
+  .fails .row .v { font-size: 28px; }
+  .fails .row.hot { border-color: rgba(251, 191, 36, 0.5); background: rgba(251, 191, 36, 0.07); }
+  .fails .row.hot .k { color: #fbbf24; }
+  .checks.c5 { gap: 12px; margin-top: 30px; margin-bottom: 26px; }
+  .checks.c5 .chk { padding: 14px 26px; }
+  .checks.c5 .chk p { font-size: 30px; }
+  .checks.c5 .chk p small { font-size: 24px; }
+  .cta.sm { padding: 32px 38px; }
+  .cta.sm h3 { font-size: 42px; }
+  .cta.sm p { font-size: 28px; }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide">
+  <div class="kicker">5651 · Log İmzalama</div>
+  <h1 class="h1s">İki yıl önceki logun <span class="accent">değişmediğini</span> nasıl kanıtlarsınız?</h1>
+  <p class="lead sm">Log imzalama ve zaman damgası: mevzuat tam olarak ne diyor, imzalı bir log nasıl doğrulanır?</p>
+  <div class="term tree" style="margin-top:auto">
+    <div class="bar"><i style="background:#ef4444"></i><i style="background:#eab308"></i><i style="background:#22c55e"></i></div>
+    <div class="body"><span class="f">erisim-2025-01-14.log</span><br><span class="b">├─</span> <span class="e">.sha256</span>  <span class="q">değişti mi?</span><br><span class="b">├─</span> <span class="e">.sig</span>     <span class="q">kim imzaladı?</span><br><span class="b">└─</span> <span class="e">.tsr</span>     <span class="q">o tarihte var mıydı?</span></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span class="swipe">Kaydırın →</span></div>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="kicker">Zorunlu mu?</div>
+  <h2>Kısa cevap: <span class="accent">kime göre</span> değişir.</h2>
+  <div class="rows law">
+    <div class="row"><div class="k">5651 sayılı Kanun<small>md. 5 ve 6</small></div><div class="v">Trafik bilgisinin doğruluğunu, bütünlüğünü, gizliliğini ister. <b>Yöntemi yazmaz;</b> zaman damgası ya da hash geçmez.</div></div>
+    <div class="row"><div class="k">Usul ve Esaslar Yönetmeliği<small>md. 7 ve 8</small></div><div class="v">Dosya bütünlük değeri <b>zaman damgası ile</b>: yer sağlayıcı ve vekil sunucu hizmeti veren erişim sağlayıcı.</div></div>
+    <div class="row"><div class="k">Toplu Kullanım Yönetmeliği<small>md. 4 ve 5</small></div><div class="v">Hepsi: kayıt ve iki yıl saklama. Ticari olanlar: bütünlüğü teyit eden değer <b>her gün</b>. Zaman damgası kelimesi geçmez.</div></div>
+  </div>
+  <p class="src">Mevzuat Aralık 2026 itibarıyla. 7590 sayılı Kanun sonrası mevcut yönetmelikler uygulanmaya devam ediyor.</p>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">2 / 8</span></span></div>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="kicker">Kimin için ne yazılı?</div>
+  <h2>"Herkese zorunlu" <span class="accent">metinle örtüşmez.</span></h2>
+  <div class="rows who">
+    <div class="row hd"><div class="k">Kim</div><div class="v">Ne yazılı</div></div>
+    <div class="row"><div class="k">Yer sağlayıcı</div><div class="v"><span class="yes">Zaman damgası</span> + bütünlük değeri</div></div>
+    <div class="row"><div class="k">Vekil sunucu hizmeti veren erişim sağlayıcı</div><div class="v"><span class="yes">Zaman damgası</span> + bütünlük değeri</div></div>
+    <div class="row"><div class="k">Ticari toplu kullanım sağlayıcı<br><small style="font-size:23px;color:#94a3b8;font-weight:500">internet salonu gibi</small></div><div class="v"><span class="mid">Günlük bütünlük değeri</span>, yöntemi belirtilmemiş</div></div>
+    <div class="row"><div class="k">Diğer toplu kullanım sağlayıcılar</div><div class="v"><span class="no">Kayıt + iki yıl saklama</span></div></div>
+  </div>
+  <div class="quote sm">Yine de zaman damgası, kayıtların o tarihte var olduğunu <b>bağımsız bir tarafla</b> kanıtlamanızı sağlar.</div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">3 / 8</span></span></div>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="kicker">Hash · İmza · Zaman damgası</div>
+  <h2>Üçü de <span class="accent">farklı bir soruyu</span> yanıtlar.</h2>
+  <div class="parts three">
+    <div class="part"><div class="num">1</div><p>Hash: <em>Değişti mi?</em><small>SHA-256, dosyanın parmak izi. Tek bayt değişse değer tamamen değişir. Ama dosyayı değiştiren, yanındaki hash'i de yeniden yazabilir.</small></p></div>
+    <div class="part"><div class="num">2</div><p>İmza: <em>Kim imzaladı?</em><small>Hash bir özel anahtarla imzalanır. Ama imzadaki tarih, imzalayan sistemin kendi saatidir.</small></p></div>
+    <div class="part"><div class="num">3</div><p>Zaman damgası: <em>O tarihte var mıydı?</em><small>Bağımsız bir elektronik sertifika hizmet sağlayıcısı imzalar (5070 sayılı Kanun). TÜBİTAK Kamu SM bunlardan biri.</small></p></div>
+  </div>
+  <div class="quote sm">"Bu dosya o tarihte vardı" diyebilmek için <b>bağımsız bir üçüncü taraf</b> gerekir.</div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">4 / 8</span></span></div>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="kicker">Zaman damgası nasıl alınır?</div>
+  <h2>Logu değil, <span class="accent">parmak izini</span> gönderirsiniz.</h2>
+  <div class="chain ts">
+    <div class="link">Log dosyası<small>Sizde kalır</small></div>
+    <div class="via">SHA-256 sizin tarafınızda hesaplanır</div>
+    <div class="link">Yalnız hash gönderilir<small>RFC 3161 protokolü</small></div>
+    <div class="via">Hizmet sağlayıcı imzalar</div>
+    <div class="link hot">Damga: hash + zaman + imza<small>UTC ile en fazla 1 saniye sapma</small></div>
+  </div>
+  <div class="quote sm">Kişisel veri içeren erişim kayıtları için önemli: hizmet sağlayıcı <b>verinin kendisini istemez.</b></div>
+  <p class="src">TÜBİTAK Kamu SM'de istekler kullanıcı adı ve parolayla yapılır; her damga bir kontör düşer.</p>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">5 / 8</span></span></div>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="kicker">Denetimde doğrulama</div>
+  <h2 class="one">3 kontrol, <span class="accent">1 tutanak.</span></h2>
+  <div class="term">
+    <div class="bar"><i style="background:#ef4444"></i><i style="background:#eab308"></i><i style="background:#22c55e"></i></div>
+    <div class="body xs"><span class="c"># 1 · Hash: bugünkü değer kayıtlı değerle aynı mı?</span><br><span class="p">PS&gt;</span> Get-FileHash .\erisim-2025-01-14.log<br><span class="p">$</span> sha256sum -c hashes.sha256<br><br><span class="c"># 2 · İmza: imzalayan sertifikanın açık anahtarıyla</span><br><span class="c">#     doğrulanıyor mu?</span><br><br><span class="c"># 3 · Zaman damgası: bu dosyaya mı ait?</span><br><span class="p">$</span> openssl ts -verify -data erisim-2025-01-14.log \<br>    -in erisim-2025-01-14.tsr -CAfile kok.pem<br><span class="ok2">Verification: OK</span></div>
+  </div>
+  <div class="test" style="margin-top:34px">
+    <div class="ok">✓</div>
+    <div><h3>Tutanak tutun</h3><p>Hangi dosya, kim, ne zaman, sonuç. Doğrulamayı her zaman bir kopya üzerinde yapın.</p></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">6 / 8</span></span></div>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="kicker">Doğrulama başarısızsa</div>
+  <h2 class="one">En sık <span class="accent">5 neden.</span></h2>
+  <div class="rows fails">
+    <div class="row"><div class="k">Hash tutmuyor</div><div class="v">Dosya değişmiş ya da yanlış dosyayı kontrol ediyorsunuz.</div></div>
+    <div class="row"><div class="k">Damgadaki hash farklı</div><div class="v">Damga başka bir dosyaya ait.</div></div>
+    <div class="row"><div class="k">Zincir kurulamıyor</div><div class="v">Kök ya da ara sertifika eksik.</div></div>
+    <div class="row"><div class="k">O güne damga yok</div><div class="v">Kontör bitmiş, ağ erişimi kesilmiş ya da parola değişmiş.</div></div>
+    <div class="row hot"><div class="k">O güne dosya yok</div><div class="v">Sorun daha önce başlamış: kaynak log göndermemiş.</div></div>
+  </div>
+  <div class="quote sm">İmza yalnız <b>gelen logu</b> korur. Susan bir kaynağın o günlere ait imzalı dosyası hiç oluşmaz.</div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">7 / 8</span></span></div>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="kicker">Kontrol listesi</div>
+  <h2 class="one">Bugünden <span class="accent">5 adım.</span></h2>
+  <div class="checks c5">
+    <div class="chk"><div class="ok">✓</div><p>Rolünüzü belirleyin<small>Yer, erişim ve toplu kullanım sağlayıcı için metinler farklı</small></p></div>
+    <div class="chk"><div class="ok">✓</div><p>Logları günlük dosyalara bölün<small>Hash, imza ve damga logla aynı süre saklanır</small></p></div>
+    <div class="chk"><div class="ok">✓</div><p>Cihaz saatlerini NTP ile eşitleyin<small>Damga dosyanın o anda var olduğunu kanıtlar, satırdaki saati değil</small></p></div>
+    <div class="chk"><div class="ok">✓</div><p>Ayda bir, rastgele bir günü doğrulayın</p></div>
+    <div class="chk"><div class="ok">✓</div><p>Kök sertifikaları ve araçları da arşivleyin</p></div>
+  </div>
+  <div class="cta sm">
+    <h3>12 Ocak, YouTube'da</h3>
+    <p>Mevzuat maddeleri ve adım adım doğrulama videoda. Rehber ve 5651 uyumluluk testi ilk yorumda.</p>
+    <div class="url sm">logsiem.com/uyumluluk-testi</div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">8 / 8</span></span></div>
+</section>
+
+<script>
+  // ?p=3 → yalnız o sayfayı göster (PNG önizleme için)
+  const p = new URLSearchParams(location.search).get('p');
+  if (p) document.querySelectorAll('.slide').forEach((s, i) => { if (String(i + 1) !== p) s.style.display = 'none'; });
+</script>
+</body>
+</html>
