@@ -18,6 +18,7 @@ import {
     Zap,
     Layers,
     Users,
+    Info,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/footer";
@@ -31,7 +32,7 @@ const scenarios = [
         icon: ServerCrash,
         accent: "text-rose-400",
         prompt: "Son 3 saatte kritik hata üreten servisleri grupla ve asıl kök nedeni çıkar.",
-        mcpCall: "acklog.mcp.correlate_operational_errors(window='3h', min_severity='error')",
+        mcpCall: "acklog_search(query='SeverityValue>=4 | agg count by Hostname, SourceName | timespan 15m | sort - count', period_from='now-3h')",
         responseTitle: "Kök Neden Özeti (0.41 sn)",
         bullets: [
             "ERP-API-01 üzerinde 1.412 adet HTTP 503 hatası saat 09:42'de başladı.",
@@ -47,7 +48,7 @@ const scenarios = [
         icon: Settings2,
         accent: "text-amber-400",
         prompt: "Son 7 günde konfigürasyon eksiği veya politika dışı değişiklik oluşan sistemleri listele.",
-        mcpCall: "acklog.mcp.detect_config_gaps(period='7d', policy='enterprise_baseline')",
+        mcpCall: "acklog_search(query='EventID=[4719, 4739, 4946, 4947, 4950] | agg count, values(EventID) as Degisiklik by Hostname, SubjectUserName | sort - count', period_from='now-7d')",
         responseTitle: "4 Kritik Konfigürasyon Bulundu (0.49 sn)",
         bullets: [
             "FW-MERKEZ-01: Geçici eklenen RDP kuralı (3389) 6 gündür açık ve kısıtlamasız.",
@@ -63,7 +64,7 @@ const scenarios = [
         icon: HardDrive,
         accent: "text-cyan-400",
         prompt: "Dün geceki tüm yedekleme işlerinin özetini çıkar, başarısız veya eksik olanları bildir.",
-        mcpCall: "acklog.mcp.verify_backup_jobs(range='last_24h', sources=['veeam','sql','vmware'])",
+        mcpCall: "acklog_search(query='EventID=[190, 8193, 12289] | agg count where SeverityValue <= 2 as Basarili, count where SeverityValue >= 3 as Sorunlu by Hostname | sort - Sorunlu', period_from='now-12h')",
         responseTitle: "48/50 Yedekleme Başarılı — 2 Kritik Uyarı (0.36 sn)",
         bullets: [
             "DB-PROD-02: VSS Snapshot hatası (03:14) — TempDB diski %96 dolu olduğu için iptal edildi.",
@@ -79,7 +80,7 @@ const scenarios = [
         icon: Gauge,
         accent: "text-emerald-400",
         prompt: "Bugün CPU, bellek veya disk gecikmesi açısından darboğaz yaşayan sunucuları sırala.",
-        mcpCall: "acklog.mcp.analyze_performance_bottlenecks(range='today', metric='all')",
+        mcpCall: "acklog_search(query='EventID=[2004, 153, 129] | agg count, values(EventID) as Uyari by Hostname | sort - count | size 10', period_from='now-12h')",
         responseTitle: "3 Performans Darboğazı Tespit Edildi (0.33 sn)",
         bullets: [
             "SQL-CLUSTER-01: Ortalama disk okuma gecikmesi 48ms (normal: <8ms), 10:15'ten beri artışta.",
@@ -95,7 +96,7 @@ const scenarios = [
         icon: ShieldAlert,
         accent: "text-indigo-400",
         prompt: "Mesai dışı başarısız oturum denemelerinden sonra başarılı giriş yapan kullanıcıları korele et.",
-        mcpCall: "acklog.mcp.correlate_security_events(rule='after_hours_bruteforce_success')",
+        mcpCall: "acklog_search(query='EventID=[4624, 4625] | eval Saat=strftime(EventTime, HH) | where Saat notin [08, 09, 10, 11, 12, 13, 14, 15, 16, 17] | agg count where EventID = 4625 as Basarisiz, count where EventID = 4624 as Basarili, dc(IpAddress) as KaynakIP by TargetUserName | where Basarisiz > 20 | where Basarili > 0 | sort - Basarisiz')",
         responseTitle: "1 Yüksek Riskli Kimlik İhlali Saptandı (0.29 sn)",
         bullets: [
             "Kullanıcı 'm.yilmaz' hesabına 02:18'de 42 başarısız VPN girişimi sonrası farklı ülkeden başarılı oturum.",
@@ -151,7 +152,7 @@ export function McpClient() {
                         </span>
                     </h1>
                     <p className="text-lg sm:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed mb-10">
-                        ACKLOG'un doğrudan <span className="text-white font-semibold">MCP desteği</span> ile artık
+                        ACKLOG&apos;un doğrudan <span className="text-white font-semibold">MCP desteği</span> ile artık
                         sorularınızı insan diliyle sorun; sadece siber güvenlikte değil,{" "}
                         <span className="text-cyan-300 font-medium">
                             sistem hataları, konfigürasyon eksikleri, yedeklemeler ve performans değerleri
@@ -187,7 +188,7 @@ export function McpClient() {
                             Gerçek Operasyonel ve Güvenlik <span className="text-gradient">Sorgu Senaryoları</span>
                         </h2>
                         <p className="text-slate-400 text-lg">
-                            Tek bir soru ile ACKLOG MCP'nin hem IT operasyonlarında hem güvenlikte nasıl anında çözüm ürettiğini görün.
+                            Tek bir soru ile ACKLOG MCP&apos;nin hem IT operasyonlarında hem güvenlikte nasıl anında çözüm ürettiğini görün.
                         </p>
                     </div>
 
@@ -216,17 +217,23 @@ export function McpClient() {
 
                         {/* Interactive Console Card */}
                         <div className="rounded-3xl border border-cyan-500/25 bg-slate-900/80 backdrop-blur-xl overflow-hidden shadow-2xl">
-                            <div className="flex items-center justify-between px-6 py-4 bg-slate-950 border-b border-white/10">
+                            <div className="flex flex-wrap items-center justify-between gap-3 px-6 py-4 bg-slate-950 border-b border-white/10">
                                 <div className="flex items-center gap-2.5">
                                     <Terminal className="w-4 h-4 text-cyan-400" />
                                     <span className="font-mono text-xs sm:text-sm text-slate-300">
                                         ACKLOG MCP Server — {active.category}
                                     </span>
                                 </div>
-                                <span className="inline-flex items-center gap-1.5 text-xs font-mono text-emerald-300 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 rounded-full">
-                                    <Clock className="w-3.5 h-3.5" />
-                                    Anında Analiz
-                                </span>
+                                <div className="flex flex-wrap items-center gap-2">
+                                    <span className="inline-flex items-center gap-1.5 text-xs font-mono text-amber-300 bg-amber-500/10 border border-amber-500/30 px-3 py-1 rounded-full">
+                                        <Info className="w-3.5 h-3.5" />
+                                        Örnek Senaryo
+                                    </span>
+                                    <span className="inline-flex items-center gap-1.5 text-xs font-mono text-emerald-300 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 rounded-full">
+                                        <Clock className="w-3.5 h-3.5" />
+                                        Anında Analiz
+                                    </span>
+                                </div>
                             </div>
 
                             <div className="p-6 sm:p-8">
@@ -281,6 +288,10 @@ export function McpClient() {
                                 </AnimatePresence>
                             </div>
                         </div>
+                        <p className="mt-4 text-center text-xs text-slate-500">
+                            Örnek senaryo: MCP çağrıları ACKLOG MCP sunucusunun araçları ve ACKLOG sorgu diliyle
+                            yazılmıştır; yanıtlardaki sunucu adları, sayılar ve süreler temsilidir, ölçülmüş sonuç değildir.
+                        </p>
                     </div>
                 </div>
             </section>
@@ -329,7 +340,7 @@ export function McpClient() {
                         <span className="text-gradient">Saniyelere İndirin</span>
                     </h2>
                     <p className="text-lg text-slate-400 mb-10 max-w-2xl mx-auto">
-                        Kendi ortamınızda ACKLOG MCP'nin güvenlik ve IT operasyon loglarını nasıl saniyeler içinde
+                        Kendi ortamınızda ACKLOG MCP&apos;nin güvenlik ve IT operasyon loglarını nasıl saniyeler içinde
                         anlamlandırdığını canlı demo ile deneyimleyin.
                     </p>
                     <Button
