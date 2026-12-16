@@ -18,6 +18,7 @@ import { competitorAlternativePages } from '@/data/pseo/competitor-alternatives'
 import { competitorMigrationPages } from '@/data/pseo/competitor-migrations';
 import { partnerPages } from '@/data/pseo/partner-pages';
 import { siemUseCasesData } from '@/data/siem-use-cases';
+import { entryLastModified, type PageDateFields } from '@/lib/page-dates';
 
 function getAllRoutes(): MetadataRoute.Sitemap {
     const baseUrl = 'https://logsiem.com';
@@ -25,6 +26,9 @@ function getAllRoutes(): MetadataRoute.Sitemap {
     // Sabit bir tarih kullan - new Date() Googlebot'a her ziyarette "yeni güncelleme" sinyali verir
     // Bu durum Google'ın güvenini sarsar ve "Discovered - currently not indexed" sorununa yol açar
     const lastBuildDate = new Date('2026-12-14');
+
+    // pSEO girdisi kendi publishedAt/updatedAt tarihini taşıyorsa onu, yoksa lastBuildDate'i kullan
+    const lastModifiedOf = (entry: PageDateFields) => entryLastModified(entry) ?? lastBuildDate;
 
     // Ana sayfalar - yüksek öncelik
     const mainRoutes = [
@@ -89,101 +93,101 @@ function getAllRoutes(): MetadataRoute.Sitemap {
 
     // Programmatic SEO sayfaları (Sektör, Regülasyon, Karşılaştırma, Entegrasyon)
 
-    const sectorRoutes = Object.keys(programmaticSectors).map((slug) => ({
+    const sectorRoutes = Object.entries(programmaticSectors).map(([slug, data]) => ({
         url: `${baseUrl}/sektor/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'monthly' as const,
         priority: 0.8,
     }));
 
-    const regRoutes = Object.keys(programmaticRegulations).map((slug) => ({
+    const regRoutes = Object.entries(programmaticRegulations).map(([slug, data]) => ({
         url: `${baseUrl}/regulasyon/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'monthly' as const,
         priority: 0.8,
     }));
 
-    const compRoutes = Object.keys(programmaticComparisons).map((slug) => ({
+    const compRoutes = Object.entries(programmaticComparisons).map(([slug, data]) => ({
         url: `${baseUrl}/karsilastirma/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'monthly' as const,
         priority: 0.85,
     }));
 
-    const intRoutes = Object.keys(programmaticIntegrations).map((slug) => ({
+    const intRoutes = Object.entries(programmaticIntegrations).map(([slug, data]) => ({
         url: `${baseUrl}/entegrasyon/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'monthly' as const,
         priority: 0.8,
     }));
 
     // Yeni Programmatic SEO Sayfaları
-    const eventIdRoutes = Object.keys(eventIdPages).map((slug) => ({
+    const eventIdRoutes = Object.entries(eventIdPages).map(([slug, data]) => ({
         url: `${baseUrl}/event-id/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'monthly' as const,
         priority: 0.75,
     }));
 
-    const useCaseRoutes = Object.keys(useCasePages).map((slug) => ({
+    const useCaseRoutes = Object.entries(useCasePages).map(([slug, data]) => ({
         url: `${baseUrl}/kullanim/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'monthly' as const,
         priority: 0.8,
     }));
 
-    const logSourceRoutes = Object.keys(logSourcePages).map((slug) => ({
+    const logSourceRoutes = Object.entries(logSourcePages).map(([slug, data]) => ({
         url: `${baseUrl}/log-kaynagi/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'monthly' as const,
         priority: 0.75,
     }));
 
-    const attackRoutes = Object.keys(attackTypePages).map((slug) => ({
+    const attackRoutes = Object.entries(attackTypePages).map(([slug, data]) => ({
         url: `${baseUrl}/saldiri/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'monthly' as const,
         priority: 0.75,
     }));
 
-    const roleRoutes = Object.keys(rolePages).map((slug) => ({
+    const roleRoutes = Object.entries(rolePages).map(([slug, data]) => ({
         url: `${baseUrl}/kimler-icin/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'monthly' as const,
         priority: 0.75,
     }));
 
-    const checklistRoutes = Object.keys(checklistPages).map((slug) => ({
+    const checklistRoutes = Object.entries(checklistPages).map(([slug, data]) => ({
         url: `${baseUrl}/checklist/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'monthly' as const,
         priority: 0.8,
     }));
 
     // Rakip ürün hedefli pSEO sayfaları
-    const competitorCompRoutes = Object.keys(competitorComparisonPages).map((slug) => ({
+    const competitorCompRoutes = Object.entries(competitorComparisonPages).map(([slug, data]) => ({
         url: `${baseUrl}/karsilastirma/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'monthly' as const,
         priority: 0.85,
     }));
 
-    const alternativeRoutes = Object.keys(competitorAlternativePages).map((slug) => ({
+    const alternativeRoutes = Object.entries(competitorAlternativePages).map(([slug, data]) => ({
         url: `${baseUrl}/alternatif/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'monthly' as const,
         priority: 0.85,
     }));
 
-    const migrationRoutes = Object.keys(competitorMigrationPages).map((slug) => ({
+    const migrationRoutes = Object.entries(competitorMigrationPages).map(([slug, data]) => ({
         url: `${baseUrl}/gecis-rehberi/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'monthly' as const,
         priority: 0.8,
     }));
-    const partnerProgramRoutes = Object.keys(partnerPages).map((slug) => ({
+    const partnerProgramRoutes = Object.entries(partnerPages).map(([slug, data]) => ({
         url: `${baseUrl}/ortak/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'weekly' as const,
         priority: 0.85,
     }));

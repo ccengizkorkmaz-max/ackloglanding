@@ -1,4 +1,8 @@
-export interface SEOData {
+import type { PageDateFields } from "@/lib/page-dates";
+
+// publishedAt / updatedAt isteğe bağlıdır ("YYYY-MM-DD"). Yoksa şablonun yedek tarihi kullanılır;
+// tarihini bilmediğiniz sayfaya yazmayın. Ayrıntı: src/lib/page-dates.ts
+export interface SEOData extends PageDateFields {
   title: string;
   description: string;
   heroTitle: string;

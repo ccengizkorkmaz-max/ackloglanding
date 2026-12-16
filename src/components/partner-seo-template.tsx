@@ -31,6 +31,7 @@ import {
 } from "@/components/ui/dialog";
 import { savePartnerLead } from "@/app/araclar/actions";
 import { trackLead } from "@/lib/track-lead";
+import { formatMonthYearTr, LEGACY_PSEO_DATE } from "@/lib/page-dates";
 
 interface PartnerSeoTemplateProps {
   data: {
@@ -47,11 +48,13 @@ interface PartnerSeoTemplateProps {
     features?: string[];
     specs?: { label: string; value: string }[];
   };
+  /** Sayfanın son güncellenme tarihi (ISO 8601); verilmezse eski ortak tarih gösterilir. */
+  updatedAt?: string;
   backUrl?: string;
   backText?: string;
 }
 
-export function PartnerSeoTemplate({ data, backUrl = "/is-ortakligi", backText = "İş Ortaklığı Sayfasına Dön" }: PartnerSeoTemplateProps) {
+export function PartnerSeoTemplate({ data, updatedAt = LEGACY_PSEO_DATE, backUrl = "/is-ortakligi", backText = "İş Ortaklığı Sayfasına Dön" }: PartnerSeoTemplateProps) {
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
   
   // NFR Modal States
@@ -146,7 +149,7 @@ export function PartnerSeoTemplate({ data, backUrl = "/is-ortakligi", backText =
             </div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-4 h-4 text-emerald-500" />
-              <span>Son Güncellenme: <strong>Haziran 2026</strong></span>
+              <span>Son Güncellenme: <strong>{formatMonthYearTr(updatedAt)}</strong></span>
             </div>
           </div>
         </header>

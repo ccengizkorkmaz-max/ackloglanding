@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { rolePages } from "@/data/pseo/roles";
 import { SeoTemplate } from "@/components/seo-template";
 import { getArticleSchema } from "@/components/seo/json-ld";
+import { resolvePageDates } from "@/lib/page-dates";
 
 export async function generateStaticParams() {
   return Object.keys(rolePages).map((slug) => ({ slug }));
@@ -23,15 +24,15 @@ export default async function RolePage({ params }: { params: Promise<{ slug: str
   const data = rolePages[slug];
   if (!data) notFound();
 
-  const publishDate = '2026-06-10T10:00:00+03:00';
-  const articleSchema = getArticleSchema(data.title, data.description, `https://logsiem.com/kimler-icin/${slug}`, publishDate);
+  const dates = resolvePageDates(data, '2026-06-10T10:00:00+03:00');
+  const articleSchema = getArticleSchema(data.title, data.description, `https://logsiem.com/kimler-icin/${slug}`, dates.published, dates.modified);
   const faqSchema = data.faqs.length > 0 ? { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": data.faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } })) } : null;
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       {faqSchema && (<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />)}
-      <SeoTemplate data={data} backText="Ana Sayfa" backUrl="/" />
+      <SeoTemplate data={data} updatedAt={dates.modified} backText="Ana Sayfa" backUrl="/" />
     </>
   );
 }

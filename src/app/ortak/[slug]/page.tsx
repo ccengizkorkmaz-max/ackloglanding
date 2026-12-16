@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { partnerPages } from "@/data/pseo/partner-pages";
 import { PartnerSeoTemplate } from "@/components/partner-seo-template";
 import { getArticleSchema } from "@/components/seo/json-ld";
+import { resolvePageDates } from "@/lib/page-dates";
 
 export async function generateStaticParams() {
   return Object.keys(partnerPages).map((slug) => ({ slug }));
@@ -23,15 +24,15 @@ export default async function PartnerProgramSeoPage({ params }: { params: Promis
   const data = partnerPages[slug];
   if (!data) notFound();
 
-  const publishDate = '2026-06-29T10:00:00+03:00';
-  const articleSchema = getArticleSchema(data.title, data.description, `https://logsiem.com/ortak/${slug}`, publishDate);
+  const dates = resolvePageDates(data, '2026-06-29T10:00:00+03:00');
+  const articleSchema = getArticleSchema(data.title, data.description, `https://logsiem.com/ortak/${slug}`, dates.published, dates.modified);
   const faqSchema = data.faqs.length > 0 ? { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": data.faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } })) } : null;
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       {faqSchema && (<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />)}
-      <PartnerSeoTemplate data={data} backText="İş Ortaklığı Programı" backUrl="/is-ortakligi" />
+      <PartnerSeoTemplate data={data} updatedAt={dates.modified} backText="İş Ortaklığı Programı" backUrl="/is-ortakligi" />
     </>
   );
 }

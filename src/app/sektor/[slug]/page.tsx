@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { programmaticSectors } from "@/data/programmatic-seo";
 import { SeoTemplate } from "@/components/seo-template";
 import { getArticleSchema } from "@/components/seo/json-ld";
+import { resolvePageDates } from "@/lib/page-dates";
 
 export async function generateStaticParams() {
   return Object.keys(programmaticSectors).map((slug) => ({
@@ -41,8 +42,10 @@ export default async function SectorSeoPage({ params }: { params: Promise<{ slug
   }
 
   // Schema Markup
-  const publishDate = '2026-04-01T10:00:00+03:00';
-  const articleSchema = getArticleSchema(data.title, data.description, `https://logsiem.com/sektor/${slug}`, publishDate);
+  // Tarihi girilmemiş sayfalar: JSON-LD eskisi gibi 2026-04-01, görünen etiket eskisi gibi
+  // SeoTemplate'in yedeği (Haziran 2026). Girdiye publishedAt/updatedAt yazılınca ikisi de ona döner.
+  const dates = resolvePageDates(data, '2026-04-01T10:00:00+03:00');
+  const articleSchema = getArticleSchema(data.title, data.description, `https://logsiem.com/sektor/${slug}`, dates.published, dates.modified);
 
   const faqSchema = data.faqs.length > 0 ? {
     "@context": "https://schema.org",
@@ -69,7 +72,7 @@ export default async function SectorSeoPage({ params }: { params: Promise<{ slug
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
       )}
-      <SeoTemplate data={data} backText="Çözümlere Git" backUrl="/cozumler" />
+      <SeoTemplate data={data} updatedAt={dates.fromEntry ? dates.modified : undefined} backText="Çözümlere Git" backUrl="/cozumler" />
     </>
   );
 }
