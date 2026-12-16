@@ -12,7 +12,7 @@ export const brandsSOCArticles = {
       <ul class="list-disc pl-6 space-y-2 mb-6">
         <li><strong>Kaynak Ayrımı:</strong> Log toplayıcı ve analiz motorunun kaynak tüketimini dengeli planlayın.</li>
         <li><strong>Connector Ayarları:</strong> Her markanın firewall loglarını parse etmek için doğru konnektörü seçin.</li>
-        <li><strong>Zaman Damgası:</strong> TÜBİTAK zaman damgası kurulumunu en başta yapmazsanız loglarınız geçersiz sayılabilir.</li>
+        <li><strong>Zaman Damgası:</strong> TÜBİTAK Kamu SM zaman damgası kullanacaksanız kurulumu en başta yapın; sonradan eklenen damga, önceki günlerin kayıtlarının o tarihte var olduğunu kanıtlamaz.</li>
       </ul>
 
       <p><strong>Karşılaştırma Notu:</strong> <strong>Logsign kurulum rehberi</strong> adımları size karmaşık geliyorsa, ACKLOG'un "tek komutla kurulum" ve "sıfır konfigürasyon" vizyonunu test ederek zamandan tasarruf edebilirsiniz.</p>

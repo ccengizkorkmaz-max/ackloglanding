@@ -95,7 +95,7 @@ export const complianceIndustrialArticles = {
   },
   "5651-kanununa-gore-log-saklama-suresi-nedir": {
     title: "5651 Kanununa Göre Log Saklama Süresi Nedir? (2026 Güncel Rehber)",
-    description: "Yasal olarak loglarınızı en az kaç yıl saklamalısınız? Zaman damgası ve hash zorunlulukları.",
+    description: "Yasal olarak loglarınızı en az kaç yıl saklamalısınız? Bütünlük değeri ve zaman damgası 5651 mevzuatında kimin için yazılı?",
     content: `
       <h2><a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> Sayılı Kanun: İnternet Ortamındaki İzleriniz</h2>
       <p>5651 sayılı kanun, toplu internet kullanımı sunan tüm kurumlara (Oteller, Kafeler, Ofisler) "Erişim Loglarını Tutma" zorunluluğu getirir. Bu kanunun amacı, siber bir suç işlendiğinde suçlunun kim olduğunu (IP ve MAC adresi üzerinden) tespit edebilmektir.</p>
@@ -103,7 +103,7 @@ export const complianceIndustrialArticles = {
       <h3>Yasal Süreler ve Şartlar</h3>
       <ul class="list-disc pl-6 space-y-2 mb-6">
         <li><strong>Saklama Süresi:</strong> Loglar en az **2 yıl** boyunca saklanmalıdır.</li>
-        <li><strong>Zaman Damgası:</strong> Log dosyasının değiştirilmediğini ispatlamak için bir zaman sunucusu ile mühürlenmesi şarttır.</li>
+        <li><strong>Bütünlük ve Zaman Damgası:</strong> Ticari amaçlı toplu kullanım sağlayıcılar kayıtların bütünlüğünü teyit eden değeri her gün kaydeder; yönetmelik bu değerin yöntemini yazmaz. Zaman damgası ise yer sağlayıcılar ve vekil sunucu hizmeti veren erişim sağlayıcılar için yazılıdır. Herkes için zorunlu olmasa da log dosyasının o tarihten beri değişmediğini kanıtlamanın en güçlü yoludur.</li>
         <li><strong>IP Dağıtım Logu:</strong> İç ağdaki hangi cihazın o an hangi dış IP ile internete çıktığının kaydı.</li>
       </ul>
 

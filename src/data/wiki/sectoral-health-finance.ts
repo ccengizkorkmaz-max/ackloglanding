@@ -64,7 +64,7 @@ export const sectoralHealthFinanceArticles = {
 
       <h3>Teknik Checklist</h3>
       <ul class="list-disc pl-6 space-y-2 mb-6 text-gray-400">
-        <li>Tüm loglar <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> sayılı yasaya uygun mu mühürleniyor?</li>
+        <li>Hasta ve ziyaretçi Wi-Fi erişim kayıtları <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> mevzuatına uygun saklanıyor ve bütünlüğü kanıtlanabiliyor mu?</li>
         <li>HBYS ve PACS veritabanı hareketleri izleniyor mu?</li>
         <li>Personelin mesai dışı erişimleri alarm üretiyor mu?</li>
       </ul>
@@ -224,7 +224,7 @@ export const sectoralHealthFinanceArticles = {
       <h3>Tebliğdeki 3 Devrimsel Madde</h3>
       <ul class="list-disc pl-6 space-y-4 mb-6">
         <li><strong>Yüksek Frekanslı İzleme:</strong> Loglar arası gecikmenin saniyelik bazda minimize edilmesi.</li>
-        <li><strong>Zaman Damgası Zorunluluğu:</strong> Tüm yasal logların değiştirilemezlik mühürüyle saklanması.</li>
+        <li><strong>Log Bütünlüğü:</strong> Logların sonradan değiştirilmediğinin kanıtlanabilir biçimde saklanması; zaman damgası bunun en güçlü yoludur.</li>
         <li><strong>Admin Aktivite Raporları:</strong> Sistem yöneticilerinin (Root/Admin) attığı her komutun izlenmesi.</li>
       </ul>
 

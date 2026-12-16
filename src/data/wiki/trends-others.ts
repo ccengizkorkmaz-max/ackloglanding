@@ -426,7 +426,7 @@ export const trendsOthersArticles = {
       <h3>Türkiye Regülasyon Tablosu</h3>
       <table class="w-full text-sm my-6 border">
         <tr class="bg-muted"><th>Kanun/Kurum</th><th>Süre</th><th>Zorunluluk</th></tr>
-        <tr><td>5651 Kanunu</td><td>2 Yıl</td><td>Log İmzalama + Zaman Damgası</td></tr>
+        <tr><td>5651 Kanunu</td><td>2 Yıl</td><td>Erişim kayıtları + günlük bütünlük değeri (ticari toplu kullanım); zaman damgası yalnız yer sağlayıcı ve vekil sunucu hizmeti veren erişim sağlayıcı için yazılı</td></tr>
         <tr><td>KVKK</td><td>Makul Süre</td><td>Veri İzolasyonu + Erişim Kontrolü</td></tr>
         <tr><td>BDDK/EPDK</td><td>5-10 Yıl</td><td>Tam Denetim İzleri</td></tr>
       </table>
