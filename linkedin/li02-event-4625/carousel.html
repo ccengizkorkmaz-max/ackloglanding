@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Event ID 4625: Başarısız girişin 3 sorusu</title>
+<style>
+  @page { size: 1080px 1350px; margin: 0; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body { margin: 0; padding: 0; background: #020617; }
+  body { font-family: "Segoe UI", sans-serif; color: #f8fafc; }
+
+  .slide {
+    width: 1080px; height: 1350px; position: relative; overflow: hidden;
+    break-after: page; page-break-after: always;
+    padding: 92px 88px 170px; display: flex; flex-direction: column;
+    background:
+      radial-gradient(900px 720px at 105% -5%, rgba(56, 189, 248, 0.20), transparent 62%),
+      radial-gradient(820px 720px at -5% 105%, rgba(129, 140, 248, 0.18), transparent 62%),
+      #020617;
+  }
+  .slide::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.055) 1px, transparent 1px);
+    background-size: 54px 54px;
+  }
+  .slide > * { position: relative; }
+
+  .kicker {
+    align-self: flex-start; display: inline-flex; align-items: center; gap: 14px;
+    padding: 12px 28px; border-radius: 999px;
+    border: 2px solid rgba(56, 189, 248, 0.5); background: rgba(15, 23, 42, 0.85);
+    box-shadow: 0 0 34px rgba(56, 189, 248, 0.25);
+    font-weight: 700; font-size: 28px; letter-spacing: 0.06em; color: #7dd3fc; text-transform: uppercase;
+  }
+  h1 { font-weight: 900; font-size: 96px; line-height: 1.02; margin: 46px 0 0; letter-spacing: -0.01em; }
+  h2 { font-weight: 900; font-size: 76px; line-height: 1.06; margin: 40px 0 0; letter-spacing: -0.01em; }
+  .accent { color: #38bdf8; text-shadow: 0 0 40px rgba(56, 189, 248, 0.45); }
+  .lead { font-size: 37px; line-height: 1.42; color: #cbd5e1; margin: 34px 0 0; }
+  .src { font-size: 26px; color: #64748b; margin-top: 22px; }
+  .mono { font-family: Consolas, monospace; }
+
+  .card {
+    background: rgba(15, 23, 42, 0.9); border: 2px solid rgba(56, 189, 248, 0.28);
+    border-radius: 28px; padding: 34px 38px;
+  }
+  .card h3 { margin: 0 0 12px; font-size: 36px; font-weight: 800; color: #f8fafc; }
+  .card p { margin: 0; font-size: 32px; line-height: 1.4; color: #cbd5e1; }
+  .card .tag { font-size: 24px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; margin-bottom: 10px; }
+
+  .footer {
+    position: absolute; left: 88px; right: 88px; bottom: 62px;
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 26px; border-top: 2px solid rgba(148, 163, 184, 0.18);
+    font-size: 28px; color: #94a3b8;
+  }
+  .brand { font-weight: 800; letter-spacing: 0.1em; color: #e2e8f0; }
+  .brand i { font-style: normal; color: #38bdf8; }
+  .pg { font-family: Consolas, monospace; color: #64748b; margin-left: 22px; }
+
+  /* 1 kapak */
+  .trio { margin-top: auto; display: flex; flex-direction: column; gap: 26px; }
+  .trio div { display: flex; align-items: center; gap: 36px; }
+  .trio b {
+    width: 170px; font-size: 168px; line-height: 1; font-weight: 900; text-align: center;
+    color: #38bdf8; text-shadow: 0 0 50px rgba(56, 189, 248, 0.55);
+  }
+  .trio span { font-size: 52px; font-weight: 800; color: #f8fafc; }
+  .trio small { display: block; font-size: 30px; font-weight: 500; color: #94a3b8; margin-top: 4px; }
+  .swipe { color: #7dd3fc; font-weight: 700; }
+
+  /* 2 kapsam */
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 40px; }
+  .tile {
+    display: flex; align-items: center; gap: 20px; padding: 20px 28px; border-radius: 24px;
+    background: rgba(15, 23, 42, 0.9); border: 2px solid rgba(129, 140, 248, 0.3);
+    font-size: 33px; font-weight: 700;
+  }
+  .tile .dot { width: 18px; height: 18px; border-radius: 50%; background: #38bdf8; box-shadow: 0 0 18px #38bdf8; flex: none; }
+  .quote {
+    margin-top: 38px; padding: 30px 36px; border-left: 8px solid #38bdf8; border-radius: 0 24px 24px 0;
+    background: rgba(56, 189, 248, 0.08); font-size: 32px; line-height: 1.42; color: #e2e8f0;
+  }
+
+  /* 3 süre */
+  .big { font-size: 250px; font-weight: 900; line-height: 0.9; margin-top: 40px; color: #38bdf8; text-shadow: 0 0 70px rgba(56, 189, 248, 0.55); }
+  .big small { font-size: 96px; color: #f8fafc; text-shadow: none; margin-left: 18px; }
+  .stack { display: flex; flex-direction: column; gap: 22px; margin-top: 44px; }
+  .formula {
+    margin-top: auto; padding: 26px 32px; border-radius: 22px; background: rgba(2, 6, 23, 0.9);
+    border: 2px dashed rgba(251, 191, 36, 0.55); font-size: 31px; color: #fde68a; line-height: 1.4;
+  }
+
+  /* 4 parçalar */
+  .parts { display: flex; flex-direction: column; gap: 24px; margin-top: 48px; }
+  .part {
+    display: flex; align-items: center; gap: 32px; padding: 28px 34px; border-radius: 28px;
+    background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(56, 189, 248, 0.28);
+  }
+  .num {
+    flex: none; width: 92px; height: 92px; border-radius: 50%; display: grid; place-items: center;
+    font-size: 50px; font-weight: 900; color: #020617; background: linear-gradient(135deg, #38bdf8, #818cf8);
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.45);
+  }
+  .part p { margin: 0; font-size: 37px; line-height: 1.3; font-weight: 700; }
+  .part p small { display: block; font-size: 28px; font-weight: 500; color: #94a3b8; margin-top: 6px; }
+
+  /* 5 kaynaklar */
+  .rows { display: flex; flex-direction: column; gap: 18px; margin-top: 46px; }
+  .row {
+    display: grid; grid-template-columns: 330px 1fr; gap: 26px; align-items: center;
+    padding: 24px 30px; border-radius: 24px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(148, 163, 184, 0.18);
+  }
+  .row .k { font-size: 33px; font-weight: 800; color: #38bdf8; }
+  .row .v { font-size: 30px; line-height: 1.35; color: #e2e8f0; }
+  .row .v b { color: #f8fafc; }
+  .pill { display: inline-block; min-width: 46px; padding: 2px 12px; margin-right: 6px; border-radius: 999px; background: rgba(56, 189, 248, 0.18); color: #7dd3fc; font-weight: 800; font-size: 26px; text-align: center; }
+
+  /* 6 soru */
+  .term {
+    margin-top: 44px; border-radius: 26px; overflow: hidden; border: 2px solid rgba(56, 189, 248, 0.35);
+    background: rgba(2, 6, 23, 0.95); box-shadow: 0 0 60px rgba(56, 189, 248, 0.18);
+  }
+  .term .bar { display: flex; gap: 12px; padding: 18px 24px; background: rgba(15, 23, 42, 0.95); }
+  .term .bar i { width: 18px; height: 18px; border-radius: 50%; display: block; }
+  .term .body { padding: 30px 36px 34px; font-family: Consolas, monospace; font-size: 40px; line-height: 1.45; }
+  .term .body .q { color: #fbbf24; }
+  .chain { display: flex; flex-direction: column; align-items: stretch; margin-top: 38px; }
+  .link {
+    padding: 20px 30px; border-radius: 22px; background: rgba(15, 23, 42, 0.92);
+    border: 2px solid rgba(129, 140, 248, 0.38); font-size: 34px; font-weight: 800; text-align: center;
+  }
+  .via { text-align: center; font-size: 26px; color: #94a3b8; padding: 8px 0; }
+  .via::before { content: "↓  "; color: #38bdf8; font-weight: 900; }
+
+  /* 7 hatalar */
+  .errs { display: flex; flex-direction: column; gap: 26px; margin-top: 50px; }
+  .err { display: flex; gap: 30px; padding: 32px 36px; border-radius: 28px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(248, 113, 113, 0.35); }
+  .x { flex: none; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; font-size: 44px; font-weight: 900; color: #fff; background: #ef4444; box-shadow: 0 0 26px rgba(239, 68, 68, 0.5); }
+  .err h3 { margin: 4px 0 10px; font-size: 38px; font-weight: 800; }
+  .err p { margin: 0; font-size: 30px; line-height: 1.4; color: #cbd5e1; }
+
+  .test { display: flex; gap: 30px; margin-top: auto; padding: 32px 36px; border-radius: 28px; background: rgba(34, 197, 94, 0.08); border: 2px dashed rgba(110, 231, 183, 0.55); }
+  .ok { flex: none; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; font-size: 44px; font-weight: 900; color: #022c22; background: #6ee7b7; box-shadow: 0 0 26px rgba(110, 231, 183, 0.45); }
+  .test h3 { margin: 4px 0 10px; font-size: 38px; font-weight: 800; color: #6ee7b7; }
+  .test p { margin: 0; font-size: 31px; line-height: 1.4; color: #d1fae5; }
+
+  /* 8 kapanış */
+  .note { margin-top: 40px; border-color: rgba(251, 191, 36, 0.5); }
+  .note .tag { color: #fbbf24; }
+  .cta {
+    margin-top: auto; padding: 40px 42px; border-radius: 30px;
+    background: linear-gradient(135deg, #0284c7, #4f46e5); box-shadow: 0 0 70px rgba(56, 189, 248, 0.35);
+  }
+  .cta h3 { margin: 0; font-size: 50px; font-weight: 900; }
+  .cta p { margin: 14px 0 0; font-size: 32px; line-height: 1.4; color: #e0f2fe; }
+  .cta .url { margin-top: 22px; font-family: Consolas, monospace; font-size: 36px; font-weight: 700; color: #fff; }
+  .legal { font-size: 25px; color: #64748b; margin-top: 24px; }
+
+  /* li02 ekleri */
+  .slide > * { flex-shrink: 0; } /* sığmayan içerik sessizce ezilmesin, taşma önizlemede görünsün */
+  h2.one { font-size: 68px; }
+  .trio b { font-size: 150px; }
+  .codes .row { grid-template-columns: 290px 1fr; padding: 20px 30px; }
+  .codes .row .k { font-family: Consolas, monospace; font-size: 34px; }
+  .codes .row.hot { border-color: rgba(56, 189, 248, 0.55); background: rgba(56, 189, 248, 0.08); }
+  .status { margin-top: 30px; font-size: 31px; line-height: 1.4; color: #cbd5e1; }
+  .status b { font-family: Consolas, monospace; color: #fde68a; }
+  .types { gap: 18px; margin-top: 40px; }
+  .types .part { padding: 22px 32px; }
+  .types .num { font-size: 46px; }
+  .pat { border-color: rgba(251, 191, 36, 0.4); }
+  .pat .x { background: linear-gradient(135deg, #f59e0b, #ef4444); box-shadow: 0 0 26px rgba(245, 158, 11, 0.45); font-size: 38px; }
+  .pat h3 small { font-size: 26px; font-weight: 600; color: #fbbf24; margin-left: 10px; }
+  .term .body.sm { font-size: 31px; }
+  .term .body .ok2 { color: #6ee7b7; }
+  .sum { display: flex; flex-direction: column; gap: 18px; margin-top: 44px; }
+  .sum .row { grid-template-columns: 210px 1fr; }
+  .cta .url.sm { font-size: 29px; }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide">
+  <div class="kicker">Windows Güvenlik · Event ID 4625</div>
+  <h1>Başarısız bir giriş <span class="accent">3 soruya</span> cevap verir.</h1>
+  <div class="trio">
+    <div><b>1</b><span>Neden başarısız?<small>Sub Status kodu</small></span></div>
+    <div><b>2</b><span>Nasıl denendi?<small>Logon Type</small></span></div>
+    <div><b>3</b><span>Nereden geldi?<small>Kaynak IP ve makine adı</small></span></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span class="swipe">Kaydırın →</span></div>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="kicker">4625 nedir?</div>
+  <h2>Her başarısız oturum açma <span class="accent">bir kayıt bırakır.</span></h2>
+  <div class="stack">
+    <div class="card"><div class="tag">Ne zaman</div><p>Windows'ta bir oturum açma denemesi başarısız olduğunda, <b>Security</b> loguna yazılır.</p></div>
+    <div class="card"><div class="tag">Nereye</div><p>Girişin <b>denendiği makineye.</b> Etki alanı hesaplarında da öyle: yalnız Domain Controller'a bakmak yetmez.</p></div>
+    <div class="card"><div class="tag">Ön koşul</div><p>Denetim ilkesinde <b>Audit Logon → Failure</b> açık olmalı. Kapalıysa kayıt hiç oluşmaz.</p></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">2 / 8</span></span></div>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="kicker">Soru 1 · Neden başarısız?</div>
+  <h2 class="one">Nedeni <span class="accent">Sub Status</span> söyler.</h2>
+  <p class="status">Status alanı çoğu zaman genel <b>0xC000006D</b> kodunu gösterir. Asıl nedene Sub Status'ta bakın.</p>
+  <div class="rows codes">
+    <div class="row hot"><div class="k">0xC000006A</div><div class="v"><b>Şifre yanlış.</b> Kullanıcı adı doğru, yani biliniyor.</div></div>
+    <div class="row"><div class="k">0xC0000064</div><div class="v"><b>Böyle bir kullanıcı yok.</b> Ad tahmini ya da yazım hatası.</div></div>
+    <div class="row"><div class="k">0xC0000234</div><div class="v"><b>Hesap kilitli.</b> Denemeler kilitten sonra da sürüyor.</div></div>
+    <div class="row"><div class="k">0xC0000072</div><div class="v"><b>Hesap devre dışı.</b> Eski çalışan ya da unutulmuş servis.</div></div>
+    <div class="row"><div class="k">0xC000015B</div><div class="v"><b>Bu oturum türüne yetki yok.</b> Örneğin RDP izni olmayan hesap.</div></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">3 / 8</span></span></div>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="kicker">Soru 2 · Nasıl denendi?</div>
+  <h2>Yolu <span class="accent">Logon Type</span> söyler.</h2>
+  <div class="parts types">
+    <div class="part"><div class="num">2</div><p>Etkileşimli<small>Makinenin başında, klavyeyle</small></p></div>
+    <div class="part"><div class="num">3</div><p>Ağ<small>Paylaşım, SMB. Dışarıdan denemelerin çoğu burada.</small></p></div>
+    <div class="part"><div class="num">5</div><p>Servis (4: zamanlanmış görev)<small>Çoğu zaman şifresi değişmiş, güncellenmemiş hesap</small></p></div>
+    <div class="part"><div class="num">10</div><p>Uzak masaüstü (RDP)<small>NLA kapalıyken</small></p></div>
+  </div>
+  <div class="quote">NLA açık RDP sunucularında başarısız RDP girişleri genellikle <b>Type 3</b> olarak düşer.</div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">4 / 8</span></span></div>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="kicker">Soru 3 · Nereden geldi?</div>
+  <h2>Kaynağı <span class="accent">3 alan</span> söyler.</h2>
+  <div class="rows">
+    <div class="row"><div class="k">IpAddress</div><div class="v">Denemenin geldiği <b>ağ adresi</b></div></div>
+    <div class="row"><div class="k">WorkstationName</div><div class="v">Denemenin yapıldığı <b>makinenin adı</b></div></div>
+    <div class="row"><div class="k">TargetUserName</div><div class="v">Denenen <b>hesap</b></div></div>
+  </div>
+  <div class="term">
+    <div class="bar"><i style="background:#ef4444"></i><i style="background:#eab308"></i><i style="background:#22c55e"></i></div>
+    <div class="body sm">4625 · 203.0.113.10 · ayse<br>4625 · 203.0.113.10 · ayse<br>4625 · 203.0.113.10 · ayse<br><span class="ok2">4624 · 203.0.113.10 · ayse</span><br><span class="q">→ Aynı kaynaktan başarılı giriş: şifre bulunmuş olabilir.</span></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">5 / 8</span></span></div>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="kicker">Üç alan birlikte okununca</div>
+  <h2>3 desen <span class="accent">ortaya çıkar.</span></h2>
+  <div class="errs">
+    <div class="err pat"><div class="x">1</div><div><h3>Brute force<small>tek hesap</small></h3><p>Tek hesaba çok sayıda deneme. Çoğunlukla 0xC000006A; kilit ilkesi varsa hesap kilitlenir, Event ID 4740 düşer.</p></div></div>
+    <div class="err pat"><div class="x">2</div><div><h3>Password spraying<small>tek kaynak</small></h3><p>Bir kaynaktan çok sayıda hesaba birer ikişer deneme. Kilit eşiğinin altında kalır: kaynak IP başına <b>farklı hesap sayısına</b> bakın.</p></div></div>
+    <div class="err pat"><div class="x">3</div><div><h3>Kullanıcı adı taraması<small>0xC0000064</small></h3><p>"Böyle bir kullanıcı yok" kodunun yoğunlaşması. Saldırgan hangi hesapların var olduğunu öğreniyor.</p></div></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">6 / 8</span></span></div>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="kicker">2 dakikalık test</div>
+  <h2 class="one">4625'ler <span class="accent">yazılıyor mu?</span></h2>
+  <div class="term">
+    <div class="bar"><i style="background:#ef4444"></i><i style="background:#eab308"></i><i style="background:#22c55e"></i></div>
+    <div class="body sm">&gt; auditpol /get /subcategory:"Logon"<br><span class="ok2">  Logon        Success and Failure</span><br><span class="q">→ "Failure" yoksa 4625 hiç yazılmaz.</span></div>
+  </div>
+  <div class="errs" style="margin-top:36px">
+    <div class="err"><div class="x">?</div><div><h3>Loglar merkeze geliyor mu?</h3><p>Kayıt, girişin denendiği makinede kalır. İnternete açık ve RDP sunucularınınki de toplanmalı.</p></div></div>
+  </div>
+  <div class="test"><div class="ok">✓</div><div><h3>Tek soru</h3><p>Son 24 saatte 10'dan fazla farklı hesabı deneyen bir IP var mı? Dakikalar içinde söyleyebilir misiniz?</p></div></div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">7 / 8</span></span></div>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="kicker">Özet</div>
+  <h2>4625'i <span class="accent">böyle okuyun.</span></h2>
+  <div class="rows sum">
+    <div class="row"><div class="k">Neden?</div><div class="v"><b>Sub Status</b> · 0xC000006A, 0xC0000064, 0xC0000234</div></div>
+    <div class="row"><div class="k">Nasıl?</div><div class="v"><b>Logon Type</b> · 2, 3, 10</div></div>
+    <div class="row"><div class="k">Nereden?</div><div class="v"><b>IpAddress</b> ve <b>WorkstationName</b></div></div>
+    <div class="row"><div class="k">Alarm</div><div class="v">Bir dizi 4625'in ardından aynı kaynaktan <b>4624</b></div></div>
+  </div>
+  <div class="cta">
+    <h3>Event ID 4625 rehberi</h3>
+    <p>Kodların tam tablosu, örnek kayıt ve tespit sorguları. Bağlantı ilk yorumda.</p>
+    <div class="url sm">logsiem.com/event-id/4625-basarisiz-oturum-acma</div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">8 / 8</span></span></div>
+</section>
+
+<script>
+  // ?p=3 → yalnız o sayfayı göster (PNG önizleme için)
+  const p = new URLSearchParams(location.search).get('p');
+  if (p) document.querySelectorAll('.slide').forEach((s, i) => { if (String(i + 1) !== p) s.style.display = 'none'; });
+</script>
+</body>
+</html>
