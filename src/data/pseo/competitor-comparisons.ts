@@ -2,6 +2,7 @@ import { SEOData } from '../programmatic-seo';
 
 export const competitorComparisonPages: Record<string, SEOData> = {
   "logsign-siem-vs-acklog": {
+    publishedAt: "2026-06-16",
     title: "Logsign SIEM vs ACKLOG – Yerli SIEM Karşılaştırması 2026 | ACKLOG",
     description: "Logsign SIEM ile ACKLOG karşılaştırması. EPS performansı, maliyet, uyum raporlama ve mimari farkları.",
     badge: "Yerli Karşılaştırma",
@@ -22,6 +23,7 @@ export const competitorComparisonPages: Record<string, SEOData> = {
     ]
   },
   "cryptosim-vs-acklog": {
+    publishedAt: "2026-06-16",
     title: "CryptoSIM vs ACKLOG – SIEM Karşılaştırması 2026 | ACKLOG",
     description: "Crypttech CryptoSIM ile ACKLOG SIEM karşılaştırması. Performans, maliyet ve özellik farkları.",
     badge: "Yerli Karşılaştırma",
@@ -41,6 +43,7 @@ export const competitorComparisonPages: Record<string, SEOData> = {
     ]
   },
   "fortilogger-vs-acklog": {
+    publishedAt: "2026-06-16",
     title: "Fortilogger vs ACKLOG – Log Yönetimi Karşılaştırması | ACKLOG",
     description: "Fortilogger ile ACKLOG karşılaştırması. Log toplama, sıkıştırma, korelasyon ve uyum farkları.",
     badge: "Yerli Karşılaştırma",
@@ -60,6 +63,7 @@ export const competitorComparisonPages: Record<string, SEOData> = {
     ]
   },
   "infraskope-vs-acklog": {
+    publishedAt: "2026-06-16",
     title: "Infraskope SIEM vs ACKLOG – SIEM Karşılaştırması | ACKLOG",
     description: "Karmasis Infraskope SIEM Server ile ACKLOG karşılaştırması. Performans ve özellik farkları.",
     badge: "Yerli Karşılaştırma",
@@ -77,6 +81,7 @@ export const competitorComparisonPages: Record<string, SEOData> = {
     faqs: [{ question: "Infraskope'dan ACKLOG'a geçiş yapılabilir mi?", answer: "Evet, ACKLOG profesyonel servis ekibi migrasyon desteği sunmaktadır." }]
   },
   "logalarm-vs-acklog": {
+    publishedAt: "2026-06-16",
     title: "LogAlarm vs ACKLOG – SIEM+ Karşılaştırması | ACKLOG",
     description: "OrianaSOFT LogAlarm SIEM+ ile ACKLOG karşılaştırması. Log merkezileştirme ve SIEM farkları.",
     badge: "Yerli Karşılaştırma",
@@ -94,6 +99,7 @@ export const competitorComparisonPages: Record<string, SEOData> = {
     faqs: [{ question: "LogAlarm ile ACKLOG arasındaki temel fark nedir?", answer: "LogAlarm log merkezileştirme odaklıdır, ACKLOG ise log yönetiminin ötesinde gelişmiş korelasyon, UEBA ve otomatik müdahale sunan kapsamlı bir SIEM platformudur." }]
   },
   "scopsoc-vs-acklog": {
+    publishedAt: "2026-06-16",
     title: "ScopSOC vs ACKLOG – SOC Platformu Karşılaştırması | ACKLOG",
     description: "Netsecure ScopSOC ile ACKLOG karşılaştırması. SOC operasyonları, SIEM ve otomasyon farkları.",
     badge: "Yerli Karşılaştırma",
@@ -111,6 +117,7 @@ export const competitorComparisonPages: Record<string, SEOData> = {
     faqs: [{ question: "ScopSOC ve ACKLOG birlikte kullanılabilir mi?", answer: "ACKLOG, SOC operasyonlarının tüm ihtiyaçlarını tek platformda karşılar. Ayrı bir SOC yönetim aracına gerek kalmaz." }]
   },
   "coslat-vs-acklog": {
+    publishedAt: "2026-06-16",
     title: "COSLAT Log Server vs ACKLOG – Log Yönetimi Karşılaştırması | ACKLOG",
     description: "BG-TEK COSLAT Log Server ile ACKLOG karşılaştırması. Log toplama ve güvenlik izleme farkları.",
     badge: "Yerli Karşılaştırma",
@@ -128,6 +135,7 @@ export const competitorComparisonPages: Record<string, SEOData> = {
     faqs: [{ question: "COSLAT'tan ACKLOG'a geçiş yapılabilir mi?", answer: "Evet, ACKLOG Syslog ve diğer log kaynaklarını doğrudan destekler. Geçiş sürecinde mevcut log kaynakları kolayca ACKLOG'a yönlendirilir." }]
   },
   "cryptolog-vs-acklog": {
+    publishedAt: "2026-06-16",
     title: "CryptoLog vs ACKLOG – Log Yönetimi Karşılaştırması | ACKLOG",
     description: "Crypttech CryptoLog ile ACKLOG karşılaştırması. Log toplama, sıkıştırma ve uyum farkları.",
     badge: "Yerli Karşılaştırma",
@@ -145,6 +153,7 @@ export const competitorComparisonPages: Record<string, SEOData> = {
     faqs: [{ question: "CryptoLog ve CryptoSIM birlikte mi kullanılır?", answer: "Crypttech ekosisteminde CryptoLog (log) + CryptoSIM (SIEM) ayrı ürünlerdir. ACKLOG ise her iki fonksiyonu tek platformda sunar." }]
   },
   "labris-log-vs-acklog": {
+    publishedAt: "2026-06-16",
     title: "Labris LOG vs ACKLOG – Log Yönetimi Karşılaştırması | ACKLOG",
     description: "Labris LOG ile ACKLOG karşılaştırması. Log toplama, uyum ve güvenlik izleme farkları.",
     badge: "Yerli Karşılaştırma",
@@ -162,6 +171,7 @@ export const competitorComparisonPages: Record<string, SEOData> = {
     faqs: [{ question: "Labris firewall logları ACKLOG'a aktarılabilir mi?", answer: "Evet, Labris firewall logları Syslog üzerinden ACKLOG'a doğrudan aktarılabilir." }]
   },
   "sonlogger-vs-acklog": {
+    publishedAt: "2026-06-16",
     title: "Sonlogger vs ACKLOG – Log Yönetimi Karşılaştırması | ACKLOG",
     description: "Sonlogger ile ACKLOG karşılaştırması. Log toplama, raporlama ve SIEM farkları.",
     badge: "Yerli Karşılaştırma",
@@ -179,6 +189,7 @@ export const competitorComparisonPages: Record<string, SEOData> = {
     faqs: [{ question: "Sonlogger'dan ACKLOG'a geçiş yapılabilir mi?", answer: "Evet, mevcut log kaynaklarınız Syslog üzerinden ACKLOG'a kolayca yönlendirilir." }]
   },
   "soplog-vs-acklog": {
+    publishedAt: "2026-06-16",
     title: "Soplog vs ACKLOG – Log Yönetimi Karşılaştırması | ACKLOG",
     description: "Soplog ile ACKLOG karşılaştırması. Log toplama, saklama ve güvenlik izleme farkları.",
     badge: "Yerli Karşılaştırma",
@@ -196,6 +207,7 @@ export const competitorComparisonPages: Record<string, SEOData> = {
     faqs: [{ question: "Soplog ve ACKLOG aynı log kaynaklarını destekler mi?", answer: "Evet, her iki ürün de Syslog, WMI ve API tabanlı log toplama yöntemlerini destekler." }]
   },
   "logsign-soar-vs-acklog": {
+    publishedAt: "2026-06-16",
     title: "Logsign SOAR vs ACKLOG – Güvenlik Otomasyonu Karşılaştırması | ACKLOG",
     description: "Logsign SOAR ile ACKLOG SOAR entegrasyonu karşılaştırması. Otomasyon ve olay müdahale farkları.",
     badge: "Yerli Karşılaştırma",
