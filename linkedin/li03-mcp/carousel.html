@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Loglarınıza Türkçe soru sorabilir misiniz?</title>
+<style>
+  @page { size: 1080px 1350px; margin: 0; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body { margin: 0; padding: 0; background: #020617; }
+  body { font-family: "Segoe UI", sans-serif; color: #f8fafc; }
+
+  .slide {
+    width: 1080px; height: 1350px; position: relative; overflow: hidden;
+    break-after: page; page-break-after: always;
+    padding: 92px 88px 170px; display: flex; flex-direction: column;
+    background:
+      radial-gradient(900px 720px at 105% -5%, rgba(56, 189, 248, 0.20), transparent 62%),
+      radial-gradient(820px 720px at -5% 105%, rgba(129, 140, 248, 0.18), transparent 62%),
+      #020617;
+  }
+  .slide::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.055) 1px, transparent 1px);
+    background-size: 54px 54px;
+  }
+  .slide > * { position: relative; }
+
+  .kicker {
+    align-self: flex-start; display: inline-flex; align-items: center; gap: 14px;
+    padding: 12px 28px; border-radius: 999px;
+    border: 2px solid rgba(56, 189, 248, 0.5); background: rgba(15, 23, 42, 0.85);
+    box-shadow: 0 0 34px rgba(56, 189, 248, 0.25);
+    font-weight: 700; font-size: 28px; letter-spacing: 0.06em; color: #7dd3fc; text-transform: uppercase;
+  }
+  h1 { font-weight: 900; font-size: 96px; line-height: 1.02; margin: 46px 0 0; letter-spacing: -0.01em; }
+  h2 { font-weight: 900; font-size: 76px; line-height: 1.06; margin: 40px 0 0; letter-spacing: -0.01em; }
+  .accent { color: #38bdf8; text-shadow: 0 0 40px rgba(56, 189, 248, 0.45); }
+  .lead { font-size: 37px; line-height: 1.42; color: #cbd5e1; margin: 34px 0 0; }
+  .src { font-size: 26px; color: #64748b; margin-top: 22px; }
+  .mono { font-family: Consolas, monospace; }
+
+  .card {
+    background: rgba(15, 23, 42, 0.9); border: 2px solid rgba(56, 189, 248, 0.28);
+    border-radius: 28px; padding: 34px 38px;
+  }
+  .card h3 { margin: 0 0 12px; font-size: 36px; font-weight: 800; color: #f8fafc; }
+  .card p { margin: 0; font-size: 32px; line-height: 1.4; color: #cbd5e1; }
+  .card .tag { font-size: 24px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; margin-bottom: 10px; }
+
+  .footer {
+    position: absolute; left: 88px; right: 88px; bottom: 62px;
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 26px; border-top: 2px solid rgba(148, 163, 184, 0.18);
+    font-size: 28px; color: #94a3b8;
+  }
+  .brand { font-weight: 800; letter-spacing: 0.1em; color: #e2e8f0; }
+  .brand i { font-style: normal; color: #38bdf8; }
+  .pg { font-family: Consolas, monospace; color: #64748b; margin-left: 22px; }
+
+  /* 1 kapak */
+  .trio { margin-top: auto; display: flex; flex-direction: column; gap: 26px; }
+  .trio div { display: flex; align-items: center; gap: 36px; }
+  .trio b {
+    width: 170px; font-size: 168px; line-height: 1; font-weight: 900; text-align: center;
+    color: #38bdf8; text-shadow: 0 0 50px rgba(56, 189, 248, 0.55);
+  }
+  .trio span { font-size: 52px; font-weight: 800; color: #f8fafc; }
+  .trio small { display: block; font-size: 30px; font-weight: 500; color: #94a3b8; margin-top: 4px; }
+  .swipe { color: #7dd3fc; font-weight: 700; }
+
+  /* 2 kapsam */
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 40px; }
+  .tile {
+    display: flex; align-items: center; gap: 20px; padding: 20px 28px; border-radius: 24px;
+    background: rgba(15, 23, 42, 0.9); border: 2px solid rgba(129, 140, 248, 0.3);
+    font-size: 33px; font-weight: 700;
+  }
+  .tile .dot { width: 18px; height: 18px; border-radius: 50%; background: #38bdf8; box-shadow: 0 0 18px #38bdf8; flex: none; }
+  .quote {
+    margin-top: 38px; padding: 30px 36px; border-left: 8px solid #38bdf8; border-radius: 0 24px 24px 0;
+    background: rgba(56, 189, 248, 0.08); font-size: 32px; line-height: 1.42; color: #e2e8f0;
+  }
+
+  /* 3 süre */
+  .big { font-size: 250px; font-weight: 900; line-height: 0.9; margin-top: 40px; color: #38bdf8; text-shadow: 0 0 70px rgba(56, 189, 248, 0.55); }
+  .big small { font-size: 96px; color: #f8fafc; text-shadow: none; margin-left: 18px; }
+  .stack { display: flex; flex-direction: column; gap: 22px; margin-top: 44px; }
+  .formula {
+    margin-top: auto; padding: 26px 32px; border-radius: 22px; background: rgba(2, 6, 23, 0.9);
+    border: 2px dashed rgba(251, 191, 36, 0.55); font-size: 31px; color: #fde68a; line-height: 1.4;
+  }
+
+  /* 4 parçalar */
+  .parts { display: flex; flex-direction: column; gap: 24px; margin-top: 48px; }
+  .part {
+    display: flex; align-items: center; gap: 32px; padding: 28px 34px; border-radius: 28px;
+    background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(56, 189, 248, 0.28);
+  }
+  .num {
+    flex: none; width: 92px; height: 92px; border-radius: 50%; display: grid; place-items: center;
+    font-size: 50px; font-weight: 900; color: #020617; background: linear-gradient(135deg, #38bdf8, #818cf8);
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.45);
+  }
+  .part p { margin: 0; font-size: 37px; line-height: 1.3; font-weight: 700; }
+  .part p small { display: block; font-size: 28px; font-weight: 500; color: #94a3b8; margin-top: 6px; }
+
+  /* 5 kaynaklar */
+  .rows { display: flex; flex-direction: column; gap: 18px; margin-top: 46px; }
+  .row {
+    display: grid; grid-template-columns: 330px 1fr; gap: 26px; align-items: center;
+    padding: 24px 30px; border-radius: 24px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(148, 163, 184, 0.18);
+  }
+  .row .k { font-size: 33px; font-weight: 800; color: #38bdf8; }
+  .row .v { font-size: 30px; line-height: 1.35; color: #e2e8f0; }
+  .row .v b { color: #f8fafc; }
+  .pill { display: inline-block; min-width: 46px; padding: 2px 12px; margin-right: 6px; border-radius: 999px; background: rgba(56, 189, 248, 0.18); color: #7dd3fc; font-weight: 800; font-size: 26px; text-align: center; }
+
+  /* 6 soru */
+  .term {
+    margin-top: 44px; border-radius: 26px; overflow: hidden; border: 2px solid rgba(56, 189, 248, 0.35);
+    background: rgba(2, 6, 23, 0.95); box-shadow: 0 0 60px rgba(56, 189, 248, 0.18);
+  }
+  .term .bar { display: flex; gap: 12px; padding: 18px 24px; background: rgba(15, 23, 42, 0.95); }
+  .term .bar i { width: 18px; height: 18px; border-radius: 50%; display: block; }
+  .term .body { padding: 30px 36px 34px; font-family: Consolas, monospace; font-size: 40px; line-height: 1.45; }
+  .term .body .q { color: #fbbf24; }
+  .chain { display: flex; flex-direction: column; align-items: stretch; margin-top: 38px; }
+  .link {
+    padding: 20px 30px; border-radius: 22px; background: rgba(15, 23, 42, 0.92);
+    border: 2px solid rgba(129, 140, 248, 0.38); font-size: 34px; font-weight: 800; text-align: center;
+  }
+  .via { text-align: center; font-size: 26px; color: #94a3b8; padding: 8px 0; }
+  .via::before { content: "↓  "; color: #38bdf8; font-weight: 900; }
+
+  /* 7 hatalar */
+  .errs { display: flex; flex-direction: column; gap: 26px; margin-top: 50px; }
+  .err { display: flex; gap: 30px; padding: 32px 36px; border-radius: 28px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(248, 113, 113, 0.35); }
+  .x { flex: none; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; font-size: 44px; font-weight: 900; color: #fff; background: #ef4444; box-shadow: 0 0 26px rgba(239, 68, 68, 0.5); }
+  .err h3 { margin: 4px 0 10px; font-size: 38px; font-weight: 800; }
+  .err p { margin: 0; font-size: 30px; line-height: 1.4; color: #cbd5e1; }
+
+  .test { display: flex; gap: 30px; margin-top: auto; padding: 32px 36px; border-radius: 28px; background: rgba(34, 197, 94, 0.08); border: 2px dashed rgba(110, 231, 183, 0.55); }
+  .ok { flex: none; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; font-size: 44px; font-weight: 900; color: #022c22; background: #6ee7b7; box-shadow: 0 0 26px rgba(110, 231, 183, 0.45); }
+  .test h3 { margin: 4px 0 10px; font-size: 38px; font-weight: 800; color: #6ee7b7; }
+  .test p { margin: 0; font-size: 31px; line-height: 1.4; color: #d1fae5; }
+
+  /* 8 kapanış */
+  .note { margin-top: 40px; border-color: rgba(251, 191, 36, 0.5); }
+  .note .tag { color: #fbbf24; }
+  .cta {
+    margin-top: auto; padding: 40px 42px; border-radius: 30px;
+    background: linear-gradient(135deg, #0284c7, #4f46e5); box-shadow: 0 0 70px rgba(56, 189, 248, 0.35);
+  }
+  .cta h3 { margin: 0; font-size: 50px; font-weight: 900; }
+  .cta p { margin: 14px 0 0; font-size: 32px; line-height: 1.4; color: #e0f2fe; }
+  .cta .url { margin-top: 22px; font-family: Consolas, monospace; font-size: 36px; font-weight: 700; color: #fff; }
+  .legal { font-size: 25px; color: #64748b; margin-top: 24px; }
+
+  /* li02 ekleri */
+  .slide > * { flex-shrink: 0; } /* sığmayan içerik sessizce ezilmesin, taşma önizlemede görünsün */
+  h2.one { font-size: 68px; }
+  .trio b { font-size: 150px; }
+  .codes .row { grid-template-columns: 290px 1fr; padding: 20px 30px; }
+  .codes .row .k { font-family: Consolas, monospace; font-size: 34px; }
+  .codes .row.hot { border-color: rgba(56, 189, 248, 0.55); background: rgba(56, 189, 248, 0.08); }
+  .status { margin-top: 30px; font-size: 31px; line-height: 1.4; color: #cbd5e1; }
+  .status b { font-family: Consolas, monospace; color: #fde68a; }
+  .types { gap: 18px; margin-top: 40px; }
+  .types .part { padding: 22px 32px; }
+  .types .num { font-size: 46px; }
+  .pat { border-color: rgba(251, 191, 36, 0.4); }
+  .pat .x { background: linear-gradient(135deg, #f59e0b, #ef4444); box-shadow: 0 0 26px rgba(245, 158, 11, 0.45); font-size: 38px; }
+  .pat h3 small { font-size: 26px; font-weight: 600; color: #fbbf24; margin-left: 10px; }
+  .term .body.sm { font-size: 31px; }
+  .term .body .ok2 { color: #6ee7b7; }
+  .sum { display: flex; flex-direction: column; gap: 18px; margin-top: 44px; }
+  .sum .row { grid-template-columns: 210px 1fr; }
+  .cta .url.sm { font-size: 29px; }
+
+  /* li03 ekleri */
+  .chat { margin-top: auto; display: flex; flex-direction: column; gap: 22px; }
+  .bubble {
+    align-self: flex-start; max-width: 860px; padding: 28px 34px; border-radius: 30px 30px 30px 8px;
+    background: rgba(56, 189, 248, 0.14); border: 2px solid rgba(56, 189, 248, 0.45);
+    font-size: 38px; line-height: 1.35; font-weight: 700; color: #f8fafc;
+  }
+  .bubble small { display: block; font-size: 24px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; margin-bottom: 10px; }
+  .term.q2 .body { font-size: 30px; }
+  .term .body .dim { color: #64748b; }
+  .roles { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-top: 34px; }
+  .role { padding: 22px 22px; border-radius: 22px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(129, 140, 248, 0.35); }
+  .role b { display: block; font-size: 30px; color: #38bdf8; }
+  .role span { display: block; font-size: 25px; line-height: 1.35; color: #cbd5e1; margin-top: 6px; }
+  .flow .part { padding: 22px 30px; }
+  .flow .part p { font-size: 34px; }
+  .cmp { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 40px; }
+  .cmp .card h3 { font-size: 34px; }
+  .cmp .card p { font-size: 28px; }
+  .cmp .card .who { margin-top: 18px; font-size: 26px; font-weight: 800; color: #fbbf24; }
+  .qa { display: flex; flex-direction: column; gap: 18px; margin-top: 36px; }
+  .qa .bad { border-color: rgba(248, 113, 113, 0.45); }
+  .qa .bad .tag { color: #fca5a5; }
+  .qa .good { border-color: rgba(110, 231, 183, 0.5); }
+  .qa .good .tag { color: #6ee7b7; }
+  .qa .card p { font-size: 30px; }
+  .qa mark { background: none; color: #fbbf24; font-weight: 800; }
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+  .legend span { padding: 8px 18px; border-radius: 999px; background: rgba(251, 191, 36, 0.12); border: 2px solid rgba(251, 191, 36, 0.4); font-size: 25px; font-weight: 700; color: #fde68a; }
+  .checks { display: flex; flex-direction: column; gap: 16px; margin-top: 40px; }
+  .chk { display: flex; align-items: center; gap: 26px; padding: 22px 30px; border-radius: 24px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(110, 231, 183, 0.3); }
+  .chk .ok { width: 62px; height: 62px; font-size: 34px; }
+  .chk p { margin: 0; font-size: 33px; font-weight: 700; line-height: 1.3; }
+  .chk p small { display: block; font-size: 26px; font-weight: 500; color: #94a3b8; margin-top: 4px; }
+  .errs.notes { gap: 20px; margin-top: 40px; }
+  .notes .err { padding: 26px 32px; }
+  .notes .err h3 { font-size: 34px; }
+  .notes .err p { font-size: 28px; }
+  .notes .x { width: 66px; height: 66px; font-size: 36px; background: linear-gradient(135deg, #f59e0b, #ef4444); }
+  .notes .err { border-color: rgba(251, 191, 36, 0.35); }
+  .vid { margin-top: 40px; display: flex; gap: 30px; align-items: center; padding: 30px 34px; border-radius: 28px; background: rgba(239, 68, 68, 0.1); border: 2px solid rgba(248, 113, 113, 0.45); }
+  .vid .play { flex: none; width: 96px; height: 96px; border-radius: 26px; background: #ef4444; display: grid; place-items: center; box-shadow: 0 0 34px rgba(239, 68, 68, 0.45); }
+  .vid .play i { width: 0; height: 0; border-left: 34px solid #fff; border-top: 21px solid transparent; border-bottom: 21px solid transparent; margin-left: 8px; }
+  .vid h3 { margin: 0; font-size: 38px; font-weight: 900; }
+  .vid p { margin: 8px 0 0; font-size: 29px; line-height: 1.38; color: #fecaca; }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide">
+  <div class="kicker">SIEM · Yapay Zekâ · MCP</div>
+  <h1>Loglarınıza <span class="accent">Türkçe soru</span> sorabilir misiniz?</h1>
+  <div class="chat">
+    <div class="bubble"><small>Soru</small>Dün gece en çok hatalı giriş denemesi alan hesaplar hangileri?</div>
+    <div class="term q2">
+      <div class="bar"><i style="background:#ef4444"></i><i style="background:#eab308"></i><i style="background:#22c55e"></i></div>
+      <div class="body"><span class="dim"># asistanın yazdığı sorgu</span><br>EventID=4625<br>| agg count by TargetUserName, IpAddress<br>| sort - count | size 10</div>
+    </div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span class="swipe">Kaydırın →</span></div>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="kicker">MCP nedir?</div>
+  <h2>Yapay zekâ ile sistemler arasında <span class="accent">ortak bir bağlantı.</span></h2>
+  <div class="stack">
+    <div class="card"><div class="tag">Model Context Protocol</div><p>Yapay zekâ uygulamalarını veri kaynaklarına ve araçlara bağlamak için <b>açık bir standart.</b> Resmî belgeler onu bir USB-C girişine benzetiyor.</p></div>
+    <div class="card"><div class="tag">Kısa tarihçe</div><p>Anthropic <b>Kasım 2024</b>'te duyurdu. <b>Aralık 2025</b>'ten beri Linux Vakfı bünyesindeki Agentic AI Foundation çatısı altında.</p></div>
+  </div>
+  <div class="roles">
+    <div class="role"><b>Host</b><span>Kullandığınız yapay zekâ uygulaması</span></div>
+    <div class="role"><b>İstemci</b><span>Host'un her sunucu için açtığı bağlantı</span></div>
+    <div class="role"><b>Sunucu</b><span>Veriyi ve araçları sunan taraf: SIEM</span></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">2 / 8</span></span></div>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="kicker">Bir sorunun yolculuğu</div>
+  <h2>Soru Türkçe, sorgu <span class="accent">asistanın işi.</span></h2>
+  <div class="parts flow">
+    <div class="part"><div class="num">1</div><p>Siz Türkçe sorarsınız<small>"Dün gece en çok hatalı giriş alan hesaplar?"</small></p></div>
+    <div class="part"><div class="num">2</div><p>Asistan aracı seçer, sorguyu yazar<small>Olay kimliği, dönem ve gruplama dahil</small></p></div>
+    <div class="part"><div class="num">3</div><p>SIEM sorguyu kendi verisinde çalıştırır<small>Sonucu asistana döndürür</small></p></div>
+    <div class="part"><div class="num">4</div><p>Asistan sonucu Türkçe özetler<small>İsterseniz yazdığı sorguyu da görürsünüz</small></p></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">3 / 8</span></span></div>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="kicker">Ne değişir?</div>
+  <h2>Sorumluluk kalkmaz, <span class="accent">yer değiştirir.</span></h2>
+  <div class="cmp">
+    <div class="card"><div class="tag">Klasik yol</div><h3>Sorgu dili şart</h3><p>Sorgu dilini, olay kimliklerini ve alan adlarını bilmek gerekir.</p><div class="who">Sorumlu: sorguyu yazan</div></div>
+    <div class="card"><div class="tag">MCP ile</div><h3>Türkçe yeter</h3><p>Alan adlarını model sunucudan öğrenir, sorguyu kendisi yazar.</p><div class="who">Sorumlu: yanıtı kontrol eden</div></div>
+  </div>
+  <div class="quote">Bu yüzden asistanın yazdığı <b>sorguyu görebilmek</b> önemli. Özet bir başlangıçtır; karar ham kayda bakılarak verilir.</div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">4 / 8</span></span></div>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="kicker">İyi sorunun 4 parçası</div>
+  <h2>Dönem, kapsam, biçim, <span class="accent">kanıt.</span></h2>
+  <div class="qa">
+    <div class="card bad"><div class="tag">Zayıf</div><p>"Bir sorun var mı?"</p></div>
+    <div class="card good"><div class="tag">İyi</div><p>"<mark>Dün 22:00 ile 06:00 arasında</mark>, <mark>Windows sunucularında</mark> en çok 4625 alan <mark>ilk 10 hesabı kaynak IP'leriyle</mark> listele. <mark>Kullandığın sorguyu ve 3 örnek kaydı</mark> da göster."</p></div>
+  </div>
+  <div class="legend"><span>1 · Dönem</span><span>2 · Kapsam</span><span>3 · Çıktı biçimi</span><span>4 · Kanıt</span></div>
+  <p class="lead" style="font-size:31px;margin-top:30px">Bu dördü olan bir soru, ilk seferde doğru yanıta çok daha yakındır.</p>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">5 / 8</span></span></div>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="kicker">Bağlamadan önce</div>
+  <h2 class="one">SIEM tarafına <span class="accent">5 soru.</span></h2>
+  <div class="checks">
+    <div class="chk"><div class="ok">✓</div><p>Araçlar yalnız okuyor mu?<small>Model bir kuralı kapatamamalı, ayar değiştirememeli</small></p></div>
+    <div class="chk"><div class="ok">✓</div><p>Anahtar süreli mi?</p></div>
+    <div class="chk"><div class="ok">✓</div><p>Anahtar IP kısıtlı mı?<small>Yalnız izin verilen adreslerden çalışmalı</small></p></div>
+    <div class="chk"><div class="ok">✓</div><p>Tek tıkla iptal edilebiliyor mu?</p></div>
+    <div class="chk"><div class="ok">✓</div><p>Her çağrı loglanıyor mu?<small>Hangi çağrının yapıldığı sonradan denetlenebilmeli</small></p></div>
+  </div>
+  <p class="lead" style="font-size:31px;margin-top:28px">ACKLOG'un MCP bağlantısında beşi de var.</p>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">6 / 8</span></span></div>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="kicker">Sizin tarafınızda</div>
+  <h2 class="one">Akılda tutulacak <span class="accent">4 not.</span></h2>
+  <div class="errs notes">
+    <div class="err"><div class="x">1</div><div><h3>Sonuçlar yapay zekâ hizmetine gider</h3><p>Kimin hangi veriyi sorabileceğini veri politikanızla belirleyin.</p></div></div>
+    <div class="err"><div class="x">2</div><div><h3>Herkese ayrı anahtar</h3><p>Süreyi kısa, IP aralığını dar tutun. Anahtarı parola gibi saklayın.</p></div></div>
+    <div class="err"><div class="x">3</div><div><h3>Log satırını saldırgan da yazabilir</h3><p>Modelin log içeriğinden çıkardığı öneriyi körü körüne uygulamayın.</p></div></div>
+    <div class="err"><div class="x">4</div><div><h3>MCP kuralların yerini tutmaz</h3><p>Sürekli izleme ve alarm kurallarla yapılır; MCP soru sormak içindir.</p></div></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">7 / 8</span></span></div>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="kicker">Gerçek loglarla</div>
+  <h2>Nerede işe yarar?</h2>
+  <p class="lead">En çok <b>sabah kontrollerinde</b> ve bir olayın <b>ilk incelemesinde</b>. Sorgu dilini bilmeyen bir ekip arkadaşı da doğru soruyu sorabilir.</p>
+  <div class="vid"><div class="play"><i></i></div><div><h3>5 Ocak, YouTube'da</h3><p>ACKLOG'u Claude'a MCP ile bağladık, gerçek loglarla 6 soru sorduk.</p></div></div>
+  <div class="cta">
+    <h3>Kendi loglarınızla görün</h3>
+    <p>MCP sayfası ve canlı demo bağlantısı ilk yorumda.</p>
+    <div class="url">logsiem.com/mcp</div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">8 / 8</span></span></div>
+</section>
+
+<script>
+  // ?p=3 → yalnız o sayfayı göster (PNG önizleme için)
+  const p = new URLSearchParams(location.search).get('p');
+  if (p) document.querySelectorAll('.slide').forEach((s, i) => { if (String(i + 1) !== p) s.style.display = 'none'; });
+</script>
+</body>
+</html>
