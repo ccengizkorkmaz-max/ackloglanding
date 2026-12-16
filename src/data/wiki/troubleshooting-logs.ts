@@ -1,5 +1,7 @@
 export const troubleshootingLogsArticles = {
   "windows-event-id-4624-analizi-nasil-yapilir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Event ID 4624 Nedir? Logon Type Tablosu ve Örnek Log",
     description: "Windows Event ID 4624 (başarılı oturum açma) nedir? Logon Type 2, 3, 5 ve 10 tablosu, örnek log alanları, 4625 farkı ve şüpheli girişi ayırt etme.",
     content: `
@@ -73,6 +75,8 @@ Detailed Authentication Information:
 <p><strong>Soru:</strong> En riskli Logon Type hangisidir?<br/><strong>Cevap:</strong> Özellikle dış IP'lerden veya mesai dışı saatlerde gelen Logon Type 10 (RDP) ve beklenmedik sunucular arası Logon Type 3 (SMB/Ağ) bağlantıları siber saldırı tespiti açısından en yüksek öncelikle izlenmelidir.</p>`
   },
   "loglar-diskte-cok-yer-kapliyor-ne-yapmaliyim": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Loglar Diskte Çok Yer Kaplıyor! Disk Doluluk Sorunu ve Çözümü",
     description: "SIEM sistemlerinde disk doluluk sorunlarını giderme, log rotasyonu ve arşivleme stratejileri.",
     content: `
@@ -90,6 +94,8 @@ Detailed Authentication Information:
     `
   },
   "fortigate-syslog-gonderilemedi-hatasi-cozumu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Fortigate Syslog Gönderilemedi Hatası ve Çözüm Yolları",
     description: "Fortigate firewall loglarının SIEM dashboard'una düşmeme nedenleri ve adım adım debug rehberi.",
     content: `
@@ -111,6 +117,8 @@ Detailed Authentication Information:
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "linux-auth-log-bos-gorunuyor-neden": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Linux /var/log/auth.log Boş Görünüyor! Çözüm Rehberi",
     description: "Linux sunucularda kimlik doğrulama loglarının yazılmama sorunları ve rsyslog yapılandırması.",
     content: `
@@ -132,6 +140,8 @@ Detailed Authentication Information:
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "zaman-damgasi-dogrulamasi-basarisiz-hatasi-cozumu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-14",
     title: "Zaman Damgası Doğrulaması Başarısız Hatası ve Çözümü",
     description: "İmzalı ve zaman damgalı bir log doğrulanamıyorsa neden? Hash, damga, sertifika zinciri ve eksik gün kontrolleriyle 5651 log doğrulama hatalarının çözümü.",
     content: `
@@ -155,6 +165,8 @@ Detailed Authentication Information:
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "sql-injection-saldirisi-loglarda-nasil-gorunur": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SQL Injection Saldırısı Loglarda Nasıl Görünür? Analiz Rehberi",
     description: "Web sunucusu (IIS/Apache/Nginx) loglarında SQLi atak belirtilerini yakalama teknikleri.",
     content: `
@@ -177,6 +189,8 @@ Detailed Authentication Information:
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "siem-dashboard-yavas-yukleniyor-cozumu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Dashboard Yavaş Yükleniyor! Performans Optimizasyonu",
     description: "SIEM ekranlarındaki gecikmeleri giderme, indexleme ve arama hızlandırma stratejileri.",
     content: `
@@ -194,6 +208,8 @@ Detailed Authentication Information:
     `
   },
   "cisco-router-logging-buffered-komutu-calismiyor": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Cisco Router 'logging buffered' Komutu Çalışmıyor Mu?",
     description: "Cisco cihazlarda logları bellekten okuma sorunları ve doğru yapılandırma adımları.",
     content: `
@@ -214,6 +230,8 @@ Detailed Authentication Information:
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "eps-siniri-asildiginda-loglar-kaybolur-mu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "EPS Sınırı Aşıldığında Loglar Kaybolur Mu? Lisans Limitleri",
     description: "SIEM sistemlerinde EPS (Events Per Second) kısıtlamaları ve veri kaybını önleme yolları.",
     content: `
@@ -234,6 +252,8 @@ Detailed Authentication Information:
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "ssl-sertifikasi-guven-iliskisi-hatasi-cozumu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SSL Sertifikası Güven İlişkisi Hatası ve Web Log Analizi",
     description: "Https tabanlı sistemlerde sertifika hatalarının siber güvenlik ve loglama boyutu.",
     content: `

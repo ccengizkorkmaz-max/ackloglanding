@@ -1,5 +1,7 @@
 export const comparisonsAlternativesArticles = {
   "logsign-yerine-ne-kullanabilirim": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Logsign Yerine Ne Kullanabilirim? En İyi SIEM Alternatifleri",
     description: "Popüler SIEM çözümlerinden Logsign'a alternatif arayanlar için performans, maliyet ve kullanım kolaylığı analizi.",
     content: `
@@ -21,6 +23,8 @@ export const comparisonsAlternativesArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "qradar-cok-pahali-ne-yapmaliyim": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "QRadar Çok Pahalı Mı? Maliyeti Düşürme ve Alternatif Çözümler",
     description: "IBM QRadar'ın yüksek lisans ve donanım maliyetlerinden kurtulmak isteyen kurumlar için SIEM değişim rehberi.",
     content: `
@@ -42,6 +46,8 @@ export const comparisonsAlternativesArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "splunk-ucretsiz-versiyon-kisitlamalari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Splunk Ücretsiz Versiyon Kısıtlamaları ve Data Cap Sorunu",
     description: "Splunk Free (Ücretsiz) sürümünde karşılaşılan günlük veri sınırı ve özellik eksiklikleri.",
     content: `
@@ -63,6 +69,8 @@ export const comparisonsAlternativesArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "en-iyi-yerli-siem-yazilimi-hangisi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "En İyi Yerli SIEM Yazılımı Hangisi? Karşılaştırmalı İnceleme",
     description: "Türkiye pazarındaki yerli SIEM yazılımlarının (ACKLOG, Logsign, Berqnet vb.) artı ve eksi yönleri.",
     content: `
@@ -101,6 +109,8 @@ export const comparisonsAlternativesArticles = {
     `
   },
   "fortisiem-vs-manageengine-kiyaslamasi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "FortiSIEM vs ManageEngine EventLog Analyzer Kıyaslaması",
     description: "Global iki devin karşılaştırması: Güvenlik odaklı mı, yoksa kolaylık odaklı mı?",
     content: `
@@ -114,6 +124,8 @@ export const comparisonsAlternativesArticles = {
     `
   },
   "kendi-siem-sistemini-kurmak-open-source": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kendi SIEM Sistemini Kurmak (Open Source) Mantıklı Mı?",
     description: "ELK Stack (Elasticsearch, Logstash, Kibana) ile kendi SIEM yapınızı kurmanın maliyet ve risk analizi.",
     content: `
@@ -135,6 +147,8 @@ export const comparisonsAlternativesArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "bulut-tabanli-yerli-log-cozumleri-saas": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bulut Tabanlı Yerli Log Çözümleri (SaaS) Avantajları",
     description: "Sunucu yatırımı yapmadan, bulut üzerinden siber güvenlik ve log yönetimi yöntemleri.",
     content: `
@@ -156,6 +170,8 @@ export const comparisonsAlternativesArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "kucuk-isletmeler-icin-hafif-lightweight-siem": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Küçük İşletmeler İçin Hafif (Lightweight) SIEM Tavsiyeleri",
     description: "Kısıtlı bütçe ve az personeli olan kobiler için en uygun log yönetim stratejileri.",
     content: `
@@ -173,6 +189,8 @@ export const comparisonsAlternativesArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "yillik-lisansi-olmayan-log-yonetim-sistemleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Yıllık Lisansı Olmayan Log Yönetim Sistemleri (Perpetual Licensing)",
     description: "Kiralama modeli yerine 'Ömür Boyu' lisanslama sunan SIEM yazılımları analizi.",
     content: `
@@ -186,6 +204,8 @@ export const comparisonsAlternativesArticles = {
     `
   },
   "msp-hizmet-saglayicilar-icin-coklu-yonetimli-siem": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "MSP (Hizmet Sağlayıcılar) İçin Çoklu Yönetimli (Multi-tenant) SIEM",
     description: "Bilişim şirketlerinin müşterilerine SIEM hizmeti satması için gereken teknik altyapı rehberi.",
     content: `

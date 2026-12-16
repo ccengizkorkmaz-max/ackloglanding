@@ -1,5 +1,7 @@
 export const complianceGeneralArticles = {
   "verbis-kayit-zorunluluklari-nelerdir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "VERBİS Kayıt Zorunlulukları Nelerdir? (2026 Güncel Rehber)",
     description: "Kişisel Veri İşleme Envanteri ve VERBİS kayıt süreci öncesi teknik hazırlıklar.",
     content: `
@@ -21,6 +23,8 @@ export const complianceGeneralArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "kisisel-veri-ihlali-bildirim-formu-hazirlama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kişisel Veri İhlali Bildirim Formu ve 72 Saat Kuralı",
     description: "Veri sızıntısında Kurul'a yapılacak bildirimde logların rolü ve form doldurma rehberi.",
     content: `
@@ -38,6 +42,8 @@ export const complianceGeneralArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "kvkk-teknik-tedbirler-listesi-tam-rehber": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "KVKK Teknik Tedbirler Listesi: SIEM Neden Zorunlu?",
     description: "KVKK Kurulunun yayınladığı teknik tedbirler rehberindeki maddelerin BT analizi.",
     content: `
@@ -55,6 +61,8 @@ export const complianceGeneralArticles = {
     `
   },
   "sirket-ici-siber-guvenlik-politikasi-ornegi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Şirket İçi Siber Güvenlik Politikası Örneği ve Yazım Kuralları",
     description: "Kurumsal siber güvenlik yönergesi nasıl hazırlanır? Standartlar ve pratik şablonlar.",
     content: `
@@ -76,6 +84,8 @@ export const complianceGeneralArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "bilgi-guvenligi-farkindalik-egitimi-nasil-verilir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bilgi Güvenliği Farkındalık Eğitimi Nasıl Verilir?",
     description: "Personelin siber güvenlik bilincini artırmak için eğitim stratejileri ve içerik önerileri.",
     content: `
@@ -93,6 +103,8 @@ export const complianceGeneralArticles = {
     `
   },
   "veri-sizintisi-nasil-onlenir-dlp-ve-siem-rolu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Veri Sızıntısı Nasıl Önlenir? DLP ve SIEM'in Ortak Rolü",
     description: "Kritik verilerin dışarı kaçmasını engellemek için proaktif savunma stratejileri.",
     content: `
@@ -110,6 +122,8 @@ export const complianceGeneralArticles = {
     `
   },
   "calisanlarin-bilgisayarini-izlemek-yasal-mi-kvkk": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Çalışanların Bilgisayarını İzlemek Yasal mı? (KVKK ve İş Hukuku)",
     description: "Personel takibi yaparken uyulması gereken hukuki sınırlar ve mahremiyet kuralları.",
     content: `
@@ -131,6 +145,8 @@ export const complianceGeneralArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "kvkk-idari-para-cezalari-2026-analizi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "KVKK İdari Para Cezaları 2026: Riske Girmeye Değer mi?",
     description: "2026 yılı güncel KVKK ceza miktarları ve en çok ceza yenen maddelerin teknik analizi.",
     content: `
@@ -148,6 +164,8 @@ export const complianceGeneralArticles = {
     `
   },
   "iso-27001-belgesi-nasil-alinir-bt-rehberi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "ISO 27001 Belgesi Nasıl Alınır? BT ve Güvenlik Altyapısı",
     description: "Sertifikasyon sürecinde siber güvenlik altyapısının rolü ve denetim hazırlığı.",
     content: `
@@ -165,6 +183,8 @@ export const complianceGeneralArticles = {
     `
   },
   "kvkk-uyumlu-log-saklama-suresi-nedir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "KVKK Uyumlu Log Saklama Süresi Nedir? (2 Yıl Kuralı)",
     description: "Hangi log ne kadar saklanmalı? KVKK ve 5651 arasındaki süre farkları ve saklama stratejileri.",
     content: `
@@ -186,6 +206,8 @@ export const complianceGeneralArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "felaket-kurtarma-disaster-recovery-plani-bt": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Felaket Kurtarma (Disaster Recovery) Planı ve BT Stratejisi",
     description: "Deprem, yangın veya siber saldırı sonrası sistemleri hızla ayağa kaldırma rehberi.",
     content: `
@@ -203,6 +225,8 @@ export const complianceGeneralArticles = {
     `
   },
   "is-surekliligi-yonetimi-bcm-temelleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "İş Sürekliliği Yönetimi (BCM) Temelleri ve SIEM'in Rolü",
     description: "Operasyonel kesintilere karşı kurumsal direnç nasıl oluşturulur?",
     content: `
@@ -220,6 +244,8 @@ export const complianceGeneralArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "siber-sigorta-sartlari-ve-kapsami-neleri-icerir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Sigorta Şartları ve Kapsamı: Şirketinizi Dijital Risklerden Koruyun",
     description: "Siber sigorta poliçesi alırken istenen siber güvenlik standartları ve SIEM zorunluluğu.",
     content: `
@@ -237,6 +263,7 @@ export const complianceGeneralArticles = {
     `
   },
   "penetrasyon-sizma-testi-firmalari-nasil-secilir": {
+    publishedAt: "2026-12-16",
     title: "Penetrasyon (Sızma) Testi Firmaları ve Test Çeşitleri",
     description: "Whitebox, Blackbox ve Greybox sızma testleri arasındaki farklar ve seçim kriterleri.",
     content: `
@@ -258,6 +285,8 @@ export const complianceGeneralArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "zafiyet-tarama-vulnerability-scanning-araclari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Zafiyet Tarama (Vulnerability Scanning) Araçları ve Otomasyon",
     description: "Sistem açıkları saptanmadan siber saldırganlar tarafından kullanılmasın! Zafiyet yönetimi.",
     content: `
@@ -275,6 +304,8 @@ export const complianceGeneralArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "soc-as-a-service-hizmet-olarak-soc-avantajlari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SOC as a Service (Hizmet Olarak SOC) Avantajları: Neden Dış Kaynak?",
     description: "Kendi güvenlik merkezinizi kurmak mı, yoksa hizmet almak mı ekonomik?",
     content: `
@@ -296,6 +327,8 @@ export const complianceGeneralArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "siber-olay-mudahele-ekibi-some-kurulumu-yasal": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Olay Müdahale Ekibi (SOME) Kurulumu: Yasal Zorunluluklar",
     description: "Kamu ve kritik altyapılar için SOME timi nasıl kurulur? USOM ile koordinasyon.",
     content: `
@@ -317,6 +350,8 @@ export const complianceGeneralArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "ransomware-sonrasi-veri-kurtarma-ve-strateji": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Ransomware Sonrası Veri Kurtarma ve Soruşturma Stratejisi",
     description: "Dosyalarınız şifrelendiğinde ne yapmalısınız? Fidye ödemeden önce bu rehberi okuyun.",
     content: `
@@ -334,6 +369,8 @@ export const complianceGeneralArticles = {
     `
   },
   "siber-saldiri-sonrasi-yapilacaklar-listesi-bt": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Saldırı Sonrası Yapılacaklar Listesi: BT Ekipleri İçin Kritik Adımlar",
     description: "Sakin kalın! Bir saldırı sonrası adli analiz, temizlik ve yasal bildirim süreci.",
     content: `
@@ -351,6 +388,8 @@ export const complianceGeneralArticles = {
     `
   },
   "sirket-ici-siber-tatbikat-senaryolari-ve-hazirlik": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Şirket İçi Siber Tatbikat Senaryoları ve Ekiplerin Hazırlığı",
     description: "Savaşa barışta hazırlanın! Personel ve sistemlerin test edilmesi için tatbikat rehberi.",
     content: `

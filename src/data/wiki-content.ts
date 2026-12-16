@@ -1,3 +1,4 @@
+import type { PageDateFields } from '@/lib/page-dates';
 import { articles as baseArticles } from './wiki/base-articles';
 import { regulationArticles } from './wiki/regulations';
 import { solutionsCostsArticles } from './wiki/solutions-costs';
@@ -27,11 +28,11 @@ import { trendsFutureArticles } from './wiki/trends-future';
 import { templatesChecklistsArticles } from './wiki/templates-checklists';
 
 
-export const articles: Record<string, { 
-  title: string; 
-  description?: string; 
-  content: string; 
-  author?: { name: string; title: string; initials: string } 
+export const articles: Record<string, PageDateFields & {
+  title: string;
+  description?: string;
+  content: string;
+  author?: { name: string; title: string; initials: string }
 }> = {
   ...baseArticles,
   ...regulationArticles,

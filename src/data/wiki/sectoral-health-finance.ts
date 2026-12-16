@@ -1,5 +1,7 @@
 export const sectoralHealthFinanceArticles = {
   "hastane-bilgi-yonetim-sistemi-hbys-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Hastane Bilgi Yönetim Sistemi (HBYS) Loglama ve Siber Güvenlik Rehberi",
     description: "HBYS kayıtlarının güvenliği, kullanıcı erişim takibi ve Sağlık Bakanlığı siber güvenlik kriterleri için tam teknik rehber.",
     content: `
@@ -42,6 +44,8 @@ export const sectoralHealthFinanceArticles = {
     `
   },
   "saglik-bakanligi-siber-guvenlik-rehberi-uyumlulugu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Sağlık Bakanlığı Siber Güvenlik Rehberi Uyumluluğu ve SIEM Çözümleri",
     description: "Sağlık kuruluşları için zorunlu olan DDO ve Sağlık Bakanlığı siber güvenlik rehberi uyum süreçleri.",
     content: `
@@ -71,6 +75,8 @@ export const sectoralHealthFinanceArticles = {
     `
   },
   "hasta-verilerinin-guvenligi-icin-siem-kullanimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Hasta Verilerinin Güvenliği İçin SIEM Kullanımı: Rehber 2026",
     description: "Kişisel sağlık verilerinin (Özel nitelikli veri) KVKK kapsamında SIEM ile korunması.",
     content: `
@@ -88,6 +94,8 @@ export const sectoralHealthFinanceArticles = {
     `
   },
   "klinik-verilerin-kvkk-kapsamindaki-log-kayitlari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Klinik Verilerin KVKK Kapsamındaki Log Kayıtları ve Denetimi",
     description: "Klinik araştırmalar ve laboratuvar verilerinin yasal loglama zorunlulukları.",
     content: `
@@ -101,6 +109,8 @@ export const sectoralHealthFinanceArticles = {
     `
   },
   "laboratuvar-sistemleri-lis-ag-guvenligi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Laboratuvar Sistemleri (LIS) Ağ Güvenliği ve Analizör Loglama",
     description: "LIS ve tıbbi analizörler arasındaki veri trafiğinin siber güvenliği ve anomali tespiti.",
     content: `
@@ -118,6 +128,8 @@ export const sectoralHealthFinanceArticles = {
     `
   },
   "e-nabiz-entegrasyonu-guvenlik-kriterleri-ve-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "E-Nabız Entegrasyonu Güvenlik Kriterleri ve Log yönetimi",
     description: "Merkezi sağlık sistemleri (E-Nabız) ile veri paylaşırken uyulması gereken siber güvenlik rehberi.",
     content: `
@@ -139,6 +151,8 @@ export const sectoralHealthFinanceArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "tibbi-cihazlarin-iot-ag-trafigi-izleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Tıbbi Cihazların (IoT) Ağ Trafiği İzleme ve IoMT Güvenliği",
     description: "MR, Tomografi ve Termometre gibi tıbbi IoT cihazlarının siber saldırılara karşı korunması.",
     content: `
@@ -160,6 +174,8 @@ export const sectoralHealthFinanceArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "ozel-hastaneler-icin-en-iyi-siem-cozumu-hangisi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Özel Hastaneler İçin En İyi SIEM Çözümü Hangisi? Kapsamlı Karşılaştırma",
     description: "Sağlık sektörü regülasyonlarına tam uyumlu, maliyet etkin SIEM seçim rehberi.",
     content: `
@@ -177,6 +193,8 @@ export const sectoralHealthFinanceArticles = {
     `
   },
   "saglikta-veri-sizintisi-onleme-dlp-siem-entegrasyonu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Sağlıkta Veri Sızıntısı Önleme (DLP) ve SIEM Korelasyonu",
     description: "Hasta verilerini çalmaya yönelik sinsi girişimleri DLP ve SIEM ile nasıl durdurursunuz?",
     content: `
@@ -194,6 +212,8 @@ export const sectoralHealthFinanceArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "pacs-sistemleri-erisim-loglari-ve-goruntu-guvenligi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "PACS Sistemleri Erişim Logları ve Tıbbi Görüntü (DICOM) Güvenliği",
     description: "Radyolojik görüntülerin gizliliği ve PACS sunucularının güvenli log yönetimi.",
     content: `
@@ -215,6 +235,8 @@ export const sectoralHealthFinanceArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "bddk-log-yonetimi-tebligi-2026-analizi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "BDDK Log Yönetimi Tebliği 2026: Finans Sektörü İçin Teknik Rehber",
     description: "Bankacılık ve ödeme kuruluşları için 2026 yılı loglama ve siber güvenlik kriterleri analizi.",
     content: `
@@ -246,6 +268,8 @@ export const sectoralHealthFinanceArticles = {
     `
   },
   "bankacilikta-siber-olay-mudahale-surecleri-ve-log": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bankacılıkta Siber Olay Müdahale Süreçleri ve Adli Log Analizi",
     description: "Finansal bir saldırı anında (Fraud/Hacking) loglar üzerinden nasıl aksiyon alınır?",
     content: `
@@ -267,6 +291,8 @@ export const sectoralHealthFinanceArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "pci-dss-uyumlu-log-saklama-yontemleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "PCI-DSS Uyumlu Log Saklama Yöntemleri ve Ödeme Güvenliği",
     description: "Kredi kartı verisi işleyen kurumlar için global güvenlik standardı loglama teknikleri.",
     content: `
@@ -284,6 +310,8 @@ export const sectoralHealthFinanceArticles = {
     `
   },
   "kredi-karti-verisi-islem-loglama-zorunlulugu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kredi Kartı Verisi İşlem Loglama Zorunluluğu: Ne Tutulmalı?",
     description: "Ödeme altyapılarında kredi kartı verisinin maskelenmesi ve yasal loglama esasları.",
     content: `
@@ -305,6 +333,8 @@ export const sectoralHealthFinanceArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "swift-sistemleri-guvenlik-izleme-ve-cscf": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Swift Sistemleri Güvenlik İzleme ve SWIFT CSCF Uyum Standartları",
     description: "Uluslararası para transferi altyapısının (SWIFT) siber saldırılara karşı 7/24 izlenmesi.",
     content: `
@@ -322,6 +352,7 @@ export const sectoralHealthFinanceArticles = {
     `
   },
   "finans-sektoru-icin-gercek-zamanli-dolandiricilik-tespiti": {
+    publishedAt: "2026-12-16",
     title: "Finans Sektörü İçin Gerçek Zamanlı Dolandırıcılık (Fraud) Tespiti",
     description: "SIEM ve UEBA analitiği ile finansal sahteciliği saniyeler içinde yakalama rehberi.",
     content: `
@@ -343,6 +374,8 @@ export const sectoralHealthFinanceArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "mobil-bankacilik-uygulamasi-log-analizi-ve-guvenlik": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Mobil Bankacılık Uygulaması Log Analizi ve API Güvenliği",
     description: "Mobil şube üzerinden yapılan işlemlerin ve API çağrılarının siber izleme teknikleri.",
     content: `
@@ -364,6 +397,7 @@ export const sectoralHealthFinanceArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "araci-kurumlar-icin-spk-log-yonetimi-esaslari": {
+    publishedAt: "2026-12-16",
     title: "Aracı Kurumlar İçin SPK Log Yönetimi Esasları ve Uyumluluk Raporu",
     description: "Sermaye Piyasası Kurulu (SPK) denetimleri için gerekli loglama ve siber güvenlik teknikleri.",
     content: `
@@ -381,6 +415,7 @@ export const sectoralHealthFinanceArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "fintech-girisimleri-icin-bulut-tabanli-siem-kullanimi": {
+    publishedAt: "2026-12-16",
     title: "Fintech Girişimleri İçin Bulut Tabanlı SIEM Kullanımı: Avantajlar",
     description: "Hızlı büyüyen fintech şirketleri için yatırım maliyeti (CAPEX) gerektirmeyen Cloud SIEM çözümleri.",
     content: `
@@ -402,6 +437,8 @@ export const sectoralHealthFinanceArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "atm-aglari-siber-guvenlik-izleme-ve-skimming-tespiti": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "ATM Ağları Siber Güvenlik İzleme ve Fiziksel-Dijital Koruma",
     description: "Saha operasyonları için ATM güvenlik loglarının merkezi yönetimi ve saldırı tespiti.",
     content: `

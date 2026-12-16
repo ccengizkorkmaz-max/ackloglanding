@@ -1,5 +1,7 @@
 export const trendsOthersArticles = {
   "yapay-zeka-destekli-siem-ai-driven": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Yapay Zeka Destekli SIEM (AI-SIEM) 2026: Siber Güvenlikte Yeni Bir Çağ Başlıyor",
     description: "Yapay zeka siber savunmayı nasıl değiştiriyor? Yapay zeka destekli SIEM (AI-Driven) sistemlerinin otonom yetenekleri ve SOC ekiplerine katkısı.",
     content: `
@@ -23,6 +25,8 @@ export const trendsOthersArticles = {
     `
   },
   "makine-ogrenmesi-ile-anomali-tespiti": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Makine Öğrenmesi İle Anomali Tespiti: Görünmezi Görür Hale Gelin",
     description: "Siber güvenlikte davranışsal analiz devrimi. Makine öğrenmesi ile anomali tespiti nasıl çalışır? İstatistiksel modellerle tehdit avcılığı.",
     content: `
@@ -52,6 +56,8 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "ueba-kullanici-davranis-analizi-nedir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "UEBA Nedir? İçerideki Tehdidi (Insider Threat) Yakalamanın En Garanti Yolu",
     description: "Düşman kapıda değil, içeride olabilir. UEBA (Kullanıcı ve Varlık Davranış Analizi) nedir? Hesap ele geçirme saldırılarını durdurma teknikleri.",
     content: `
@@ -79,6 +85,8 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "bulut-tabanli-log-yonetimi-saas": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bulut Tabanlı Log Yönetimi (SaaS): Donanım Yatırımına Veda Edin",
     description: "SIEM altyapınızı buluta taşıyın. Bulut tabanlı log yönetimi (SaaS) avantajları, maliyet analizi ve güvenli arşivleme rehberi.",
     content: `
@@ -102,6 +110,8 @@ export const trendsOthersArticles = {
     `
   },
   "containers-ve-kubernetes-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kubernetes Loglama: Mikroservis Dünyasında Görünürlük Rehberi",
     description: "Konteyner yapılarınızdaki loglar uçup gitmesin. Containers ve Kubernetes loglama teknikleri: Sidecar vs DaemonSet karşılaştırması.",
     content: `
@@ -125,6 +135,8 @@ export const trendsOthersArticles = {
     `
   },
   "serverless-mimari-log-izleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Serverless Log İzleme: Sunucusuz Sistemlerde Güvenlik Boşluğu Bırakmayın",
     description: "AWS Lambda, Azure Functions ve Google Cloud Functions loglarını nasıl izlersiniz? Serverless mimari log izleme rehberi.",
     content: `
@@ -148,6 +160,8 @@ export const trendsOthersArticles = {
     `
   },
   "soar-guvenlik-otomasyonu-avantajlari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SOAR Avantajları: Siber Saldırılara Milisaniyeler İçinde Cevap Verin",
     description: "Analistlerin elini hızlandırın. SOAR (Security Orchestration, Automation and Response) avantajları ve SOC ekipleri için otomasyon rehberi.",
     content: `
@@ -171,6 +185,8 @@ export const trendsOthersArticles = {
     `
   },
   "zero-trust-mimarisinde-siem-in-rolu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Zero Trust Mimarisinde SIEM: 'Asla Güvenme, Her Zaman Logla!'",
     description: "Sıfır Güven (Zero Trust) stratejisinin kalbinde neden SIEM var? Zero Trust mimarisinde SIEM'in rolü ve görünürlük analizleri.",
     content: `
@@ -200,6 +216,8 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "multi-tenancy-siem-mimarisi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Multi-tenancy SIEM Mimarisi: Holdingler ve MSP'ler İçin Devrim",
     description: "Tek platformdan yüzlerce şubeyi veya müşteriyi yönetin. Multi-tenancy SIEM mimarisi avantajları ve veri izolasyonu teknikleri.",
     content: `
@@ -227,6 +245,8 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "api-tabanli-log-toplama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "API Tabanlı Log Toplama: Syslog Çağının Ötesine Geçin",
     description: "Modern bulut dünyasında veri çekme sanatı. API tabanlı log toplama teknikleri ve zengin veri analizi rehberi.",
     content: `
@@ -254,6 +274,8 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "siem-neden-yavas-calisiyor": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Neden Yavaş Çalışıyor? 5 Saniyede Dashboard Açma Rehberi",
     description: "Dashboardların dönen halkasından sıkıldınız mı? SIEM neden yavaş çalışıyor sorusuna 5 teknik çözüm ve optimizasyon yolları.",
     content: `
@@ -281,6 +303,8 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "log-kaybi-nasil-onlenir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Güvenlikte Log Kaybı Nasıl Önlenir? Hiçbir İz Kaybolmasın!",
     description: "Saldırgan logları silebilir ama sistemi silemez mi? Log kaybı nasıl önlenir? Buffer yönetimi ve yedekli loglama stratejileri.",
     content: `
@@ -310,6 +334,8 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "hangi-loglar-mutlaka-tutulmali": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Hangi Loglar Mutlaka Tutulmalı? Gereksiz Veriden Kurtulma Rehberi",
     description: "Diskinizde yer kalmadı mı? Hangi loglar mutlaka tutulmalı? Stratejik log toplama checklist'i ve maliyet tasarrufu yolları.",
     content: `
@@ -338,6 +364,7 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "log-veritabani-sismesi-cozumu": {
+    publishedAt: "2026-12-16",
     title: "Log Veritabanı Şişmesi Çözümü: 10 Kat Daha Fazla Veriyi Aynı Diskte Saklayın",
     description: "Disk bütçeniz tükendi mi? Log veritabanı şişmesi çözümü, veri sıkıştırma teknikleri ve arşivleme otomasyonu rehberi.",
     content: `
@@ -361,6 +388,8 @@ export const trendsOthersArticles = {
     `
   },
   "siem-eps-degerini-nasil-dusururum": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM EPS Değerini Nasıl Düşürürüm? Fatura Şoklarından Kurtulun",
     description: "EPS limitlerinizi verimli kullanın: SIEM EPS değerini nasıl düşürürüm? Gereksiz gürültüyü ezip gerçek alarmlara odaklanma yolları.",
     content: `
@@ -388,6 +417,8 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "ucretsiz-siem-yazilimlari-nelerdir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Ücretsiz SIEM Yazılımları Nelerdir? Bedava Güvenlik Mümkün mü?",
     description: "Açık kaynak dünyasının en iyi üyeleri. Ücretsiz SIEM yazılımları nelerdir? Wazuh, ELK ve Graylog karşılaştırmalı analizi.",
     content: `
@@ -415,6 +446,8 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "loglari-kac-yil-saklamaliyiz": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Logları Kaç Yıl Saklamalıyiz? 2026 Yasal Denetim Şartları",
     description: "KVKK ve 5651 kapsamında log tutma süreleri. Logları kaç yıl saklamalıyız? Dijital arşivleme kuralları ve cezai yaptırımlar rehberi.",
     content: `
@@ -443,6 +476,8 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "iis-loglari-neden-siem-e-dusmuyor": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "IIS Logları Neden SIEM'e Düşmüyor? İşte Kesin Çözüm Yolları",
     description: "Microsoft IIS web sunucusu izlemede hayati sorun giderme rehberi. IIS logları neden SIEM'e düşmüyor? Sık yaşanan 5 teknik hata.",
     content: `
@@ -470,6 +505,8 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "log-toplarken-bant-genisligi-kullanimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Log Toplarken Bant Genişliği Kullanımı: Ağınızı Korumaya Alın",
     description: "Uzak şubelerden log toplarken internetinizi yormayın. Log toplarken bant genişliği kullanımı nasıl azaltılır? Optimizasyon teknikleri rehberi.",
     content: `
@@ -497,6 +534,8 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "siem-kurulumunda-dikkat-edilmesi-gerekenler": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Kurulumunda Dikkat Edilmesi Gerekenler: Başarıya Giden 5 Adım",
     description: "SIEM projeniz neden başarısız olur? SIEM kurulumunda dikkat edilmesi gerekenler ve siber güvenlik yöneticileri için stratejik planlama.",
     content: `
@@ -525,6 +564,8 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "siber-guvenlik-uzmani-log-yonetimi-araclari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Güvenlik Uzmanı Log Yönetimi Araçları: Profesyonellerin Çantası",
     description: "Hacker avına çıkmadan önce bu araçları kurun. Siber güvenlik uzmanı log yönetimi araçları, analiz yazılımları ve terminal komutları listesi.",
     content: `
@@ -550,6 +591,8 @@ export const trendsOthersArticles = {
     `
   },
   "en-iyi-log-analiz-araclari-2026": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "En İyi Log Analiz Araçları 2026: Siber Güvenlikte Zirveyi Seçin",
     description: "Sektörün en yeni oyuncuları ve devleri karşı karşıya. En iyi log analiz araçları 2026 raporu ve kullanıcı deneyimi incelemeleri.",
     content: `
@@ -577,6 +620,8 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "ag-trafigi-izleme-ve-kayit-altina-alma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Ağ Trafiği İzleme ve Kayıt Altına Alma: Görünmeyen Düşmanı Yakalayın",
     description: "Network trafiğinizde neler olup bittiğini gerçekten biliyor musunuz? Ağ trafiği izleme ve kayıt altına alma teknikleri ile tam güvenlik.",
     content: `
@@ -600,6 +645,8 @@ export const trendsOthersArticles = {
     `
   },
   "bilisim-sistemleri-denetimi-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bilişim Sistemleri Denetimi Loglama: Denetçilerden Tam Puan Alın",
     description: "Bilişim deneticilerinin en çok sorduğu sorular ve cevapları. Bilişim sistemleri denetimi loglama maddeleri ve uyumluluk rehberi.",
     content: `
@@ -623,6 +670,8 @@ export const trendsOthersArticles = {
     `
   },
   "gelecegin-siem-teknolojileri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Geleceğin SIEM Teknolojileri: 10 Sene Sonra Siber Güvenlik Nasıl Olacak?",
     description: "Kuantum sonrası siber savunma ve otonom SOC merkezleri. Geleceğin SIEM teknolojileri ve yapay zeka tabanlı öngörü rehberi.",
     content: `

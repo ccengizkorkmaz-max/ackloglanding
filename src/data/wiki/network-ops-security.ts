@@ -1,5 +1,7 @@
 export const networkOpsSecurityArticles = {
   "ag-trafigi-izleme-araclari-network-sniffer": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Ağ Trafiği İzleme Araçları (Network Sniffer) ve Paket Analizi Rehberi",
     description: "Wireshark ötesinde profesyonel şüpheli trafik analizi yöntemleri, L7 görünürlük ve ağ güvenliği.",
     content: `
@@ -23,6 +25,8 @@ export const networkOpsSecurityArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "hangi-uygulama-interneti-yavaslatiyor": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Hangi Uygulama İnterneti Yavaşlatıyor? Bant Genişliği Analizi ve Çözüm",
     description: "Cloud backup mı yoksa gizli bir download mı? İnternet trafiği tespiti ve kullanıcı bazlı raporlama.",
     content: `
@@ -42,6 +46,8 @@ export const networkOpsSecurityArticles = {
     `
   },
   "anormal-trafik-artisi-tespiti": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Anormal Trafik Artışı Tespiti: Ağınızda DDoS saldırısı mı var?",
     description: "Saniyedeki paket sayısındaki (PPS) ani artışları anlama, botnet tespiti ve önleme stratejileri.",
     content: `
@@ -63,6 +69,8 @@ export const networkOpsSecurityArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "ic-agda-lan-port-taramasi-yapan-ip-bulma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "İç Ağda (LAN) Port Taraması Yapan IP'yi Bulma ve İzole Etme",
     description: "Bir cihazınız hacklendi ve diğerlerini mi tarıyor? Yanal hareket (Lateral Movement) tespiti ve güvenliği.",
     content: `
@@ -80,6 +88,8 @@ export const networkOpsSecurityArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "switch-loglarini-merkezi-bir-yerde-toplama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Switch Loglarını Merkezi Bir Yerde Toplama ve Analiz Rehberi",
     description: "Cisco, HP, Aruba switch loglarını Syslog ile SIEM'e çekme ve Omurga Güvenliği stratejileri.",
     content: `
@@ -101,6 +111,8 @@ export const networkOpsSecurityArticles = {
     `
   },
   "firewall-uzerinden-gecen-trafik-analizi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Firewall Üzerinden Geçen Trafik Analizi: Dropped vs Permitted",
     description: "Hangi kurallar en çok trafiğe neden oluyor? Kural optimizasyonu ve engellenen saldırıları görme.",
     content: `
@@ -122,6 +134,8 @@ export const networkOpsSecurityArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "wi-fi-sifresini-kimler-biliyor": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Wi-Fi Şifresini Kimler Biliyor? (Misafir Ağ Takibi ve Güvenlik Rehberi)",
     description: "Kurumsal kablosuz ağlarda izinsiz cihaz tespiti, Radius loglama ve güvenli Wi-Fi stratejileri.",
     content: `
@@ -143,6 +157,8 @@ export const networkOpsSecurityArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "bant-genisligi-bandwidth-raporlama-araclari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bant Genişliği (Bandwidth) Raporlama Araçları ve Kapasite Planlama",
     description: "İnternet hattınızı büyütmeli misiniz? Verilere dayalı karar verin ve maliyetleri düşürün.",
     content: `
@@ -164,6 +180,8 @@ export const networkOpsSecurityArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "dns-sorgularini-izleme-ve-engelleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "DNS Sorgularını İzleme ve Engelleme: Veri Kaçırma (Exfiltration) Tespiti",
     description: "Zararlı sitelere giden istekleri yakalayın, DNS tünelleme saldırılarını durdurun.",
     content: `
@@ -185,6 +203,8 @@ export const networkOpsSecurityArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "supheli-ip-adresleri-listesi-threat-intelligence": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Şüpheli IP Adresleri Listesi (Threat Intelligence) Nedir ve Nasıl Kullanılır?",
     description: "Siber istihbarat verileriyle sistemlerinizi nasıl korursunuz? Güncel zararlı IP takibi rehberi.",
     content: `
@@ -198,6 +218,8 @@ export const networkOpsSecurityArticles = {
     `
   },
   "bt-departmani-haftalik-faaliyet-raporu-ornegi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "BT Departmanı Haftalık Faaliyet Raporu Örneği ve Otomasyon Rehberi",
     description: "Yönetime sunabileceğiniz profesyonel bir örnek IT raporu dökümü ve otomasyon yöntemleri.",
     content: `
@@ -219,6 +241,8 @@ export const networkOpsSecurityArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "sistem-odasi-sicaklik-ve-nem-takibi-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Sistem Odası Sıcaklık ve Nem Takibi: Neden Loglanmalıdır? (Fiziksel Güvenlik)",
     description: "Fiziksel çevre birimlerini merkezi izleme sistemiyle takip etme ve sensör loglama önemi.",
     content: `
@@ -236,6 +260,8 @@ export const networkOpsSecurityArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "envanter-yonetimi-ve-yazilim-lisans-takibi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Envanter Yönetimi ve Yazılım Lisans Takibi Otomasyonu Rehberi",
     description: "Cihazlarda hangi yazılımlar yüklü? Manuel Excel takibine son verin, siber riski azaltın.",
     content: `
@@ -257,6 +283,8 @@ export const networkOpsSecurityArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "itil-sureclerinde-olay-yonetimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "ITIL Süreçlerinde Olay Yönetimi (Incident Management) ve SIEM Rolü",
     description: "Problemleri nasıl çözersiniz ve siber olaylara nasıl müdahale edersiniz? İş sürekliliği stratejileri.",
     content: `
@@ -280,6 +308,8 @@ export const networkOpsSecurityArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "servis-seviyesi-sozlesmesi-sla-takibi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Servis Seviyesi Sözleşmesi (SLA) Takibi Nasıl Yapılır? (BT Yönetim Rehberi)",
     description: "Hizmet sağlayıcılarınızın (ISP, Veri Merkezi vb.) performansını denetleme ve raporlama rehberi.",
     content: `
@@ -301,6 +331,8 @@ export const networkOpsSecurityArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "help-desk-performans-olcumu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Help Desk Performans Ölçümü ve Analitik Verilerle Yönetim",
     description: "BT destek ekibinizin başarısını rakamlarla ölçün, iş yükünü dengeleyin ve verimliliği artırın.",
     content: `
@@ -318,6 +350,8 @@ export const networkOpsSecurityArticles = {
     `
   },
   "sirket-ici-siber-guvenlik-butcesi-hazirlama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Şirket İçi Siber Güvenlik Bütçesi Hazırlama Rehberi ve Yönetimi Etkileme",
     description: "Bütçe onaylatmak için yönetime sunulacak veriler, risk analizleri ve ROI (Yatırım Getirisi) hesabı.",
     content: `
@@ -335,6 +369,8 @@ export const networkOpsSecurityArticles = {
     `
   },
   "siber-sigorta-yaptirmak-icin-gereken-sartlar": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Sigorta Yaptırmak İçin Gereken Şartlar ve Loglama Zorunluluğu",
     description: "Siber güvenliğinizi sigortalatırken aranan teknik kriterler ve SIEM/Loglama gereksinimleri.",
     content: `
@@ -356,6 +392,8 @@ export const networkOpsSecurityArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "bilgi-islem-denetim-listesi-checklist": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bilgi İşlem Denetim Listesi (Checklist) ve BT Özdenetim Rehberi",
     description: "Denetime girmeden önce yapmanız gereken teknik kontroller, şifre politikaları ve log denetimi.",
     content: `
@@ -374,6 +412,8 @@ export const networkOpsSecurityArticles = {
     `
   },
   "is-surekliligi-ve-felaket-kurtarma-senaryolari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "İş Sürekliliği ve Felaket Kurtarma (Disaster Recovery) Senaryoları Rehberi",
     description: "Sistemlerinizi en kötü duruma (Yangın, Deprem, Hacker) nasıl hazırlarsınız? Loglamanın rolü.",
     content: `

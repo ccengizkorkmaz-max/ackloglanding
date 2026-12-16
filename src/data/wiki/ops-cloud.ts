@@ -1,5 +1,7 @@
 export const opsCloudArticles = {
   "sunucu-cpu-kullanimi-alarmi-kurma-yontemleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Sunucu CPU Kullanımı Alarmı Kurma ve Performans İzleme",
     description: "İşlemci yükündeki anormal artışları saniyeler içinde fark edin. Alarm kurma ve aksiyon planı.",
     content: `
@@ -17,6 +19,8 @@ export const opsCloudArticles = {
     `
   },
   "disk-doluluk-orani-takibi-ve-otomatik-uyari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Disk Doluluk Oranı Takibi ve Otomatik Uyarı Sistemleri",
     description: "Disklerin dolması nedeniyle servis kesintisi yaşamayın! Akıllı kota yönetimi.",
     content: `
@@ -30,6 +34,8 @@ export const opsCloudArticles = {
     `
   },
   "ag-cihazlari-snmp-yapilandirmasi-ve-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Ağ Cihazları SNMP Yapılandırması ve Merkezi Loglama",
     description: "Switch, Router ve Firewall cihazlarından SNMP ile nasıl veri toplanır? Adım adım rehber.",
     content: `
@@ -47,6 +53,8 @@ export const opsCloudArticles = {
     `
   },
   "it-envanter-yonetimi-yazilimlari-ve-guvenlik": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "IT Envanter Yönetimi Yazılımları ve Siber Güvenlik İlişkisi",
     description: "Görmediğiniz şeyi koruyamazsınız! BT varlıklarını keşfetme ve loglama.",
     content: `
@@ -68,6 +76,8 @@ export const opsCloudArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "uzaktan-yonetim-araclari-guvenligi-anydesk-teamviewer": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Uzaktan Yönetim Araçları Güvenliği (AnyDesk, TeamViewer)",
     description: "Help Desk ekiplerinin kullandığı uzak bağlantı araçlarındaki siber riskler ve denetim.",
     content: `
@@ -89,6 +99,8 @@ export const opsCloudArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "bt-departmani-aylik-rapor-ornekleri-ve-metrikler": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "BT Departmanı Aylık Rapor Örnekleri ve Performans Metrikleri",
     description: "Yönetime sunulacak profesyonel BT raporu nasıl hazırlanır? Örnek şablonlar.",
     content: `
@@ -111,6 +123,7 @@ export const opsCloudArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "sistem-odasi-izleme-cozumleri-sicaklik-ve-nem": {
+    publishedAt: "2026-12-16",
     title: "Sistem Odası İzleme Çözümleri: Sıcaklık, Nem ve Erişim",
     description: "Dijital güvenliğin fiziksel bacağı: Veri merkezi (Data Center) izleme sistemleri.",
     content: `
@@ -128,6 +141,8 @@ export const opsCloudArticles = {
     `
   },
   "kesintisiz-guc-kaynagi-ups-log-izleme-ve-analiz": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kesintisiz Güç Kaynağı (UPS) Log İzleme ve Analiz Rehberi",
     description: "Elektrik kesintileri ve UPS akü sağlığını SIEM üzerinden takip etme.",
     content: `
@@ -149,6 +164,8 @@ export const opsCloudArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "yedekleme-backup-basarili-basarisiz-takibi-rehberi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Yedekleme (Backup) Başarılı/Başarısız Takibi ve Loglama",
     description: "Yedek aldığınızı sanmayın, emin olun! Yedekleme loglarının merkezi analizi.",
     content: `
@@ -162,6 +179,8 @@ export const opsCloudArticles = {
     `
   },
   "sunucu-uptime-suresi-hesaplama-ve-raporlama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Sunucu Uptime Süresi Hesaplama ve Raporlama Formülleri",
     description: "%99.9 Uptime nedir? Sunucu ayakta kalma süresini yasal raporlama.",
     content: `
@@ -179,6 +198,8 @@ export const opsCloudArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "aws-cloudwatch-log-yonetimi-ve-siem-entegrasyonu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "AWS CloudWatch Log Yönetimi ve SIEM Entegrasyonu",
     description: "Amazon Web Services üzerindeki bulut kaynaklarınızın (EC2, RDS) loglarını merkezileştirme.",
     content: `
@@ -200,6 +221,8 @@ export const opsCloudArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "azure-activity-logs-izleme-ve-guvenlik-analizi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Azure Activity Logs İzleme ve Güvenlik Analizi Rehberi",
     description: "Microsoft Azure üzerindeki her tıklamayı ve yetki değişimini nasıl loglarsınız?",
     content: `
@@ -217,6 +240,8 @@ export const opsCloudArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "google-cloud-logging-kurulumu-ve-siem-entegrasyonu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Google Cloud Logging Kurulumu ve SIEM Entegrasyonu",
     description: "GCP üzerindeki konteyner ve sunucu loglarını merkezi analize dahil etme.",
     content: `
@@ -238,6 +263,8 @@ export const opsCloudArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "bulut-guvenligi-riskleri-nelerdir-ve-nasil-onlenir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bulut Güvenliği Riskleri Nelerdir? (Top 10 Risk Analizi)",
     description: "Cloud computing dünyasındaki en büyük siber tehlikeler ve önleme stratejileri.",
     content: `
@@ -259,6 +286,8 @@ export const opsCloudArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "microsoft-365-guvenlik-skorunu-artirma-yollari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Microsoft 365 Güvenlik Skorunu (Secure Score) Artırma Yolları",
     description: "Office 365 ortamınızı siber saldırılara karşı zırhlayın! Güvenlik skorunu iyileştirme.",
     content: `
@@ -280,6 +309,8 @@ export const opsCloudArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "onedrive-paylasilan-dosya-takibi-ve-guvenlik": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "OneDrive Paylaşılan Dosya Takibi ve Veri Güvenliği Denetimi",
     description: "Şirket verilerinizin OneDrive linkleri üzerinden dışarı sızmasını nasıl engellersiniz?",
     content: `
@@ -293,6 +324,8 @@ export const opsCloudArticles = {
     `
   },
   "saas-platformlarinda-veri-guvenligi-ve-ueba": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SaaS Platformlarında Veri Güvenliği (Salesforce, Slack, Zoom)",
     description: "Bulut yazılımlarındaki kullanıcı davranışlarını analiz ederek veri kaçırmayı durdurun.",
     content: `
@@ -306,6 +339,8 @@ export const opsCloudArticles = {
     `
   },
   "cok-faktorlu-kimlik-dogrulama-mfa-loglari-analizi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Çok Faktörlü Kimlik Doğrulama (MFA) Logları Analizi ve Önemi",
     description: "MFA bypass saldırılarını ve onay yorgunluğu (MFAPush Fatigue) ataklarını durdurun.",
     content: `
@@ -323,6 +358,8 @@ export const opsCloudArticles = {
     `
   },
   "hibrit-bulut-mimarisi-guvenligi-nasil-saglanir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Hibrit Bulut Mimarisi Güvenliği: On-Prem ve Cloud Arasındaki Köprü",
     description: "Hem kendi sunucusu olan hem de bulut kullanan şirketler için merkezi siber güvenlik.",
     content: `
@@ -340,6 +377,8 @@ export const opsCloudArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "bulut-depolama-loglama-cozumleri-ve-yasal-uyum": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bulut Depolama Loglama Çözümleri ve Yasal Uyum (KVKK)",
     description: "Bulut verilerinin yasal olarak nasıl tutulması gerektiği ve zaman damgası gerekliliği.",
     content: `

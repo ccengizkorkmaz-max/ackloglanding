@@ -1,5 +1,7 @@
 export const serverCloudAdminArticles = {
   "sql-server-tablo-silme-logu-acma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SQL Server Tablo Silme Logu Açma: Kim Bu Veriyi Sildi?",
     description: "Veritabanında Drop/Delete işlemlerini Audit (Denetim) ile takip etme ve ACKLOG SIEM entegrasyonu.",
     content: `
@@ -17,6 +19,8 @@ export const serverCloudAdminArticles = {
     `
   },
   "veritabanina-uzaktan-baglanan-ipleri-gorme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Veritabanına Uzaktan Bağlanan IP'leri Görme ve Kontrol Rehberi",
     description: "Veritabanı sunucularına doğrudan (backdoor) erişim denetimi, şüpheli IP tespiti ve güvenlik.",
     content: `
@@ -34,6 +38,8 @@ export const serverCloudAdminArticles = {
     `
   },
   "windows-server-sistem-hatalari-ve-cozumleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Windows Server Sistem Hataları ve Çözümleri: Event Viewer Analizi",
     description: "Mavi ekran (BSOD) ve uygulama çökmelerini loglardan bulma, sistem uptime stratejileri.",
     content: `
@@ -51,6 +57,8 @@ export const serverCloudAdminArticles = {
     `
   },
   "linux-sunucu-guvenlik-sikilastirma-hardening": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Linux Sunucu Güvenlik Sıkılaştırma (Hardening) Kılavuzu",
     description: "SSH güvenliği, dosya izinleri ve süreç denetimi. Linux log yönetimi rehberi.",
     content: `
@@ -73,6 +81,8 @@ export const serverCloudAdminArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "iis-web-sunucusu-erisim-loglari-analizi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "IIS (Web Sunucusu) Erişim Logları Analizi ve Otomasyon Rehberi",
     description: "Web sitenize gelen '404' ve '500' hatalarının gerçek sebebini bulun. IIS saldırı tespiti.",
     content: `
@@ -90,6 +100,8 @@ export const serverCloudAdminArticles = {
     `
   },
   "uygulama-cokme-crash-raporlarini-izleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Uygulama Çökme (Crash) Raporlarını İzleme Sistemi Kurma",
     description: "Kurumsal yazılımların çalışma sağlığını nasıl ölçersiniz? Crash loglarını SIEM ile yönetin.",
     content: `
@@ -107,6 +119,8 @@ export const serverCloudAdminArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "sunucu-disk-doluluk-uyarisi-mail-atma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Sunucu Disk Doluluk Uyarısı Mail Atma: Kesintisiz Hizmet Rehberi",
     description: "Disk %90 olunca BT ekibini nasıl uyarırsınız? ACKLOG ile eşik değeri (Threshold) yönetimi.",
     content: `
@@ -120,6 +134,8 @@ export const serverCloudAdminArticles = {
     `
   },
   "event-id-4624-ve-4625-ne-anlama-gelir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Event ID 4624 ve 4625 Ne Anlama Gelir? Login Analizi Rehberi",
     description: "Siber güvenlikte başaralı ve başarısız girişlerin (Anatomi) incelenmesi.",
     content: `
@@ -141,6 +157,8 @@ export const serverCloudAdminArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "powershell-ile-log-toplama-scriptleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "PowerShell İle Log Toplama Scriptleri ve Otomasyon Rehberi",
     description: "Kendi scriptlerinizi merkezi bir sisteme entegre edin. ACKLOG API kullanımı.",
     content: `
@@ -158,6 +176,8 @@ export const serverCloudAdminArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "docker-konteyner-guvenlik-taramasi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Docker Konteyner Güvenlik Taraması ve İzole Çalışma Rehberi",
     description: "Mikroservis mimarisinde siber güvenlik risklerini yönetme ve konteyner log analizi.",
     content: `
@@ -179,6 +199,8 @@ export const serverCloudAdminArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "microsoft-365-office-admin-loglari-izleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Microsoft 365 (Office) Admin Logları İzleme ve Bulut Güvenliği",
     description: "Exchange ve SharePoint hareketlerini bulutta takip etme, yönetici denetimi.",
     content: `
@@ -199,6 +221,8 @@ export const serverCloudAdminArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "onedrive-paylasilan-dosya-raporu-alma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "OneDrive Paylaşılan Dosya Raporu Alma: Bilginiz Dışında Paylaşım Var mı?",
     description: "Dosya paylaşımlarının güvenliğini nasıl sağlarsınız? ACKLOG ile dış paylaşım takibi.",
     content: `
@@ -216,6 +240,8 @@ export const serverCloudAdminArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "azure-guvenligi-nasil-saglanir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Azure Güvenliği Nasıl Sağlanır? Microsoft Bulut Denetimi Rehberi",
     description: "Azure sunucularınızın loglarını merkezi bir yere çekin, VM ve Network güvenliğini yönetin.",
     content: `
@@ -237,6 +263,8 @@ export const serverCloudAdminArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "bulut-depolama-guvenligi-riskleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bulut Depolama Güvenliği Riskleri ve Veri Sızıntısı Önleme",
     description: "Gereksiz açık bırakılmış bulut kovalarını (buckets) tespit edin, S3 ve Blob güvenliği.",
     content: `
@@ -258,6 +286,8 @@ export const serverCloudAdminArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "saas-uygulamalarinda-kimlik-yonetimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SaaS Uygulamalarında Kimlik Yönetimi ve Erişim Denetimi Rehberi",
     description: "Salesforce, Slack, Jira gibi uygulamalarda kim, ne yapıyor? Merkezi login takibi.",
     content: `
@@ -275,6 +305,8 @@ export const serverCloudAdminArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "calisanlarin-kullandigi-bulut-uygulamalarini-gorme-shadow-it": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Çalışanların Kullandığı Bulut Uygulamalarını Görme (Shadow IT) Rehberi",
     description: "Şirket verilerinin onaylanmamış bulut servislerine gidişini durdurun, riskleri minimize edin.",
     content: `
@@ -296,6 +328,8 @@ export const serverCloudAdminArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "uzaktan-calisma-guvenlik-protokolleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Uzaktan Çalışma Güvenlik Protokolleri ve Şirket Ağına Erişim Rehberi",
     description: "Evden çalışan personelin güvenliğini nasıl garanti edersiniz? VPN ve endpoint güvenliği.",
     content: `
@@ -313,6 +347,8 @@ export const serverCloudAdminArticles = {
     `
   },
   "zoom-teams-toplanti-guvenligi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Zoom/Teams Toplantı Güvenliği: Gizli Katılımcı Analizi ve Loglama",
     description: "Toplantılarınıza kimlerin sızdığını loglardan görün. Kurumsal gizliliği koruma rehberi.",
     content: `
@@ -330,6 +366,8 @@ export const serverCloudAdminArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "vpn-loglarini-raporlama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "VPN Loglarını Raporlama ve Siber Sızıntı Analizi Rehberi",
     description: "VPN üzerinden yapılan siber hareketlerin dökümü, coğrafi IP analizi ve güvenlik.",
     content: `
@@ -347,6 +385,7 @@ export const serverCloudAdminArticles = {
     `
   },
   "cok-faktorlu-kimlik-dogrulama-mfa-zorunlulugu": {
+    publishedAt: "2026-12-16",
     title: "Çok Faktörlü Kimlik Doğrulama (MFA) Zorunluluğu ve Güvenlik",
     description: "Şifrelerin çalınması siber felaket olmaktan nasıl çıkarılır? MFA denetim rehberi.",
     content: `

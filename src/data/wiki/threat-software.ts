@@ -1,5 +1,7 @@
 export const threatSoftwareArticles = {
   "brute-force-saldirisi-nedir-ve-nasil-engellenir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Brute Force (Kaba Kuvvet) Saldırısı Nedir ve Nasıl Engellenir?",
     description: "Deneme-yanılma yoluyla şifre kırma saldırılarının tespiti, analizi ve otomatik bloklama yöntemleri.",
     content: `
@@ -17,6 +19,8 @@ export const threatSoftwareArticles = {
     `
   },
   "ransomware-fidye-yazilimi-nasil-bulasir-onlemler": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Ransomware (Fidye Yazılımı) Nasıl Bulaşır? Korunma Rehberi",
     description: "Şirket dosyalarını şifreleyen fidyecilerin en sevdiği yöntemler ve proaktif savunma.",
     content: `
@@ -38,6 +42,8 @@ export const threatSoftwareArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "phishing-oltalama-saldirisi-analizi-ve-korunma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Phishing (Oltalama) Saldırısı Analizi ve Personel Korunma Rehberi",
     description: "Sahte e-postalarla kimlik hırsızlığına karşı şirket personelinizi nasıl eğitirsiniz?",
     content: `
@@ -55,6 +61,8 @@ export const threatSoftwareArticles = {
     `
   },
   "sirket-maillerinin-dark-web-e-dusmesi-ne-anlama-gelir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Şirket Maillerinin Dark Web'e Düşmesi: Ne Yapmalısınız?",
     description: "Sızdırılan kurumsal şifrelerin takibi, veri sızıntısı analizi ve hesap güvenliği.",
     content: `
@@ -76,6 +84,8 @@ export const threatSoftwareArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "zararli-yazilim-malware-analizi-bt-ekipleri-icin": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Zararlı Yazılım (Malware) Analizi: BT Ekipleri İçin Giriş Rehberi",
     description: "Sunucuda bulunan şüpheli bir dosya nasıl analiz edilir? Statik ve dinamik yöntemler.",
     content: `
@@ -97,6 +107,8 @@ export const threatSoftwareArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "sql-injection-saldirisi-tespiti-ve-waff": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SQL Injection Saldırısı Tespiti ve WAF Kullanımı",
     description: "Web sitenize gelen veritabanı saldırılarını (SQLi) loglar üzerinden nasıl yakalarsınız?",
     content: `
@@ -114,6 +126,8 @@ export const threatSoftwareArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "botnet-saldirilarini-engelleme-stratejileri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Botnet Saldırılarını Engelleme: Zombi Ordularına Karşı Savunma",
     description: "Binlerce cihazdan gelen koordineli saldırıları durdurma ve ağ trafiği analizi.",
     content: `
@@ -135,6 +149,8 @@ export const threatSoftwareArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "bilgisayarima-sizildigini-nasil-anlarim-bt-rehberi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bilgisayarıma Sızıldığını Nasıl Anlarım? 10 Kritik Belirti",
     description: "Siber sızma teşhis rehberi: Fare kendiliğinden hareket mi ediyor? Şifreler mi değişti?",
     content: `
@@ -157,6 +173,8 @@ export const threatSoftwareArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "siber-saldiri-haritasi-canli-izleme-ve-analiz": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Saldırı Haritası: Dünya Neden Saldırı Altında?",
     description: "Canlı siber saldırı haritaları neyi gösterir? Honeypot verileri ve trend analizleri.",
     content: `
@@ -178,6 +196,8 @@ export const threatSoftwareArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "en-son-siber-guvenlik-haberleri-nasil-takip-edilir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "En Son Siber Güvenlik Haberleri: Gündemden Geri Kalmayın",
     description: "Siber bültenler, podcastler ve haber kaynakları ile güncel kalın.",
     content: `
@@ -195,6 +215,8 @@ export const threatSoftwareArticles = {
     `
   },
   "uygulama-loglarini-merkezi-toplama-yontemleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Uygulama Loglarını Merkezi Toplama ve Analiz Yöntemleri",
     description: "Yazılımların ürettiği logları merkezi bir SIEM'e (ACKLOG) aktarma rehberi.",
     content: `
@@ -212,6 +234,8 @@ export const threatSoftwareArticles = {
     `
   },
   "api-loglama-yontemleri-ve-guvenlik-denetimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "API Loglama Yöntemleri ve Güvenlik Denetimi Rehberi",
     description: "API uç noktalarına (Endpoints) gelen istekleri ve dönen cevapları nasıl izlersiniz?",
     content: `
@@ -229,6 +253,8 @@ export const threatSoftwareArticles = {
     `
   },
   "microservices-mimarisinde-log-izleme-stratejileri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Microservices Mimarisinde Log İzleme ve Trace Stratejileri",
     description: "Dağıtık sistemlerde hata takibi (Tracing) ve merkezi log yönetiminin zorlukları.",
     content: `
@@ -246,6 +272,8 @@ export const threatSoftwareArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "docker-konteyner-loglari-yonetimi-ve-guvenlik": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Docker Konteyner Logları Yönetimi ve Güvenlik Sıkılaştırma",
     description: "Docker kapalı kutu olmasın! Konteyner içindeki olayları SIEM'e aktarma.",
     content: `
@@ -267,6 +295,8 @@ export const threatSoftwareArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "nginx-erisim-loglari-analizi-ve-hiz-limitlendirme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Nginx Erişim Logları Analizi ve Hız Limitlendirme (Rate Limiting)",
     description: "Web sunucunuzu (Nginx) yoran botları ve saldırganları loglar üzerinden tespit edin.",
     content: `
@@ -288,6 +318,8 @@ export const threatSoftwareArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "yazilim-hatalarini-merkezi-izleme-centralized-logging": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Yazılım Hatalarını Merkezi İzleme (Centralized Logging) Nedir?",
     description: "Yazılım geliştirme ekipleri için hata ayıklama (Debug) sürelerini kısaltan merkezi log tutma.",
     content: `
@@ -305,6 +337,8 @@ export const threatSoftwareArticles = {
     `
   },
   "saas-uygulama-guvenligi-ve-veri-denetimi-yollari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SaaS Uygulama Güvenliği ve Veri Denetimi Yolları",
     description: "Bulut uygulamalarındaki (Salesforce, Slack, Zoom) kullanıcı hareketlerini nasıl izlersiniz?",
     content: `
@@ -322,6 +356,8 @@ export const threatSoftwareArticles = {
     `
   },
   "web-uygulama-duvari-waf-loglari-analiz-stratejisi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Web Uygulama Duvarı (WAF) Logları Analiz Stratejisi",
     description: "Web sitenizi zırhlayan WAF cihazlarından gelen 'Bloklama' loglarını anlamlandırma.",
     content: `
@@ -339,6 +375,8 @@ export const threatSoftwareArticles = {
     `
   },
   "yazilim-guvenligi-test-araclari-ve-surecleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Yazılım Güvenliği Test Araçları (SAST vs DAST) ve Süreçleri",
     description: "Kodunuzu dünyaya açmadan önce siber açıklardan nasıl arındırırsınız?",
     content: `
@@ -360,6 +398,8 @@ export const threatSoftwareArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "ci-cd-sureclerinde-guvenlik-devsecops-nedir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "CI/CD Süreçlerinde Güvenlik (DevSecOps) Nedir ve Nasıl Uygulanır?",
     description: "Yazılım yayınlama hattına (Pipeline) güvenlik adımlarını nasıl entegre edersiniz?",
     content: `

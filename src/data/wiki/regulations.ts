@@ -1,5 +1,7 @@
 export const regulationArticles = {
   "5651-sayili-kanun-log-tutma-suresi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "5651 Log Saklama Süresi Ne Kadar? (2026 Güncel Kanun ve Yaptırımlar)",
     description: "5651'e göre loglar ne kadar saklanır? Toplu kullanım sağlayıcılar için 2 yıl; erişim kaydının tanımı, gereken kayıt kaynakları, yaptırımlar ve 2026 değişikliği.",
     content: `
@@ -32,6 +34,8 @@ export const regulationArticles = {
     `
   },
   "kvkk-log-yonetimi-zorunluluklari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "KVKK Log Yönetimi Zorunlulukları: 72 Saat Kuralına Hazır Mısınız?",
     description: "Veri sızıntısını 72 saatte bildirmek zorundasınız. KVKK log yönetimi zorunlulukları ve teknik tedbirler rehberimizle otoritenizi koruyun.",
     content: `
@@ -61,6 +65,8 @@ export const regulationArticles = {
     `
   },
   "kvkk-veri-guvenligi-rehberi-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "KVKK Veri Güvenliği Rehberi: Teknik Tedbirler İçin SIEM Şart mı?",
     description: "KVKK veri güvenliği rehberi loglama maddelerini teknik analistle birlikte inceledik. Kurulun 'iz kayıtları' maddesindeki gizli detaylar.",
     content: `
@@ -84,6 +90,8 @@ export const regulationArticles = {
     `
   },
   "5651-log-imzalama-programi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "5651 Log İmzalama Programı Seçerken Yapılan 5 Kritik Hata",
     description: "Ücretsiz 5651 log imzalama programları neden tehlikeli olabilir? Yasal geçerliliğinizi riske atan teknik yanlışlar ve doğru çözümler.",
     content: `
@@ -109,6 +117,8 @@ export const regulationArticles = {
     `
   },
   "epdk-siber-guvenlik-yonetmeligi-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "EPDK Siber Güvenlik Yönetmeliği: Kritik Altyapılar İçin Loglama Standartları",
     description: "Enerji sektörü denetimlerine hazır mısınız? EPDK siber güvenlik yönetmeliği loglama gereksinimleri ve SCADA sistemleri izleme stratejileri.",
     content: `
@@ -134,6 +144,8 @@ export const regulationArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "bddk-log-yonetimi-kriterleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "BDDK Log Yönetimi Kriterleri: Bankacılık ve Finans Sektorü İçin Güvenlik Rehberi",
     description: "Finansal verileri korumanın altın kuralları. BDDK log yönetimi kriterleri, dolandırıcılık tespiti ve denetim hazırlık süreçleri.",
     content: `
@@ -165,6 +177,8 @@ export const regulationArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "kamu-kurumlari-icin-yerli-siem-zorunlulugu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kamu Kurumları İçin Yerli SIEM Zorunluluğu: Milli Teknoloji Hamlesi",
     description: "Kamu kurumlarında yabancı yazılım riskleri ve yerli SIEM zorunluluğu. Cumhurbaşkanlığı genelgesi kapsamında siber güvenlik stratejileri.",
     content: `
@@ -194,6 +208,8 @@ export const regulationArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "5651-uyumlu-firewall-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "5651 Uyumlu Firewall Loglama: Fortigate, Sophos ve PfSense Rehberi",
     description: "Ağ cihazlarınızdan 5651 uyumlu firewall loglama nasıl yapılır? IP eşleşmeleri ve Hotspot entegrasyonu için teknik rehber.",
     content: `
@@ -221,6 +237,8 @@ export const regulationArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "loglarin-zaman-damgasi-ile-imzalanmasi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-14",
     title: "Logların Zaman Damgası ile İmzalanması: 5651'de Zorunlu mu, Nasıl Doğrulanır?",
     description: "5651 mevzuatında zaman damgası kimin için açıkça yazılı? Hash, imza ve zaman damgası arasındaki fark ve imzalı bir logun adım adım doğrulanması.",
     content: `
@@ -263,6 +281,8 @@ export const regulationArticles = {
     `
   },
   "kisisel-verilerin-korunmasi-kanunu-log-kayitlari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "KVKK Kapsamında Kişisel Verilerin Korunması Kanunu Log Kayıtları Rehberi",
     description: "Şirketiniz KVKK uyumlu mu? Kişisel verilerin korunması kanunu log kayıtları tutulurken dikkat edilmesi gereken gizlilik ve güvenlik detayları.",
     content: `
@@ -290,6 +310,8 @@ export const regulationArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "iso-27001-log-tutma-maddeleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "ISO 27001 Log Tutma Maddeleri: Sertifikasyon Süreçlerinde Loglama Stratejisi",
     description: "ISO 27001 belgesi alırken log yönetimi nasıl olmalı? Control A.12.4 maddesi analizi ve denetçilerin beklentileri.",
     content: `
@@ -317,6 +339,8 @@ export const regulationArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "adli-bilisim-log-analizi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Adli Bilişim Log Analizi: Bir Siber Suçun Anatomisi Nasıl Çıkarılır?",
     description: "Siber olaylarda delil izleme. Adli bilişim log analizi teknikleri, timeline oluşturma ve kök neden tespiti hakkında uzman rehberi.",
     content: `
@@ -340,6 +364,8 @@ export const regulationArticles = {
     `
   },
   "log-imzalama-cozumleri-turkiye": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Log İmzalama Çözümleri: Türkiye'deki En İyi Yazılımlar Arasındaki Farklar",
     description: "5651 ve KVKK uyumu için log imzalama çözümleri Türkiye pazarı analizi. Ücretli ve ücretsiz çözümlerin karşılaştırmalı tablosu.",
     content: `
@@ -367,6 +393,8 @@ export const regulationArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "resmi-gazete-log-yonetimi-tebligi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Resmi Gazete Log Yönetimi Tebliği: Kamu İçin Kritik Güncellemeler",
     description: "Yeni yayınlanan resmi gazete log yönetimi tebliği maddeleri ve kamu kurumları ile kritik altyapıların alması gereken acil önlemler.",
     content: `
@@ -390,6 +418,8 @@ export const regulationArticles = {
     `
   },
   "tib5651-log-imzalayici-indir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Tib5651 Log İmzalayıcı İndirmek mi? Yoksa Manuel İşlerden Kurtulmak mı?",
     description: "Tib5651 log imzalayıcı indir aramalarında karşınıza çıkan eski nesil araçlar ve modern SIEM dünyasındaki otomatik imzalama farkı.",
     content: `

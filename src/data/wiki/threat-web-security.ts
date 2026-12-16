@@ -1,5 +1,7 @@
 export const threatWebSecurityArticles = {
   "bilgisayarima-casus-yazilim-bulastigini-nasil-anlarim": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bilgisayarıma Casus Yazılım Bulaştı mı? 10 Belirti",
     description: "Bilgisayarınızda casus yazılım (spyware, keylogger, RAT) olup olmadığını anlamanın 10 belirtisi, Görev Yöneticisi kontrolü ve temizleme adımları.",
     content: `
@@ -20,6 +22,8 @@ export const threatWebSecurityArticles = {
     `
   },
   "sirket-maillerinin-hacklendigi-nasil-anlasilir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Şirket Maillerinin Hacklendiği Nasıl Anlaşılır? (BEC Saldırısı Rehberi)",
     description: "Mail hesaplarınıza yabancı bir IP mi girdi? İş e-postası ihlallerini (BEC) saptama ve önleme.",
     content: `
@@ -41,6 +45,8 @@ export const threatWebSecurityArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "brute-force-saldirisi-nasil-durdurulur": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Brute Force (Kaba Kuvvet) Saldırısı Nasıl Durdurulur? Kesin Çözüm",
     description: "Hangi IP'lerden saldırı alıyorsunuz? Saldırgan IP'leri otomatik engelleme ve karantina stratejileri.",
     content: `
@@ -58,6 +64,8 @@ export const threatWebSecurityArticles = {
     `
   },
   "ransomware-fidye-yazilimi-dosya-uzantilari-listesi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Ransomware (Fidye Yazılımı) Dosya Uzantıları Listesi ve Korunma",
     description: ".encrypted, .locked, .wannacry ve diğer yaygın fidye uzantıları takibi. Veri kurtarma stratejileri.",
     content: `
@@ -75,6 +83,8 @@ export const threatWebSecurityArticles = {
     `
   },
   "supheli-bir-e-posta-ekini-analiz-etme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Şüpheli Bir E-Posta Ekini Analiz Etme: Güvenli Adımlar Rehberi",
     description: "Fatura süsü verilmiş zararlı yazılımlardan personeli koruma, sandbox kullanımı ve siber analiz.",
     content: `
@@ -96,6 +106,8 @@ export const threatWebSecurityArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "web-siteme-saldiri-var-ne-yapmaliyim": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Web Siteme Saldırı Var Ne Yapmalıyım? Acil Müdahale Rehberi",
     description: "Web sunucu loglarından saldırganın amacını belirleme, SQL Injection ve XSS saldırılarına karşı ilk yardım.",
     content: `
@@ -113,6 +125,8 @@ export const threatWebSecurityArticles = {
     `
   },
   "botnet-trafigi-nasil-engellenir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Botnet Trafiği Nasıl Engellenir? Ağdan Temizleme ve C&C Takibi",
     description: "Zombi bilgisayarların kontrol merkezleriyle (C&C) iletişimini kesme ve ağ temizleme teknikleri.",
     content: `
@@ -126,6 +140,8 @@ export const threatWebSecurityArticles = {
     `
   },
   "phishing-oltalama-saldirisi-korunma-yontemleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Phishing (Oltalama) Saldırısı Korunma Yöntemleri ve Personel Eğitimi",
     description: "Sahte giriş sayfalarını personelinize nasıl öğretirsiniz? Sosyal mühendislik savunma stratejileri.",
     content: `
@@ -147,6 +163,8 @@ export const threatWebSecurityArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "ddos-saldirisi-basladiginda-yapilacak-ilk-3-sey": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "DDoS Saldırısı Başladığında Yapılacak İlk 3 Şey (Acil Eylem Planı)",
     description: "Hizmet kesintisini en aza indirme, trafik analizi ve servis sağlayıcı (ISP) koordinasyonu.",
     content: `
@@ -167,6 +185,8 @@ export const threatWebSecurityArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "zararli-ip-adresleri-sorgulama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Zararlı IP Adresleri Sorgulama ve Engelleme Rehberi",
     description: "Siber güvenlikte IP itibar sorgulama sistemi (IP Reputation) ve otomatik veritabanı kullanımı.",
     content: `
@@ -180,6 +200,8 @@ export const threatWebSecurityArticles = {
     `
   },
   "web-sitesi-admin-paneline-giris-yapanlari-gorme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Web Sitesi Admin Paneline Giriş Yapanları Görme ve Loglama",
     description: "Kimler siteyi yönetiyor? Adli kayıt tutma, WordPress/Joomla panel güvenliği ve izleme.",
     content: `
@@ -201,6 +223,8 @@ export const threatWebSecurityArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "api-guvenligi-test-araclari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "API Güvenliği Test Araçları ve Proaktif Zafiyet Analizi",
     description: "API'leri siber korsanlara karşı nasıl zırhlarsınız? OWASP API Security Top 10 ve izleme.",
     content: `
@@ -218,6 +242,8 @@ export const threatWebSecurityArticles = {
     `
   },
   "owasp-top-10-nedir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "OWASP Top 10 Nedir? Yazılım Güvenliği Standartları Rehberi",
     description: "En yaygın 10 yazılım zafiyeti, SQL Injection, Broken Access Control ve SIEM koruması.",
     content: `
@@ -239,6 +265,8 @@ export const threatWebSecurityArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "sql-injection-acigi-nasil-kapatilir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SQL Injection Açığı Nasıl Kapatılır? Kesin Çözümler ve Güvenlik",
     description: "Veritabanına sızma girişimlerini durdurma yöntemleri, Parameterized Queries ve WAF/SIEM kullanım.",
     content: `
@@ -256,6 +284,8 @@ export const threatWebSecurityArticles = {
     `
   },
   "siteye-gelen-botlari-engelleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siteye Gelen Botları Engelleme ve Trafik Filtreleme Stratejileri",
     description: "Spam, veri kazıma (scraping) ve brute-force botlarını ayırt etme ve durdurma yöntemleri.",
     content: `
@@ -277,6 +307,8 @@ export const threatWebSecurityArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "log-kayitlarinin-degistirilemezligi-nasil-saglanir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Log Kayıtlarının Değiştirilemezliği Nasıl Sağlanır? (Zaman Damgası Rehberi)",
     description: "Saldırgan logları silebilir mi? Dijital delil güvenliği, hashleme ve 5651 yasal uyumu.",
     content: `
@@ -298,6 +330,8 @@ export const threatWebSecurityArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "yazilim-hatalarini-merkezi-bir-sunucuya-gonderme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Yazılım Hatalarını Merkezi Bir Sunucuya Gönderme ve Analiz",
     description: "Error logların merkezi takibi ile sistem sağlığını koruma, developer işbirliği ve hata tespiti.",
     content: `
@@ -315,6 +349,8 @@ export const threatWebSecurityArticles = {
     `
   },
   "ssl-sertifikasi-suresi-dolunca-uyari-alma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SSL Sertifikası Süresi Dolunca Uyari Alma Sistemi Kurma",
     description: "Kullanıcıların 'Bağlantınız Güvenli Değil' hatası almasını önleyin, SSL/TLS güvenliğini yönetin.",
     content: `
@@ -328,6 +364,8 @@ export const threatWebSecurityArticles = {
     `
   },
   "kod-analizi-ve-siber-guvenlik": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kod Analizi ve Siber Güvenlik: Yazılımı Kim Denetliyor?",
     description: "Statik ve dinamik kod analizi (SAST/DAST) yöntemleri, güvenli yazılım geliştirme döngüsü.",
     content: `
@@ -345,6 +383,8 @@ export const threatWebSecurityArticles = {
     `
   },
   "web-application-firewall-waf-fiyatlari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Web Application Firewall (WAF) Fiyatları ve SIEM Entegrasyonu",
     description: "Katman 7 saldırılarına karşı en iyi koruma araçları maliyeti, WAF vs SIEM karşılaştırması.",
     content: `

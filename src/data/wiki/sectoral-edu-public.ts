@@ -1,5 +1,7 @@
 export const sectoralEduPublicArticles = {
   "universite-yerleske-agi-guvenligi-ve-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Üniversite Yerleşke Ağı (Campus Network) Güvenliği ve Loglama Stratejisi",
     description: "Binlerce öğrenci ve akademisyenin bulunduğu karmaşık üniversite ağlarında siber güvenlik ve yasal log yönetimi.",
     content: `
@@ -41,6 +43,8 @@ export const sectoralEduPublicArticles = {
     `
   },
   "5651-kanunu-okullarda-internet-loglama-rehberi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "5651 Sayılı Kanun: Okullarda İnternet Loglama ve Güvenlik Rehberi",
     description: "K12 okulları ve kolejler için yasal internet loglama ve içerik filtreleme zorunlulukları.",
     content: `
@@ -63,6 +67,8 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "uzaktan-egitim-platformlari-lms-siber-isletim-guvenligi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Uzaktan Eğitim Platformları (LMS) Siber Güvenliği ve Erişim Denetimi",
     description: "E-öğrenme (Moodle, Canvas vb.) sistemlerine yönelik siber saldırıları engelleme ve log analizi.",
     content: `
@@ -80,6 +86,7 @@ export const sectoralEduPublicArticles = {
     `
   },
   "akademik-verilerin-korunmasi-ve-dosya-loglama": {
+    publishedAt: "2026-12-16",
     title: "Akademik Verilerin Korunması: Araştırma Projeleri ve Dosya Loglama",
     description: "Üniversitelerdeki stratejik araştırma projeleri ve patent dosyalarının sızdırılmasını engelleme.",
     content: `
@@ -97,6 +104,7 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "kutuphane-ve-veritabani-erisim-log-yonetimi": {
+    publishedAt: "2026-12-16",
     title: "Kütüphane ve Veritabanı Erişim Log Yönetimi: Lisans Güvenliği",
     description: "Üniversite kütüphanelerindeki ücretli akademik veritabanlarının kötüye kullanımını engelleme.",
     content: `
@@ -117,6 +125,8 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "okul-yonetim-sistemleri-e-okul-benzeri-guvenlik-iz": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Okul Yönetim Sistemleri (E-Okul Benzeri) Güvenlik İzleme Teknikleri",
     description: "Not girme, devamsızlık ve kayıt sistemlerinin siber savunması ve yetki denetimi.",
     content: `
@@ -134,6 +144,8 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "yurt-internet-aglarinda-yasal-sorumluluk-ve-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Yurt İnternet Ağlarında Yasal Sorumluluk ve Loglama Rehberi",
     description: "Öğrenci yurtlarında 5651 sayılı kanun uyumu ve 'Hotspot' güvenlik çözümleri.",
     content: `
@@ -155,6 +167,8 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "eduroam-baglanti-kayitlari-izleme-ve-analiz": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Eduroam Bağlantı Kayıtları İzleme ve Siber Analiz",
     description: "Uluslararası akademik dolaşım ağı (Eduroam) erişimlerinin güvenli loglanması.",
     content: `
@@ -172,6 +186,8 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "kampuslerde-siber-zorbalik-tespiti-icin-ag-izleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kampüslerde Siber Zorbalık Tespiti İçin Ağ İzleme ve Analiz",
     description: "Öğrenci forumları ve ağ trafiği üzerinden siber zorbalık ve tehdit unsurlarını saptama.",
     content: `
@@ -189,6 +205,7 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "egitim-kurumlari-icin-ucretsiz-vs-ucretli-siem": {
+    publishedAt: "2026-12-16",
     title: "Eğitim Kurumları İçin Ücretsiz vs Ücretli SIEM: Hangisi Mantıklı?",
     description: "Open source çözümlerin (ELK vb.) gizli maliyetleri ve profesyonel SIEM'in avantajları.",
     content: `
@@ -210,6 +227,8 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "ddo-bilgi-guvenligi-rehberi-kamu-kurumlari-icin-siem": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "DDO Bilgi Güvenliği Rehberi Kamu Kurumları İçin SIEM Zorunluluğu",
     description: "Cumhurbaşkanlığı Dijital Dönüşüm Ofisi rehberine tam uyumlu loglama ve siber güvenlik.",
     content: `
@@ -238,6 +257,8 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "e-devlet-servislerine-erisim-loglarinin-guvenligi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "E-Devlet Servislerine Erişim Loglarının Güvenliği ve Denetimi",
     description: "Kamu kurumlarının e-devlet (tbs vb.) servisleri ile haberleşme güvenliği ve veri sızıntısı takibi.",
     content: `
@@ -255,6 +276,7 @@ export const sectoralEduPublicArticles = {
     `
   },
   "kamu-kurumlarinda-5651-yasasi-ve-zaman-damgasi": {
+    publishedAt: "2026-12-16",
     title: "Kamu Kurumlarında 5651 ve Zaman Damgası: Zorunlu mu?",
     description: "Belediye, valilik gibi kamu binalarında internet erişim kayıtları nasıl tutulur? 5651'de zaman damgası kimin için yazılı, kamu kurumuna ne önerilir?",
     content: `
@@ -273,6 +295,8 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "belediyeler-icin-akilli-sehir-iot-aglari-izleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Belediyeler İçin Akıllı Şehir (Smart City) IoT Ağları İzleme",
     description: "Parklar, duraklar ve trafik sistemlerindeki IoT cihazlarının siber güvenliği.",
     content: `
@@ -286,6 +310,8 @@ export const sectoralEduPublicArticles = {
     `
   },
   "milli-isletim-sistemi-pardus-log-yonetimi-ve-siem": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Milli İşletim Sistemi Pardus Log Yönetimi ve SIEM Uyumu",
     description: "Kamu kurumlarında yaygınlaşan Pardus yüklü bilgisayarların merkezi log takibi ve güvenliği.",
     content: `
@@ -307,6 +333,7 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "kamu-verilerinin-bulut-cloud-siem-ile-korunmasi": {
+    publishedAt: "2026-12-16",
     title: "Kamu Verilerinin Bulut (Cloud) SIEM İle Korunması: KVKK Kuralları",
     description: "Kamuda bulut kullanımı ve verilerin yurt dışına çıkış yasağı kapsamında siber güvenlik.",
     content: `
@@ -324,6 +351,7 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "yuksek-guvenlikli-kamu-tesislerinde-ic-tehdit-izleme": {
+    publishedAt: "2026-12-16",
     title: "Yüksek Güvenlikli Kamu Tesislerinde İç Tehdit İzleme Teknikleri",
     description: "Kritik devlet tesislerinde (Savunma, Enerji vb.) personel kaynaklı siber riskleri önleme.",
     content: `
@@ -345,6 +373,7 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "kamu-web-sitelerine-yapilan-defacement-saldirilarini-izleme": {
+    publishedAt: "2026-12-16",
     title: "Kamu Web Sitelerine Yapılan Defacement Saldırılarını İzleme",
     description: "Web sitelerinin ana sayfasının değiştirilmesini (Hacklenme) durdurma ve FIM rolü.",
     content: `
@@ -362,6 +391,8 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "polis-ve-adli-makamlar-icin-siber-delil-yonetimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Polis ve Adli Makamlar İçin Siber Delil Yönetimi ve SIEM",
     description: "Siber suç soruşturmalarında logların kanıt değeri ve adli bilişim analizi.",
     content: `
@@ -379,6 +410,8 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "kamu-kurumlari-icin-siem-satin-alma-sartnamesi-haz": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kamu Kurumları İçin SIEM Satın Alma Şartnamesi Hazırlama Rehberi",
     description: "İhale süreçlerinde doğru SIEM kriterlerini belirleme ve yerli ürün puanlaması.",
     content: `

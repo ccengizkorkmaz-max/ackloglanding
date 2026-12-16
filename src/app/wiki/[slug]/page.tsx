@@ -1,6 +1,7 @@
 import { notFound, permanentRedirect } from "next/navigation";
 import { articles } from "@/data/wiki-content";
 import { legacyWikiSlugs } from "@/data/wiki-legacy-slugs";
+import { resolvePageDates } from "@/lib/page-dates";
 import { WikiClient } from "./wiki-client";
 import { RelatedArticles } from "@/components/related-articles";
 import { WithContext, FAQPage as FAQPageSchema } from "schema-dts";
@@ -91,8 +92,8 @@ export default async function WikiPage({
         notFound();
     }
 
-    // Sabit tarih kullan - her render'da new Date() kullanmak Google'ın güvenini sarsar
-    const publishDate = '2026-01-15T10:00:00+03:00';
+    // Makalenin kendi tarihleri; girilmemişse eski sabit tarih. Her render'da new Date() kullanmayın.
+    const dates = resolvePageDates(data, '2026-01-15T10:00:00+03:00');
 
     // JSON-LD Article Schema
     const jsonLd = {
@@ -117,8 +118,8 @@ export default async function WikiPage({
                 "url": "https://logsiem.com/logo.png"
             }
         },
-        "datePublished": publishDate,
-        "dateModified": publishDate,
+        "datePublished": dates.published,
+        "dateModified": dates.modified,
         "inLanguage": "tr",
         "isAccessibleForFree": true
     };

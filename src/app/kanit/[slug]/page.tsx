@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, ShieldCheck, CheckCircle2, AlertCircle } from "l
 import { Button } from "@/components/ui/button";
 import { kanitArticles } from "@/data/kanit-content";
 import { JsonLd, getArticleSchema } from "@/components/seo/json-ld";
+import { resolvePageDates } from "@/lib/page-dates";
 import { WithContext, FAQPage as FAQPageSchema } from "schema-dts";
 import { Footer } from "@/components/footer";
 
@@ -45,8 +46,8 @@ export default async function KanitPage({ params }: { params: Promise<{ slug: st
   }
 
   // Schema Markup
-  const publishDate = '2026-03-10T09:00:00+03:00';
-  const articleSchema = getArticleSchema(data.title, data.description, `https://logsiem.com/kanit/${slug}`, publishDate);
+  const dates = resolvePageDates(data, '2026-03-10T09:00:00+03:00');
+  const articleSchema = getArticleSchema(data.title, data.description, `https://logsiem.com/kanit/${slug}`, dates.published, dates.modified);
 
   const faqSchema: WithContext<FAQPageSchema> | null = data.faqs.length > 0 ? {
     "@context": "https://schema.org",

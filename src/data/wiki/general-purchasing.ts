@@ -1,5 +1,7 @@
 export const generalPurchasingArticles = {
   "en-iyi-siem-cozumleri-2026-karsilastirma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "En İyi SIEM Çözümleri 2026: Marka, Özellik ve Fiyat Karşılaştırması",
     description: "Hangi SIEM sizin için doğru? En iyi SIEM çözümleri 2026 listesi: ACKLOG, Splunk, IBM QRadar ve Logsign karşılaştırmalı analizi.",
     content: `
@@ -27,6 +29,8 @@ export const generalPurchasingArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "siber-guvenlik-sigortasi-loglama-sartlari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Güvenlik Sigortası Loglama Şartları: Tazminatınızı Riske Atmayın!",
     description: "Bir saldırı anında sigorta şirketi ödeme yapacak mı? Siber güvenlik sigortası loglama şartları ve poliçe uyumluluk rehberi.",
     content: `
@@ -54,6 +58,8 @@ export const generalPurchasingArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "log-yonetimi-icin-donanim-tavsiyeleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Log Yönetimi İçin Donanım Tavsiyeleri: SIEM Sisteminizi Işık Hızına Çıkarın",
     description: "Hangi sunucu, hangi disk? Log yönetimi için donanım tavsiyeleri: CPU, RAM ve NVMe SSD seçiminde dikkat edilmesi gerekenler.",
     content: `
@@ -81,6 +87,8 @@ export const generalPurchasingArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "siem-satin-alma-rehberi-dikkat-edilmesi-gerekenler": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Satın Alma Rehberi 2026: IT Yöneticilerinin Bilmesi Gereken 5 Şey",
     description: "Milyonluk yatırımları boşa harcamayın. SIEM satın alma rehberi: Gizli maliyetler, lisanslama modelleri ve teknik destek kriterleri.",
     content: `
@@ -110,6 +118,8 @@ export const generalPurchasingArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "yerli-siem-mi-global-siem-mi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Yerli SIEM mi, Global SIEM mi? Gizli Maliyetleri Hesaplama Rehberi",
     description: "Döviz kurları karşısında siber güvenlik bütçenizi koruyun. Yerli SIEM mi, global SIEM mi? performans ve maliyet analizi.",
     content: `
@@ -137,6 +147,8 @@ export const generalPurchasingArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "log-toplama-ve-analizinde-gizlilik-politikalari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Log Toplama ve Analizinde Gizlilik: KVKK Uyumlu İzleme Standartları",
     description: "Siber güvenliği sağlarken çalışan haklarını çiğnemeyin. Log toplama ve analizinde gizlilik politikaları ve veri maskeleme rehberi.",
     content: `
@@ -164,6 +176,8 @@ export const generalPurchasingArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "bt-altyapi-denetimi-ve-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "BT Altyapı Denetimi ve Loglama: Denetçilerin Sorduğu 10 Kritik Soru",
     description: "IT denetimine hazır mısınız? BT altyapı denetimi ve loglama standartları, denetimden başarıyla geçme yolları ve raporlama tüyoları.",
     content: `
@@ -192,6 +206,8 @@ export const generalPurchasingArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "uzaktan-calisma-guvenligi-log-izleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Uzaktan Çalışma Güvenliği Log İzleme: Ofis Dışındaki Tehlikeleri Yakalayın",
     description: "Hibrit çalışma döneminde görünürlüğü kaybetmeyin. Uzaktan çalışma güvenliği log izleme, VPN analizi ve evden çalışma riskleri.",
     content: `
@@ -215,6 +231,8 @@ export const generalPurchasingArticles = {
     `
   },
   "veri-sizintisi-tespiti-dlp-loglari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Veri Sızıntısı Tespiti (DLP) Logları: Bilgileriniz Sessizce Çalınmasın",
     description: "Hassas dosyalar, müşteri verileri ve planlar... Veri sızıntısı tespiti (DLP) logları ile sızıntıyı saniyesinde durdurma yolları.",
     content: `
@@ -244,6 +262,8 @@ export const generalPurchasingArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "siem-operasyonunda-yapay-zeka-kullanimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Operasyonunda Yapay Zeka: Siber Savunmanızı Otonom Hale Getirin",
     description: "Yapay zeka SOC analistlerinin yerine mi geçiyor? SIEM operasyonunda yapay zeka kullanımı, triyaj ve akıllı alarm yönetimi.",
     content: `
@@ -271,6 +291,8 @@ export const generalPurchasingArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "siber-guvenlik-uzmani-maaslari-ve-log-yonetimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SOC Analisti Maaşları 2026: Siber Güvenliğin En Çok Kazananları Kim?",
     description: "Kariyer rehberi: Siber güvenlik uzmanı maaşları ve SIEM uzmanlığının maaş skalasındaki belirleyici rolü.",
     content: `
@@ -298,6 +320,8 @@ export const generalPurchasingArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "turkiye-siber-guvenlik-pazari-2026": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Türkiye Siber Güvenlik Pazarı 2026: Yerli Yazılım Zorunluluğu ve Fırsatlar",
     description: "Türkiye siber güvenlik pazarı 2026 beklentileri, yeni regülasyonlar ve yerli SIEM yazılımlarının siber vatan savunmasındaki yeri.",
     content: `
@@ -325,6 +349,8 @@ export const generalPurchasingArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "log-yonetimi-yazilimi-secerken-yapilan-5-hata": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Log Yönetimi Yazılımı Seçerken Yapılan 5 Kritik Hata: Projenizi Kurtarın",
     description: "Milyonluk yatırımlar neden çöpe gidiyor? Log yönetimi yazılımı seçerken yapılan 5 hata ve IT yöneticileri için uyarılar.",
     content: `
@@ -354,6 +380,8 @@ export const generalPurchasingArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "hibrit-bulut-log-yonetimi-stratejileri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Hibrit Bulut Log Yönetimi: Azure, AWS ve On-Premise Tek Ekranda",
     description: "Karmaşık altyapılar için hibrit bulut log yönetimi stratejileri. Dağınık veriyi merkezi bir SIEM'de nasıl toplarsınız?",
     content: `
@@ -377,6 +405,8 @@ export const generalPurchasingArticles = {
     `
   },
   "siem-ile-ag-trafigi-izleme-farki": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM ve Ağ Trafiği İzleme Farkı: Hangisi Sizi Daha İyi Korur?",
     description: "Doğru araca yatırım yapın. SIEM ile ağ trafiği izleme farkı nedir? Siber güvenlik mimarisinde her iki aracın doğru konumlandırılması rehberi.",
     content: `
@@ -401,6 +431,8 @@ export const generalPurchasingArticles = {
     `
   },
   "log-yonetiminde-zaman-damgasi-neden-kritik": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Log Yönetiminde Zaman Damgası Neden Kritik? Yasal Kanıt Rehberi",
     description: "Olay anını kanıtlayamazsanız mahkemeyi kaybedersiniz. Log yönetiminde zaman damgası neden kritik? TÜBİTAK Zaman Damgası uyumu.",
     content: `

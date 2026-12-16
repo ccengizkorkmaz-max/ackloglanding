@@ -1,5 +1,7 @@
 export const complianceIndustrialArticles = {
   "kvkk-teknik-tedbirler-maddesi-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "KVKK Teknik Tedbirler Maddesi ve Loglama Zorunluluğu Rehberi",
     description: "Kişisel verilerin güvenliği için tutulması gereken 5 temel log tipi ve KVKK uyum süreci.",
     content: `
@@ -22,6 +24,8 @@ export const complianceIndustrialArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "verbis-kayit-kilavuzu-2026": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "VERBİS Kayıt Kılavuzu 2026: Kimler Kayıt Olmalı ve Teknik Yükümlülükler",
     description: "Veri Sorumluları Sicil Bilgi Sistemi (VERBİS) güncel başvuru rehberi ve bilişim güvenliği gereksinimleri.",
     content: `
@@ -43,6 +47,8 @@ export const complianceIndustrialArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "kisisel-veri-ihlali-durumunda-ne-yapilmali": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kişisel Veri İhlali Durumunda Ne Yapılmalı? 72 Saat Kuralı Rehberi",
     description: "Veri sızıntısını KVKK Kurumu'na bildirme süreci, delil toplama ve acil eylem planı.",
     content: `
@@ -60,6 +66,8 @@ export const complianceIndustrialArticles = {
     `
   },
   "sirket-ici-siber-guvenlik-politikasi-taslagi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Şirket İçi Siber Güvenlik Politikası Taslağı ve Uygulama Rehberi",
     description: "Çalışanlarınız için profesyonel bir siber güvenlik el kitabı oluşturun, kurumsal riskleri yönetin.",
     content: `
@@ -81,6 +89,8 @@ export const complianceIndustrialArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "bilgi-guvenligi-farkindalik-anketi-sorulari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bilgi Güvenliği Farkındalık Anketi Soruları ve Veri Analizi",
     description: "Personelinizin siber farkındalık seviyesini ölçün, en zayıf halkayı güçlendirin.",
     content: `
@@ -94,6 +104,8 @@ export const complianceIndustrialArticles = {
     `
   },
   "5651-kanununa-gore-log-saklama-suresi-nedir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "5651 Kanununa Göre Log Saklama Süresi Nedir? (2026 Güncel Rehber)",
     description: "Yasal olarak loglarınızı en az kaç yıl saklamalısınız? Bütünlük değeri ve zaman damgası 5651 mevzuatında kimin için yazılı?",
     content: `
@@ -115,6 +127,8 @@ export const complianceIndustrialArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "iso-27001-denetiminde-sorulan-log-sorulari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "ISO 27001 Denetiminde Sorulan Log Soruları ve Cevapları",
     description: "Denetçiye loglarınızın doğruluğunu nasıl kanıtlarsınız? BGYS denetim hazırlık rehberi.",
     content: `
@@ -136,6 +150,8 @@ export const complianceIndustrialArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "adli-bilisim-digital-forensics-analiz-araclari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Adli Bilişim (Digital Forensics) Analiz Araçları ve Yöntemleri",
     description: "Saldırı sonrası suçlunun dijital izini sürme, delil toplama ve mahkeme sunumu rehberi.",
     content: `
@@ -157,6 +173,8 @@ export const complianceIndustrialArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "siber-olay-mudahale-plani-ornegi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Olay Müdahale Planı (SOME) Örneği ve Adımları",
     description: "Siber olay müdahale planı nasıl hazırlanır? NIST aşamaları, roller, ilk saat kontrol listesi, KVKK 72 saat bildirimi ve kopyalanabilir plan şablonu.",
     content: `
@@ -197,6 +215,8 @@ export const complianceIndustrialArticles = {
     `
   },
   "kamu-siber-guvenlik-rehberine-uyum-sureci": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kamu Siber Güvenlik Rehberine Uyum Süreci ve Teknik Tedbirler",
     description: "Kamu kurumları için Cumhurbaşkanlığı Dijital Dönüşüm Ofisi rehberi ve yerli SIEM gereksinimleri.",
     content: `
@@ -210,6 +230,8 @@ export const complianceIndustrialArticles = {
     `
   },
   "kamera-kayit-cihazi-nvr-guvenligi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kamera Kayıt Cihazı (NVR) Güvenliği: Siber Casusluğu Engelleyin",
     description: "IP kameralarınızın internete sızmasını nasıl önlersiniz? IoT güvenliği ve izleme.",
     content: `
@@ -231,6 +253,8 @@ export const complianceIndustrialArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "akilli-cihazlarin-iot-aga-sizmasi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Akıllı Cihazların (IoT) Ağa Sızması: Ofisteki Ampul Tehlikesi",
     description: "Zayıf şifreli IoT cihazlarını saldırı vektörü olmaktan çıkarın, ağ görünürlüğü kazanın.",
     content: `
@@ -248,6 +272,8 @@ export const complianceIndustrialArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "uretim-bandi-plcscada-izleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Üretim Bandı (PLC/SCADA) İzleme ve Siber Güvenlik Rehberi",
     description: "Fabrika otomasyon sistemlerini siber saldırılardan koruma, endüstriyel SIEM ve izleme.",
     content: `
@@ -265,6 +291,8 @@ export const complianceIndustrialArticles = {
     `
   },
   "zafiyet-tarama-testi-penetrasyon-testi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Zafiyet Tarama Testi Ne Zaman Yapılmalı? (Sızma Testi Rehberi)",
     description: "Yılda bir kez yetmez! Sürekli zafiyet yönetimi ve sızma testi sonuçlarını loglama.",
     content: `
@@ -278,6 +306,8 @@ export const complianceIndustrialArticles = {
     `
   },
   "siber-guvenlik-uzmani-is-tanimlari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Güvenlik Uzmanı İş Tanımları ve Aranan Yetkinlikler 2026",
     description: "Ekibinize doğru uzmanı seçerken bakmanız gereken kriterler, sertifikalar ve teknik yetkinlikler.",
     content: `
@@ -295,6 +325,8 @@ export const complianceIndustrialArticles = {
     `
   },
   "sirket-icin-en-iyi-antivirus-edr-cozumu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Şirket İçin En İyi Antivirüs / EDR Çözümü Seçimi Rehberi",
     description: "Uç nokta güvenliğini (EDR) SIEM ile nasıl birleştirirsiniz? Fiyat ve özellik karşılaştırması.",
     content: `
@@ -312,6 +344,8 @@ export const complianceIndustrialArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "zero-trust-mimarisine-gecis-adimlar": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Zero Trust Mimarisine Geçiş Adımları ve Stratejiler",
     description: "Hiç kimseye güvenme, her şeyi sürekli doğrula. Sıfır Güven (Zero Trust) güvenliğine giriş rehberi.",
     content: `
@@ -331,6 +365,8 @@ export const complianceIndustrialArticles = {
     `
   },
   "soc-guvenlik-operasyon-merkezi-dis-kaynak-kullanimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SOC (Güvenlik Operasyon Merkezi) Dış Kaynak Kullanımı (Outsourcing)",
     description: "Kendi merkezinizi mi kurmalısınız yoksa hizmet mi almalısınız? MSSP ve SOC yönetimi maliyet analizi.",
     content: `
@@ -348,6 +384,8 @@ export const complianceIndustrialArticles = {
     `
   },
   "sirket-agina-izinsiz-cihaz-takilmasi-rogue-device": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Şirket Ağına İzinsiz Cihaz Takılması (Rogue Device) Tespiti",
     description: "Ağa sızan yabancı laptop, router veya USB hub'ları anında bulma ve engelleme teknikleri.",
     content: `
@@ -361,6 +399,8 @@ export const complianceIndustrialArticles = {
     `
   },
   "otomatik-zafiyet-tarama-ve-yonetimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Otomatik Zafiyet Tarama ve Sürekli Güvenlik Yönetimi",
     description: "Yeni çıkan açıklardan (Zero-day) anında haberdar olun, sistemlerinizi otomatik taratın.",
     content: `
