@@ -164,26 +164,43 @@ export const brandsSOCArticles = {
     `
   },
   "wazuh-ajan-kurulumu-windows": {
-    title: "Wazuh Ajan Kurulumu Windows: EDR Seviyesinde Güçlü İzleme",
-    description: "Bilgisayar ve sunucularınızı siber saldırılara karşı zırhlayın: Wazuh ajan kurulumu Windows rehberi ve zafiyet tarama ayarları.",
+    title: "Wazuh Ajan Kurulumu (Windows): Komutlar ve Ayarlar",
+    description: "Wazuh ajanını Windows'a kurma: MSI ile sessiz kurulum, 1514/1515 portları, ossec.conf ile Security ve Sysmon loglarını toplama ve alarmları SIEM'e aktarma.",
     content: `
-      <h2>Uç Nokta Savunması: Wazuh Ajan Kurulumu Windows ve Teknikleri</h2>
-      <p>
-        Sadece ağ trafiğini izlemek yetmez, her bir bilgisayarın içinde ne olduğunu görmelisiniz. <strong>Wazuh ajan kurulumu Windows</strong> sayesinde, bir personelin USB takıp takmadığını veya bir şifre dosyasının çalınıp çalınmadığını (File Integrity) anlık görebilirsiniz.
-      </p>
-
-      <h3>Kurulum Sonrası Alınacak 3 Fayda</h3>
-      <ul class="list-disc pl-6 space-y-2 mb-6 text-muted-foreground">
-        <li><strong>Rootkit Tespiti:</strong> Sisteme sızan derin gizli yazılımları bulma.</li>
-        <li><strong>SCA (Security Configuration Assessment):</strong> Windows ayarlarının güvenliğini test etme.</li>
-        <li><strong>Malware Detection:</strong> Tehditleri daha sunucudan çıkmadan durdurma.</li>
-      </ul>
-
-      <p><strong>Teknik Uygulama:</strong> Wazuh loglarını ACKLOG SIEM'e yönlendirerek <strong>"Yerli ve Milli EDR/SIEM"</strong> kombinasyonuna sahip olun.</p>
-
-      <p>
-        ACKLOG, <strong>Wazuh ajan kurulumu Windows</strong> süreçlerini merkezi olarak yönetmenize ve alarmları Türk mevzuatına göre raporlamanıza olanak tanır.
-      </p>
+<h2>Uç Nokta Savunması: Wazuh Ajan Kurulumu Windows ve Teknikleri</h2>
+<p>Sadece ağ trafiğini izlemek yetmez, her bir bilgisayarın içinde ne olduğunu görmelisiniz. Wazuh, açık kaynaklı bir güvenlik izleme platformudur. Windows ajanı olay loglarını toplar, dosya bütünlüğünü izler, güvenlik yapılandırmasını denetler ve topladığı veriyi Wazuh yöneticisine (manager) gönderir.</p>
+<h2>Kurulumdan Önce</h2>
+<ul><li>Ajan sürümü, Wazuh yöneticisinin sürümünden yeni olmamalıdır. Yöneticinizle aynı sürümü indirin.</li><li>Ajanın yöneticiye ulaşabilmesi için <strong>1514/TCP</strong> (veri iletimi) ve <strong>1515/TCP</strong> (ilk kayıt, enrollment) portları açık olmalıdır.</li><li>Kurulum yönetici yetkisiyle açılmış bir PowerShell penceresinde yapılır.</li></ul>
+<h2>Adım 1: MSI ile Sessiz Kurulum</h2>
+<pre><code>Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-SURUM-1.msi -OutFile $env:TEMP\\wazuh-agent.msi
+msiexec.exe /i $env:TEMP\\wazuh-agent.msi /q WAZUH_MANAGER="10.0.0.10" WAZUH_AGENT_NAME="SRV-FILE01"</code></pre>
+<ul><li><strong>SURUM</strong> yerine yöneticinizin sürüm numarasını yazın.</li><li><strong>WAZUH_MANAGER:</strong> Wazuh yöneticisinin IP adresi veya alan adı.</li><li><strong>WAZUH_AGENT_NAME:</strong> Ajanın yönetici panelinde görünecek adı.</li><li>Kayıt parolası kullanıyorsanız <strong>WAZUH_REGISTRATION_PASSWORD</strong>, ajanı bir gruba almak istiyorsanız <strong>WAZUH_AGENT_GROUP</strong> parametresini ekleyin.</li></ul>
+<h2>Adım 2: Servisi Başlatın ve Bağlantıyı Kontrol Edin</h2>
+<pre><code>NET START WazuhSvc</code></pre>
+<p>Kurulum klasörü 64 bit Windows'ta <strong>C:\\Program Files (x86)\\ossec-agent</strong> dizinidir. Ajanın yöneticiye bağlanıp bağlanmadığını bu klasördeki <strong>ossec.log</strong> dosyasından görebilirsiniz; yönetici panelinde ajan "Active" olarak görünmelidir.</p>
+<h2>Adım 3: Hangi Logların Toplanacağını Belirleyin</h2>
+<p>Ajanın ayar dosyası aynı klasördeki <strong>ossec.conf</strong> dosyasıdır. Varsayılan olarak Application, Security ve System loglarını okur. Sysmon kuruluysa onun logunu da ekleyin:</p>
+<pre><code>&lt;localfile&gt;
+  &lt;location&gt;Microsoft-Windows-Sysmon/Operational&lt;/location&gt;
+  &lt;log_format&gt;eventchannel&lt;/log_format&gt;
+&lt;/localfile&gt;</code></pre>
+<p>Değişiklikten sonra servisi yeniden başlatın (<strong>NET STOP WazuhSvc</strong>, ardından <strong>NET START WazuhSvc</strong>). Çok sayıda makinede aynı ayarı tek tek düzenlemek yerine, yöneticideki ajan grubu yapılandırmasıyla (agent.conf) merkezden dağıtabilirsiniz.</p>
+<p>Windows tarafında hangi olayların oluşacağını yine Windows denetim ilkeleri belirler. Örneğin komut satırı <a href="/event-id/4688-yeni-islem-olusturma">Event ID 4688</a> kaydının ayrıca açılması gerekir; ajan yalnızca oluşan kayıtları toplar.</p>
+<h2>Windows Ajanı Neler Yapar?</h2>
+<ul><li><strong>Log toplama:</strong> Windows olay logları ve belirttiğiniz metin dosyaları.</li><li><strong>Dosya bütünlüğü izleme (FIM):</strong> Belirlenen klasörlerde ve kayıt defteri anahtarlarında yapılan değişiklikler.</li><li><strong>Güvenlik yapılandırması denetimi (SCA):</strong> Windows ayarlarının CIS gibi kıyaslama listelerine uygunluğu.</li><li><strong>Açık tespiti:</strong> Yüklü yazılımlardaki bilinen açıklar (yönetici tarafında açık olmalıdır).</li><li><strong>Rootkit ve sistem kontrolleri:</strong> Gizlenmiş süreç ve dosya belirtileri.</li><li><strong>Aktif müdahale (Active Response):</strong> Tanımlandığında belirli alarmlarda IP engelleme gibi komutlar çalıştırabilir. Varsayılan olarak engelleme yapmaz.</li></ul>
+<h2>Wazuh Alarmlarını SIEM'e Aktarmak</h2>
+<p>Wazuh yöneticisinde syslog çıkışı tanımlanarak alarmlar başka bir SIEM'e gönderilebilir. Yöneticinin ossec.conf dosyasına:</p>
+<pre><code>&lt;syslog_output&gt;
+  &lt;server&gt;10.0.0.20&lt;/server&gt;
+  &lt;port&gt;514&lt;/port&gt;
+  &lt;format&gt;json&lt;/format&gt;
+&lt;/syslog_output&gt;</code></pre>
+<p>Ayarın etkin olması için yöneticide <strong>/var/ossec/bin/wazuh-control enable client-syslog</strong> komutu çalıştırılıp Wazuh yöneticisi yeniden başlatılmalıdır.</p>
+<p><strong>Teknik Uygulama:</strong> Wazuh loglarını ACKLOG SIEM'e yönlendirerek <strong>"Yerli ve Milli EDR/SIEM"</strong> kombinasyonuna sahip olun.</p>
+<p>ACKLOG, <strong>Wazuh ajan kurulumu Windows</strong> süreçlerini merkezi olarak yönetmenize ve alarmları Türk mevzuatına göre raporlamanıza olanak tanır.</p>
+<h2>Sıkça Sorulan Sorular</h2>
+<p><strong>Soru:</strong> Wazuh ajanı hangi portları kullanır?<br/><strong>Cevap:</strong> Ajan yöneticiyle 1514/TCP üzerinden haberleşir. İlk kayıt (enrollment) için 1515/TCP kullanılır.</p>
+<p><strong>Soru:</strong> Wazuh ajanı yönetici panelinde görünmüyor, ne yapmalıyım?<br/><strong>Cevap:</strong> Ajan klasöründeki ossec.log dosyasında hata mesajlarına bakın. En sık nedenler yanlış yönetici adresi, 1514 veya 1515 portlarının kapalı olması ve ajan sürümünün yöneticiden yeni olmasıdır.</p>
     `
   },
   "graylog-log-yonetimi-egitimi": {

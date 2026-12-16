@@ -41,13 +41,35 @@ export const windowsIOTArticles = {
     title: "Domain Admins Grubuna Eklenenleri Bulma (4728, 4732)",
     description: "Domain Admins gibi kritik gruplara kimin eklendiğini 4728, 4732 ve 4756 olaylarıyla bulma ve her üyelik değişikliğini anında izleme rehberi.",
     content: `
-      <h2>Kritik Yetki Artışı: Domain Admin Gruplarının Denetimi</h2>
-      <p>Bir kullanıcının 'Domain Admins' grubuna eklenmesi, o kullanıcıya tüm ağdaki en üst yetkileri vermek demektir. Bu işlem her zaman büyük bir dikkatle izlenmelidir. Bir saldırganın ilk hedefi kendine yetkili bir hesap yaratmaktır.</p>
-      
-      <h3>İzlencek Loglar: 4728, 4732, 4756</h3>
-      <p>Bu olay kimlikleri, bir kullanıcının güvenlik grubuna eklendiğini (Success Change) gösterir. 'Member' kısmında eklenen hesabı, 'Subject' kısmında ise eklemeyi yapan yetkiliyi bulabilirsiniz.</p>
-
-      <p><strong>ACKLOG Privilege Alert:</strong> Domain Admin grubuna yeni biri eklendiğinde ACKLOG size anında bildirim gönderir. "Bu kişi gerçekten yetkili mi?" sorusunu olay anında sormak felaketleri önler. Manuel rapor beklentisine girmeyin, ACKLOG ile her saniye denetime hazır olun.</p>
+<h2>Kritik Yetki Artışı: Domain Admin Gruplarının Denetimi</h2>
+<p>Bir kullanıcının 'Domain Admins' grubuna eklenmesi, o kullanıcıya tüm ağdaki en üst yetkileri vermek demektir. Bu işlem her zaman büyük bir dikkatle izlenmelidir. Bir saldırganın ilk hedefi kendine yetkili bir hesap yaratmaktır.</p>
+<h2>Şu An Domain Admin Olan Hesapları Listeleme</h2>
+<p>Active Directory PowerShell modülü olan bir makinede:</p>
+<pre><code>Get-ADGroupMember -Identity "Domain Admins" -Recursive | Select-Object Name, SamAccountName, ObjectClass</code></pre>
+<p><strong>-Recursive</strong> parametresi iç içe grupları da açar. Domain Admins'e doğrudan değil de üye olduğu başka bir grup üzerinden yetki alan hesapları görmek için gereklidir. Aynı kontrolü <strong>Enterprise Admins</strong>, <strong>Schema Admins</strong> ve yerleşik <strong>Administrators</strong> grupları için de yapın.</p>
+<p>Modül yoksa aşağıdaki komut doğrudan üyeleri listeler, ancak iç içe grupları açmaz:</p>
+<pre><code>net group "Domain Admins" /domain</code></pre>
+<h2>Geçmişte Yetkili Olmuş Hesaplar: adminCount</h2>
+<p>Korunan gruplara (Domain Admins, Administrators, Account Operators, Backup Operators vb.) üye olan hesaplarda AdminSDHolder süreci <strong>adminCount</strong> özniteliğini 1 yapar. Hesap gruptan çıkarıldığında bu değer kendiliğinden geri alınmaz. Bu yüzden adminCount değeri 1 olan hesaplar, şu an ya da geçmişte yetkili gruplarda bulunmuş hesapları gösterir:</p>
+<pre><code>Get-ADUser -Filter 'adminCount -eq 1' -Properties adminCount, whenCreated, LastLogonDate | Select-Object Name, SamAccountName, whenCreated, LastLogonDate</code></pre>
+<p>Listede tanımadığınız ya da uzun süredir kullanılmayan bir hesap varsa, ne zaman ve neden yetkili gruba eklendiğini araştırın.</p>
+<h2>Kim, Ne Zaman Ekledi? Olay Kayıtları</h2>
+<p>Grup üyeliği değişiklikleri Domain Controller'larda kaydedilir. Hangi grubun hangi olay kimliğini ürettiği grup türüne bağlıdır:</p>
+<table><thead><tr><th>Grup</th><th>Ekleme</th><th>Çıkarma</th></tr></thead><tbody><tr><td>Domain Admins (global grup)</td><td>4728</td><td>4729</td></tr><tr><td>Enterprise Admins, Schema Admins (universal grup)</td><td>4756</td><td>4757</td></tr><tr><td>Administrators ve diğer yerleşik gruplar (domain local)</td><td>4732</td><td>4733</td></tr></tbody></table>
+<p>Kayıtta <strong>Subject</strong> bölümü eklemeyi yapan hesabı, <strong>Member</strong> bölümü eklenen hesabı gösterir. Örnek kayıt ve alan açıklamaları için <a href="/event-id/4728-guvenlik-grubuna-uye-ekleme">Event ID 4728</a> sayfasına bakabilirsiniz. Bu kayıtların oluşması için Domain Controller'larda <strong>Account Management &gt; Audit Security Group Management</strong> denetiminin (Success) açık olması gerekir.</p>
+<h2>Log Yoksa: repadmin ile Üyelik Zamanını Görmek</h2>
+<p>Olay kayıtları toplanmamış ya da silinmişse, Active Directory'nin çoğaltma meta verisi her üyenin gruba ne zaman eklendiğini gösterebilir:</p>
+<pre><code>repadmin /showobjmeta DC01 "CN=Domain Admins,CN=Users,DC=corp,DC=local"</code></pre>
+<p>Çıktının <strong>member</strong> özniteliğine ait bölümünde her üye için PRESENT (hâlâ üye) veya ABSENT (çıkarılmış) durumu ve değişikliğin zamanı listelenir. Bu yöntem değişikliği kimin yaptığını göstermez; bunun için olay kaydı gerekir.</p>
+<h2>ACKLOG'da Sorgu Örnekleri</h2>
+<p>Kritik yönetici gruplarına yapılan tüm eklemeler:</p><pre><code>EventID=[4728, 4732, 4756] | where TargetUserName in ["Domain Admins", "Enterprise Admins", "Schema Admins", "Administrators"] | table EventTime, SubjectUserName, MemberName, TargetUserName</code></pre>
+<p>Gruba eklenip kısa süre içinde çıkarılan üyeler (geçici yetki ile iz gizleme):</p><pre><code>EventID=[4728, 4729] | agg count where EventID = 4728 as Eklendi, count where EventID = 4729 as Cikarildi by MemberName, TargetUserName | where Cikarildi &gt; 0</code></pre>
+<h2>Yönetici Hesapları için İyi Uygulamalar</h2>
+<ul><li>Domain Admins üyeliğini olabildiğince az kişiyle sınırlayın; yöneticiler günlük işleri için ayrı, yetkisiz bir hesap kullansın.</li><li>Yönetici hesaplarını <strong>Protected Users</strong> grubuna almayı değerlendirin: bu gruptaki hesaplar NTLM ile doğrulanamaz ve kimlik bilgileri makinelerde önbelleğe alınmaz. Servis hesaplarını bu gruba eklemeyin.</li><li>Acil durum (break-glass) hesabını ayrı tutun ve her kullanımını alarm olarak izleyin.</li><li>Üye listesini düzenli aralıklarla gözden geçirin ve her değişikliği bir onay kaydıyla karşılaştırın.</li></ul>
+<p><strong>ACKLOG Privilege Alert:</strong> Domain Admin grubuna yeni biri eklendiğinde ACKLOG size anında bildirim gönderir. "Bu kişi gerçekten yetkili mi?" sorusunu olay anında sormak felaketleri önler. Manuel rapor beklentisine girmeyin, ACKLOG ile her saniye denetime hazır olun.</p>
+<h2>Sıkça Sorulan Sorular</h2>
+<p><strong>Soru:</strong> Domain Admins grubunun üyelerini nasıl listelerim?<br/><strong>Cevap:</strong> PowerShell'de Get-ADGroupMember -Identity 'Domain Admins' -Recursive komutu iç içe gruplar dahil tüm üyeleri listeler. Modül yoksa net group komutu doğrudan üyeleri gösterir, ancak iç içe grupları açmaz.</p>
+<p><strong>Soru:</strong> Bir kullanıcının Domain Admins'e ne zaman eklendiğini nasıl bulurum?<br/><strong>Cevap:</strong> Domain Controller'daki Event ID 4728 kaydı ekleme zamanını ve eklemeyi yapan hesabı gösterir. Log yoksa repadmin /showobjmeta komutu grubun member özniteliğindeki her değişikliğin zamanını verir.</p>
     `
   },
   "gpo-group-policy-degisiklik-izleme-ve-guvenlik": {

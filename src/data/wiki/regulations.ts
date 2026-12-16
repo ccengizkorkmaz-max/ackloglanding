@@ -1,30 +1,34 @@
 export const regulationArticles = {
   "5651-sayili-kanun-log-tutma-suresi": {
     title: "5651 Log Saklama Süresi Ne Kadar? (2026 Güncel Kanun ve Yaptırımlar)",
-    description: "5651 sayılı kanuna göre internet logları ne kadar saklanır? Toplu kullanım sağlayıcılar için 2 yıl (24 ay) saklama süresi, saklanacak kayıtlar ve 2026'daki yetki değişikliği.",
+    description: "5651'e göre loglar ne kadar saklanır? Toplu kullanım sağlayıcılar için 2 yıl; erişim kaydının tanımı, gereken kayıt kaynakları, yaptırımlar ve 2026 değişikliği.",
     content: `
-      <h2><a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> Sayılı Kanun Log Tutma Süresi ve Şirketlerin Düştüğü Kritik Hatalar</h2>
-      <p>
-        İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik, toplu kullanım sağlayıcılardan erişim kayıtlarını elektronik ortamda, kendi sistemlerinde <strong>iki yıl</strong> saklamasını ister. Kanun ayrıca yer sağlayıcılar için 1 ile 2 yıl, erişim sağlayıcılar için 6 ay ile 2 yıl arasında saklama öngörür; kesin süreyi ilgili yönetmelik belirler.
-        31 Temmuz 2026'da yürürlüğe giren 7590 sayılı Kanunla 5651'deki görevler Siber Güvenlik Başkanlığına geçti; yeni düzenleme çıkana kadar mevcut yönetmelikler uygulanıyor.
-      </p>
-      <p>
-        Birçok BT yöneticisi <strong>5651 sayılı kanun log tutma süresi</strong> konusunu sadece "yedek almak" olarak görüyor. Oysa asıl test şu sorudur: "Şu IP adresi ve port, şu tarihte, şu saatte kimdeydi?" Kayıt zincirinin bir halkası eksikse bu soru cevapsız kalır.
-      </p>
-
-      <h3>Denetimde Sınıfta Bırakan 3 Hata</h3>
-      <ul class="list-disc pl-6 space-y-2 mb-6">
-        <li><strong>Süreyi Yanlış Hesaplamak:</strong> İki yıl saklanması gereken kayıtların daha erken silinmesi; örneğin disk dolunca en eski kaydı silen bir sistem kuralı sessizce çiğner.</li>
-        <li><strong>Bütünlüğü Kanıtlayamamak:</strong> Kayıtların sonradan değiştirilmediğini gösterecek günlük bir bütünlük değerinin (hash) üretilmemesi. Bu değer ticari amaçlı toplu kullanım sağlayıcılar için yönetmelikte yazılı bir şarttır; zaman damgası ise herkes için yazılı bir zorunluluk değil, güçlü bir kanıt yöntemidir.</li>
-        <li><strong>Eksik Veri Kaynağı:</strong> Sadece firewall'da engellenen trafiği tutup DHCP (IP dağıtım), izin verilen trafik ve NAT port kayıtlarını unutmak; cihaz saatlerini NTP ile eşitlememek.</li>
-      </ul>
-
-      <h3>Denetim Öncesi Checklist ve Detaylı Rehber</h3>
-      <p>Loglarınızın 5651'e uygun olup olmadığını kontrol etmek için <a href="/araclar/5651-checklist" class="text-blue-400 hover:underline font-semibold">5651 Uyumluluk Kontrol Listesi</a> aracımızı ücretsiz kullanabilir, kurum türüne göre kurulum adımları için <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-semibold">5651 Log Yönetimi ve Kurulum Rehberi</a>'ne göz atabilirsiniz.</p>
-
-      <p>
-        <strong>ACKLOG SIEM</strong>, bu süreci tamamen otomatiğe bağlar. Verilerinizi %80 sıkıştırarak <strong>5651 sayılı kanun log tutma süresi</strong> boyunca en ekonomik şekilde saklamanızı sağlar.
-      </p>
+<h2>5651 Sayılı Kanuna Göre Loglar Ne Kadar Saklanır?</h2>
+<p>Kısa cevap: <strong>iki yıl</strong>. İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik, toplu kullanım sağlayıcılardan erişim kayıtlarını elektronik ortamda, kendi sistemlerinde iki yıl saklamasını ister (md. 4). Ücret karşılığı hizmet veren internet salonu gibi ticari amaçlı toplu kullanım sağlayıcılar için aynı süre 5. maddede tekrarlanır. Kanun ayrıca yer sağlayıcılar için 1 ile 2 yıl, erişim sağlayıcılar için 6 ay ile 2 yıl arasında saklama öngörür; kesin süreyi ilgili yönetmelik belirler.</p>
+<p>31 Temmuz 2026'da yürürlüğe giren 7590 sayılı Kanunla 5651'deki görevler Siber Güvenlik Başkanlığına geçti; yeni düzenleme çıkana kadar mevcut yönetmelikler uygulanıyor.</p>
+<table><thead><tr><th>Kim?</th><th>Ne saklar?</th><th>Süre</th></tr></thead><tbody><tr><td>İnternet toplu kullanım sağlayıcı (çalışanına, misafirine veya müşterisine internet veren şirket, otel, hastane, okul, kafe)</td><td>Erişim kayıtları</td><td>2 yıl</td></tr><tr><td>Ticari amaçla toplu kullanım sağlayıcı (internet salonu ve benzeri)</td><td>Erişim kayıtları ile bu kayıtların doğruluğunu, bütünlüğünü ve gizliliğini teyit eden günlük değer</td><td>2 yıl</td></tr><tr><td>Erişim sağlayıcı ve yer sağlayıcı</td><td>Trafik bilgisi</td><td>Kanunda 6 ay–2 yıl ve 1–2 yıl aralığı; kesin süre yönetmelikte</td></tr></tbody></table>
+<h2>"Erişim Kaydı" Tam Olarak Nedir?</h2>
+<p>Yönetmelik (md. 3) erişim kaydını dört parçalı bir bilgi olarak tanımlar. Her parçanın ağda geldiği yer farklıdır:</p>
+<table><thead><tr><th>Yönetmelikteki bilgi</th><th>Nereden gelir?</th></tr></thead><tbody><tr><td>İç ağda dağıtılan IP adresi, kullanıma başlama ve bitiş zamanı</td><td>DHCP sunucusu kayıtları</td></tr><tr><td>O IP adresini kullanan cihazın MAC adresi</td><td>DHCP sunucusu kayıtları</td></tr><tr><td>Hedef IP adresi</td><td>Firewall trafik kayıtları (izin verilen trafik dahil)</td></tr><tr><td>Port paylaştırma (NAT/PAT) ile kullanıcıya tahsis edilen gerçek IP ve port</td><td>Firewall NAT kayıtları (ör. FortiGate'te transip ve transport alanları)</td></tr></tbody></table>
+<p>Bu parçalar birleştiğinde denetimde ya da soruşturmada sorulan asıl soru cevaplanabilir: "Şu gerçek IP adresi ve port, şu tarih ve saatte hangi cihazdaydı?" Parçalardan biri eksikse zincir kopar. Kamuya açık alanlarda internet veren toplu kullanım sağlayıcılar ayrıca kullanıcıyı SMS ve benzeri yöntemlerle tanımlayan bir sistem kurmakla yükümlüdür (md. 4/1-c); otel ve kafe Wi-Fi'lerindeki hotspot giriş kayıtları bu yüzden önemlidir.</p>
+<h2>Hangi Cihazdan Hangi Kayıt Alınmalı?</h2>
+<table><thead><tr><th>Kaynak</th><th>Dikkat edilecek nokta</th></tr></thead><tbody><tr><td>DHCP sunucusu</td><td>Windows DHCP sunucusunun denetim logları haftanın her günü için ayrı dosyaya yazılır ve bir hafta sonra üzerine yazılır. İki yıl saklamak için kayıtların merkeze aktarılması gerekir.</td></tr><tr><td>Firewall trafik logu</td><td>Yalnızca engellenen trafiği değil, izin verilen trafiği de içermelidir. Birçok cihazda bu ayar kural bazındadır.</td></tr><tr><td>Firewall NAT bilgisi</td><td>Tek bir dış IP adresini paylaşan ağlarda port bilgisi olmadan kişi tespit edilemez.</td></tr><tr><td>Hotspot ve kimlik doğrulama</td><td>Misafir ağlarında kullanıcının kim olduğunu gösteren tek kayıttır.</td></tr><tr><td>NTP (saat eşitleme)</td><td>Cihazların saatleri farklıysa DHCP ve firewall kayıtları birbirine bağlanamaz.</td></tr></tbody></table>
+<h2>İki Yıl Nasıl Hesaplanır?</h2>
+<p>Süre her kaydın oluştuğu andan başlar. Pratikte bu, sistemin her an en az son iki yılın kayıtlarını eksiksiz barındırması demektir. Disk dolunca en eski kaydı silen döngüsel yapılar bu yüzden risklidir; depolama, günlük log hacminin en az 730 katını karşılayacak şekilde planlanmalıdır. Kendi hacminizi <a href="/araclar/log-retention-hesaplayici">Log Saklama Süresi ve Disk Hesaplayıcı</a> ile hesaplayabilirsiniz.</p>
+<p>Süresi dolan kayıtları sonsuza kadar tutmak da doğru değildir. Erişim kayıtları IP, MAC ve kimlik bilgisi içerdiği için kişisel veridir; KVKK, kişisel verilerin ilgili mevzuatta öngörülen veya işlendikleri amaç için gerekli süre kadar saklanmasını ister (md. 4). Saklama ve imha politikanızda bu kayıtların iki yıl dolduğunda silineceği ya da anonim hale getirileceği yazılı olmalıdır. Ayrıntılar için <a href="/regulasyon/kvkk-teknik-tedbirler-siem">KVKK teknik tedbirleri</a> sayfasına bakabilirsiniz.</p>
+<h2>Denetimde Sınıfta Bırakan 3 Hata</h2>
+<ul><li><strong>Süreyi Yanlış Hesaplamak:</strong> İki yıl saklanması gereken kayıtların daha erken silinmesi; örneğin disk dolunca en eski kaydı silen bir sistem kuralı sessizce çiğner.</li><li><strong>Bütünlüğü Kanıtlayamamak:</strong> Kayıtların sonradan değiştirilmediğini gösterecek günlük bir bütünlük değerinin (hash) üretilmemesi. Bu değer ticari amaçlı toplu kullanım sağlayıcılar için yönetmelikte yazılı bir şarttır; zaman damgası ise herkes için yazılı bir zorunluluk değil, güçlü bir kanıt yöntemidir.</li><li><strong>Eksik Veri Kaynağı:</strong> Sadece firewall'da engellenen trafiği tutup DHCP (IP dağıtım), izin verilen trafik ve NAT port kayıtlarını unutmak; cihaz saatlerini NTP ile eşitlememek.</li></ul>
+<h2>Uymamanın Yaptırımı Nedir?</h2>
+<p>Kanunun 7. maddesi, yükümlülüklerini ihlal eden <strong>ticari amaçla</strong> toplu kullanım sağlayıcılara ihlalin ağırlığına göre uyarma, idari para cezası veya üç güne kadar ticari faaliyeti durdurma yaptırımı öngörür; kararı mahalli mülki amir verir. Kanun metnindeki tutar 1.000–15.000 TL aralığıdır; idari para cezaları Kabahatler Kanunu gereği her yıl yeniden değerleme oranında güncellenir. Yönetmelik ilk ihlalde yazılı uyarı, ihlalin devamında üç güne kadar kapatma, tekrarında idari para cezası sırasını izler.</p>
+<p>Kanundaki idari yaptırım hükmü ticari amaçla faaliyet gösterenlere yöneliktir. Ticari amaç taşımayan kurumlar için en somut risk, bir adli soruşturmada istenen kaydı sunamamaktır: kayıt yoksa kurum, kendi ağından yapılan bir işlemin hangi cihazdan yapıldığını gösteremez.</p>
+<h2>Denetim Öncesi Checklist ve Detaylı Rehber</h2>
+<p>Loglarınızın 5651'e uygun olup olmadığını kontrol etmek için <a href="/araclar/5651-checklist">5651 Uyumluluk Kontrol Listesi</a> aracımızı ücretsiz kullanabilir, kurum türüne göre kurulum adımları için <a href="/wiki/5651-log-yonetimi-rehberi">5651 Log Yönetimi ve Kurulum Rehberi</a>'ne göz atabilirsiniz.</p>
+<p><strong>ACKLOG SIEM</strong>, bu süreci tamamen otomatiğe bağlar. Verilerinizi %80 sıkıştırarak <strong>5651 sayılı kanun log tutma süresi</strong> boyunca en ekonomik şekilde saklamanızı sağlar.</p>
+<h2>Sıkça Sorulan Sorular</h2>
+<p><strong>Soru:</strong> 5651 logları kaç yıl saklanır?<br/><strong>Cevap:</strong> İnternet toplu kullanım sağlayıcıları erişim kayıtlarını iki yıl saklamakla yükümlüdür. Süre, İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik'in 4. ve 5. maddelerinde yazılıdır.</p>
+<p><strong>Soru:</strong> Şirketler 5651 kapsamında mı?<br/><strong>Cevap:</strong> Yönetmelik toplu kullanım sağlayıcıyı kişilere belli bir yerde ve belli bir süre internet kullanım olanağı sağlayan gerçek ve tüzel kişiler olarak tanımlar. Bu nedenle çalışanlarına veya misafirlerine internet sağlayan şirketler, oteller, hastaneler ve okullar genellikle kapsamda değerlendirilir.</p>
+<p><strong>Soru:</strong> 5651 için sadece firewall logu yeterli mi?<br/><strong>Cevap:</strong> Hayır. Erişim kaydı; iç IP adresi, kullanım başlangıç ve bitiş zamanı, MAC adresi, hedef IP adresi ve NAT kullanılıyorsa kullanıcıya tahsis edilen gerçek IP ve port bilgisini kapsar. IP–MAC eşleşmesi için DHCP kayıtları, port bilgisi için NAT kayıtları da gerekir.</p>
+<p><strong>Soru:</strong> 5651 için zaman damgası zorunlu mu?<br/><strong>Cevap:</strong> Yönetmelik, ticari amaçla toplu kullanım sağlayıcılardan kayıtların doğruluğunu, bütünlüğünü ve gizliliğini teyit eden bir değerin günlük olarak kaydedilmesini ister. Zaman damgası bu kanıtı güçlendiren yaygın bir yöntemdir, ancak tüm toplu kullanım sağlayıcılar için yazılı bir zorunluluk değildir.</p>
     `
   },
   "kvkk-log-yonetimi-zorunluluklari": {

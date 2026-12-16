@@ -158,20 +158,42 @@ export const complianceIndustrialArticles = {
   },
   "siber-olay-mudahale-plani-ornegi": {
     title: "Siber Olay Müdahale Planı (SOME) Örneği ve Adımları",
-    description: "Saldırı anında kim, neyi, nasıl yapacak? Planlı savunma ve kurtarma stratejileri.",
+    description: "Siber olay müdahale planı nasıl hazırlanır? NIST aşamaları, roller, ilk saat kontrol listesi, KVKK 72 saat bildirimi ve kopyalanabilir plan şablonu.",
     content: `
-      <h2>Acil Durum: Siber Olay Müdahale Planı (Incident Response Plan)</h2>
-      <p>Bir saldırı anında BT ekibi genellikle kaosa girer. "Kabloyu mu çekelim?", "Server'ı mı kapatalım?" gibi sorular arasında vakit kaybedilir. Başarılı bir müdahale planı, her personelin görevini önceden belirler.</p>
-      
-      <h3>Plandaki Temel Safhalar</h3>
-      <ul class="list-disc pl-6 space-y-2 mb-6">
-        <li><strong>Hazırlık:</strong> Düzenli yedekleme ve logleme.</li>
-        <li><strong>Tespit ve Analiz:</strong> Saldırının tipini ACKLOG üzerinden belirleme.</li>
-        <li><strong>Kısıtlama:</strong> Saldırganın ağda yayılmasını engelleme (Isolation).</li>
-        <li><strong>Kurtarma:</strong> Sistemleri temizleyip yayına geri alma.</li>
-      </ul>
-
-      <p><strong>ACKLOG SIEM Rolü:</strong> ACKLOG'un olay müdahale modülüyle kaosu yönetin. Bir saldırı başladığında size ne yapmanız gerektiğini söyleyen 'Playbook'ları ACKLOG üzerinden takip edebilirsiniz. Manuel süreçlerle vakit kaybetmeyin, ACKLOG ile siber ordunuzu yönetin.</p>
+<h2>Acil Durum: Siber Olay Müdahale Planı (Incident Response Plan)</h2>
+<p>Bir saldırı anında BT ekibi genellikle kaosa girer. "Kabloyu mu çekelim?", "Server'ı mı kapatalım?" gibi sorular arasında vakit kaybedilir. Başarılı bir müdahale planı, her personelin görevini önceden belirler.</p>
+<h2>Plan Hangi Aşamalardan Oluşur?</h2>
+<p>En yaygın kullanılan çerçeve NIST SP 800-61 rehberidir. Rehberin uzun süre kullanılan 2. sürümündeki dört aşama şunlardır:</p>
+<ol><li><strong>Hazırlık:</strong> Ekip, iletişim listesi, araçlar, yedekler ve merkezi logların olay öncesinde hazır olması.</li><li><strong>Tespit ve analiz:</strong> Olayın gerçek olup olmadığını, kapsamını ve önceliğini belirleme.</li><li><strong>Sınırlama, temizleme ve kurtarma:</strong> Yayılmayı durdurma, saldırganın erişimini ve araçlarını kaldırma, sistemleri güvenli şekilde yeniden açma.</li><li><strong>Olay sonrası faaliyetler:</strong> Ne olduğunu, neyin işe yaradığını ve neyin değişmesi gerektiğini yazılı hale getirme.</li></ol>
+<p>2025'te yayımlanan 3. sürüm aynı işleri NIST Siber Güvenlik Çerçevesi 2.0'ın işlevleriyle (Yönet, Tanımla, Koru, Tespit Et, Müdahale Et, Kurtar) ilişkilendirir. Bir kurum planı açısından yukarıdaki aşamalar hâlâ pratik bir iskelettir.</p>
+<h2>Roller ve Sorumluluklar</h2>
+<table><thead><tr><th>Rol</th><th>Sorumluluk</th></tr></thead><tbody><tr><td>Olay yöneticisi</td><td>Kararları verir, aşamaları yürütür, yönetimi bilgilendirir.</td></tr><tr><td>Teknik müdahale ekibi</td><td>Analiz, sınırlama, temizleme ve kurtarma işlerini yapar.</td></tr><tr><td>İletişim sorumlusu</td><td>Çalışan, müşteri ve gerekirse basın iletişimini yürütür.</td></tr><tr><td>Hukuk ve KVKK sorumlusu</td><td>Yasal bildirimleri ve delil sürecini yönetir.</td></tr><tr><td>Üst yönetim</td><td>Kesinti, dış destek alma, kamuya açıklama gibi iş kararlarını verir.</td></tr></tbody></table>
+<p>Her rol için bir yedek kişi belirleyin; olaylar çoğu zaman tatil ya da gece saatlerine denk gelir.</p>
+<h2>İlk Saat Kontrol Listesi</h2>
+<ol><li>Olayı kayda alın: zaman, fark eden kişi, ilk gözlem.</li><li>Etkilenen makineyi kapatmak yerine ağdan ayırın. Bellekteki süreçler ve açık bağlantılar delil olabilir; kapatmak bunları yok eder.</li><li>Merkezi log sisteminin çalıştığını ve kayıtların silinmediğini kontrol edin. Saldırganlar izlerini silmek için logları temizleyebilir (<a href="/event-id/1102-audit-log-temizleme">Event ID 1102</a>).</li><li>Ele geçirildiğinden şüphelenilen hesapların şifrelerini değiştirin ve açık oturumlarını sonlandırın.</li><li>Olay yöneticisini ve plandaki bildirim zincirini devreye alın.</li><li>Kişisel veri etkilenmiş olabilirse KVKK bildirim sürecini hemen başlatın.</li></ol>
+<h2>Yasal Bildirimler</h2>
+<p>Kişisel veri ihlallerinde veri sorumlusu, ihlali öğrendiği andan itibaren gecikmeksizin ve en geç <strong>72 saat</strong> içinde Kişisel Verileri Koruma Kurulu'na bildirim yapmalıdır; ihlalden etkilenen kişilere de makul en kısa sürede bildirim yapılır. Kurumsal SOME'si bulunan kamu kurumları ve kritik altyapı işletmecileri, bağlı oldukları sektörel yapı ve ulusal makamlara yapacakları bildirimleri de plana yazmalıdır.</p>
+<h2>Kopyalanabilir Plan Şablonu</h2>
+<pre><code>SİBER OLAY MÜDAHALE PLANI
+1. Amaç ve kapsam: Hangi sistemler, hangi lokasyonlar
+2. Olay tanımı ve önem seviyeleri: Kritik / Yüksek / Orta / Düşük
+   (ölçüt örneği: etkilenen sistem, veri türü, kesinti süresi)
+3. Roller ve iletişim listesi: ad, rol, telefon, yedek kişi
+4. Bildirim zinciri: kim, kimi, ne kadar sürede arar
+5. Senaryo planları: fidye yazılımı, ele geçirilmiş hesap,
+   veri sızıntısı, DDoS, kötü amaçlı e-posta
+6. Delil toplama: hangi loglar, kim tarafından, nereye kopyalanır
+7. Yasal bildirimler: KVKK (72 saat), sektörel düzenleyiciler
+8. Kurtarma: yedekten dönüş sırası ve kontrol listesi
+9. Olay sonrası: rapor şablonu, alınan dersler toplantısı
+10. Plan bakımı: yılda en az bir tatbikat, son güncelleme tarihi</code></pre>
+<h2>Tatbikat: Plan Kâğıtta Kalmasın</h2>
+<p>Plan, denenmediği sürece varsayımdır. Yılda en az bir kez masa başı tatbikat (tabletop) yapın: ekibi bir araya getirip "Pazartesi sabahı dosya sunucusundaki dosyaların şifrelendiğini fark ettik" gibi bir senaryoyu adım adım konuşun. Eksik telefon numaraları, yetkisi olmayan kişiler ve çalışmayan yedekler genellikle bu tatbikatlarda ortaya çıkar. Fidye yazılımı senaryosu için <a href="/wiki/ransomware-fidye-yazilimi-nasil-bulasir-onlemler">fidye yazılımı rehberi</a> iyi bir başlangıç noktasıdır.</p>
+<p><strong>ACKLOG SIEM Rolü:</strong> ACKLOG'un olay müdahale modülüyle kaosu yönetin. Bir saldırı başladığında size ne yapmanız gerektiğini söyleyen 'Playbook'ları ACKLOG üzerinden takip edebilirsiniz. Manuel süreçlerle vakit kaybetmeyin, ACKLOG ile siber ordunuzu yönetin.</p>
+<h2>Sıkça Sorulan Sorular</h2>
+<p><strong>Soru:</strong> Siber olay müdahale planında neler olmalı?<br/><strong>Cevap:</strong> Roller ve iletişim listesi, olay önem seviyeleri, sık görülen olaylar için senaryo planları, delil toplama adımları, yasal bildirim süreleri ve kurtarma sırası planın temel bölümleridir.</p>
+<p><strong>Soru:</strong> KVKK veri ihlali bildirim süresi nedir?<br/><strong>Cevap:</strong> Kişisel veri ihlali, veri sorumlusunun ihlali öğrenmesinden itibaren gecikmeksizin ve en geç 72 saat içinde Kişisel Verileri Koruma Kurulu'na bildirilmelidir.</p>
+<p><strong>Soru:</strong> Saldırıya uğrayan bilgisayar kapatılmalı mı?<br/><strong>Cevap:</strong> Genellikle kapatmak yerine ağdan ayırmak önerilir. Kapatmak bellekteki süreçler ve bağlantılar gibi delilleri yok eder; ağdan ayırmak ise yayılmayı durdururken bu delilleri korur.</p>
     `
   },
   "kamu-siber-guvenlik-rehberine-uyum-sureci": {

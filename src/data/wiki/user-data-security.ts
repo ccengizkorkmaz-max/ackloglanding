@@ -300,20 +300,41 @@ export const userDataSecurityArticles = {
   },
   "kullanici-hesap-kilitleme-nedenleri": {
     title: "Kullanıcı Hesap Kilitleme (Account Lockout) Nedenleri ve Kesin Çözüm",
-    description: "Sürekli kilitlenen hesapların asıl kaynağını (source machine) bulma ve kullanıcı deneyimini iyileştirme.",
+    description: "Active Directory hesabı neden sürekli kilitlenir? En sık 8 neden, Event ID 4740 ile kaynak bilgisayarı bulma, PowerShell komutları ve kilitlenme ilkesi.",
     content: `
-      <h2>Lockout Analizi: Bitmeyen Şifre Sorunları</h2>
-      <p>Sistem yöneticilerinin mesaisinin azımsanmayacak bir kısmı "Hesabım kilitlendi, açar mısınız?" talepleriyle geçer. Kullanıcı şifresini değiştirdikten sonra telefonunda, tabletinde veya eski bir servisinde kalan kayıtlar hesabı sürekli kilitler.</p>
-      
-      <h3>Kaynağı Nasıl Bulursunuz?</h3>
-      <p>AD Domain Controller üzerindeki Event ID 4740 kayıtlarını incelemelisiniz. Ancak bu log her zaman "Asıl Kaynağı" (Caller Computer Name) vermeyebilir.</p>
+<h2>Lockout Analizi: Bitmeyen Şifre Sorunları</h2>
+<p>Sistem yöneticilerinin mesaisinin azımsanmayacak bir kısmı "Hesabım kilitlendi, açar mısınız?" talepleriyle geçer. Kullanıcı şifresini değiştirdikten sonra telefonunda, tabletinde veya eski bir servisinde kalan kayıtlar hesabı sürekli kilitler.</p>
+<h2>Hesap Neden Sürekli Kilitlenir? En Sık 8 Neden</h2>
+<ol><li>Telefon veya tablette eski şifreyle kalan kurumsal e-posta hesabı.</li><li>Windows Kimlik Bilgileri Yöneticisi'nde (Credential Manager) kayıtlı eski şifre.</li><li>Eski şifreyle eşlenmiş ağ sürücüleri.</li><li>Kullanıcının hesabıyla çalışan bir servis veya zamanlanmış görev.</li><li>Başka bir bilgisayarda açık kalmış, bağlantısı kopmuş bir RDP oturumu.</li><li>Şifreyi saklayan uygulamalar: VPN istemcisi, Outlook profili, ERP istemcisi ya da tarayıcı ve yazıcıların klasöre tarama ayarları.</li><li>Kablosuz ağ (802.1X) profilinde kayıtlı eski şifre.</li><li>Şifre deneme saldırısı (brute force veya password spraying).</li></ol>
+<h2>Kaynağı Bulma: Adım Adım</h2>
+<ol><li><strong>Kaynak bilgisayarı bulun:</strong> PDC Emulator rolündeki Domain Controller'da <a href="/event-id/4740-hesap-kilitleme">Event ID 4740</a> kaydının <strong>Caller Computer Name</strong> alanı, hatalı şifrenin hangi bilgisayardan geldiğini gösterir.</li><li><strong>Kaynak bir kullanıcı bilgisayarıysa:</strong> Kimlik Bilgileri Yöneticisi'ni, eşlenmiş sürücüleri, servisleri ve zamanlanmış görevleri kontrol edin. O makinedeki <a href="/event-id/4625-basarisiz-oturum-acma">Event ID 4625</a> kayıtlarının Caller Process Name alanı, eski şifreyi deneyen programı gösterir.</li><li><strong>Kaynak Exchange, VPN veya RADIUS sunucusuysa:</strong> Doğrulama başka bir cihaz adına yapılıyordur. O sunucunun kendi loglarında istemci adresine bakın; eski şifreli telefonlar genellikle bu yoldan bulunur.</li><li><strong>Kaynak alanı boşsa:</strong> Domain Controller'daki 4771 kaydının (Kerberos ön kimlik doğrulama hatası, hata kodu 0x18) Client Address alanına ve <a href="/event-id/4776-ntlm-dogrulama">4776</a> kaydının Source Workstation alanına bakın.</li></ol>
+<h2>Faydalı PowerShell Komutları</h2>
+<pre><code># Kilitli hesapları listele
+Search-ADAccount -LockedOut | Select-Object Name, SamAccountName
 
-      <p><strong>ACKLOG SIEM Avantajı:</strong> ACKLOG, tüm ağı tarayarak o hesabı kilitleyen gizli 'Service Account'u veya unutulmuş mobil cihazı saniyeler içinde size söyler. Kullanıcıya "Şu bilgisayardaki kayıtlı şifreni sil" diyebilmek, profesyonel bir BT yönetiminin işaretidir. ACKLOG ile destek sürelerinizi kısaltın.</p>
-    
+# Bir hesabın kilit ve hatalı şifre bilgisi
+Get-ADUser ayse.kaya -Properties LockedOut, badPwdCount, LastBadPasswordAttempt, AccountLockoutTime
 
-<h3 class="text-xl font-bold mt-8 mb-4">Sıkça Sorulan Sorular</h3>
-<p><strong>Soru:</strong> Kurulum süreci ne kadar zaman alır?<br/><strong>Cevap:</strong> Geleneksel sistemlerin aksine yeni nesil mimarilerde temel kurulum ve ilk log akışı aynı gün içinde tamamlanmaktadır.</p>
-<p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
+# PDC Emulator'daki son kilitlenmeler ve kaynak bilgisayar
+$pdc = (Get-ADDomain).PDCEmulator
+Get-WinEvent -ComputerName $pdc -FilterHashtable @{LogName='Security'; Id=4740} -MaxEvents 20 |
+  Select-Object TimeCreated, @{n='Hesap';e={$_.Properties[0].Value}}, @{n='KaynakBilgisayar';e={$_.Properties[1].Value}}
+
+# Kilidi aç
+Unlock-ADAccount -Identity ayse.kaya</code></pre>
+<p><strong>badPwdCount</strong> ve <strong>LastBadPasswordAttempt</strong> değerleri Domain Controller'lar arasında çoğaltılmaz; her DC kendi değerini tutar. En güvenilir değer, hatalı denemelerin iletildiği PDC Emulator'dadır.</p>
+<h2>Kilitlenme İlkesi Nasıl Ayarlanmalı?</h2>
+<p>Ayarlar Default Domain Policy içinde <strong>Computer Configuration &gt; Policies &gt; Windows Settings &gt; Security Settings &gt; Account Policies &gt; Account Lockout Policy</strong> yolundadır: hatalı deneme eşiği, kilit süresi ve sayacın sıfırlanma süresi. Çok düşük bir eşik (ör. 3) eski şifreli cihazlar yüzünden sürekli kilitlenmeye yol açar; eşiği tamamen kaldırmak (0) ise sınırsız tahmin denemesine izin verir. Microsoft'un güvenlik temel yapılandırması (security baseline) 10 hatalı deneme ve 15 dakikalık süre önerir.</p>
+<p>Password spraying, her hesapta eşiğin altında kalarak kilitlenme üretmeden yapılabilir. Bu yüzden kilitlenmelerin yanında başarısız giriş kayıtları da izlenmelidir.</p>
+<h2>ACKLOG'da Sorgu Örnekleri</h2>
+<p>Hangi hesap hangi bilgisayar yüzünden kaç kez kilitlendi?</p><pre><code>EventID=4740 | agg count by TargetUserName, TargetDomainName as KaynakBilgisayar | sort - count</code></pre>
+<p>Bir kullanıcının başarısız girişleri hangi makinede, hangi program tarafından deneniyor?</p><pre><code>EventID=4625 TargetUserName=ayse.kaya | agg count by Hostname, IpAddress, LogonType, ProcessName | sort - count</code></pre>
+<p>Kerberos ile yapılan hatalı şifre denemeleri ve geldikleri adres (4771 denetimi açık olmalıdır):</p><pre><code>EventID=4771 Status=0x18 | agg count by TargetUserName, IpAddress | sort - count</code></pre>
+<p><strong>ACKLOG SIEM Avantajı:</strong> ACKLOG, tüm ağı tarayarak o hesabı kilitleyen gizli 'Service Account'u veya unutulmuş mobil cihazı saniyeler içinde size söyler. Kullanıcıya "Şu bilgisayardaki kayıtlı şifreni sil" diyebilmek, profesyonel bir BT yönetiminin işaretidir. ACKLOG ile destek sürelerinizi kısaltın.</p>
+<h2>Sıkça Sorulan Sorular</h2>
+<p><strong>Soru:</strong> Hesabım sürekli kilitleniyor, neden?<br/><strong>Cevap:</strong> En sık neden, şifre değiştirildikten sonra eski şifreyi kullanmaya devam eden bir cihaz veya uygulamadır: telefondaki e-posta hesabı, kayıtlı Windows kimlik bilgileri, eşlenmiş sürücüler ya da kullanıcının hesabıyla çalışan bir servis. Kaynak bilgisayar, Event ID 4740 kaydındaki Caller Computer Name alanında görülür.</p>
+<p><strong>Soru:</strong> Kilitli hesapları nasıl listelerim?<br/><strong>Cevap:</strong> PowerShell'de Search-ADAccount -LockedOut komutu etki alanındaki kilitli hesapları listeler. Kilidi açmak için Unlock-ADAccount komutu kullanılır.</p>
+    `
   },
   "vpn-uzerinden-kimler-bagli": {
     title: "VPN Üzerinden Kimler Bağlı? Canlı İzleme ve Loglama Kültürü",

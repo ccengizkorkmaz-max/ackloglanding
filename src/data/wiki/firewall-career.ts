@@ -1,42 +1,76 @@
 export const firewallCareerArticles = {
   "fortigate-log-raporlama-nasil-yapilir": {
     title: "Fortigate Log Raporlama Nasıl Yapılır? Adım Adım Rehber",
-    description: "Fortigate firewall loglarını Syslog ile SIEM'e aktarma ve gelişmiş rapor oluşturma teknikleri.",
+    description: "FortiGate loglarını syslog ile SIEM'e gönderme: GUI ve CLI ayarları, kural bazında trafik loglama, 5651 için NAT alanları ve hazır rapor sorguları.",
     content: `
-      <h2>Fortigate Log Yönetimi: Veriyi Bilgiye Dönüştürün</h2>
-      <p>Fortigate, dünyada en çok kullanılan firewall cihazlarından biridir. Ancak cihazın kendi üzerindeki (Disk/Memory) log tutma kapasitesi sınırlıdır. Gerçek bir güvenlik analizi için logların harici bir SIEM sistemine aktarılması şarttır.</p>
-      
-      <h3>Syslog Yapılandırma Adımları</h3>
-      <ol class="list-decimal pl-6 space-y-4 mb-6">
-        <li>Fortigate arayüzünden <strong>Log & Report > Log Settings</strong> sekmesine gidin.</li>
-        <li><strong>Send Logs to Syslog</strong> seçeneğini aktif edin.</li>
-        <li>SIEM sunucunuzun IP adresini girin ve port olarak 514 (UDP veya güvenli olması için TCP) seçin.</li>
-        <li><strong>Log Settings</strong> kısmından hangi trafiklerin (Forward, Local, UTM) gönderileceğini belirleyin.</li>
-      </ol>
-
-      <p><strong>ACKLOG Avantajı:</strong> Fortigate loglarını parse etmek için karmaşık regex kodları yazmanıza gerek yok. ACKLOG, Fortigate loglarını otomatik tanır ve size saniyeler içinde "En çok saldırı yapan IP'ler" veya "Kural bazlı trafik kullanımı" gibi dashboardlar sunar. Manuel raporlarla vakit kaybetmeyin, ACKLOG ile güvende kalın.</p>
-    
-
-<h3 class="text-xl font-bold mt-8 mb-4">Sıkça Sorulan Sorular</h3>
-<p><strong>Soru:</strong> Kurulum süreci ne kadar zaman alır?<br/><strong>Cevap:</strong> Geleneksel sistemlerin aksine yeni nesil mimarilerde temel kurulum ve ilk log akışı aynı gün içinde tamamlanmaktadır.</p>
-<p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
+<h2>Fortigate Log Yönetimi: Veriyi Bilgiye Dönüştürün</h2>
+<p>Fortigate, dünyada en çok kullanılan firewall cihazlarından biridir. Ancak cihazın kendi üzerindeki (Disk/Memory) log tutma kapasitesi sınırlıdır. Gerçek bir güvenlik analizi için logların harici bir SIEM sistemine aktarılması şarttır.</p>
+<h2>FortiGate Logları için Üç Seçenek</h2>
+<ul><li><strong>Cihazın kendi diski veya belleği:</strong> Hızlı bakış için uygundur; kapasite modele göre sınırlıdır ve 5651'in iki yıllık saklama süresi için genellikle yetmez.</li><li><strong>FortiAnalyzer:</strong> Fortinet'in kendi log ve raporlama ürünüdür; Fortinet cihazlarına odaklanır.</li><li><strong>Syslog ile SIEM:</strong> FortiGate kayıtlarını Windows, DHCP, switch ve sunucu loglarıyla birlikte analiz etmek ve uzun süre saklamak için kullanılır.</li></ul>
+<h2>Adım 1: Syslog Gönderimini Açın</h2>
+<ol><li>Arayüzde <strong>Log &amp; Report &gt; Log Settings</strong> sayfasını açın.</li><li><strong>Remote Logging and Archiving</strong> bölümünde <strong>Send logs to syslog</strong> seçeneğini etkinleştirin.</li><li>SIEM sunucusunun IP adresini girip <strong>Apply</strong> ile kaydedin.</li></ol>
+<p>Arayüzde yalnızca adres girilir. Port, iletim modu ve biçim gibi ayrıntılar CLI'dan ayarlanır:</p>
+<pre><code>config log syslogd setting
+    set status enable
+    set server "10.10.10.50"
+    set port 514
+    set mode udp
+    set format default
+end</code></pre>
+<ul><li><strong>mode:</strong> <code>udp</code> varsayılandır. Kayıp istemiyorsanız <code>reliable</code> ile TCP'ye geçin. TCP güvenilir iletim sağlar ama tek başına şifreleme yapmaz; şifreli iletim gerekiyorsa reliable modda <code>enc-algorithm</code> ayarıyla TLS açılabilir.</li><li><strong>format:</strong> <code>default</code> biçimi alanları anahtar=değer olarak gönderir. SIEM'iniz başka bir biçim (ör. CEF) bekliyorsa burada seçilir.</li><li>Birden fazla arayüzü olan cihazlarda logların hangi adresten çıkacağını <code>set source-ip</code> ile sabitleyebilirsiniz.</li></ul>
+<p>Hangi log türlerinin gönderileceği filtre ayarlarındadır:</p>
+<pre><code>config log syslogd filter
+    set severity information
+    set forward-traffic enable
+    set local-traffic enable
+end</code></pre>
+<h2>Adım 2: Kurallarda Trafik Loglamayı Açın</h2>
+<p>FortiGate'te izin verilen trafiğin kaydedilip kaydedilmeyeceği her firewall kuralında ayrı ayrı belirlenir. Kuralın <strong>Log Allowed Traffic</strong> seçeneği <strong>All Sessions</strong> değilse yalnızca güvenlik olayları kaydedilir; bu durumda 5651 için gereken izinli trafik kayıtları oluşmaz.</p>
+<pre><code>config firewall policy
+    edit 10
+        set logtraffic all
+    next
+end</code></pre>
+<p><code>logtraffic</code> değerleri: <code>all</code> (tüm oturumlar), <code>utm</code> (yalnızca güvenlik olayları), <code>disable</code> (kayıt yok). Engellenen bağlantıları da görmek için varsayılan engelleme (implicit deny) kuralında loglamanın açık olduğundan emin olun; <a href="/wiki/port-tarama-saldirisi-nasil-engellenir">port tarama tespiti</a> bu kayıtlarla yapılır.</p>
+<h2>Adım 3: Saatleri Eşitleyin</h2>
+<p>FortiGate'te NTP eşitlemesini ve doğru saat dilimini ayarlayın. Firewall, DHCP ve sunucu saatleri farklıysa olaylar birbirine bağlanamaz; 5651 incelemelerinde bu en sık görülen hatalardan biridir.</p>
+<h2>Rapor İçin Önemli FortiGate Log Alanları</h2>
+<table><thead><tr><th>Alan</th><th>Anlamı</th></tr></thead><tbody><tr><td>srcip / srcport</td><td>Kaynak IP adresi ve port</td></tr><tr><td>dstip / dstport</td><td>Hedef IP adresi ve port</td></tr><tr><td>action</td><td>Bağlantının sonucu: accept, close, deny, timeout vb.</td></tr><tr><td>policyid</td><td>Trafiğin eşleştiği kuralın numarası</td></tr><tr><td>sentbyte / rcvdbyte</td><td>Gönderilen ve alınan bayt miktarı</td></tr><tr><td>transip / transport</td><td>NAT sonrası dışarı çıkılan IP ve port; 5651 incelemesinin kilit alanı</td></tr><tr><td>service / app</td><td>Servis adı ve (uygulama kontrolü açıksa) uygulama</td></tr><tr><td>devname</td><td>Kaydı üreten cihazın adı</td></tr></tbody></table>
+<h2>ACKLOG'da Hazır Rapor Sorguları</h2>
+<p>ACKLOG, FortiGate'in srcip, dstip ve dstport alanlarını SourceIP, DestinationIP ve DestinationPort olarak ortak adlara çevirir; diğer alanlar FortiGate'teki adlarıyla kalır.</p>
+<p>En çok engellenen kaynak IP adresleri ve denedikleri farklı port sayısı:</p><pre><code>devname=* action=deny | agg count, dc(DestinationPort) as Port by SourceIP | sort - count | size 20</code></pre>
+<p>Kural bazında oturum sayısı ve trafik hacmi (hangi kural ne kadar kullanılıyor?):</p><pre><code>devname=* action=[accept, close] | agg count, sum(sentbyte) as Gonderilen, sum(rcvdbyte) as Alinan by policyid | sort - count | size 20</code></pre>
+<p>5651 sorusu: "Bu gerçek IP ve port, o saatte hangi iç IP'deydi?"</p><pre><code>devname=* transip=203.0.113.10 transport=40312 | table EventTime, SourceIP, SourcePort, DestinationIP, DestinationPort, transip, transport</code></pre>
+<p>Bulunan iç IP adresini DHCP kayıtlarıyla eşleştirerek cihazın MAC adresine ulaşabilirsiniz. Ayrıntılar için <a href="/wiki/5651-sayili-kanun-log-tutma-suresi">5651 log saklama süresi</a> sayfasına, cihaz bazlı alan listesi için <a href="/log-kaynagi/fortinet-fortigate-log">FortiGate log kaynağı sayfası</a>'na bakabilirsiniz.</p>
+<p><strong>ACKLOG Avantajı:</strong> Fortigate loglarını parse etmek için karmaşık regex kodları yazmanıza gerek yok. ACKLOG, Fortigate loglarını otomatik tanır ve size saniyeler içinde "En çok saldırı yapan IP'ler" veya "Kural bazlı trafik kullanımı" gibi dashboardlar sunar. Manuel raporlarla vakit kaybetmeyin, ACKLOG ile güvende kalın.</p>
+<h2>Sıkça Sorulan Sorular</h2>
+<p><strong>Soru:</strong> FortiGate syslog hangi portu kullanır?<br/><strong>Cevap:</strong> Varsayılan port 514'tür ve varsayılan iletim modu UDP'dir. Kayıp istemiyorsanız CLI'da set mode reliable komutuyla TCP'ye geçebilirsiniz.</p>
+<p><strong>Soru:</strong> FortiGate izin verilen trafiği neden loglamıyor?<br/><strong>Cevap:</strong> Trafik loglaması kural bazındadır. İlgili firewall kuralında Log Allowed Traffic seçeneği All Sessions olmalıdır; CLI karşılığı set logtraffic all komutudur.</p>
+<p><strong>Soru:</strong> 5651 için FortiGate loglarında hangi alanlar gerekir?<br/><strong>Cevap:</strong> Kaynak ve hedef IP ile port ve zaman bilgisine ek olarak, NAT kullanılan ağlarda dışarı çıkılan IP ve portu gösteren transip ve transport alanları gerekir. IP–MAC eşleşmesi için DHCP kayıtları da toplanmalıdır.</p>
+    `
   },
   "sophos-firewall-loglarini-disari-aktarma": {
     title: "Sophos Firewall Loglarını Syslog ile Dışarı Aktarma",
     description: "Sophos XG/XGS Firewall loglarını Syslog ile SIEM'e veya log sunucusuna aktarma adımları, log yönetimi ve depolama önerileri.",
     content: `
-      <h2>Sophos Güvenlik Denetimi: Loglarınızı Özgür Bırakın</h2>
-      <p>Sophos firewall cihazları (XG/XGS), ağ trafiğini engelleme konusunda başarılıdır ancak log saklama süresi yasal gerekliliklerin (5651 Sayılı Kanun) gerisinde kalabilir. Loglarınızı dışarı aktarmak hem yasal uyum hem de siber olay müdahalesi için hayatidir.</p>
-      
-      <h3>Sophos Log Export Adımları</h3>
-      <ul class="list-disc pl-6 space-y-2 mb-6">
-        <li><strong>System Services > Log Settings</strong> menüsüne erişin.</li>
-        <li><strong>Add Log Server</strong> diyerek SIEM sunucunuzu tanımlayın.</li>
-        <li>Facility olarak 'Daemon', Severity olarak 'Information' seviyesini seçin.</li>
-        <li>Seçili log tiplerini (Firewall, Web Filter, IPS, ATP) SIEM'e yönlendirin.</li>
-      </ul>
-
-      <p><strong>Neden ACKLOG?</strong> Sophos logları oldukça detaylıdır ve okunması zordur. ACKLOG Sophos Parser sayesinde, bu karmaşık verileri "İnsan gözüyle okunabilir" grafiklere dönüştürebilirsiniz. Sophos üzerindeki loglar silinse dahi, ACKLOG 2 yıl boyunca bu kayıtları sizin için saklar.</p>
+<h2>Sophos Güvenlik Denetimi: Loglarınızı Özgür Bırakın</h2>
+<p>Sophos firewall cihazları (XG/XGS), ağ trafiğini engelleme konusunda başarılıdır ancak cihaz üzerindeki log saklama süresi yasal gerekliliklerin (5651 sayılı kanunun öngördüğü iki yıl) gerisinde kalabilir. Loglarınızı dışarı aktarmak hem yasal uyum hem de siber olay müdahalesi için hayatidir.</p>
+<h2>Adım Adım Syslog Sunucusu Ekleme</h2>
+<ol><li>Yönetim arayüzünde <strong>System services &gt; Log settings</strong> sayfasını açın.</li><li><strong>Syslog servers</strong> bölümünde <strong>Add</strong> düğmesine tıklayın.</li><li>Sunucu için bir ad, SIEM sunucusunun IP adresi ve port (varsayılan 514) girin. Sürümünüz destekliyorsa ve SIEM'iniz kabul ediyorsa şifreli (TLS) iletimi seçin.</li><li><strong>Facility</strong> olarak DAEMON, <strong>Severity level</strong> olarak Information seçin.</li><li>Biçim (format) seçeneği varsa SIEM'inizin ayrıştırıcısının beklediği biçimi seçin.</li><li><strong>Save</strong> ile kaydedin. Yeni sunucu, log ayarları tablosuna ayrı bir sütun olarak eklenir.</li><li>Tablodaki bu sütunda gönderilecek log türlerinin kutularını işaretleyin ve <strong>Apply</strong> ile uygulayın.</li></ol>
+<p>Son adım sık atlanır: sunucu eklenip log türleri işaretlenmezse SIEM'e hiçbir kayıt gitmez.</p>
+<h2>Hangi Log Türleri Gönderilmeli?</h2>
+<p>Log türlerinin adları sürüme göre küçük farklar gösterebilir. Öncelik sırası şöyledir:</p>
+<table><thead><tr><th>Log türü</th><th>Ne işe yarar?</th></tr></thead><tbody><tr><td>Firewall (güvenlik kuralları)</td><td>İzin verilen ve engellenen bağlantılar. 5651 ve olay incelemesinin temelidir.</td></tr><tr><td>IPS</td><td>Saldırı imzası eşleşmeleri ve engellenen saldırılar.</td></tr><tr><td>Web filtreleme ve uygulama kontrolü</td><td>Ziyaret edilen veya engellenen siteler ve uygulamalar.</td></tr><tr><td>ATP</td><td>Bilinen kötü amaçlı adreslere yapılan bağlantılar; ele geçirilmiş bir cihazın erken işareti.</td></tr><tr><td>Olay kayıtları (yönetici, kimlik doğrulama, sistem)</td><td>VPN ve yönetici girişleri, yapılandırma değişiklikleri.</td></tr></tbody></table>
+<h2>Kurallarda Loglamayı Açmayı Unutmayın</h2>
+<p>Sophos Firewall'da her kuralın ayrı bir <strong>Log firewall traffic</strong> seçeneği vardır. Bu seçenek kapalı olan kuralların izin verdiği trafik kaydedilmez. İnternete çıkan trafiği taşıyan tüm kurallarda açık olmalıdır; aksi halde syslog ayarı doğru olsa bile 5651 için gereken kayıtlar oluşmaz.</p>
+<h2>Gönderimi Doğrulama</h2>
+<ul><li>SIEM sunucusunun 514 portunu dinlediğini ve aradaki ağ cihazlarının bu trafiğe izin verdiğini kontrol edin.</li><li>Sophos'un kendi log görüntüleyicisinde gördüğünüz bir bağlantının birkaç saniye içinde SIEM'de de görünüp görünmediğine bakın.</li><li>Saat dilimini ve NTP ayarlarını firewall, DHCP sunucusu ve SIEM arasında eşitleyin.</li></ul>
+<h2>5651 İçin Ek Kayıtlar</h2>
+<p>Firewall logu tek başına 5651 için yeterli değildir. İç IP adresini cihaza bağlamak için DHCP kayıtları, birden fazla kullanıcının aynı dış IP'yi paylaştığı ağlarda NAT sonrası port bilgisi de gerekir. Ayrıntılar için <a href="/wiki/5651-sayili-kanun-log-tutma-suresi">5651 log saklama süresi</a> sayfasına bakabilirsiniz.</p>
+<p><strong>Neden ACKLOG?</strong> Sophos logları oldukça detaylıdır ve okunması zordur. ACKLOG Sophos Parser sayesinde, bu karmaşık verileri "İnsan gözüyle okunabilir" grafiklere dönüştürebilirsiniz. Sophos üzerindeki loglar silinse dahi, ACKLOG 2 yıl boyunca bu kayıtları sizin için saklar.</p>
+<h2>Sıkça Sorulan Sorular</h2>
+<p><strong>Soru:</strong> Sophos Firewall syslog hangi portu kullanır?<br/><strong>Cevap:</strong> Varsayılan syslog portu 514'tür. Sunucuyu eklerken farklı bir port tanımlayabilirsiniz; SIEM tarafında aynı portun dinlendiğinden emin olun.</p>
+<p><strong>Soru:</strong> Syslog sunucusunu ekledim ama log gelmiyor, neden?<br/><strong>Cevap:</strong> En sık neden, log ayarları tablosunda yeni sunucunun sütununda log türlerinin işaretlenmemiş olmasıdır. Ayrıca firewall kurallarında Log firewall traffic seçeneğinin açık olduğunu ve iki cihaz arasındaki ağın 514 portuna izin verdiğini kontrol edin.</p>
     `
   },
   "palo-alto-trafik-analizi-rehberi": {
@@ -121,19 +155,26 @@ export const firewallCareerArticles = {
   },
   "port-tarama-saldirisi-nasil-engellenir": {
     title: "Port Tarama (Port Scanning) Saldırısı Nasıl Engellenir?",
-    description: "Hacker'ların kapınızı tıklatmasını durdurun. Port tarama tespiti ve otomatik engelleme sistemleri.",
+    description: "Port tarama nedir, firewall loglarında nasıl görünür? Dikey ve yatay taramayı ayırt etme, tarama korumaları ve SIEM sorgularıyla tespit.",
     content: `
-      <h2>Keşif Saldırıları: Port Tarama Belirtileri</h2>
-      <p>Bir saldırgan, ağınızdaki açıkları bulmadan önce mutlaka "kapıları tıklatır". Peş peşe birçok porta (SSH, RDP, SQL vb.) yapılan başarısız bağlantı denemeleri bir port tarama saldırısıdır.</p>
-      
-      <h3>Engelleme Stratejileri</h3>
-      <ul class="list-disc pl-6 space-y-2 mb-6">
-        <li><strong>IPS Kuralları:</strong> Firewall üzerinde "Port Scan Detection" özelliğini aktif edin.</li>
-        <li><strong>Rate Limiting:</strong> Aynı IP'den gelen saniyelik paket sayısını sınırlayın.</li>
-        <li><strong>Honey Ports:</strong> Kullanılmayan bir portu açık gösterip (Yem), o porta dokunan IP'yi anında banlayın.</li>
-      </ul>
-
-      <p><strong>ACKLOG Defans:</strong> Port tarama başladığı anda ACKLOG bunu saniyeler içinde teşhis eder ve Firewall'a "Bu IP'yi tamamen blokla" komutunu gönderir. Manuel kontrollerle sızma girişimlerini göremezsiniz, ACKLOG ile kalkanınızı otomatiğe bağlayın.</p>
+<h2>Keşif Saldırıları: Port Tarama Belirtileri</h2>
+<p>Bir saldırgan, ağınızdaki açıkları bulmadan önce mutlaka "kapıları tıklatır". Peş peşe birçok porta (SSH, RDP, SQL vb.) yapılan bağlantı denemeleri bir port tarama saldırısıdır. Amaç, hangi servislerin açık olduğunu ve hangilerinin saldırıya uygun olduğunu bulmaktır.</p>
+<h2>Port Tarama Türleri</h2>
+<ul><li><strong>Dikey tarama:</strong> Tek bir hedefte çok sayıda port denenir. Saldırgan o sunucuda hangi servislerin çalıştığını öğrenmek ister.</li><li><strong>Yatay tarama:</strong> Çok sayıda hedefte aynı port denenir (ör. 3389 RDP veya 445 SMB). Belirli bir servisi çalıştıran tüm makineleri bulmayı amaçlar; otomatik saldırı araçlarının ve solucanların tipik davranışıdır.</li><li><strong>Yönteme göre:</strong> SYN (yarı açık) tarama bağlantıyı tamamlamaz, TCP connect taraması tamamlar, UDP taraması yanıt gelmeyen portları da raporlar. Hepsi firewall loglarında kısa sürede çok sayıda reddedilmiş ya da yanıtsız bağlantı olarak görünür.</li></ul>
+<h2>Loglarda Nasıl Görünür?</h2>
+<p>Tipik iz, aynı kaynak IP adresinden kısa süre içinde çok sayıda farklı porta veya hedefe giden ve büyük kısmı engellenen (deny) bağlantılardır. İnternete açık her IP adresi gün içinde defalarca taranır. Bu yüzden asıl dikkat edilmesi gereken, taramanın ardından açık bulunan bir porta aynı kaynaktan gelen başarılı bağlantılar ve oturum açma denemeleridir (<a href="/event-id/4625-basarisiz-oturum-acma">Event ID 4625</a>).</p>
+<h2>Port Tarama Önlenebilir mi?</h2>
+<p>İnternete açık bir IP adresinin taranmasını tamamen önlemek mümkün değildir. Yapılabilecek olan, taramanın bulabileceklerini azaltmak ve tarayan kaynağı hızla engellemektir:</p>
+<ul><li><strong>Açık port sayısını azaltın:</strong> RDP, SMB, veritabanı ve yönetim arayüzlerini doğrudan internete açmayın; VPN arkasına alın.</li><li><strong>IPS ve tarama korumaları:</strong> Firewall üzerinde "Port Scan Detection" özelliğini aktif edin. Örneğin FortiGate'te DoS politikalarındaki tcp_port_scan ve udp_scan eşikleri ile IPS profilleri taramaları tespit edip engelleyebilir; diğer üreticilerde de benzer özellikler bulunur.</li><li><strong>Rate Limiting:</strong> Aynı IP'den gelen saniyelik paket ve yeni bağlantı sayısını sınırlayın.</li><li><strong>Coğrafi kısıtlama:</strong> Hizmetiniz yalnızca yurt içine açıksa yönetim arayüzlerine yurt dışından erişimi kapatın.</li><li><strong>Honey Ports:</strong> Kullanılmayan bir portu açık gösterip (yem), o porta dokunan IP'yi anında engelleyin. Gerçek kullanıcıların bu porta bağlanması için hiçbir neden olmadığından yanlış alarm oranı düşüktür.</li><li><strong>Kendi saldırı yüzeyinizi bilin:</strong> Kendi IP bloklarınızı düzenli olarak dışarıdan tarayın ve hangi portların açık göründüğünü kayıt altına alın.</li></ul>
+<h2>ACKLOG'da Tespit Sorguları</h2>
+<p>Bu sorgular için firewall'da engellenen trafiğin loglanması gerekir. FortiGate için ayarlar <a href="/wiki/fortigate-log-raporlama-nasil-yapilir">FortiGate log raporlama rehberinde</a> anlatılıyor.</p>
+<p>Dikey tarama: 50'den fazla farklı porta engellenen bağlantı gönderen kaynaklar.</p><pre><code>action=deny | agg count, dc(DestinationPort) as Port, dc(DestinationIP) as Hedef by SourceIP | where Port &gt; 50 | sort - Port</code></pre>
+<p>Yatay tarama: Aynı porttan 20'den fazla farklı hedefe ulaşmaya çalışan kaynaklar.</p><pre><code>action=deny DestinationPort=[22, 3389, 445, 1433] | agg dc(DestinationIP) as Hedef by SourceIP, DestinationPort | where Hedef &gt; 20 | sort - Hedef</code></pre>
+<p>İç ağdan gelen bir tarama, dışarıdan gelenden daha ciddidir: ele geçirilmiş bir makinenin ağda yayılmaya hazırlandığını gösterebilir. Böyle bir bulguda <a href="/wiki/siber-olay-mudahale-plani-ornegi">siber olay müdahale planı</a> devreye alınmalıdır.</p>
+<p><strong>ACKLOG Defans:</strong> Port tarama başladığı anda ACKLOG bunu saniyeler içinde teşhis eder ve Firewall'a "Bu IP'yi tamamen blokla" komutunu gönderir. Manuel kontrollerle sızma girişimlerini göremezsiniz, ACKLOG ile kalkanınızı otomatiğe bağlayın.</p>
+<h2>Sıkça Sorulan Sorular</h2>
+<p><strong>Soru:</strong> Port tarama nasıl tespit edilir?<br/><strong>Cevap:</strong> Firewall loglarında aynı kaynak IP adresinden kısa sürede çok sayıda farklı porta (dikey tarama) veya çok sayıda farklı hedefe aynı porta (yatay tarama) giden, çoğu engellenmiş bağlantılar port taramasına işaret eder.</p>
+<p><strong>Soru:</strong> Port taramayı tamamen engelleyebilir miyim?<br/><strong>Cevap:</strong> İnternete açık bir adresin taranmasını tamamen önlemek mümkün değildir. Açık port sayısını azaltmak, IPS ve tarama korumalarını açmak ve tarayan kaynakları hızla engellemek riski önemli ölçüde azaltır.</p>
     `
   },
   "ddos-saldirisi-tespiti-ve-onleme": {

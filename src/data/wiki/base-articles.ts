@@ -340,41 +340,35 @@ export const articles: Record<string, { title: string; description?: string; con
     title: "Threat Hunting (Tehdit Avcılığı) Nedir? Nasıl Yapılır?",
     description: "Threat hunting nedir, klasik alarm tabanlı tespitten farkı ne? Proaktif tehdit avcılığının adımları ve loglar üzerinden nasıl yapıldığı.",
     content: `
-      <h2>Threat Hunting (Tehdit Avcılığı) Nedir?</h2>
-      <p>
-        <strong>Threat Hunting</strong>, otomatik güvenlik sistemlerinin (Firewall, IDS/IPS, Antivirüs) gözünden kaçan gelişmiş siber tehditleri tespit etmek için yapılan
-        <strong>proaktif</strong> ve <strong>insan odaklı</strong> bir siber güvenlik faaliyetidir.
-      </p>
-      <p>
-        Geleneksel güvenlik anlayışı "alarm beklemek" üzerine kuruludur. Ancak günümüzde saldırganlar, güvenlik cihazlarını atlatarak aylarca sistemde gizlenebilir (Dwell Time).
-        Tehdit avcıları, "Sistemimde şu an aktif bir saldırgan olabilir mi?" sorusuyla yola çıkar ve hipotezlere dayalı aramalar yapar.
-      </p>
-
-      <h3>Geleneksel Tespit vs. Threat Hunting</h3>
-      <ul class="list-disc pl-6 space-y-2 mb-6 text-muted-foreground">
-        <li><strong>Geleneksel Tespit:</strong> Reaktifdir. Bir alarm çaldığında müdahale edilir. (Örn: "Virüs bulundu" uyarısı)</li>
-        <li><strong>Threat Hunting:</strong> Proaktiftir. Henüz bir alarm yokken saldırı izleri aranır. (Örn: "Neden bu kullanıcı mesai saatleri dışında veri tabanına bağlandı?")</li>
-      </ul>
-
-      <h3>ACKLOG ile Etkili Threat Hunting Nasıl Yapılır?</h3>
-      <p>
-        Tehdit avcılığı hız ve esneklik gerektirir. Milyarlarca log içinde samanlıkta iğne aramak için <strong>ACKLOG</strong> şu yetenekleri sunar:
-      </p>
-
-      <h4>1. Işık Hızında Sorgulama</h4>
-      <p>
-        Tehdit avcıları bir hipotezi test ederken sonucu saatlerce bekleyemez. ACKLOG'un in-memory teknolojisi, terabaytlarca veriyi saniyeler içinde sorgulamanızı sağlar.
-      </p>
-
-      <h4>2. Gelişmiş Arama ve Drill-Down</h4>
-      <p>
-        Şüpheli bir IP adresi mi buldunuz? ACKLOG üzerinde tek tıkla bu IP'nin geçtiği tüm logları, ilişkili kullanıcıları ve diğer aktiviteleri anında görebilirsiniz.
-      </p>
-
-      <h4>3. Görselleştirme ile Anomali Tespiti</h4>
-      <p>
-        Sayısal veriler arasında kaybolmak yerine, ACKLOG'un görsel panelleri sayesinde trafik sıçramalarını, olağandışı port kullanımlarını veya coğrafi anomalileri (örn: Çin'den gelen beklenmedik trafik) bir bakışta fark edebilirsiniz.
-      </p>
+<h2>Threat Hunting (Tehdit Avcılığı) Nedir?</h2>
+<p><strong>Threat Hunting</strong>, otomatik güvenlik sistemlerinin (Firewall, IDS/IPS, Antivirüs) gözünden kaçan gelişmiş siber tehditleri tespit etmek için yapılan <strong>proaktif</strong> ve <strong>insan odaklı</strong> bir siber güvenlik faaliyetidir.</p>
+<p>Geleneksel güvenlik anlayışı "alarm beklemek" üzerine kuruludur. Ancak günümüzde saldırganlar, güvenlik cihazlarını atlatarak aylarca sistemde gizlenebilir (Dwell Time). Tehdit avcıları, "Sistemimde şu an aktif bir saldırgan olabilir mi?" sorusuyla yola çıkar ve hipotezlere dayalı aramalar yapar.</p>
+<h3>Geleneksel Tespit vs. Threat Hunting</h3>
+<ul><li><strong>Geleneksel Tespit:</strong> Reaktiftir. Bir alarm çaldığında müdahale edilir. (Örn: "Virüs bulundu" uyarısı)</li><li><strong>Threat Hunting:</strong> Proaktiftir. Henüz bir alarm yokken saldırı izleri aranır. (Örn: "Neden bu kullanıcı mesai saatleri dışında veri tabanına bağlandı?")</li></ul>
+<h2>Tehdit Avı Nasıl Yapılır? 5 Adım</h2>
+<ol><li><strong>Hipotez kurun.</strong> Test edilebilir bir cümleyle başlayın: "Saldırgan ele geçirdiği bir hesapla ağda yanal hareket ediyor olabilir." Hipotez kaynakları; MITRE ATT&amp;CK teknikleri, tehdit istihbaratı raporları, geçmiş olaylar ve sektörünüzü hedef alan kampanyalardır.</li><li><strong>Gereken veriyi belirleyin.</strong> Hipotezi doğrulamak ya da çürütmek için hangi kayıtlar gerekiyor? Oturum açma, süreç, firewall veya DNS kayıtları mı?</li><li><strong>Sorgulayın ve daraltın.</strong> Geniş bir sorguyla başlayın, beklenen ve bilinen davranışları adım adım ayıklayın.</li><li><strong>Bulguyu doğrulayın.</strong> Anormal görünen her sonuç saldırı değildir. Kim, hangi makinede, ne zaman ve neden sorularıyla bağlamı kurun.</li><li><strong>Kalıcı hale getirin.</strong> İşe yarayan avı bir alarm kuralına dönüştürün. Böylece aynı davranış bir dahaki sefere otomatik olarak yakalanır.</li></ol>
+<h2>Avın Üç Türü</h2>
+<ul><li><strong>Hipotez odaklı:</strong> Bir saldırı tekniğinden yola çıkılır; yukarıdaki beş adım bu türü anlatır.</li><li><strong>İstihbarat odaklı:</strong> Yeni yayımlanan bir rapordaki IP adresleri, alan adları veya dosya özetleri (IOC) geçmiş loglarda aranır.</li><li><strong>Veri odaklı (anomali):</strong> Nadir görülen süreçler, alışılmadık trafik hacimleri veya ilk kez görülen bağlantılar gibi sapmalar incelenir.</li></ul>
+<h2>Hangi Veriler Gerekir?</h2>
+<table><thead><tr><th>Veri</th><th>Neyi gösterir?</th></tr></thead><tbody><tr><td>Oturum açma kayıtları (<a href="/wiki/windows-event-id-4624-analizi-nasil-yapilir">Event ID 4624</a>, <a href="/event-id/4625-basarisiz-oturum-acma">Event ID 4625</a>)</td><td>Kim, nereden ve hangi yöntemle oturum açtı</td></tr><tr><td>Süreç kayıtları (komut satırıyla <a href="/event-id/4688-yeni-islem-olusturma">Event ID 4688</a> veya Sysmon)</td><td>Hangi komutlar ve programlar çalıştı</td></tr><tr><td>Firewall trafik logları</td><td>Hangi makine kiminle, ne kadar veri alışverişi yaptı</td></tr><tr><td>DNS logları</td><td>Hangi alan adları sorgulandı</td></tr><tr><td>Servis ve görev kayıtları (<a href="/event-id/7045-yeni-servis-kurulumu">7045</a>, <a href="/event-id/4698-zamanlanmis-gorev-olusturma">4698</a>)</td><td>Saldırganın kalıcılık izleri</td></tr></tbody></table>
+<p>Avın değeri verinin süresine bağlıdır: yeni bir rapordaki göstergeyi aramak için geriye dönük en az birkaç aylık log gerekir.</p>
+<h2>ACKLOG ile Etkili Threat Hunting Nasıl Yapılır?</h2>
+<p>Tehdit avcılığı hız ve esneklik gerektirir. Milyarlarca log içinde samanlıkta iğne aramak için <strong>ACKLOG</strong> şu yetenekleri sunar:</p>
+<h4>1. Işık Hızında Sorgulama</h4>
+<p>Tehdit avcıları bir hipotezi test ederken sonucu saatlerce bekleyemez. ACKLOG'un in-memory teknolojisi, terabaytlarca veriyi saniyeler içinde sorgulamanızı sağlar.</p>
+<h4>2. Gelişmiş Arama ve Drill-Down</h4>
+<p>Şüpheli bir IP adresi mi buldunuz? ACKLOG üzerinde tek tıkla bu IP'nin geçtiği tüm logları, ilişkili kullanıcıları ve diğer aktiviteleri anında görebilirsiniz.</p>
+<h4>3. Görselleştirme ile Anomali Tespiti</h4>
+<p>Sayısal veriler arasında kaybolmak yerine, ACKLOG'un görsel panelleri sayesinde trafik sıçramalarını, olağandışı port kullanımlarını veya coğrafi anomalileri (örn: Çin'den gelen beklenmedik trafik) bir bakışta fark edebilirsiniz.</p>
+<h2>Örnek Avlar ve Sorguları</h2>
+<p><strong>Hipotez 1 – Yanal hareket:</strong> Bir hesap aynı kaynaktan çok sayıda makineye ağ üzerinden oturum açıyor mu?</p><pre><code>EventID=4624 LogonType=3 | where TargetUserName notendswith ["$"] | agg dc(Hostname) as Sunucu by TargetUserName, IpAddress | where Sunucu &gt; 10 | sort - Sunucu</code></pre>
+<p><strong>Hipotez 2 – Nadir programlar:</strong> Ağda yalnızca tek bir makinede çalışmış programlar hangileri?</p><pre><code>EventID=4688 | agg count, dc(Hostname) as Makine by NewProcessName | where Makine = 1 | sort count | size 50</code></pre>
+<p><strong>Hipotez 3 – Veri sızdırma:</strong> Hangi iç IP adresi hangi dış adrese en çok veri gönderdi? (Gece saatlerini dönem olarak seçmek sonuçları netleştirir.)</p><pre><code>devname=* action=[accept, close] | agg sum(sentbyte) as Gonderilen by SourceIP, DestinationIP | sort - Gonderilen | size 20</code></pre>
+<p><strong>Hipotez 4 – Zararlı makro:</strong> Word, Excel veya Outlook bir komut yorumlayıcı başlattı mı?</p><pre><code>EventID=4688 | where ParentProcessName endswith ["\\winword.exe", "\\excel.exe", "\\outlook.exe"] | table EventTime, Hostname, SubjectUserName, NewProcessName, CommandLine</code></pre>
+<p>Bir av saldırı bulursa süreç <a href="/wiki/siber-olay-mudahale-plani-ornegi">siber olay müdahale planı</a> ile devam eder.</p>
+<h2>Sıkça Sorulan Sorular</h2>
+<p><strong>Soru:</strong> Threat hunting ile SIEM alarmı arasındaki fark nedir?<br/><strong>Cevap:</strong> SIEM alarmı önceden tanımlanmış bir kural tetiklendiğinde oluşur. Threat hunting ise henüz alarm yokken bir hipotezden yola çıkıp loglarda saldırı izi arama faaliyetidir; başarılı bir av genellikle yeni bir alarm kuralına dönüşür.</p>
+<p><strong>Soru:</strong> Threat hunting için hangi loglar gerekir?<br/><strong>Cevap:</strong> En azından oturum açma kayıtları, komut satırı dahil süreç kayıtları, firewall trafik logları ve DNS logları gerekir. Kayıtlar ne kadar eksiksiz ve uzun süreli saklanırsa geriye dönük av o kadar etkili olur.</p>
     `
   },
   "kvkk-siem-log-yonetimi-rehberi": {
