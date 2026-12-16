@@ -1,12 +1,9 @@
 export const troubleshootingLogsArticles = {
   "windows-event-id-4624-analizi-nasil-yapilir": {
-    title: "Event ID 4624 Nedir? Logon Type (2, 3, 10) Tablosu ve Analiz Rehberi",
-    description: "Windows Event ID 4624 nedir? Başarılı oturum açma loglarında Logon Type 2, 3, 5 ve 10 (RDP) anlamları, şüpheli giriş tespiti ve SIEM filtreleme rehberi.",
+    title: "Event ID 4624 Nedir? Logon Type Tablosu ve Örnek Log",
+    description: "Windows Event ID 4624 (başarılı oturum açma) nedir? Logon Type 2, 3, 5 ve 10 tablosu, örnek log alanları, 4625 farkı ve şüpheli girişi ayırt etme.",
     content: `
       <h2>Adli Analiz: Windows Event ID 4624 Nedir?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p><strong>Windows Event ID 4624</strong>, bir kullanıcının veya servisin Windows sisteminde <strong>başarıyla oturum açtığını (An account was successfully logged on)</strong> gösteren en kritik güvenlik olayıdır. Ancak tek başına giriş kaydı yeterli değildir; bir saldırganın mı yoksa yetkili kullanıcının mı girdiğini anlamak için mutlaka <strong>Logon Type</strong>, <strong>Source Network Address</strong> ve <strong>Account Name</strong> alanlarını birlikte analiz etmeniz gerekir.</p>
       
       <h3>Event ID 4624 Logon Type (Oturum Tipi) Tablosu</h3>
@@ -17,6 +14,48 @@ export const troubleshootingLogsArticles = {
         <li><strong>Logon Type 5 (Service):</strong> Windows servislerinin (Service Control Manager) başlarken açtığı oturumlardır.</li>
         <li><strong>Logon Type 7 (Unlock):</strong> Kilitli ekranın şifre girilerek açılmasıdır.</li>
         <li><strong>Logon Type 10 (RemoteInteractive):</strong> En kritik saldırı vektörlerinden biri olan <strong>Uzak Masaüstü (RDP)</strong> bağlantısını simgeler.</li>
+      </ul>
+
+      <h3>Örnek Event ID 4624 Kaydı: Hangi Alanlara Bakılır?</h3>
+      <p>Aşağıdaki kayıt, bir kullanıcının Uzak Masaüstü (RDP) ile sunucuya bağlandığında Security loguna düşen 4624 olayının sadeleştirilmiş halidir:</p>
+      <pre><code>An account was successfully logged on.
+
+Subject:
+  Security ID:            SYSTEM
+  Account Name:           WIN-SERVER01$
+  Account Domain:         CORP
+
+Logon Information:
+  Logon Type:             10
+  Elevated Token:         Yes
+
+New Logon:
+  Security ID:            CORP\\admin.user
+  Account Name:           admin.user
+  Account Domain:         CORP
+
+Network Information:
+  Workstation Name:       CLIENT-PC
+  Source Network Address: 192.168.1.105
+
+Detailed Authentication Information:
+  Logon Process:          User32
+  Authentication Package: Negotiate</code></pre>
+      <ul class="list-disc pl-6 space-y-3 mb-6">
+        <li><strong>Logon Type:</strong> Girişin türü. Yukarıdaki tabloya göre 10, RDP demektir.</li>
+        <li><strong>New Logon &gt; Account Name:</strong> Oturum açan hesap. <em>Subject</em> bölümündeki hesap genellikle oturumu başlatan makinenin kendisidir; asıl kullanıcı <em>New Logon</em> altındadır.</li>
+        <li><strong>Network Information:</strong> Bağlantının geldiği bilgisayar adı ve IP adresi. Yerel girişlerde bu alanlar boş ya da <code>-</code> olur.</li>
+        <li><strong>Authentication Package:</strong> Kerberos mu NTLM mi kullanıldığı. Etki alanında beklenmedik NTLM ile ağ girişi (Type 3), pass-the-hash belirtisi olabilir.</li>
+        <li><strong>Elevated Token:</strong> Oturumun yönetici yetkisiyle açılıp açılmadığı.</li>
+      </ul>
+
+      <h3>Hangi 4624 Kayıtları Şüphelidir?</h3>
+      <ul class="list-disc pl-6 space-y-3 mb-6">
+        <li>Mesai dışında ya da dış IP adreslerinden gelen Logon Type 10 (RDP) girişleri.</li>
+        <li>Aynı hesabın kısa sürede birbirinden uzak birçok kaynaktan oturum açması.</li>
+        <li>Servis hesaplarının Logon Type 2 veya 10 ile, yani bir insan gibi oturum açması.</li>
+        <li>Bir iş istasyonundan çok sayıda sunucuya art arda NTLM ile yapılan Type 3 girişleri (yanal hareket).</li>
+        <li>Bir dizi başarısız denemenin (4625) hemen ardından gelen başarılı giriş.</li>
       </ul>
 
       <div class="bg-red-500/10 p-6 rounded-xl my-8 border border-red-500/20">

@@ -164,7 +164,7 @@ export const templatesChecklistsArticles = {
       <p><strong>ACKLOG Auto-Discovery:</strong> Manuel Excel listeleriyle uğraşmayın. ACKLOG, ağınıza dahil olan her yeni cihazı otomatik keşfeder ve envanter listenizi her an güncel tutar. Manuel takip bitti, ACKLOG ile ağınızın tam röntgenini çekin.</p>
     `
   },
-  "sifre-politikası-ve-guvenlik-proseduru-ornegi": {
+  "sifre-politikasi-ve-guvenlik-proseduru-ornegi": {
     title: "Şifre Politikası ve Güvenlik Prosedürü Örneği: Kurumsal Standartlar",
     description: "Hangi şifreler güvenli? Kurumsal şifre politikası taslağı ve teknik zorunluluklar.",
     content: `

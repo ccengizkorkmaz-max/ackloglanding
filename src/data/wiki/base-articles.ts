@@ -349,8 +349,8 @@ export const articles: Record<string, { title: string; description?: string; con
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "threat-hunting-nedir": {
-    title: "Threat Hunting Nedir? Siber Tehdit Avcılığına Giriş",
-    description: "Threat Hunting (Tehdit Avcılığı) nedir? Proaktif siber savunma stratejileri, anomali tespiti ve ACKLOG ile siber saldırganları izini sürün.",
+    title: "Threat Hunting (Tehdit Avcılığı) Nedir? Nasıl Yapılır?",
+    description: "Threat hunting nedir, klasik alarm tabanlı tespitten farkı ne? Proaktif tehdit avcılığının adımları ve loglar üzerinden nasıl yapıldığı.",
     content: `
       <h2>Threat Hunting (Tehdit Avcılığı) Nedir?</h2>
       <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
@@ -755,8 +755,8 @@ export const articles: Record<string, { title: string; description?: string; con
     `
   },
   "siber-terimler-sozlugu": {
-    title: "Siber Terimler Sözlüğü",
-    description: "SIEM, SOC, UEBA, SOAR, EDR ve daha fazlası. Siber güvenlik dünyasında en çok kullanılan terimlerin kapsamlı sözlüğü ve açıklamaları.",
+    title: "Siber Güvenlik Terimleri Sözlüğü: SIEM, SOC, EDR, SOAR",
+    description: "SIEM, SOC, UEBA, SOAR, EDR, XDR ve daha fazlası: siber güvenlikte en çok kullanılan terimlerin Türkçe açıklamalı sözlüğü.",
     content: `
       <p>Siber güvenlik dünyasında kullanılan temel kavramların ve teknik terimlerin açıklamalarını aşağıda bulabilirsiniz. Aradığınız terimi bulamadıysanız lütfen <a href="/" class="text-blue-400 hover:underline">Bilgi İsteyin</a> sayfamızdan bize ulaşın.</p>
 

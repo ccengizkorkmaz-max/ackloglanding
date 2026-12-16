@@ -2,8 +2,8 @@ import { Metadata } from 'next'
 import EmailLeakChecker from '@/components/email-leak-checker'
 
 export const metadata: Metadata = {
-    title: 'Ücretsiz Mail Sızıntı Kontrolü | E-Posta & Şifre İhlali Sorgulama',
-    description: 'Ücretsiz mail sızıntı kontrol aracı ile e-posta adresinizin ve şifrelerinizin Dark Web veri ihlallerinde yer alıp almadığını kayıt tutmadan saniyeler içinde sorgulayın.',
+    title: 'Mail Sızıntı Kontrolü: E-postam Sızdırıldı mı? (Ücretsiz)',
+    description: 'E-posta adresinizin bilinen veri ihlallerinde sızdırılıp sızdırılmadığını ücretsiz sorgulayın. Kişisel ve kurumsal e-posta adresleri için çalışır.',
     keywords: [
         'mail sızıntı kontrol',
         'e-posta sızıntı sorgulama',
@@ -15,8 +15,8 @@ export const metadata: Metadata = {
         canonical: 'https://logsiem.com/sizinti-kontrol',
     },
     openGraph: {
-        title: 'Ücretsiz Mail Sızıntı Kontrolü | E-Posta İhlali Sorgulama',
-        description: 'E-posta adresinizin Dark Web ve veri sızıntı listelerinde olup olmadığını kayıt tutmadan anında test edin.',
+        title: 'Mail Sızıntı Kontrolü: E-postam Sızdırıldı mı? (Ücretsiz)',
+        description: 'E-posta adresinizin bilinen veri ihlallerinde sızdırılıp sızdırılmadığını ücretsiz sorgulayın. Kişisel ve kurumsal e-posta adresleri için çalışır.',
         url: 'https://logsiem.com/sizinti-kontrol',
         type: 'website',
     },

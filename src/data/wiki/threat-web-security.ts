@@ -1,7 +1,7 @@
 export const threatWebSecurityArticles = {
   "bilgisayarima-casus-yazilim-bulastigini-nasil-anlarim": {
-    title: "Bilgisayarıma Casus Yazılım Bulaştığını Nasıl Anlarım? 10 Net Belirti (2026)",
-    description: "Bilgisayarınızda casus yazılım (spyware, keylogger veya RAT) olup olmadığını 5 dakikada anlayın: 10 kesin belirti, Görev Yöneticisi kontrolü ve temizleme adımları.",
+    title: "Bilgisayarıma Casus Yazılım Bulaştı mı? 10 Belirti",
+    description: "Bilgisayarınızda casus yazılım (spyware, keylogger, RAT) olup olmadığını anlamanın 10 belirtisi, Görev Yöneticisi kontrolü ve temizleme adımları.",
     content: `
       <h2>Casus Yazılım İzlerini Sürmek: Görünmez Düşmanı Yakalayın</h2>
       <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">

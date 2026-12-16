@@ -44,8 +44,8 @@ export const windowsIOTArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "domain-admin-yetkisi-verilen-kullanicilari-bulma": {
-    title: "Domain Admin Yetkisi Verilen Kullanıcıları Bulma ve İzleme",
-    description: "Kritik grup üyeliklerindeki (Domain Admins) her değişikliği anlık takip etme rehberi.",
+    title: "Domain Admins Grubuna Eklenenleri Bulma (4728, 4732)",
+    description: "Domain Admins gibi kritik gruplara kimin eklendiğini 4728, 4732 ve 4756 olaylarıyla bulma ve her üyelik değişikliğini anında izleme rehberi.",
     content: `
       <h2>Kritik Yetki Artışı: Domain Admin Gruplarının Denetimi</h2>
       <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
@@ -278,7 +278,7 @@ export const windowsIOTArticles = {
 <p><strong>Soru:</strong> KVKK ve <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> için logların değiştirilemezliği nasıl ispatlanıyor?<br/><strong>Cevap:</strong> Toplanan loglar TÜBİTAK tabanlı zaman damgası (Time Stamp) ve SHA-256 Hashing algoritmaları ile mühürlenir.</p>
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
-  "sql-server-veritabanı-silme-logu-ve-audit": {
+  "sql-server-veritabani-silme-logu-ve-audit": {
     title: "SQL Server Veritabanı Silme Logu ve Audit Kurulumu",
     description: "Veritabanında Drop/Delete işlemlerini yapan kullanıcıyı 'SQL Server Audit' ile bulma.",
     content: `

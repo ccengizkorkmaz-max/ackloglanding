@@ -114,7 +114,7 @@ export const sectoralLegalMediaArticles = {
         *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
       </blockquote><p>Haber siteleri siber saldırıların (DDoS) baş hedefidir. Amaç siteyi erişilemez kılarak bilginin yayılmasını durdurmaktır.</p><p><strong>ACKLOG Web Guard:</strong> Haber portalınızın trafiğini ACKLOG ile analiz edin. DDoS atağının ilk dalgasını görüp anında müdahale edin.</p>`
   },
-  "televizyon-yayinciligi-ag-guvenligi-ve-stüdyo-izleme": {
+  "televizyon-yayinciligi-ag-guvenligi-ve-studyo-izleme": {
     title: "Televizyon Yayıncılığı Ağ Güvenliği ve Stüdyo İzleme",
     description: "IP tabanlı yayın sistemlerinin (Broadcasting) siber sabotaja karşı savunması.",
     content: `<h2>Canlı Yayın Sabotajı: Stüdyo Ağı Güvenliği</h2>

@@ -275,7 +275,7 @@ export const complianceGeneralArticles = {
       <p><strong>ACKLOG Policy Builder:</strong> Siber sigorta başvurusu yaparken "SIEM kullanıyoruz ve loglarımız güvende" maddesini ACKLOG sertifikaları ve raporlarıyla kolayca karşılayın. Sigorta primlerinizi düşürmek ve tam kapsamlı koruma almak için ACKLOG'un siber kalkanını kullanın.</p>
     `
   },
-  "penetrasyon-sizma-testi-firmalari-nasıl-seçilir": {
+  "penetrasyon-sizma-testi-firmalari-nasil-secilir": {
     title: "Penetrasyon (Sızma) Testi Firmaları ve Test Çeşitleri",
     description: "Whitebox, Blackbox ve Greybox sızma testleri arasındaki farklar ve seçim kriterleri.",
     content: `

@@ -123,7 +123,7 @@ export const userDataSecurityArticles = {
       <p><strong>Neden Sadece Antivirüs Yetmez?</strong> Antivirüsler sadece "zararlı" olduğu bilinen imzalara odaklanır. FIM ise "normal" olanın dışına çıkan her şeyi raporlar. ACKLOG SIEM, yerleşik ve performans odaklı FIM motoru ile sunucularınızı 7/24 koruma altında tutar. Manuel olarak dosya tarihlerini kontrol etmek yerine ACKLOG ile proaktif olun.</p>
     `
   },
-  "hassas-verilere-erisim-kontrolü": {
+  "hassas-verilere-erisim-kontrolu": {
     title: "Hassas Verilere Erişim Kontrolü Nasıl Yapılır?",
     description: "Kişisel veriler ve gizli dökümanlar için erişim denetim stratejileri ve KVKK teknik tedbirler.",
     content: `

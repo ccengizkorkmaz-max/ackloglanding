@@ -403,7 +403,7 @@ export const serverCloudAdminArticles = {
       <p><strong>ACKLOG Geo-Tracking:</strong> Tüm VPN akışını canlı bir dünya haritası üzerinde ACKLOG dashboardunda izleyin. Bir risk oluştuğunda ACKLOG sizi SMS ile uyarsın. Tüm bu manuel kontroller yerine bir SIEM çözümü kullanarak, tünellerinizi siber kalkanla koruyun.</p>
     `
   },
-  "cok-faktörlü-kimlik-dogrulama-mfa-zorunlulugu": {
+  "cok-faktorlu-kimlik-dogrulama-mfa-zorunlulugu": {
     title: "Çok Faktörlü Kimlik Doğrulama (MFA) Zorunluluğu ve Güvenlik",
     description: "Şifrelerin çalınması siber felaket olmaktan nasıl çıkarılır? MFA denetim rehberi.",
     content: `

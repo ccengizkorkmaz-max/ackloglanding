@@ -366,7 +366,7 @@ export const sectoralHealthFinanceArticles = {
       <p><strong>ACKLOG Swift Sentinel:</strong> SWIFT terminallerinizi ACKLOG ile 7/24 ablukaya alın. Olağandışı bir para transferi trafiğinde ACKLOG size öncelikli (High-Priority) alarmsın. Ulusal finans verilerinizi ACKLOG ile koruyun.</p>
     `
   },
-  "finans-sektoru-icin-gerçek-zamanli-dolandiricilik-tespiti": {
+  "finans-sektoru-icin-gercek-zamanli-dolandiricilik-tespiti": {
     title: "Finans Sektörü İçin Gerçek Zamanlı Dolandırıcılık (Fraud) Tespiti",
     description: "SIEM ve UEBA analitiği ile finansal sahteciliği saniyeler içinde yakalama rehberi.",
     content: `
@@ -414,7 +414,7 @@ export const sectoralHealthFinanceArticles = {
 <p><strong>Soru:</strong> KVKK ve <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> için logların değiştirilemezliği nasıl ispatlanıyor?<br/><strong>Cevap:</strong> Toplanan loglar TÜBİTAK tabanlı zaman damgası (Time Stamp) ve SHA-256 Hashing algoritmaları ile mühürlenir.</p>
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
-  "aracı-kurumlar-icin-spk-log-yonetimi-esaslari": {
+  "araci-kurumlar-icin-spk-log-yonetimi-esaslari": {
     title: "Aracı Kurumlar İçin SPK Log Yönetimi Esasları ve Uyumluluk Raporu",
     description: "Sermaye Piyasası Kurulu (SPK) denetimleri için gerekli loglama ve siber güvenlik teknikleri.",
     content: `
@@ -434,7 +434,7 @@ export const sectoralHealthFinanceArticles = {
 <p><strong>Soru:</strong> Kurulum süreci ne kadar zaman alır?<br/><strong>Cevap:</strong> Geleneksel sistemlerin aksine yeni nesil mimarilerde temel kurulum ve ilk log akışı aynı gün içinde tamamlanmaktadır.</p>
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
-  "fintech-girisimleri-icin-bulut-tabanli-siem-kullanımı": {
+  "fintech-girisimleri-icin-bulut-tabanli-siem-kullanimi": {
     title: "Fintech Girişimleri İçin Bulut Tabanlı SIEM Kullanımı: Avantajlar",
     description: "Hızlı büyüyen fintech şirketleri için yatırım maliyeti (CAPEX) gerektirmeyen Cloud SIEM çözümleri.",
     content: `

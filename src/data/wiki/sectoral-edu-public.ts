@@ -87,7 +87,7 @@ export const sectoralEduPublicArticles = {
       <p><strong>ACKLOG App-Shield:</strong> LMS yazılımlarınızın (PHP, .NET, Java tabanlı) ürettiği her bir logu ACKLOG ile analiz edin. "Sınav sorularına yetkisiz erişim" uyarısını anında alın. ACKLOG ile eğitim materyallerinizi dijital zırhla koruyun.</p>
     `
   },
-  "akademik-verilerin-korunması-ve-dosya-loglama": {
+  "akademik-verilerin-korunmasi-ve-dosya-loglama": {
     title: "Akademik Verilerin Korunması: Araştırma Projeleri ve Dosya Loglama",
     description: "Üniversitelerdeki stratejik araştırma projeleri ve patent dosyalarının sızdırılmasını engelleme.",
     content: `
@@ -107,7 +107,7 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> KVKK ve <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> için logların değiştirilemezliği nasıl ispatlanıyor?<br/><strong>Cevap:</strong> Toplanan loglar TÜBİTAK tabanlı zaman damgası (Time Stamp) ve SHA-256 Hashing algoritmaları ile mühürlenir.</p>
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
-  "kütüphane-ve-veritabanı-erisim-log-yonetimi": {
+  "kutuphane-ve-veritabani-erisim-log-yonetimi": {
     title: "Kütüphane ve Veritabanı Erişim Log Yönetimi: Lisans Güvenliği",
     description: "Üniversite kütüphanelerindeki ücretli akademik veritabanlarının kötüye kullanımını engelleme.",
     content: `
@@ -214,7 +214,7 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> KVKK ve <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> için logların değiştirilemezliği nasıl ispatlanıyor?<br/><strong>Cevap:</strong> Toplanan loglar TÜBİTAK tabanlı zaman damgası (Time Stamp) ve SHA-256 Hashing algoritmaları ile mühürlenir.</p>
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
-  "egitim-kurumları-icin-ucretsiz-vs-ucretli-siem": {
+  "egitim-kurumlari-icin-ucretsiz-vs-ucretli-siem": {
     title: "Eğitim Kurumları İçin Ücretsiz vs Ücretli SIEM: Hangisi Mantıklı?",
     description: "Open source çözümlerin (ELK vb.) gizli maliyetleri ve profesyonel SIEM'in avantajları.",
     content: `
@@ -289,7 +289,7 @@ export const sectoralEduPublicArticles = {
       <p><strong>ACKLOG Service Monitor:</strong> E-devlet entegrasyonu yapan uygulamalarınızın API loglarını ACKLOG ile süzün. Suiistimalleri daha gerçekleşirken fark edin. ACKLOG ile devlet verisini emanet bilinciyle koruyun.</p>
     `
   },
-  "kamu-kurumlarında-5651-yasasi-ve-zaman-damgası": {
+  "kamu-kurumlarinda-5651-yasasi-ve-zaman-damgasi": {
     title: "Kamu Kurumlarında 5651 Yasası ve Zaman Damgası Zorunluluğu",
     description: "Belediyeler ve valilikler gibi kamu binalarında internet loglama ve yasal sorumluluklar.",
     content: `
@@ -349,7 +349,7 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> Kurulum süreci ne kadar zaman alır?<br/><strong>Cevap:</strong> Geleneksel sistemlerin aksine yeni nesil mimarilerde temel kurulum ve ilk log akışı aynı gün içinde tamamlanmaktadır.</p>
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
-  "kamu-verilerinin-bulut-cloud-siem-ile-korunması": {
+  "kamu-verilerinin-bulut-cloud-siem-ile-korunmasi": {
     title: "Kamu Verilerinin Bulut (Cloud) SIEM İle Korunması: KVKK Kuralları",
     description: "Kamuda bulut kullanımı ve verilerin yurt dışına çıkış yasağı kapsamında siber güvenlik.",
     content: `
@@ -369,7 +369,7 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> SIEM yönetimi için ayrı bir ekip kurmak şart mı?<br/><strong>Cevap:</strong> Hem in-house yönetebilir hem de MSSP (Yönetilen Hizmetler) modeliyle 7/24 Siber Tehdit Merkezi (SOC) desteği alabilirsiniz.</p>
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
-  "yüksek-guvenlikli-kamu-tesislerinde-ic-tehdit-izleme": {
+  "yuksek-guvenlikli-kamu-tesislerinde-ic-tehdit-izleme": {
     title: "Yüksek Güvenlikli Kamu Tesislerinde İç Tehdit İzleme Teknikleri",
     description: "Kritik devlet tesislerinde (Savunma, Enerji vb.) personel kaynaklı siber riskleri önleme.",
     content: `
@@ -393,7 +393,7 @@ export const sectoralEduPublicArticles = {
 <p><strong>Soru:</strong> SIEM yönetimi için ayrı bir ekip kurmak şart mı?<br/><strong>Cevap:</strong> Hem in-house yönetebilir hem de MSSP (Yönetilen Hizmetler) modeliyle 7/24 Siber Tehdit Merkezi (SOC) desteği alabilirsiniz.</p>
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
-  "kamu-web-sitelerine-yapılan-defacement-saldirilarini-izleme": {
+  "kamu-web-sitelerine-yapilan-defacement-saldirilarini-izleme": {
     title: "Kamu Web Sitelerine Yapılan Defacement Saldırılarını İzleme",
     description: "Web sitelerinin ana sayfasının değiştirilmesini (Hacklenme) durdurma ve FIM rolü.",
     content: `

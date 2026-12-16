@@ -128,7 +128,7 @@ export const opsCloudArticles = {
 <p><strong>Soru:</strong> SIEM yönetimi için ayrı bir ekip kurmak şart mı?<br/><strong>Cevap:</strong> Hem in-house yönetebilir hem de MSSP (Yönetilen Hizmetler) modeliyle 7/24 Siber Tehdit Merkezi (SOC) desteği alabilirsiniz.</p>
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
-  "sistem-odası-izleme-cozumleri-sicaklik-ve-nem": {
+  "sistem-odasi-izleme-cozumleri-sicaklik-ve-nem": {
     title: "Sistem Odası İzleme Çözümleri: Sıcaklık, Nem ve Erişim",
     description: "Dijital güvenliğin fiziksel bacağı: Veri merkezi (Data Center) izleme sistemleri.",
     content: `

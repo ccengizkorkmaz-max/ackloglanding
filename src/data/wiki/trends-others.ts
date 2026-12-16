@@ -376,7 +376,7 @@ export const trendsOthersArticles = {
 <p><strong>Soru:</strong> KVKK ve <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> için logların değiştirilemezliği nasıl ispatlanıyor?<br/><strong>Cevap:</strong> Toplanan loglar TÜBİTAK tabanlı zaman damgası (Time Stamp) ve SHA-256 Hashing algoritmaları ile mühürlenir.</p>
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
-  "log-veritabanı-sismesi-cozumu": {
+  "log-veritabani-sismesi-cozumu": {
     title: "Log Veritabanı Şişmesi Çözümü: 10 Kat Daha Fazla Veriyi Aynı Diskte Saklayın",
     description: "Disk bütçeniz tükendi mi? Log veritabanı şişmesi çözümü, veri sıkıştırma teknikleri ve arşivleme otomasyonu rehberi.",
     content: `

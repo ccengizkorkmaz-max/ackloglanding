@@ -1,50 +1,9 @@
 import { SEOData } from '../programmatic-seo';
 
 export const eventIdPages: Record<string, SEOData> = {
-  "4624-basarili-oturum-acma": {
-    title: "Event ID 4624 Teknik Referans: Logon Type Kodları ve Örnek Log | ACKLOG",
-    description: "Windows Event ID 4624 teknik referans: Logon Type 2, 3, 5, 10 anlamları, örnek ham log çıktısı ve SIEM korelasyon kuralları.",
-    badge: "Event ID Referans",
-    heroTitle: "Event ID 4624: Başarılı Oturum Açma",
-    heroSubtitle: "Windows güvenlik loglarında en sık karşılaşılan olay. Her başarılı giriş bu Event ID ile kaydedilir.",
-    shortAnswer: "Windows Event ID 4624, bir kullanıcının sisteme başarılı şekilde oturum açtığında oluşturulur. Logon Type alanı, girişin yerel (Type 2), ağ üzerinden (Type 3), uzak masaüstü (Type 10) veya servis hesabı (Type 5) olup olmadığını belirtir. ACKLOG, bu olayları anlık izleyerek normal dışı oturum açma kalıplarını (mesai dışı saatler, farklı coğrafya, anormal Logon Type) otomatik tespit eder.",
-    technicalSummary: [
-      "Logon Type 2: Yerel interaktif giriş (fiziksel konsol erişimi).",
-      "Logon Type 3: Ağ üzerinden giriş (dosya paylaşımı, SMB erişimi).",
-      "Logon Type 10: Remote Desktop (RDP) oturumu açma.",
-      "Logon Type 5: Servis hesabı girişi (Windows servis başlatma)."
-    ],
-    resultParagraph: "Sonuç olarak, Event ID 4624 tek başına zararsız görünse de Logon Type, kaynak IP ve zaman bilgisi kombinasyonuyla anormal erişimleri tespit etmek için kritik öneme sahiptir. ACKLOG, bu verileri korelasyon motorunda işleyerek şüpheli giriş kalıplarını saniyeler içinde yakalar.",
-    content: `
-      <h2>Event ID 4624 Nedir?</h2>
-      <p>Windows işletim sisteminde bir kullanıcı oturumu başarıyla açıldığında, Security loguna Event ID 4624 kaydedilir. Bu olay, hem yerel hem de uzak erişimleri kapsar. Her 4624 kaydı, oturum açma türünü belirten bir <strong>Logon Type</strong> değeri içerir.</p>
-      <h3>Logon Type Değerleri ve Anlamları</h3>
-      <p><strong>Type 2 (Interactive):</strong> Kullanıcı fiziksel olarak bilgisayar başında oturum açtığında oluşur. Sunucularda bu tip erişim beklenmez ve alarm sebebi olabilir.</p>
-      <p><strong>Type 3 (Network):</strong> Ağ üzerinden kaynak erişimlerinde (dosya paylaşımı, yazıcı vb.) oluşur. En yaygın Logon Type'tır.</p>
-      <p><strong>Type 10 (RemoteInteractive):</strong> RDP bağlantılarında oluşur. Dış IP'lerden gelen Type 10 olayları mutlaka izlenmelidir.</p>
-      <h3>Güvenlik Açısından Önem</h3>
-      <p>4624 olayları tek başına tehdit oluşturmaz, ancak şu senaryolarda kritik hale gelir: Mesai dışı saatlerde Type 10 (RDP) girişi, aynı hesapla farklı IP'lerden eşzamanlı oturum, servis hesabının interaktif (Type 2) kullanılması. ACKLOG bu korelasyon kurallarını yerleşik olarak içerir.</p>
-      <h3>Örnek Log Çıktısı</h3>
-      <pre><code>An account was successfully logged on.
-Subject:
-  Security ID: SYSTEM
-  Account Name: WIN-SERVER01$
-Logon Information:
-  Logon Type: 10
-  Account Name: admin.user
-  Source Network Address: 192.168.1.105
-  Workstation Name: CLIENT-PC</code></pre>
-      <h3>ACKLOG ile İzleme</h3>
-      <p>ACKLOG, Event ID 4624 loglarını topladığında otomatik olarak Logon Type, kaynak IP, hedef sunucu ve zaman bilgisini ayrıştırır (parse eder). Yerleşik korelasyon kurallarıyla anormal erişim kalıpları saniyeler içinde tespit edilir ve SOC ekibine alarm gönderilir.</p>
-    `,
-    faqs: [
-      { question: "Event ID 4624 ile 4625 arasındaki fark nedir?", answer: "4624 başarılı oturum açmayı, 4625 ise başarısız oturum açma girişimini kaydeder. Güvenlik açısından ikisi birlikte analiz edilmelidir." },
-      { question: "Logon Type 3 neden bu kadar sık oluşuyor?", answer: "Type 3, ağ üzerindeki her kaynak erişiminde (dosya paylaşımı, yazıcı, grup politikası vb.) üretilir. Normal ortamlarda en yüksek hacimli Logon Type'tır." }
-    ]
-  },
   "4625-basarisiz-oturum-acma": {
-    title: "Windows Event ID 4625 – Başarısız Oturum Açma ve Brute Force Tespiti | ACKLOG",
-    description: "Event ID 4625 başarısız oturum açma denemelerinin analizi, brute force saldırı tespiti ve SIEM alarm kuralları.",
+    title: "Event ID 4625 Nedir? Başarısız Giriş ve Sub Status | ACKLOG",
+    description: "Windows Event ID 4625 (başarısız oturum açma) nedir? 0xC000006A gibi Sub Status kodlarının anlamı, örnek log kaydı ve brute force tespit kuralı.",
     badge: "Event ID Referans",
     heroTitle: "Event ID 4625: Başarısız Oturum Açma",
     heroSubtitle: "Brute force saldırılarının en önemli göstergesi. Kısa sürede çok sayıda 4625 olayı alarm sebebidir.",
@@ -83,8 +42,8 @@ Network Information:
     ]
   },
   "4672-admin-yetkisi-atama": {
-    title: "Windows Event ID 4672 – Özel Ayrıcalık Atanması (Admin Yetki) | ACKLOG",
-    description: "Event ID 4672 admin yetki atama olayının analizi, privilege escalation tespiti ve SIEM izleme stratejileri.",
+    title: "Event ID 4672 Nedir? Özel Ayrıcalık (Admin) Ataması | ACKLOG",
+    description: "Windows Event ID 4672 nedir? Bir oturuma SeDebugPrivilege gibi yönetici ayrıcalıkları atandığında oluşan kayıt, kritik ayrıcalıklar ve izleme yolu.",
     badge: "Event ID Referans",
     heroTitle: "Event ID 4672: Admin Yetkisi Atanması",
     heroSubtitle: "Bir kullanıcıya yönetici düzeyinde ayrıcalık verildiğinde oluşur. Privilege escalation tespiti için kritiktir.",
@@ -110,8 +69,8 @@ Network Information:
     ]
   },
   "4720-kullanici-hesabi-olusturma": {
-    title: "Windows Event ID 4720 – Yeni Kullanıcı Hesabı Oluşturma | ACKLOG",
-    description: "Event ID 4720 kullanıcı hesabı oluşturma olayının güvenlik analizi ve yetkisiz hesap tespiti yöntemleri.",
+    title: "Event ID 4720 Nedir? Yeni Kullanıcı Hesabı Logu | ACKLOG",
+    description: "Windows Event ID 4720 nedir? Yeni kullanıcı hesabı açıldığında oluşan kayıt, saldırganın gizli hesap açma senaryosu ve SIEM ile takip edilecek olaylar.",
     badge: "Event ID Referans",
     heroTitle: "Event ID 4720: Kullanıcı Oluşturma",
     heroSubtitle: "Active Directory veya yerel makinede yeni kullanıcı hesabı oluşturulduğunda kaydedilir.",
@@ -136,8 +95,8 @@ Network Information:
     ]
   },
   "4740-hesap-kilitleme": {
-    title: "Windows Event ID 4740 – Hesap Kilitlenme Olayı ve Analizi | ACKLOG",
-    description: "Event ID 4740 hesap kilitlenme analizi, kök neden tespiti ve SIEM ile brute force korelasyonu.",
+    title: "Event ID 4740 Nedir? Hesabı Kilitleyen Cihazı Bulma | ACKLOG",
+    description: "Windows Event ID 4740 nedir? Caller Computer Name ile hesabın hangi bilgisayardan kilitlendiğini bulma, kök neden analizi ve toplu kilitlenme.",
     badge: "Event ID Referans",
     heroTitle: "Event ID 4740: Hesap Kilitlenme",
     heroSubtitle: "Bir kullanıcı hesabı kilitlendiğinde Domain Controller'da oluşur. Brute force'un sonuç göstergesidir.",
@@ -162,8 +121,8 @@ Network Information:
     ]
   },
   "1102-audit-log-temizleme": {
-    title: "Windows Event ID 1102 – Güvenlik Logu Temizleme (Anti-Forensics) | ACKLOG",
-    description: "Event ID 1102 audit log temizleme tespiti, anti-forensics saldırıları ve SIEM ile delil koruma yöntemleri.",
+    title: "Event ID 1102 Nedir? Güvenlik Logu Temizlendi Uyarısı | ACKLOG",
+    description: "Windows Event ID 1102 nedir? Security logu temizlendiğinde oluşan kayıt, saldırganların iz silme amacı ve logları merkezde toplayarak korumanın yolu.",
     badge: "Event ID Referans",
     heroTitle: "Event ID 1102: Log Temizleme",
     heroSubtitle: "Güvenlik logunun temizlendiğini gösteren kritik olay. Saldırganların izlerini silme girişiminin kanıtıdır.",
@@ -188,8 +147,8 @@ Network Information:
     ]
   },
   "4688-yeni-islem-olusturma": {
-    title: "Windows Event ID 4688 – Yeni Süreç Oluşturma ve Komut İzleme | ACKLOG",
-    description: "Event ID 4688 süreç oluşturma izleme, zararlı komut tespiti ve process command line auditing yöntemleri.",
+    title: "Event ID 4688 Nedir? Yeni Süreç ve Komut Satırı İzleme | ACKLOG",
+    description: "Windows Event ID 4688 nedir? Yeni süreç kaydı, komut satırı denetimini açma ve şifrelenmiş PowerShell, certutil gibi şüpheli komutları yakalama.",
     badge: "Event ID Referans",
     heroTitle: "Event ID 4688: Süreç Oluşturma",
     heroSubtitle: "Sistemde çalıştırılan her yeni süreç (process) bu Event ID ile kaydedilir. Zararlı yazılım tespiti için vazgeçilmezdir.",
@@ -214,8 +173,8 @@ Network Information:
     ]
   },
   "7045-yeni-servis-kurulumu": {
-    title: "Windows Event ID 7045 – Yeni Servis Kurulumu ve Zararlı Yazılım Tespiti | ACKLOG",
-    description: "Event ID 7045 servis kurulumu izleme, arka kapı (backdoor) tespiti ve SIEM alarm stratejileri.",
+    title: "Event ID 7045 Nedir? Yeni Servis Kurulumu Logu | ACKLOG",
+    description: "Windows Event ID 7045 nedir? Sisteme yeni servis kurulduğunda oluşan kayıt; Temp klasöründen çalışan ya da rastgele adlı şüpheli servisleri fark etme.",
     badge: "Event ID Referans",
     heroTitle: "Event ID 7045: Yeni Servis Kurulumu",
     heroSubtitle: "Sisteme yeni bir Windows servisi kurulduğunda oluşur. Zararlı yazılımların kalıcılık (persistence) yöntemidir.",
@@ -240,8 +199,8 @@ Network Information:
     ]
   },
   "4698-zamanlanmis-gorev-olusturma": {
-    title: "Windows Event ID 4698 – Zamanlanmış Görev Oluşturma ve Persistence | ACKLOG",
-    description: "Event ID 4698 scheduled task oluşturma izleme, persistence ve lateral movement tespiti.",
+    title: "Event ID 4698 Nedir? Zamanlanmış Görev Oluşturma Logu | ACKLOG",
+    description: "Windows Event ID 4698 nedir? Zamanlanmış görev oluşturulduğunda düşen kayıt, saldırganların kalıcılık ve yanal hareket için görevleri kullanması.",
     badge: "Event ID Referans",
     heroTitle: "Event ID 4698: Zamanlanmış Görev",
     heroSubtitle: "Yeni bir Scheduled Task oluşturulduğunda kaydedilir. Saldırganların zamanlayıcı ile kalıcılık sağlama yöntemi.",
@@ -266,7 +225,7 @@ Network Information:
     ]
   },
   "4663-dosya-erisim-girisimi": {
-    title: "Event ID 4663 Nedir? Dosya Erişim Logu ve Veri Sızıntısı Analizi | ACKLOG",
+    title: "Event ID 4663 Nedir? Dosya Erişim Logu ve SACL Ayarı | ACKLOG",
     description: "Windows Event ID 4663 nedir, nasıl etkinleştirilir? SACL dosya/klasör erişim izleme, toplu dosya kopyalama ve iç tehdit (DLP) tespit kuralları.",
     badge: "Event ID Referans",
     heroTitle: "Event ID 4663: Dosya Erişim İzleme",
@@ -292,8 +251,8 @@ Network Information:
     ]
   },
   "4728-guvenlik-grubuna-uye-ekleme": {
-    title: "Windows Event ID 4728 – Güvenlik Grubuna Üye Ekleme | ACKLOG",
-    description: "Event ID 4728 AD güvenlik grubuna üye ekleme izleme, yetki yükseltme tespiti ve SIEM alarm kuralları.",
+    title: "Event ID 4728 Nedir? Güvenlik Grubuna Üye Ekleme | ACKLOG",
+    description: "Windows Event ID 4728 nedir? Domain Admins gibi global güvenlik gruplarına üye eklendiğinde oluşan kayıt ve yetki yükseltmeyi zamanında fark etme.",
     badge: "Event ID Referans",
     heroTitle: "Event ID 4728: Gruba Üye Ekleme",
     heroSubtitle: "Active Directory güvenlik grubuna (Domain Admins, Enterprise Admins vb.) yeni üye eklendiğinde oluşur.",
@@ -316,8 +275,8 @@ Network Information:
     ]
   },
   "4776-ntlm-dogrulama": {
-    title: "Windows Event ID 4776 – NTLM Kimlik Doğrulama ve Pass-the-Hash Tespiti | ACKLOG",
-    description: "Event ID 4776 NTLM doğrulama izleme, Pass-the-Hash saldırı tespiti ve Kerberos'a geçiş stratejileri.",
+    title: "Event ID 4776 Nedir? NTLM Doğrulama ve Pass-the-Hash | ACKLOG",
+    description: "Windows Event ID 4776 nedir? NTLM ile kimlik doğrulama kaydı, pass-the-hash saldırısının nasıl çalıştığı ve bu saldırıyı loglardan tespit etme.",
     badge: "Event ID Referans",
     heroTitle: "Event ID 4776: NTLM Doğrulama",
     heroSubtitle: "NTLM protokolü ile kimlik doğrulama yapıldığında oluşur. Pass-the-Hash saldırılarının göstergesi olabilir.",

@@ -1,8 +1,20 @@
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { articles } from "@/data/wiki-content";
+import { legacyWikiSlugs } from "@/data/wiki-legacy-slugs";
 import { WikiClient } from "./wiki-client";
 import { RelatedArticles } from "@/components/related-articles";
 import { WithContext, FAQPage as FAQPageSchema } from "schema-dts";
+
+// Old addresses with Turkish characters arrive URL-encoded or decoded; both map to the ASCII address.
+function legacyTarget(slug: string): string | undefined {
+    let decoded = slug;
+    try {
+        decoded = decodeURIComponent(slug);
+    } catch {
+        // Keep the raw slug if it is not valid percent-encoding.
+    }
+    return legacyWikiSlugs[decoded] ?? legacyWikiSlugs[slug];
+}
 
 // Define generateStaticParams for static export optimization
 export async function generateStaticParams() {
@@ -13,6 +25,8 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
     const slug = (await params).slug;
+    const legacy = legacyTarget(slug);
+    if (legacy) permanentRedirect(`/wiki/${legacy}`);
     const data = articles[slug];
 
     if (!data) return { title: "Sayfa Bulunamadı" };
@@ -26,7 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         || (plainTextFallback.length > 155 ? plainTextFallback.substring(0, 155).trim() + "..." : plainTextFallback);
 
     return {
-        title: `${data.title} | ACKLOG Wiki`,
+        title: `${data.title} | ACKLOG`,
         description,
         alternates: {
             canonical: `https://logsiem.com/wiki/${slug}`,
@@ -69,6 +83,8 @@ export default async function WikiPage({
     params: Promise<{ slug: string }>
 }) {
     const slug = (await params).slug
+    const legacy = legacyTarget(slug);
+    if (legacy) permanentRedirect(`/wiki/${legacy}`);
     const data = articles[slug];
 
     if (!data) {

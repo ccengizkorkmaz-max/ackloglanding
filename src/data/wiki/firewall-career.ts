@@ -25,8 +25,8 @@ export const firewallCareerArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "sophos-firewall-loglarini-disari-aktarma": {
-    title: "Sophos Firewall Loglarını Dışarı Aktarma ve Analiz Yöntemleri",
-    description: "Sophos XG/XGS serisi cihazlarda log yönetimi, Syslog ayarları ve depolama stratejileri.",
+    title: "Sophos Firewall Loglarını Syslog ile Dışarı Aktarma",
+    description: "Sophos XG/XGS Firewall loglarını Syslog ile SIEM'e veya log sunucusuna aktarma adımları, log yönetimi ve depolama önerileri.",
     content: `
       <h2>Sophos Güvenlik Denetimi: Loglarınızı Özgür Bırakın</h2>
       <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
@@ -343,8 +343,8 @@ export const firewallCareerArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "siber-guvenlik-uzmani-maaslari-2026": {
-    title: "Siber Güvenlik Uzmanı Maaşları 2026: Junior, Mid ve Senior Güncel Tablo",
-    description: "2026 Türkiye siber güvenlik uzmanı ve SOC analisti maaşları ne kadar? Junior (45-70 bin TL), Mid (80-140 bin TL) ve Senior (160-350 bin TL+) güncel maaş aralıkları.",
+    title: "Siber Güvenlik Uzmanı Maaşları 2026: Junior, Mid, Senior",
+    description: "2026'da Türkiye'de siber güvenlik uzmanı ve SOC analisti maaşları: Junior, Mid ve Senior seviyeler için tahmini maaş aralıkları ve kariyer yolu.",
     content: `
       <h2>Kariyer Planlama: Siber Güvenlik Ekonomisi 2026</h2>
       <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
