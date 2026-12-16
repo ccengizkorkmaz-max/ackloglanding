@@ -3,6 +3,7 @@ import { programmaticComparisons } from "@/data/programmatic-seo";
 import { competitorComparisonPages } from "@/data/pseo/competitor-comparisons";
 import { SeoTemplate } from "@/components/seo-template";
 import { getArticleSchema } from "@/components/seo/json-ld";
+import { resolvePageDates } from "@/lib/page-dates";
 
 // Merge both comparison datasets
 const allComparisons = { ...programmaticComparisons, ...competitorComparisonPages };
@@ -45,8 +46,10 @@ export default async function ComparisonSeoPage({ params }: { params: Promise<{ 
   }
 
   // Schema Markup
-  const publishDate = '2026-04-01T10:00:00+03:00';
-  const articleSchema = getArticleSchema(data.title, data.description, `https://logsiem.com/karsilastirma/${slug}`, publishDate);
+  // Tarihi girilmemiş sayfalar: JSON-LD eskisi gibi 2026-04-01, görünen etiket eskisi gibi
+  // SeoTemplate'in yedeği (Haziran 2026). Girdiye publishedAt/updatedAt yazılınca ikisi de ona döner.
+  const dates = resolvePageDates(data, '2026-04-01T10:00:00+03:00');
+  const articleSchema = getArticleSchema(data.title, data.description, `https://logsiem.com/karsilastirma/${slug}`, dates.published, dates.modified);
 
   const faqSchema = data.faqs.length > 0 ? {
     "@context": "https://schema.org",
@@ -73,7 +76,7 @@ export default async function ComparisonSeoPage({ params }: { params: Promise<{ 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
       )}
-      <SeoTemplate data={data} backText="Wiki Anasayfa" backUrl="/wiki" />
+      <SeoTemplate data={data} updatedAt={dates.fromEntry ? dates.modified : undefined} backText="Wiki Anasayfa" backUrl="/wiki" />
     </>
   );
 }

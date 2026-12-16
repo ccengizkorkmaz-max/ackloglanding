@@ -107,7 +107,8 @@ export const productSchema: WithContext<SoftwareApplication> = {
 };
 
 // Dynamic Article Schema with verified E-E-A-T Person Author
-export function getArticleSchema(title: string, description: string, url: string, publishDate: string = '2026-06-10T10:00:00+03:00'): WithContext<Article> {
+// publishDate / modifiedDate: sayfanın kendi tarihleri (bkz. src/lib/page-dates.ts).
+export function getArticleSchema(title: string, description: string, url: string, publishDate: string, modifiedDate: string = publishDate): WithContext<Article> {
     return {
         "@context": "https://schema.org",
         "@type": "Article",
@@ -135,6 +136,6 @@ export function getArticleSchema(title: string, description: string, url: string
             }
         },
         "datePublished": publishDate,
-        "dateModified": publishDate
+        "dateModified": modifiedDate
     };
 }

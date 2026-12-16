@@ -6,6 +6,7 @@ import { ArrowLeft, ArrowRight, ShieldCheck, CheckCircle2, AlertCircle, ChevronD
 import { Button } from "@/components/ui/button";
 import { DemoModal } from "@/components/demo-modal";
 import { Footer } from "@/components/footer";
+import { formatMonthYearTr, LEGACY_PSEO_DATE } from "@/lib/page-dates";
 
 interface SeoTemplateProps {
   data: {
@@ -22,11 +23,13 @@ interface SeoTemplateProps {
     features?: string[];
     specs?: { label: string; value: string }[];
   };
+  /** Sayfanın son güncellenme tarihi (ISO 8601); verilmezse eski ortak tarih gösterilir. */
+  updatedAt?: string;
   backUrl?: string;
   backText?: string;
 }
 
-export function SeoTemplate({ data, backUrl = "/wiki", backText = "Kütüphaneye Dön" }: SeoTemplateProps) {
+export function SeoTemplate({ data, updatedAt = LEGACY_PSEO_DATE, backUrl = "/wiki", backText = "Kütüphaneye Dön" }: SeoTemplateProps) {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
 
@@ -93,7 +96,7 @@ export function SeoTemplate({ data, backUrl = "/wiki", backText = "Kütüphaneye
             </div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-4 h-4 text-blue-500" />
-              <span>Güncellenme: <strong>Haziran 2026</strong></span>
+              <span>Güncellenme: <strong>{formatMonthYearTr(updatedAt)}</strong></span>
             </div>
           </div>
         </header>

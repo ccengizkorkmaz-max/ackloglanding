@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { competitorAlternativePages } from "@/data/pseo/competitor-alternatives";
 import { SeoTemplate } from "@/components/seo-template";
 import { getArticleSchema } from "@/components/seo/json-ld";
+import { resolvePageDates } from "@/lib/page-dates";
 
 export async function generateStaticParams() {
   return Object.keys(competitorAlternativePages).map((slug) => ({ slug }));
@@ -23,15 +24,15 @@ export default async function AlternativePage({ params }: { params: Promise<{ sl
   const data = competitorAlternativePages[slug];
   if (!data) notFound();
 
-  const publishDate = '2026-06-11T10:00:00+03:00';
-  const articleSchema = getArticleSchema(data.title, data.description, `https://logsiem.com/alternatif/${slug}`, publishDate);
+  const dates = resolvePageDates(data, '2026-06-11T10:00:00+03:00');
+  const articleSchema = getArticleSchema(data.title, data.description, `https://logsiem.com/alternatif/${slug}`, dates.published, dates.modified);
   const faqSchema = data.faqs.length > 0 ? { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": data.faqs.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } })) } : null;
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       {faqSchema && (<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />)}
-      <SeoTemplate data={data} backText="Karşılaştırmalar" backUrl="/wiki" />
+      <SeoTemplate data={data} updatedAt={dates.modified} backText="Karşılaştırmalar" backUrl="/wiki" />
     </>
   );
 }

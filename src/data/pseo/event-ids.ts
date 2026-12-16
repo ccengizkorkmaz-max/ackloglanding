@@ -674,6 +674,7 @@ Error Code:             0xC000006A</code></pre>
     ]
   },
   "41-6008-1074-sunucu-yeniden-baslatma": {
+    publishedAt: "2026-12-16",
     title: "Sunucu Neden Yeniden Başladı? Event ID 1074, 6008, 41 | ACKLOG",
     description: "Windows sunucu neden yeniden başladı? Event ID 1074 (planlı), 6008 ve 41 (beklenmedik kapanış), Reason Code, BugcheckCode ve PowerShell sorgusu.",
     badge: "Event ID Referans",
