@@ -10,7 +10,7 @@ export const sectoralEduPublicArticles = {
       <ul class="list-disc pl-6 space-y-4 mb-6">
         <li><strong>Kullanıcı Sayısı:</strong> On binlerce cihazın aynı anda bağlı olması devasa bir log hacmi yaratır.</li>
         <li><strong>Kendi Cihazını Getir (BYOD):</strong> Öğrencilerin şahsi laptop ve telefonlarındaki virüslerin ağa yayılması.</li>
-        <li><strong>Yasal Sorumluluk:</strong> <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> sayılı kanun gereği, her bir öğrencinin internet aktivitesinin IP ve zaman damgasıyla eşleştirilmesi zorunluluğu.</li>
+        <li><strong>Yasal Sorumluluk:</strong> <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> sayılı kanun gereği, her bir öğrencinin internet aktivitesinin IP ve kullanım zamanıyla eşleştirilmesi zorunluluğu.</li>
       </ul>
 
       <h3>Teknik Gereksinimler</h3>
@@ -28,7 +28,7 @@ export const sectoralEduPublicArticles = {
             Üniversiteler logları ne kadar süre saklamalı?
             <span class="text-xl">+</span>
           </summary>
-          <div class="mt-4 text-gray-400">5651 sayılı kanun gereği tüm trafik logları en az 2 yıl boyunca, zaman damgalı ve mühürlü olarak saklanmalıdır. KVKK gereğince personel verileri için bu süre değişiklik gösterebilir.</div>
+          <div class="mt-4 text-gray-400">İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik gereği erişim kayıtları (iç IP ve kullanım zamanı, MAC adresi, hedef IP, NAT'ta gerçek IP ve port) elektronik ortamda 2 yıl saklanmalıdır. Yönetmelik bu kayıtlar için zaman damgası yazmaz; ama zaman damgası, kayıtların o tarihte var olduğunu kanıtlamanın en güçlü yoludur. KVKK gereğince personel verileri için bu süre değişiklik gösterebilir.</div>
         </details>
         <details class="group border-b border-white/10 pb-4">
           <summary class="font-bold cursor-pointer list-none flex justify-between items-center group-open:text-blue-400">
@@ -49,10 +49,11 @@ export const sectoralEduPublicArticles = {
       
       <h3>Yasal Zorunluluklar</h3>
       <ul class="list-disc pl-6 space-y-2 mb-6">
-        <li><strong>Zaman Damgası:</strong> Logların değiştirilmediğini ispatlayan TÜBİTAK onaylı mühür.</li>
         <li><strong>Erişim Kaydı:</strong> IP adresi, MAC adresi ve Port bilgilerinin eksiksiz tutulması.</li>
         <li><strong>İçerik Filtreleme:</strong> Öğrencilerin zararlı (kumar, müstehcenlik, şiddet) sitelere erişiminin engellenmesi ve bu engellemelerin loglanması.</li>
       </ul>
+
+      <p><strong>Zaman damgası zorunlu mu?</strong> İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik okullar için zaman damgası yazmaz; zaman damgası, Usul ve Esaslar Yönetmeliğinde yer sağlayıcılar ve vekil sunucu hizmeti veren erişim sağlayıcılar için yazılıdır. Yine de kayıtların sonradan değiştirilmediğini göstermenin en güçlü yolu, Kamu SM gibi bir sağlayıcıdan alınan zaman damgasıdır. Ayrıntılar için <a href="/wiki/loglarin-zaman-damgasi-ile-imzalanmasi" class="text-blue-400 hover:underline">logların zaman damgası ile imzalanması</a> rehberimize bakın.</p>
 
       <p><strong>ACKLOG School Guard:</strong> Okulunuzdaki internet trafiğini ACKLOG ile yasal güvence altına alın. Otomatik zaman damgası özelliğiyle sizi her türlü denetimden alnınızın akıyla çıkarır. Manuel log tutmak yasal risk taşır, ACKLOG ile huzurlu bir eğitim ortamı kurun.</p>
     
@@ -254,20 +255,21 @@ export const sectoralEduPublicArticles = {
     `
   },
   "kamu-kurumlarinda-5651-yasasi-ve-zaman-damgasi": {
-    title: "Kamu Kurumlarında 5651 Yasası ve Zaman Damgası Zorunluluğu",
-    description: "Belediyeler ve valilikler gibi kamu binalarında internet loglama ve yasal sorumluluklar.",
+    title: "Kamu Kurumlarında 5651 ve Zaman Damgası: Zorunlu mu?",
+    description: "Belediye, valilik gibi kamu binalarında internet erişim kayıtları nasıl tutulur? 5651'de zaman damgası kimin için yazılı, kamu kurumuna ne önerilir?",
     content: `
-      <h2>Yasal Mühür: Kamu Loglarında İnkar Edilemezlik</h2>
-      <p>Kamu kurumları hem çalışanları hem de misafirleri (Open Wi-Fi) için internet sunar. <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> sayılı kanun, bu trafiğin zaman damgalı saklanmasını emreder. Eksik veya imzasız loglar, kurum yöneticilerini siber suçlara 'atak' durumuna düşürebilir.</p>
-      
+      <h2>Kamu Loglarında Bütünlük ve İnkar Edilemezlik</h2>
+      <p>Kamu kurumları hem çalışanları hem de misafirleri (Open Wi-Fi) için internet sunar. Bu yüzden İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik kapsamında erişim kayıtlarını (iç IP ve kullanım zamanı, MAC adresi, hedef IP, NAT'ta gerçek IP ve port) elektronik ortamda iki yıl saklarlar. <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> sayılı Kanun ve bu yönetmelik toplu kullanım sağlayıcılar için zaman damgası yazmaz; zaman damgası ile birlikte dosya bütünlük değeri saklama yükümlülüğü, Usul ve Esaslar Yönetmeliğinde yer sağlayıcılar ve vekil sunucu hizmeti veren erişim sağlayıcılar içindir. Yine de eksik ya da bütünlüğü kanıtlanamayan loglar, bir soruşturmada kurumu zor durumda bırakabilir.</p>
+
       <h3>5651 Checklist</h3>
-      <p>Loglar sadece 'tutulmakla' kalmamalı, her akşam TÜBİTAK/Zaman Damgası sunucularından alınan mühürle imzalanmalı ve bu imza dosyaları ayrı bir yedek ünitesinde saklanmalıdır.</p>
+      <p>Loglar sadece 'tutulmakla' kalmamalı, sonradan değiştirilmediği de gösterilebilmelidir. Bunun için log dosyalarının SHA-256 hash değeri her gün hesaplanıp imzalanabilir. Kamu SM gibi bir elektronik sertifika hizmet sağlayıcısından alınan zaman damgası, kayıtların o tarihte var olduğunu kanıtlamanın en güçlü yoludur. İmza ve damga dosyalarını ayrı bir yedek ünitesinde saklayın. Ayrıntılar için <a href="/wiki/loglarin-zaman-damgasi-ile-imzalanmasi" class="text-blue-400 hover:underline">logların zaman damgası ile imzalanması</a> rehberimize bakın.</p>
 
       <p><strong>ACKLOG 5651 Engine:</strong> ACKLOG, mühürleme işlemini arka planda saniyeler içinde yapar. Arşivleriniz her zaman denetime hazırdır. Manuel imzalama süreçleriyle uğraşmayın, ACKLOG ile yasal güvencenizi otomatiğe bağlayın.</p>
-    
+
 
 <h3 class="text-xl font-bold mt-8 mb-4">Sektörel Sorular</h3>
-<p><strong>Soru:</strong> KVKK ve 5651 için logların değiştirilemezliği nasıl ispatlanıyor?<br/><strong>Cevap:</strong> Toplanan loglar TÜBİTAK tabanlı zaman damgası (Time Stamp) ve SHA-256 Hashing algoritmaları ile mühürlenir.</p>
+<p><strong>Soru:</strong> Kamu kurumları için 5651 zaman damgası zorunlu mu?<br/><strong>Cevap:</strong> 5651 sayılı Kanun ve İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik bunu yazmaz. Dosya bütünlük değerlerini zaman damgası ile birlikte saklama yükümlülüğü, Usul ve Esaslar Yönetmeliğinde yer sağlayıcılar ve vekil sunucu hizmeti veren erişim sağlayıcılar içindir. Yine de zaman damgası, kayıtların o tarihte var olduğunu kanıtlamanın en güçlü yoludur.</p>
+<p><strong>Soru:</strong> KVKK ve 5651 için logların değiştirilemezliği nasıl ispatlanıyor?<br/><strong>Cevap:</strong> Log dosyalarının SHA-256 hash değeri hesaplanır ve imzalanır; isteğe bağlı olarak Kamu SM gibi bir elektronik sertifika hizmet sağlayıcısından zaman damgası alınır. Doğrulamada hash, imza ve damga ayrı ayrı kontrol edilir.</p>
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "belediyeler-icin-akilli-sehir-iot-aglari-izleme": {

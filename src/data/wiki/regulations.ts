@@ -28,7 +28,7 @@ export const regulationArticles = {
 <p><strong>Soru:</strong> 5651 logları kaç yıl saklanır?<br/><strong>Cevap:</strong> İnternet toplu kullanım sağlayıcıları erişim kayıtlarını iki yıl saklamakla yükümlüdür. Süre, İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik'in 4. ve 5. maddelerinde yazılıdır.</p>
 <p><strong>Soru:</strong> Şirketler 5651 kapsamında mı?<br/><strong>Cevap:</strong> Yönetmelik toplu kullanım sağlayıcıyı kişilere belli bir yerde ve belli bir süre internet kullanım olanağı sağlayan gerçek ve tüzel kişiler olarak tanımlar. Bu nedenle çalışanlarına veya misafirlerine internet sağlayan şirketler, oteller, hastaneler ve okullar genellikle kapsamda değerlendirilir.</p>
 <p><strong>Soru:</strong> 5651 için sadece firewall logu yeterli mi?<br/><strong>Cevap:</strong> Hayır. Erişim kaydı; iç IP adresi, kullanım başlangıç ve bitiş zamanı, MAC adresi, hedef IP adresi ve NAT kullanılıyorsa kullanıcıya tahsis edilen gerçek IP ve port bilgisini kapsar. IP–MAC eşleşmesi için DHCP kayıtları, port bilgisi için NAT kayıtları da gerekir.</p>
-<p><strong>Soru:</strong> 5651 için zaman damgası zorunlu mu?<br/><strong>Cevap:</strong> Yönetmelik, ticari amaçla toplu kullanım sağlayıcılardan kayıtların doğruluğunu, bütünlüğünü ve gizliliğini teyit eden bir değerin günlük olarak kaydedilmesini ister. Zaman damgası bu kanıtı güçlendiren yaygın bir yöntemdir, ancak tüm toplu kullanım sağlayıcılar için yazılı bir zorunluluk değildir.</p>
+<p><strong>Soru:</strong> 5651 için zaman damgası zorunlu mu?<br/><strong>Cevap:</strong> Yönetmelik, ticari amaçla toplu kullanım sağlayıcılardan kayıtların doğruluğunu, bütünlüğünü ve gizliliğini teyit eden bir değerin günlük olarak kaydedilmesini ister. Zaman damgası bu kanıtı güçlendiren yaygın bir yöntemdir, ancak toplu kullanım sağlayıcılar için yazılı bir zorunluluk değildir; Usul ve Esaslar Yönetmeliği zaman damgasını yer sağlayıcılar ve vekil sunucu hizmeti veren erişim sağlayıcılar için yazar.</p>
     `
   },
   "kvkk-log-yonetimi-zorunluluklari": {
@@ -206,7 +206,7 @@ export const regulationArticles = {
       <ol class="list-decimal pl-6 space-y-2 mb-6">
         <li><strong>Syslog Yönlendirme:</strong> Cihazınızdan ACKLOG sunucusuna 514 portu (tercihen TCP) üzerinden veri gönderin.</li>
         <li><strong>Parsing (Ayrıştırma):</strong> Loglar içindeki IP, MAC ve URL bilgilerinin ACKLOG tarafından otomatik ayrıştırıldığından emin olun.</li>
-        <li><strong>İmzalama:</strong> Gelen verinin günlük olarak TÜBİTAK zaman damgasıyla mühürlendiğini kontrol edin.</li>
+        <li><strong>İmzalama:</strong> Log dosyalarının her gün imzalandığını ve SHA-256 hash değerinin üretildiğini kontrol edin; TÜBİTAK Kamu SM zaman damgası kullanıyorsanız damganın da alındığını doğrulayın.</li>
       </ol>
 
       <p><strong>Öneri:</strong> Eğer çok sayıda şubeniz varsa, <strong>"ACKLOG Branch Support"</strong> ile merkezi yönetim sağlayarak 5651 yükünü %90 azaltabilirsiniz.</p>

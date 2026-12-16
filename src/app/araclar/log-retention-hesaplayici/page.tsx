@@ -113,7 +113,7 @@ export default function LogRetentionCalculatorPage() {
             </div>
 
             <div className="p-5 rounded-2xl bg-indigo-950/10 border border-indigo-900/20 text-xs text-slate-400 leading-relaxed">
-              <strong>Yasal Bilgi:</strong> 5651 Sayılı Kanun kapsamındaki zaman damgalı log dosyalarının hash bütünlüğü bozulmadan 2 yıl saklanması hukuken zorunludur. Aksi halde idari yaptırımlar uygulanmaktadır.
+              <strong>Yasal Bilgi:</strong> İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik, erişim kayıtlarının elektronik ortamda 2 yıl saklanmasını ister; ticari amaçlı toplu kullanım sağlayıcılar ayrıca kayıtların bütünlüğünü teyit eden değeri her gün kaydeder. Zaman damgası herkes için yazılı bir zorunluluk değildir; 5651 mevzuatında yer sağlayıcılar ve vekil sunucu hizmeti veren erişim sağlayıcılar için yazılıdır. Yükümlülüklere uyulmazsa idari yaptırımlar uygulanır.
             </div>
           </div>
 

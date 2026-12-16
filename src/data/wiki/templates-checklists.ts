@@ -10,7 +10,7 @@ export const templatesChecklistsArticles = {
       <ul class="list-disc pl-6 space-y-4 mb-6">
         <li><strong>Mimari:</strong> "Hiyerarşik ve dağıtık log toplama yapısını desteklemelidir."</li>
         <li><strong>Performans:</strong> "Saniyede en az X bin (EPS) veriyi kayıpsız işleyebilmelidir."</li>
-        <li><strong>Yasal Uyum:</strong> "5651 Sayılı kanun gereği logları TÜBİTAK zaman damgasıyla mühürlemelidir."</li>
+        <li><strong>Yasal Uyum:</strong> "5651 kapsamındaki log dosyalarını her gün imzalamalı, SHA-256 bütünlük değerini üretmeli ve TÜBİTAK Kamu SM zaman damgası alabilmelidir."</li>
         <li><strong>Yapay Zeka:</strong> "Kullanıcı davranış analizi (UEBA) yeteneğine sahip olmalıdır."</li>
       </ul>
 

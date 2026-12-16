@@ -406,12 +406,12 @@ export const generalPurchasingArticles = {
     content: `
       <h2>Hukuki Otorite: Log Yönetiminde Zaman Damgası Neden Kritik? Sırrı</h2>
       <p>
-        Bir siber saldırı mahkemeye taşındığında, savcının ilk bakacağı şey logların manipüle edilmediğinin ispatıdır. <strong>Log yönetiminde zaman damgası neden kritik?</strong> sorusuna en iyi cevap: "Hukuki Geçerlilik"tir. Zaman damgası olmayan bir log, bir kağıt parçasından farksızdır.
+        Bir siber saldırı mahkemeye taşındığında, savcının ilk bakacağı şey logların manipüle edilmediğinin ispatıdır. <strong>Log yönetiminde zaman damgası neden kritik?</strong> sorusuna en iyi cevap: "Hukuki Geçerlilik"tir. Zaman damgası olmayan bir logun o tarihten beri değişmediğini bağımsız bir tarafla kanıtlamak çok daha zordur.
       </p>
 
       <h3>Zaman Damgası Nasıl Çalışır?</h3>
       <p>
-        TÜBİTAK tarafından onaylanmış bir damga, log dosyanızın üzerinde görünmez bir "Dijital Mühür" gibi durur. <strong>Log yönetiminde zaman damgası neden kritik?</strong> konusundaki ihmaller, <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> kanununa göre hapis cezasına kadar varan riskler taşır.
+        TÜBİTAK tarafından onaylanmış bir damga, log dosyanızın üzerinde görünmez bir "Dijital Mühür" gibi durur. <strong>Log yönetiminde zaman damgası neden kritik?</strong> sorusunun hukuki tarafı ise şöyle: <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> mevzuatı zaman damgasını yer sağlayıcılar ve vekil sunucu hizmeti veren erişim sağlayıcılar için yazar; ticari amaçlı toplu kullanım sağlayıcılardan ise yöntemini belirtmeden günlük bir bütünlük değeri ister. Zaman damgası herkes için yazılı bir zorunluluk olmasa da kaydın o tarihte var olduğunu kanıtlamanın en güçlü yoludur. Ayrıntılar için <a href="/wiki/loglarin-zaman-damgasi-ile-imzalanmasi" class="text-blue-400 hover:underline">logların zaman damgası ile imzalanması</a> rehberimize bakın.
       </p>
 
       <ul class="list-disc pl-6 space-y-2 mb-6">

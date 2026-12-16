@@ -99,7 +99,7 @@ export const programmaticSectors: Record<string, SEOData> = {
     resultParagraph: "Kısacası, belediyeler ve yerel yönetimlerde ACKLOG, bütçe dostu lisanslamayla hem 5651 Wi-Fi loglama zorunluluğunu hem de KVKK uyumluluğunu tek elden çözer.",
     content: `
       <h2>Yerel Yönetimlerde Siber Güvenlik ve Vatandaş Verisi Koruması</h2>
-      <p>Belediyeler, hem geniş bir ağ altyapısına sahiptir hem de binlerce vatandaşın kişisel verilerini işler. Bu durum KVKK yükümlülüğünü kritik hale getirir. Ayrıca ücretsiz sunulan belediye Wi-Fi ağlarının logları 5651 Sayılı Kanun uyarınca zaman damgasıyla saklanmalıdır. ACKLOG, belediye bütçelerine uygun lisanslama modelleriyle tüm bunları tek panelde çözer.</p>
+      <p>Belediyeler, hem geniş bir ağ altyapısına sahiptir hem de binlerce vatandaşın kişisel verilerini işler. Bu durum KVKK yükümlülüğünü kritik hale getirir. Ayrıca ücretsiz sunulan belediye Wi-Fi ağlarının erişim kayıtları İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik uyarınca iki yıl saklanmalıdır; zaman damgası bunun için yazılı bir zorunluluk değildir ama kayıtların o tarihte var olduğunu kanıtlamanın en güçlü yoludur. ACKLOG, belediye bütçelerine uygun lisanslama modelleriyle tüm bunları tek panelde çözer.</p>
     `,
     faqs: [
       { question: "Ücretsiz belediye Wi-Fi logları KamuSM ile nasıl imzalanıyor?", answer: "ACKLOG, Wi-Fi gateway sistemlerinden gelen logları toplar, log dosyalarını kendi imzasıyla imzalar ve SHA-256 hash değerini hesaplar. TÜBİTAK Kamu SM zaman damgası isteğe bağlıdır; belediyenin kendi Kamu SM hesabıyla kullanılır." }
@@ -606,7 +606,7 @@ export const programmaticIntegrations: Record<string, SEOData> = {
     badge: "Cihaz Entegrasyonu",
     heroTitle: "Fortinet Log Yönetimi",
     heroSubtitle: "FortiGate firewall loglarının otomatik çözümlenmesi, alarm korelasyonu ve 5651 imzalaması.",
-    shortAnswer: "Fortinet FortiGate güvenlik duvarları, ağ trafiğini kontrol ederken yoğun log üretir. ACKLOG, FortiGate cihazlarından gelen Syslog verilerini (port 514) gerçek zamanlı olarak parse eden hazır kurallara sahiptir. NAT, DHCP ve Web Filtre loglarını otomatik eşleştirir ve 5651 sayılı kanun gereği KamuSM zaman damgasıyla imzalar.",
+    shortAnswer: "Fortinet FortiGate güvenlik duvarları, ağ trafiğini kontrol ederken yoğun log üretir. ACKLOG, FortiGate cihazlarından gelen Syslog verilerini (port 514) gerçek zamanlı olarak parse eden hazır kurallara sahiptir. NAT, DHCP ve Web Filtre loglarını otomatik eşleştirir ve 5651 için KamuSM zaman damgasıyla imzalar.",
     technicalSummary: [
       "FortiGate syslog formatları için hazır ve optimize edilmiş parser motoru.",
       "Kullanıcı iç IP (DHCP) ve dış IP port (NAT) loglarının otomatik korelasyonu.",
@@ -622,7 +622,7 @@ export const programmaticIntegrations: Record<string, SEOData> = {
         <li>FortiGate arayüzünden Syslog IP'si olarak ACKLOG sunucu IP'si tanımlanır (Port 514).</li>
         <li>ACKLOG, gelen log akışını otomatik algılar ve Fortinet şablonuyla normalleştirir.</li>
         <li>Kullanıcı hareketleri anlık korelasyon kurallarından (örneğin IPS alarmları, engellenen siteler) geçirilir.</li>
-        <li>Ağ erişim logları 5651 Sayılı Kanun gereği KamuSM zaman damgasıyla mühürlenir.</li>
+        <li>Ağ erişim logları 5651 için KamuSM zaman damgasıyla mühürlenir.</li>
       </ol>
     `,
     faqs: [
@@ -658,7 +658,7 @@ export const programmaticIntegrations: Record<string, SEOData> = {
     badge: "Cihaz Entegrasyonu",
     heroTitle: "Sophos Log Analizi",
     heroSubtitle: "Sophos firewall loglarının toplanması, VPN denetimi ve yasal imzalama altyapısı.",
-    shortAnswer: "Sophos UTM ve XG serisi firewall logları, iç ağ güvenliği ve uzaktan çalışanların takibi için değerlidir. ACKLOG, Sophos log akışını toplayarak SSL-VPN bağlantılarını, web filtreleme kayıtlarını ve iç-dış NAT port loglarını parse eder, 5651 Sayılı Kanun gereğince zaman damgasıyla imzalar.",
+    shortAnswer: "Sophos UTM ve XG serisi firewall logları, iç ağ güvenliği ve uzaktan çalışanların takibi için değerlidir. ACKLOG, Sophos log akışını toplayarak SSL-VPN bağlantılarını, web filtreleme kayıtlarını ve iç-dış NAT port loglarını parse eder, 5651 için zaman damgasıyla imzalar.",
     technicalSummary: [
       "Sophos XG/UTM syslog verileri için optimize hazır parser.",
       "VPN bağlantı geçmişleri ve başarısız giriş denemelerinin anlık takibi.",
