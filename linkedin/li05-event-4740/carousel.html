@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Hesap neden kilitlendi? Event ID 4740 ile kaynağı bulma</title>
+<style>
+  @page { size: 1080px 1350px; margin: 0; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body { margin: 0; padding: 0; background: #020617; }
+  body { font-family: "Segoe UI", sans-serif; color: #f8fafc; }
+
+  .slide {
+    width: 1080px; height: 1350px; position: relative; overflow: hidden;
+    break-after: page; page-break-after: always;
+    padding: 92px 88px 170px; display: flex; flex-direction: column;
+    background:
+      radial-gradient(900px 720px at 105% -5%, rgba(56, 189, 248, 0.20), transparent 62%),
+      radial-gradient(820px 720px at -5% 105%, rgba(129, 140, 248, 0.18), transparent 62%),
+      #020617;
+  }
+  .slide::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.055) 1px, transparent 1px);
+    background-size: 54px 54px;
+  }
+  .slide > * { position: relative; }
+
+  .kicker {
+    align-self: flex-start; display: inline-flex; align-items: center; gap: 14px;
+    padding: 12px 28px; border-radius: 999px;
+    border: 2px solid rgba(56, 189, 248, 0.5); background: rgba(15, 23, 42, 0.85);
+    box-shadow: 0 0 34px rgba(56, 189, 248, 0.25);
+    font-weight: 700; font-size: 28px; letter-spacing: 0.06em; color: #7dd3fc; text-transform: uppercase;
+  }
+  h1 { font-weight: 900; font-size: 96px; line-height: 1.02; margin: 46px 0 0; letter-spacing: -0.01em; }
+  h2 { font-weight: 900; font-size: 76px; line-height: 1.06; margin: 40px 0 0; letter-spacing: -0.01em; }
+  .accent { color: #38bdf8; text-shadow: 0 0 40px rgba(56, 189, 248, 0.45); }
+  .lead { font-size: 37px; line-height: 1.42; color: #cbd5e1; margin: 34px 0 0; }
+  .src { font-size: 26px; color: #64748b; margin-top: 22px; }
+  .mono { font-family: Consolas, monospace; }
+
+  .card {
+    background: rgba(15, 23, 42, 0.9); border: 2px solid rgba(56, 189, 248, 0.28);
+    border-radius: 28px; padding: 34px 38px;
+  }
+  .card h3 { margin: 0 0 12px; font-size: 36px; font-weight: 800; color: #f8fafc; }
+  .card p { margin: 0; font-size: 32px; line-height: 1.4; color: #cbd5e1; }
+  .card .tag { font-size: 24px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; margin-bottom: 10px; }
+
+  .footer {
+    position: absolute; left: 88px; right: 88px; bottom: 62px;
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 26px; border-top: 2px solid rgba(148, 163, 184, 0.18);
+    font-size: 28px; color: #94a3b8;
+  }
+  .brand { font-weight: 800; letter-spacing: 0.1em; color: #e2e8f0; }
+  .brand i { font-style: normal; color: #38bdf8; }
+  .pg { font-family: Consolas, monospace; color: #64748b; margin-left: 22px; }
+
+  /* 1 kapak */
+  .trio { margin-top: auto; display: flex; flex-direction: column; gap: 26px; }
+  .trio div { display: flex; align-items: center; gap: 36px; }
+  .trio b {
+    width: 170px; font-size: 168px; line-height: 1; font-weight: 900; text-align: center;
+    color: #38bdf8; text-shadow: 0 0 50px rgba(56, 189, 248, 0.55);
+  }
+  .trio span { font-size: 52px; font-weight: 800; color: #f8fafc; }
+  .trio small { display: block; font-size: 30px; font-weight: 500; color: #94a3b8; margin-top: 4px; }
+  .swipe { color: #7dd3fc; font-weight: 700; }
+
+  /* 2 kapsam */
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 40px; }
+  .tile {
+    display: flex; align-items: center; gap: 20px; padding: 20px 28px; border-radius: 24px;
+    background: rgba(15, 23, 42, 0.9); border: 2px solid rgba(129, 140, 248, 0.3);
+    font-size: 33px; font-weight: 700;
+  }
+  .tile .dot { width: 18px; height: 18px; border-radius: 50%; background: #38bdf8; box-shadow: 0 0 18px #38bdf8; flex: none; }
+  .quote {
+    margin-top: 38px; padding: 30px 36px; border-left: 8px solid #38bdf8; border-radius: 0 24px 24px 0;
+    background: rgba(56, 189, 248, 0.08); font-size: 32px; line-height: 1.42; color: #e2e8f0;
+  }
+
+  /* 3 süre */
+  .big { font-size: 250px; font-weight: 900; line-height: 0.9; margin-top: 40px; color: #38bdf8; text-shadow: 0 0 70px rgba(56, 189, 248, 0.55); }
+  .big small { font-size: 96px; color: #f8fafc; text-shadow: none; margin-left: 18px; }
+  .stack { display: flex; flex-direction: column; gap: 22px; margin-top: 44px; }
+  .formula {
+    margin-top: auto; padding: 26px 32px; border-radius: 22px; background: rgba(2, 6, 23, 0.9);
+    border: 2px dashed rgba(251, 191, 36, 0.55); font-size: 31px; color: #fde68a; line-height: 1.4;
+  }
+
+  /* 4 parçalar */
+  .parts { display: flex; flex-direction: column; gap: 24px; margin-top: 48px; }
+  .part {
+    display: flex; align-items: center; gap: 32px; padding: 28px 34px; border-radius: 28px;
+    background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(56, 189, 248, 0.28);
+  }
+  .num {
+    flex: none; width: 92px; height: 92px; border-radius: 50%; display: grid; place-items: center;
+    font-size: 50px; font-weight: 900; color: #020617; background: linear-gradient(135deg, #38bdf8, #818cf8);
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.45);
+  }
+  .part p { margin: 0; font-size: 37px; line-height: 1.3; font-weight: 700; }
+  .part p small { display: block; font-size: 28px; font-weight: 500; color: #94a3b8; margin-top: 6px; }
+
+  /* 5 kaynaklar */
+  .rows { display: flex; flex-direction: column; gap: 18px; margin-top: 46px; }
+  .row {
+    display: grid; grid-template-columns: 330px 1fr; gap: 26px; align-items: center;
+    padding: 24px 30px; border-radius: 24px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(148, 163, 184, 0.18);
+  }
+  .row .k { font-size: 33px; font-weight: 800; color: #38bdf8; }
+  .row .v { font-size: 30px; line-height: 1.35; color: #e2e8f0; }
+  .row .v b { color: #f8fafc; }
+  .pill { display: inline-block; min-width: 46px; padding: 2px 12px; margin-right: 6px; border-radius: 999px; background: rgba(56, 189, 248, 0.18); color: #7dd3fc; font-weight: 800; font-size: 26px; text-align: center; }
+
+  /* 6 soru */
+  .term {
+    margin-top: 44px; border-radius: 26px; overflow: hidden; border: 2px solid rgba(56, 189, 248, 0.35);
+    background: rgba(2, 6, 23, 0.95); box-shadow: 0 0 60px rgba(56, 189, 248, 0.18);
+  }
+  .term .bar { display: flex; gap: 12px; padding: 18px 24px; background: rgba(15, 23, 42, 0.95); }
+  .term .bar i { width: 18px; height: 18px; border-radius: 50%; display: block; }
+  .term .body { padding: 30px 36px 34px; font-family: Consolas, monospace; font-size: 40px; line-height: 1.45; }
+  .term .body .q { color: #fbbf24; }
+  .chain { display: flex; flex-direction: column; align-items: stretch; margin-top: 38px; }
+  .link {
+    padding: 20px 30px; border-radius: 22px; background: rgba(15, 23, 42, 0.92);
+    border: 2px solid rgba(129, 140, 248, 0.38); font-size: 34px; font-weight: 800; text-align: center;
+  }
+  .via { text-align: center; font-size: 26px; color: #94a3b8; padding: 8px 0; }
+  .via::before { content: "↓  "; color: #38bdf8; font-weight: 900; }
+
+  /* 7 hatalar */
+  .errs { display: flex; flex-direction: column; gap: 26px; margin-top: 50px; }
+  .err { display: flex; gap: 30px; padding: 32px 36px; border-radius: 28px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(248, 113, 113, 0.35); }
+  .x { flex: none; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; font-size: 44px; font-weight: 900; color: #fff; background: #ef4444; box-shadow: 0 0 26px rgba(239, 68, 68, 0.5); }
+  .err h3 { margin: 4px 0 10px; font-size: 38px; font-weight: 800; }
+  .err p { margin: 0; font-size: 30px; line-height: 1.4; color: #cbd5e1; }
+
+  .test { display: flex; gap: 30px; margin-top: auto; padding: 32px 36px; border-radius: 28px; background: rgba(34, 197, 94, 0.08); border: 2px dashed rgba(110, 231, 183, 0.55); }
+  .ok { flex: none; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; font-size: 44px; font-weight: 900; color: #022c22; background: #6ee7b7; box-shadow: 0 0 26px rgba(110, 231, 183, 0.45); }
+  .test h3 { margin: 4px 0 10px; font-size: 38px; font-weight: 800; color: #6ee7b7; }
+  .test p { margin: 0; font-size: 31px; line-height: 1.4; color: #d1fae5; }
+
+  /* 8 kapanış */
+  .note { margin-top: 40px; border-color: rgba(251, 191, 36, 0.5); }
+  .note .tag { color: #fbbf24; }
+  .cta {
+    margin-top: auto; padding: 40px 42px; border-radius: 30px;
+    background: linear-gradient(135deg, #0284c7, #4f46e5); box-shadow: 0 0 70px rgba(56, 189, 248, 0.35);
+  }
+  .cta h3 { margin: 0; font-size: 50px; font-weight: 900; }
+  .cta p { margin: 14px 0 0; font-size: 32px; line-height: 1.4; color: #e0f2fe; }
+  .cta .url { margin-top: 22px; font-family: Consolas, monospace; font-size: 36px; font-weight: 700; color: #fff; }
+  .legal { font-size: 25px; color: #64748b; margin-top: 24px; }
+
+  /* li02 ekleri */
+  .slide > * { flex-shrink: 0; } /* sığmayan içerik sessizce ezilmesin, taşma önizlemede görünsün */
+  h2.one { font-size: 68px; }
+  .trio b { font-size: 150px; }
+  .codes .row { grid-template-columns: 290px 1fr; padding: 20px 30px; }
+  .codes .row .k { font-family: Consolas, monospace; font-size: 34px; }
+  .codes .row.hot { border-color: rgba(56, 189, 248, 0.55); background: rgba(56, 189, 248, 0.08); }
+  .status { margin-top: 30px; font-size: 31px; line-height: 1.4; color: #cbd5e1; }
+  .status b { font-family: Consolas, monospace; color: #fde68a; }
+  .types { gap: 18px; margin-top: 40px; }
+  .types .part { padding: 22px 32px; }
+  .types .num { font-size: 46px; }
+  .pat { border-color: rgba(251, 191, 36, 0.4); }
+  .pat .x { background: linear-gradient(135deg, #f59e0b, #ef4444); box-shadow: 0 0 26px rgba(245, 158, 11, 0.45); font-size: 38px; }
+  .pat h3 small { font-size: 26px; font-weight: 600; color: #fbbf24; margin-left: 10px; }
+  .term .body.sm { font-size: 31px; }
+  .term .body .ok2 { color: #6ee7b7; }
+  .sum { display: flex; flex-direction: column; gap: 18px; margin-top: 44px; }
+  .sum .row { grid-template-columns: 210px 1fr; }
+  .cta .url.sm { font-size: 29px; }
+
+  /* li03 ekleri */
+  .chat { margin-top: auto; display: flex; flex-direction: column; gap: 22px; }
+  .bubble {
+    align-self: flex-start; max-width: 860px; padding: 28px 34px; border-radius: 30px 30px 30px 8px;
+    background: rgba(56, 189, 248, 0.14); border: 2px solid rgba(56, 189, 248, 0.45);
+    font-size: 38px; line-height: 1.35; font-weight: 700; color: #f8fafc;
+  }
+  .bubble small { display: block; font-size: 24px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; margin-bottom: 10px; }
+  .term.q2 .body { font-size: 30px; }
+  .term .body .dim { color: #64748b; }
+  .roles { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-top: 34px; }
+  .role { padding: 22px 22px; border-radius: 22px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(129, 140, 248, 0.35); }
+  .role b { display: block; font-size: 30px; color: #38bdf8; }
+  .role span { display: block; font-size: 25px; line-height: 1.35; color: #cbd5e1; margin-top: 6px; }
+  .flow .part { padding: 22px 30px; }
+  .flow .part p { font-size: 34px; }
+  .cmp { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 40px; }
+  .cmp .card h3 { font-size: 34px; }
+  .cmp .card p { font-size: 28px; }
+  .cmp .card .who { margin-top: 18px; font-size: 26px; font-weight: 800; color: #fbbf24; }
+  .qa { display: flex; flex-direction: column; gap: 18px; margin-top: 36px; }
+  .qa .bad { border-color: rgba(248, 113, 113, 0.45); }
+  .qa .bad .tag { color: #fca5a5; }
+  .qa .good { border-color: rgba(110, 231, 183, 0.5); }
+  .qa .good .tag { color: #6ee7b7; }
+  .qa .card p { font-size: 30px; }
+  .qa mark { background: none; color: #fbbf24; font-weight: 800; }
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+  .legend span { padding: 8px 18px; border-radius: 999px; background: rgba(251, 191, 36, 0.12); border: 2px solid rgba(251, 191, 36, 0.4); font-size: 25px; font-weight: 700; color: #fde68a; }
+  .checks { display: flex; flex-direction: column; gap: 16px; margin-top: 40px; }
+  .chk { display: flex; align-items: center; gap: 26px; padding: 22px 30px; border-radius: 24px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(110, 231, 183, 0.3); }
+  .chk .ok { width: 62px; height: 62px; font-size: 34px; }
+  .chk p { margin: 0; font-size: 33px; font-weight: 700; line-height: 1.3; }
+  .chk p small { display: block; font-size: 26px; font-weight: 500; color: #94a3b8; margin-top: 4px; }
+  .errs.notes { gap: 20px; margin-top: 40px; }
+  .notes .err { padding: 26px 32px; }
+  .notes .err h3 { font-size: 34px; }
+  .notes .err p { font-size: 28px; }
+  .notes .x { width: 66px; height: 66px; font-size: 36px; background: linear-gradient(135deg, #f59e0b, #ef4444); }
+  .notes .err { border-color: rgba(251, 191, 36, 0.35); }
+  .vid { margin-top: 40px; display: flex; gap: 30px; align-items: center; padding: 30px 34px; border-radius: 28px; background: rgba(239, 68, 68, 0.1); border: 2px solid rgba(248, 113, 113, 0.45); }
+  .vid .play { flex: none; width: 96px; height: 96px; border-radius: 26px; background: #ef4444; display: grid; place-items: center; box-shadow: 0 0 34px rgba(239, 68, 68, 0.45); }
+  .vid .play i { width: 0; height: 0; border-left: 34px solid #fff; border-top: 21px solid transparent; border-bottom: 21px solid transparent; margin-left: 8px; }
+  .vid h3 { margin: 0; font-size: 38px; font-weight: 900; }
+  .vid p { margin: 8px 0 0; font-size: 29px; line-height: 1.38; color: #fecaca; }
+  /* li04 ekleri */
+  h1.h1s { font-size: 84px; }
+  .lead.sm { font-size: 33px; }
+  .tree .body { font-size: 33px; line-height: 1.55; white-space: pre; }
+  .tree .f { color: #f8fafc; font-weight: 700; }
+  .tree .b { color: #475569; }
+  .tree .e { color: #38bdf8; }
+  .tree .q { color: #fbbf24; }
+  .law .row { grid-template-columns: 300px 1fr; }
+  .law .row .k { font-size: 30px; line-height: 1.25; }
+  .law .row .k small { display: block; font-size: 24px; font-weight: 600; color: #94a3b8; margin-top: 4px; }
+  .law .row .v { font-size: 29px; }
+  .who .row { grid-template-columns: 1fr 1fr; padding: 17px 28px; }
+  .rows.who { margin-top: 34px; gap: 14px; }
+  .who .row .k { font-size: 29px; line-height: 1.3; color: #f8fafc; }
+  .who .row .v { font-size: 28px; }
+  .who .yes { color: #6ee7b7; font-weight: 800; }
+  .who .mid { color: #fde68a; font-weight: 800; }
+  .who .no { color: #94a3b8; font-weight: 800; }
+  .who .row.hd { background: none; border: none; padding: 0 28px; }
+  .who .row.hd .k, .who .row.hd .v { font-size: 23px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; }
+  .quote.sm { font-size: 29px; margin-top: 30px; }
+  .three .part { padding: 24px 30px; align-items: flex-start; }
+  .three .num { width: 80px; height: 80px; font-size: 40px; }
+  .three .part p { font-size: 35px; }
+  .three .part p em { font-style: normal; color: #38bdf8; }
+  .three .part p small { font-size: 27px; line-height: 1.38; }
+  .chain.ts .link { font-size: 31px; padding: 18px 26px; }
+  .chain.ts .link small { display: block; font-size: 25px; font-weight: 500; color: #94a3b8; margin-top: 4px; }
+  .chain.ts .link.hot { border-color: rgba(110, 231, 183, 0.5); }
+  .term .body.xs { font-size: 27px; line-height: 1.5; padding: 26px 32px 30px; white-space: pre-wrap; }
+  .term .body .c { color: #64748b; }
+  .term .body .p { color: #7dd3fc; }
+  .fails .row { grid-template-columns: 330px 1fr; padding: 20px 28px; }
+  .fails .row .k { font-size: 30px; line-height: 1.25; color: #fca5a5; }
+  .fails .row .v { font-size: 28px; }
+  .fails .row.hot { border-color: rgba(251, 191, 36, 0.5); background: rgba(251, 191, 36, 0.07); }
+  .fails .row.hot .k { color: #fbbf24; }
+  .checks.c5 { gap: 12px; margin-top: 30px; margin-bottom: 26px; }
+  .checks.c5 .chk { padding: 14px 26px; }
+  .checks.c5 .chk p { font-size: 30px; }
+  .checks.c5 .chk p small { font-size: 24px; }
+  .cta.sm { padding: 32px 38px; }
+  .cta.sm h3 { font-size: 42px; }
+  .cta.sm p { font-size: 28px; }
+  /* li05 ekleri */
+  .loop .body { font-size: 33px; line-height: 1.55; white-space: pre; }
+  .loop .body .t { color: #64748b; }
+  .loop .body .r { color: #fca5a5; }
+  .loop .body .g { color: #6ee7b7; }
+  .loop .body .h { color: #f8fafc; font-weight: 700; }
+  .loop .body .q { color: #fbbf24; font-weight: 700; }
+  .pol .row { grid-template-columns: 300px 1fr; padding: 22px 28px; }
+  .pol .row .k { font-size: 34px; line-height: 1.2; }
+  .pol .row .k small { display: block; font-size: 23px; font-weight: 600; color: #94a3b8; margin-top: 6px; line-height: 1.3; }
+  .pol .row .v { font-size: 29px; }
+  .pol .row .v b { color: #fde68a; }
+  .ev .body { font-size: 29px; line-height: 1.5; white-space: pre; padding: 26px 32px 30px; }
+  .ev .body .k { color: #94a3b8; }
+  .ev .body .h { color: #f8fafc; font-weight: 700; }
+  .ev .body .hl { color: #fbbf24; font-weight: 700; }
+  .ev .body .tip { color: #fbbf24; }
+  .term.qy .body { font-size: 27px; line-height: 1.5; padding: 22px 30px 26px; white-space: pre-wrap; }
+  .term.qy .bar span { margin-left: 14px; font-size: 22px; font-weight: 700; letter-spacing: 0.06em; color: #7dd3fc; text-transform: uppercase; }
+  .read .row { grid-template-columns: 300px 1fr; padding: 20px 28px; }
+  .read .row .k { font-size: 30px; line-height: 1.25; }
+  .read .row .v { font-size: 28px; }
+  .read .row.hot { border-color: rgba(251, 191, 36, 0.5); background: rgba(251, 191, 36, 0.07); }
+  .read .row.hot .k { color: #fbbf24; }
+  .steps { gap: 12px; margin-top: 32px; }
+  .steps .part { padding: 16px 28px; align-items: flex-start; gap: 26px; }
+  .steps .num { width: 72px; height: 72px; font-size: 36px; }
+  .steps .part p { font-size: 32px; }
+  .steps .part p em { font-style: normal; color: #38bdf8; }
+  .steps .part p small { font-size: 25px; line-height: 1.4; }
+  .steps .part p small b { font-family: Consolas, monospace; font-weight: 700; color: #fde68a; }
+  .why { grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+  .why .card { padding: 28px 30px; }
+  .why .card .tag { margin-bottom: 14px; }
+  .why ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; }
+  .why li { font-size: 28px; line-height: 1.3; font-weight: 700; color: #f8fafc; padding-left: 30px; position: relative; }
+  .why li::before { content: ""; position: absolute; left: 0; top: 12px; width: 14px; height: 14px; border-radius: 50%; background: #38bdf8; box-shadow: 0 0 12px #38bdf8; }
+  .why li small { display: block; font-size: 23px; font-weight: 500; color: #94a3b8; margin-top: 3px; }
+  .alert { display: flex; gap: 26px; align-items: center; margin-top: 24px; padding: 24px 30px; border-radius: 26px; background: rgba(239, 68, 68, 0.08); border: 2px solid rgba(248, 113, 113, 0.45); }
+  .alert .x { width: 64px; height: 64px; font-size: 36px; }
+  .alert p { margin: 0; font-size: 29px; line-height: 1.38; color: #fecaca; }
+  .alert p b { color: #fff; }
+  .lesson .row { grid-template-columns: 1fr 200px; padding: 12px 28px; }
+  .rows.lesson { gap: 10px; margin-top: 22px; }
+  .lesson .row .k { font-size: 29px; color: #f8fafc; font-weight: 700; }
+  .lesson .row .k span { font-family: Consolas, monospace; color: #38bdf8; margin-right: 12px; }
+  .lesson .row .v { text-align: right; font-size: 30px; font-weight: 800; }
+  .lesson .has { color: #6ee7b7; }
+  .lesson .zero { color: #f87171; font-family: Consolas, monospace; font-size: 34px; }
+  .lesson .row.zr { border-color: rgba(248, 113, 113, 0.45); background: rgba(239, 68, 68, 0.07); }
+  .lesson .row.hd { background: none; border: none; padding: 0 28px; }
+  .lesson .row.hd .k, .lesson .row.hd .v { font-size: 22px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; }
+  .quote.xs { font-size: 27px; margin-top: 24px; padding: 22px 30px; }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide">
+  <div class="kicker">Event ID 4740 · Active Directory</div>
+  <h1 class="h1s">Hesap yine kilitlendi. <span class="accent">Suçlu</span> kullanıcı değilse?</h1>
+  <p class="lead sm">Kilitlenmenin kaynağını bulmak: hangi kayıt, hangi alan, hangi komut?</p>
+  <div class="term loop" style="margin-top:auto">
+    <div class="bar"><i style="background:#ef4444"></i><i style="background:#eab308"></i><i style="background:#22c55e"></i></div>
+    <div class="body"><span class="h">kullanici01</span>  <span class="t">· Event ID 4740</span>
+<span class="t">08:52</span>  <span class="r">kilitlendi</span>   <span class="g">→ kilit açıldı</span>
+<span class="t">09:31</span>  <span class="r">kilitlendi</span>   <span class="g">→ kilit açıldı</span>
+<span class="t">10:14</span>  <span class="r">kilitlendi</span>   <span class="q">→ ?</span></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span class="swipe">Kaydırın →</span></div>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="kicker">Kilitleme ilkesi</div>
+  <h2>Üç ayar, <span class="accent">birlikte</span> çalışır.</h2>
+  <div class="rows pol">
+    <div class="row"><div class="k">Eşik<small>Account lockout threshold</small></div><div class="v">Kaç hatalı denemede kilitlenir. <b>Öneri: 10.</b> Varsayılan etki alanı ilkesinde 0, yani kilitleme kapalı.</div></div>
+    <div class="row"><div class="k">Süre<small>Account lockout duration</small></div><div class="v">Kilit kaç dakika sürer. <b>0 yazılırsa</b> kilidi ancak bir yönetici açar.</div></div>
+    <div class="row"><div class="k">Sayaç<small>Reset account lockout counter after</small></div><div class="v">Hatalı denemeler kaç dakika sonra unutulur. <b>Öneri: 15 dakika.</b></div></div>
+  </div>
+  <div class="quote sm">Eşik çok düşükse, parolayı kendiliğinden yeniden deneyen programlar <b>gereksiz kilitlenme</b> üretir.</div>
+  <p class="src">Öneriler ve varsayılanlar: Microsoft Learn, hesap kilitleme ilkesi ayarları.</p>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">2 / 8</span></span></div>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="kicker">Nerede yazılır?</div>
+  <h2>Aramaya <span class="accent">PDC emulator'dan</span> başlayın.</h2>
+  <div class="chain ts">
+    <div class="link">Kullanıcı hatalı parola girer<small>İsteği bir domain controller karşılar</small></div>
+    <div class="via">DC, hatayı kullanıcıya dönmeden önce PDC'ye iletir</div>
+    <div class="link hot">PDC emulator<small>Hesap kilitleme burada işlenir · 4740 Security günlüğünde</small></div>
+  </div>
+  <div class="term qy">
+    <div class="bar"><i style="background:#ef4444"></i><i style="background:#eab308"></i><i style="background:#22c55e"></i><span>PowerShell</span></div>
+    <div class="body"><span class="c"># PDC emulator hangi sunucuda?</span>
+<span class="p">PS&gt;</span> $pdc = (Get-ADDomain).PDCEmulator
+<span class="c"># Son 24 saatin kilitlenmeleri</span>
+<span class="p">PS&gt;</span> Get-WinEvent -ComputerName $pdc -FilterHashtable @{
+      LogName='Security'; Id=4740
+      StartTime=(Get-Date).AddDays(-1) }</div>
+  </div>
+  <p class="src">Get-ADDomain için Active Directory PowerShell modülü gerekir.</p>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">3 / 8</span></span></div>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="kicker">Event ID 4740</div>
+  <h2 class="one">En değerli alan: <span class="accent">Caller Computer Name</span></h2>
+  <div class="term ev">
+    <div class="bar"><i style="background:#ef4444"></i><i style="background:#eab308"></i><i style="background:#22c55e"></i></div>
+    <div class="body"><span class="h">A user account was locked out.</span>
+<span class="k">Account That Was Locked Out:</span>
+   Account Name:  kullanici01
+<span class="k">Additional Information:</span>
+   <span class="hl">Caller Computer Name:  PC-042</span>  <span class="tip">← kaynak</span></div>
+  </div>
+  <div class="term qy" style="margin-top:28px">
+    <div class="bar"><i style="background:#ef4444"></i><i style="background:#eab308"></i><i style="background:#22c55e"></i><span>SIEM sorgusu · ACKLOG</span></div>
+    <div class="body">EventID=4740
+| agg count by TargetUserName, <span class="q">TargetDomainName</span>
+| sort - count</div>
+  </div>
+  <div class="quote xs">Olayın XML'inde bu değer <b>TargetDomainName</b> alanında durur; sorgu yazarken bunu bilin. Kilit açılınca ayrı bir olay yazılır: <b>4767</b>.</div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">4 / 8</span></span></div>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="kicker">Alanı doğru okumak</div>
+  <h2 class="one">Ad, bir <span class="accent">aracıyı</span> gösterebilir.</h2>
+  <div class="rows read">
+    <div class="row"><div class="k">İş istasyonu adı</div><div class="v">Doğrudan o bilgisayara gidin.</div></div>
+    <div class="row hot"><div class="k">Exchange, RADIUS ya da RDS sunucusu</div><div class="v">Sunucu yalnız aracıdır. Asıl cihazı o sunucunun kendi loglarında arayın.</div></div>
+    <div class="row"><div class="k">Alan boş</div><div class="v">DC'de 4771'in Client Address ve 4776'nın Source Workstation alanlarına bakın.</div></div>
+    <div class="row"><div class="k">Etki alanı dışından bir ad</div><div class="v">Microsoft ayrıca izlenmesini öneriyor; Subject'i SYSTEM olmayan kilitlenmeler de öyle.</div></div>
+  </div>
+  <div class="term qy" style="margin-top:28px">
+    <div class="bar"><i style="background:#ef4444"></i><i style="background:#eab308"></i><i style="background:#22c55e"></i><span>Aracı sunucu NTLM kullanıyorsa · DC'de</span></div>
+    <div class="body"><span class="p">&gt;</span> nltest /dbflag:0x2080ffff   <span class="c"># Netlogon günlüğünü aç</span>
+<span class="c">  sorunu tekrarlayın, netlogon.log'da 0xC000006A</span>
+<span class="p">&gt;</span> nltest /dbflag:0x0          <span class="c"># iş bitince kapatın</span></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">5 / 8</span></span></div>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="kicker">Doğrulama akışı</div>
+  <h2 class="one">Kaynağı <span class="accent">iki kayıtla</span> doğrulayın.</h2>
+  <div class="parts steps">
+    <div class="part"><div class="num">1</div><p>PDC'de <em>4740</em><small>Hesap, saat ve Caller Computer Name.</small></p></div>
+    <div class="part"><div class="num">2</div><p>DC'lerde <em>4771</em> ya da <em>4776</em><small>4771'de Client Address, yani IP adresi. Hata kodu <b>0x18</b> yanlış parola, <b>0x17</b> süresi dolmuş parola.</small></p></div>
+    <div class="part"><div class="num">3</div><p>Kaynak bilgisayarda <em>4625</em><small>Durum <b>0xC000006A</b> hatalı parola, <b>0xC0000234</b> hesap kilitli. Oturum türü <b>3</b> ağ, <b>4</b> toplu iş (zamanlanmış görev), <b>5</b> servis. Süreç adı, parolayı deneyen programı gösterir.</small></p></div>
+    <div class="part"><div class="num">4</div><p>Kimlik bilgisini düzeltin<small>Sonra 4740'ın yeniden gelip gelmediğini izleyin.</small></p></div>
+  </div>
+  <div class="quote xs">Önce kaynağı düzeltin, <b>sonra kilidi açın.</b> Kaynak düzelmeden açılan hesap yeniden kilitlenir.</div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">6 / 8</span></span></div>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="kicker">Kök nedenler</div>
+  <h2 class="one">Eski parolayı <span class="accent">kim deniyor?</span></h2>
+  <p class="lead sm" style="margin-top:22px">Çoğunun kalıbı aynı: parola değişmiş, eskisi bir yerde kayıtlı kalmış.</p>
+  <div class="cmp why">
+    <div class="card"><div class="tag">Kayıtlı kalmış parola</div><ul>
+      <li>Windows servisleri<small>Belirli bir hesapla çalışan</small></li>
+      <li>Zamanlanmış görevler</li>
+      <li>Kalıcı ağ sürücüleri</li>
+      <li>Kayıtlı kimlik bilgileri<small>Kimlik Bilgisi Yöneticisi, kayıtlı RDP</small></li>
+      <li>Parolayı önbelleğe alan uygulamalar</li>
+    </ul></div>
+    <div class="card"><div class="tag">Cihazlar ve açık oturumlar</div><ul>
+      <li>Telefondaki e-posta hesabı<small>Kaynak: çoğunlukla e-posta sunucusu</small></li>
+      <li>Kurumsal Wi-Fi profili<small>Kaynak: çoğunlukla RADIUS sunucusu</small></li>
+      <li>Bağlantısı kesilmiş RDP oturumu</li>
+      <li>Birden çok bilgisayarda açık oturum</li>
+    </ul></div>
+  </div>
+  <div class="alert"><div class="x">!</div><p>Kısa sürede <b>çok sayıda hesap</b> kilitleniyorsa, eski parola değil bir <b>parola saldırısı</b> olabilir.</p></div>
+  <p class="src">Kaynak: Microsoft, hesap kilitleme sorun giderme rehberi.</p>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">7 / 8</span></span></div>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="kicker">Gerçek bir ortamdan</div>
+  <h2 class="one">Kilit var, <span class="accent">deneme kaydı yok.</span></h2>
+  <p class="lead sm" style="margin-top:18px">ACKLOG'a MCP ile sorduk, son 7 gün:</p>
+  <div class="rows lesson">
+    <div class="row hd"><div class="k">Olay</div><div class="v">DC'lerde</div></div>
+    <div class="row"><div class="k"><span>4740</span>Hesap kilitlendi</div><div class="v has">✓ var</div></div>
+    <div class="row"><div class="k"><span>4625</span>Başarısız oturum</div><div class="v has">✓ var</div></div>
+    <div class="row zr"><div class="k"><span>4771</span>Kerberos ön doğrulama</div><div class="v zero">0</div></div>
+    <div class="row zr"><div class="k"><span>4776</span>NTLM doğrulama</div><div class="v zero">0</div></div>
+  </div>
+  <div class="quote xs" style="margin-bottom:24px">Hata denetimi kapalıysa elinizde yalnız Caller Computer Name kalır. <b>Gelişmiş denetim ilkesini</b> bugün kontrol edin.</div>
+  <div class="cta sm" style="margin-top:auto">
+    <h3>19 Ocak, YouTube'da</h3>
+    <p>Akış, komutlar ve gerçek veriyle MCP videoda.</p>
+    <div class="url sm">logsiem.com/event-id/4740-hesap-kilitleme</div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">8 / 8</span></span></div>
+</section>
+
+<script>
+  // ?p=3 → yalnız o sayfayı göster (PNG önizleme için)
+  const p = new URLSearchParams(location.search).get('p');
+  if (p) document.querySelectorAll('.slide').forEach((s, i) => { if (String(i + 1) !== p) s.style.display = 'none'; });
+</script>
+</body>
+</html>
