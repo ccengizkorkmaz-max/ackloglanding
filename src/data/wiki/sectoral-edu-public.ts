@@ -4,9 +4,6 @@ export const sectoralEduPublicArticles = {
     description: "Binlerce öğrenci ve akademisyenin bulunduğu karmaşık üniversite ağlarında siber güvenlik ve yasal log yönetimi.",
     content: `
       <h2>Kampüs Güvenliği: Dev Ağların Yönetimi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Üniversite ağları, hem akademik özgürlüğü desteklemeli hem de binlerce kullanıcıdan gelebilecek siber tehditleri (zararlı içerik, telif hakları ihlalleri, siber saldırılar) dizginlemelidir. Bir yerleşke ağı, doğası gereği en zor yönetilen ağ tiplerinden biridir.</p>
       
       <h3>Yerleşke Ağında Loglama Zorlukları</h3>
@@ -48,9 +45,6 @@ export const sectoralEduPublicArticles = {
     description: "K12 okulları ve kolejler için yasal internet loglama ve içerik filtreleme zorunlulukları.",
     content: `
       <h2>Okul Güvenliği: <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> Sayılı Kanuna Tam Uyum</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Türkiye'deki tüm eğitim kurumları, öğrencilerine sundukları internet hizmetini 5651 sayılı kanun çerçevesinde kayıt altına almakla yükümlüdür. Bu sadece teknik bir iş değil, okul yönetiminin siber suçlara karşı yasal kalkanıdır.</p>
       
       <h3>Yasal Zorunluluklar</h3>
@@ -72,9 +66,6 @@ export const sectoralEduPublicArticles = {
     description: "E-öğrenme (Moodle, Canvas vb.) sistemlerine yönelik siber saldırıları engelleme ve log analizi.",
     content: `
       <h2>Dijital Sınıf: LMS Sistemlerini Siber Saldırılardan Koruyun</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Uzaktan eğitim platformları (LMS), binlerce öğrencinin kişisel verisini ve sınav sorularını barındırır. Bu sistemlerin hacklenmesi, hem veri sızıntısı hem de akademik itibar kaybı demektir.</p>
       
       <h3>İzleme Kritik Noktaları</h3>
@@ -92,9 +83,6 @@ export const sectoralEduPublicArticles = {
     description: "Üniversitelerdeki stratejik araştırma projeleri ve patent dosyalarının sızdırılmasını engelleme.",
     content: `
       <h2>Bilginin Korunması: Akademik Hırsızlığa Karşı Siber Defans</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Üniversitelerin en değerli varlığı, yıllarca süren araştırmalardır. Bu verilerin bir rakip kurum veya devlet tarafından siber casuslukla çalınması, ulusal bir kayıptır.</p>
       
       <h3>Dosya Takip Stratejisi (FIM)</h3>
@@ -112,9 +100,6 @@ export const sectoralEduPublicArticles = {
     description: "Üniversite kütüphanelerindeki ücretli akademik veritabanlarının kötüye kullanımını engelleme.",
     content: `
       <h2>Lisans Güvenliği: Kütüphane Kaynaklarını Korumak</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Üniversiteler kütüphane veritabanları (Scopus, IEEE vb.) için milyonlarca TL öder. Bu kaynakların kurumsal IP dışından sızdırılması veya botlarla toplu indirilmesi, üniversitenin bu servislerden yasaklanmasına neden olabilir.</p>
       
       <h3>Neler İzlenmeli?</h3>
@@ -135,9 +120,6 @@ export const sectoralEduPublicArticles = {
     description: "Not girme, devamsızlık ve kayıt sistemlerinin siber savunması ve yetki denetimi.",
     content: `
       <h2>Not Güvenliği: Eğitimde Veri Bütünlüğü</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Notların değiştirilmesi, bir okulun başına gelebilecek en büyük skandaldır. Bu sistemlerdeki güvenliğin tek teminatı, her bir 'Update' (Güncelleme) işleminin geri döndürülemez şekilde loglanmasıdır.</p>
       
       <h3>İzleme Kriterleri</h3>
@@ -155,9 +137,6 @@ export const sectoralEduPublicArticles = {
     description: "Öğrenci yurtlarında 5651 sayılı kanun uyumu ve 'Hotspot' güvenlik çözümleri.",
     content: `
       <h2>Yurt Güvenliği: Hotspot ve Yasal Loglar</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Yurtlar, internetin yüzlerce farklı kişi tarafından ortak kullanıldığı yerlerdir. Eğer interneti kullanan bir kişi yasa dışı bir işlem yaparsa, yasal muhatap yurt yönetimidir. Bu riskten kurtulmanın tek yolu 'Hatasız Loglama'dır.</p>
       
       <h3>Hotspot Standartları</h3>
@@ -179,9 +158,6 @@ export const sectoralEduPublicArticles = {
     description: "Uluslararası akademik dolaşım ağı (Eduroam) erişimlerinin güvenli loglanması.",
     content: `
       <h2>Eduroam Güvenliği: Global Erişim Yerel Denetim</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Eduroam, bir akademisyenin dünyanın her yerinde internete çıkmasını sağlar. Ancak bu 'Açıklık', siber riskleri de beraberinde getirir. Radius logları üzerinden Eduroam trafiği 7/24 izlenmelidir.</p>
       
       <h3>Teknik Takip</h3>
@@ -199,9 +175,6 @@ export const sectoralEduPublicArticles = {
     description: "Öğrenci forumları ve ağ trafiği üzerinden siber zorbalık ve tehdit unsurlarını saptama.",
     content: `
       <h2>Sosyal Güvenlik: Siber Zorbalığı Önlemek</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Üniversite ağlarında gerçekleşen siber zorbalık, taciz veya yasa dışı gruplaşmalar trafik paternlerinden (Pattern Analysis) analiz edilebilir. Bu sadece bir güvenlik değil, bir sosyal sorumluluktur.</p>
       
       <h3>Davranışsal Analiz</h3>
@@ -219,9 +192,6 @@ export const sectoralEduPublicArticles = {
     description: "Open source çözümlerin (ELK vb.) gizli maliyetleri ve profesyonel SIEM'in avantajları.",
     content: `
       <h2>SIEM Seçimi: Okullar İçin En Doğru Yatırım</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Eğitim kurumları genellikle "Ücretsiz olsun" diyerek ELK gibi sistemlere yönelir. Ancak bu sistemlerin kurulumu, bakımı ve donanım ihtiyacı, ücretli bir çözümden (ACKLOG) daha pahalıya mal olabilir.</p>
       
       <h3>Gizli Maliyetler Karşılaştırması</h3>
@@ -243,9 +213,6 @@ export const sectoralEduPublicArticles = {
     description: "Cumhurbaşkanlığı Dijital Dönüşüm Ofisi rehberine tam uyumlu loglama ve siber güvenlik.",
     content: `
       <h2>Kamu Mevzuatı: DDO Rehberi ve Yerli Yazılım Gücü</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Cumhurbaşkanlığı Dijital Dönüşüm Ofisi (DDO) tarafından yayınlanan Bilgi ve İletişim Güvenliği Rehberi, tüm kamu kurumları ve kritik altyapılar için bir 'Anayasa' niteliğindedir. Rehberin en güçlü vurgusu "Yerli ve Milli Yazılım" kullanımıdır.</p>
       
       <h3>Rehberdeki SIEM Gereklilikleri</h3>
@@ -274,9 +241,6 @@ export const sectoralEduPublicArticles = {
     description: "Kamu kurumlarının e-devlet (tbs vb.) servisleri ile haberleşme güvenliği ve veri sızıntısı takibi.",
     content: `
       <h2>Devlet Kapısı Güvenliği: Servis Web Logları</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Vatandaşlık verisi, tapu kayıtları veya adli sicil dökümlerine e-devlet entegrasyonu ile erişen kurumlar, bu trafiği en yüksek hassasiyetle loglamalıdır. Bir memurun yetkisi dışında sorgu yapması ciddi bir 'Görev Suçu'dur.</p>
       
       <h3>Denetim Metrikleri</h3>
@@ -294,9 +258,6 @@ export const sectoralEduPublicArticles = {
     description: "Belediyeler ve valilikler gibi kamu binalarında internet loglama ve yasal sorumluluklar.",
     content: `
       <h2>Yasal Mühür: Kamu Loglarında İnkar Edilemezlik</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Kamu kurumları hem çalışanları hem de misafirleri (Open Wi-Fi) için internet sunar. <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> sayılı kanun, bu trafiğin zaman damgalı saklanmasını emreder. Eksik veya imzasız loglar, kurum yöneticilerini siber suçlara 'atak' durumuna düşürebilir.</p>
       
       <h3>5651 Checklist</h3>
@@ -314,9 +275,6 @@ export const sectoralEduPublicArticles = {
     description: "Parklar, duraklar ve trafik sistemlerindeki IoT cihazlarının siber güvenliği.",
     content: `
       <h2>Şehir Güvenliği: Akıllı Sistemlerin Siber Zırhı</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Akıllı şehir projeleri (Aydınlatma, Atık yönetimi, Trafik sinyalizasyonu) devasa bir IoT ağı yaratır. Bu ağlara yapılabilecek bir siber sabotaj, tüm şehir trafiğini kilitleyebilir veya kamu hizmetlerini durdurabilir.</p>
       
       <h3>Riskler ve Loglama</h3>
@@ -330,9 +288,6 @@ export const sectoralEduPublicArticles = {
     description: "Kamu kurumlarında yaygınlaşan Pardus yüklü bilgisayarların merkezi log takibi ve güvenliği.",
     content: `
       <h2>Yerli Güç: Pardus Bilgisayarların Siber Savunması</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Pardus, kamu kurumlarımızın bağımsızlığı için kritik bir adımdır. Ancak her işletim sistemi gibi Pardus'un da profesyonelce loglanması ve izlenmesi gerekir. Linux tabanlı bu yapıda 'Auditd' kayıtları hayati önem taşır.</p>
       
       <h3>Pardus İzleme Kriterleri</h3>
@@ -354,9 +309,6 @@ export const sectoralEduPublicArticles = {
     description: "Kamuda bulut kullanımı ve verilerin yurt dışına çıkış yasağı kapsamında siber güvenlik.",
     content: `
       <h2>Dijital Egemenlik: Kamu Datası Yurt Dışına Çıkmamalı</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p><a href="/wiki/kvkk-siem-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">KVKK</a> ve DDO rehberi uyarınca, kamu verilerinin yurt dışı merkezli bulut sistemlerinde loglanması ve saklanması yasaktır. Bu durum, kamu kurumlarını "Yerel Bulut" (Local Cloud) veya "On-Premise" çözümlere yönlendirir.</p>
       
       <h3>Neden ACKLOG Cloud?</h3>
@@ -374,10 +326,7 @@ export const sectoralEduPublicArticles = {
     description: "Kritik devlet tesislerinde (Savunma, Enerji vb.) personel kaynaklı siber riskleri önleme.",
     content: `
       <h2>İçerideki Tehlike: Personel Davranış Analizi (UEBA)</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
-      <p>Siber saldırıların %60'ı içeriden başlar (Kaza veya Kasıt). Kamu personelin veya yüklenicilerin kritik sistemlerdeki 'Aykırı' hareketleri ancak derin analizle saptanabilir.</p>
+      <p>Siber olayların azımsanmayacak bir kısmı içeriden başlar (kaza veya kasıt). Kamu personelin veya yüklenicilerin kritik sistemlerdeki 'Aykırı' hareketleri ancak derin analizle saptanabilir.</p>
       
       <h3>İzlencek Anomaliler</h3>
       <ul class="list-disc pl-6 space-y-2 mb-6">
@@ -398,9 +347,6 @@ export const sectoralEduPublicArticles = {
     description: "Web sitelerinin ana sayfasının değiştirilmesini (Hacklenme) durdurma ve FIM rolü.",
     content: `
       <h2>Prestij Koruma: Web Sayfa Sabotajını Durdurun</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Bir kamu kurumunun web sitesine girildiğinde siber korsanların mesajını görmek büyük bir itibar kaybıdır. Buna 'Defacement' denir. Bu saldırı genellikle site dosyalarının değiştirilmesiyle gerçekleşir.</p>
       
       <h3>Anlık Tespit</h3>
@@ -418,9 +364,6 @@ export const sectoralEduPublicArticles = {
     description: "Siber suç soruşturmalarında logların kanıt değeri ve adli bilişim analizi.",
     content: `
       <h2>Dijital Adalet: Logların Mahkemede Kanıt Olarak Sunulması</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Bir siber suç davasında hakim sadece bir "Ekran Görüntüsü"ne inanmaz. Değiştirilemezlik (Hashing) ve Zaman Damgası (Timestamping) olan ham log verilerini 'Adli Kanıt' olarak kabul eder.</p>
       
       <h3>Kanıt Zinciri (Chain of Custody)</h3>
@@ -438,9 +381,6 @@ export const sectoralEduPublicArticles = {
     description: "İhale süreçlerinde doğru SIEM kriterlerini belirleme ve yerli ürün puanlaması.",
     content: `
       <h2>İhale Rehberi: Doğru SIEM Şartnamesi Nasıl Yazılır?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Yanlış yazılan bir şartname, kurumunuza yıllarca kullanamayacağınız karmaşık bir yazılımın girmesine neden olabilir. Şartnamede performansa, yerli desteğe ve DDO uyumuna odaklanılmalıdır.</p>
       
       <h3>Şartnameye Eklenmesi Gereken 5 Kritik Madde</h3>

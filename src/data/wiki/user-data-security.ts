@@ -4,9 +4,6 @@ export const userDataSecurityArticles = {
     description: "Windows File Server üzerinde silinen dosyaların izini sürmek. Event ID 4660 ve 4663 ile faili bulma rehberi.",
     content: `
       <h2>Adli Analiz: Sunucuda Silinen Dosyayı Kim Sildi?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Sunucunuzdaki kritik bir Excel dosyası veya proje klasörü aniden yok mu oldu? "Kim sildi?" sorusu sistem yöneticilerinin en çok karşılaştığı kabustur. Eğer önceden 'Audit Policy' yapılandırmadıysanız, geçmişe dönük bunu bulmak imkansızdır. Dosyayı kimin sildiğini bulmak sadece bir merak konusu değil, aynı zamanda veri güvenliği uyumluluğu için de bir zorunluluktur.</p>
       
       <h3>Windows Üzerinde Manuel Takip Adımları</h3>
@@ -31,9 +28,6 @@ export const userDataSecurityArticles = {
     description: "Windows ve Linux dosya sunucusu kayıtlarının depolandığı yerler ve güvenli saklama yöntemleri.",
     content: `
       <h2>Rehber: File Server Loglarının İzini Sürmek</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Kurumsal verilerinizin güvenliği için <strong>file server erişim logları</strong> hayati önem taşır. Ancak bu logların saklandığı yerler işletim sistemine göre farklılık gösterir. Sistem yöneticilerinin bu logların yerini bilmesi kadar, onları nasıl güvenle saklayacaklarını bilmeleri de kritiktir.</p>
       
       <h3>Önemli Log Konumları</h3>
@@ -57,9 +51,6 @@ export const userDataSecurityArticles = {
     description: "Network paylaşımlarında (Shared Folders) dosya erişimlerini takip etme teknikleri ve yetki denetimi.",
     content: `
       <h2>Network Paylaşımları ve Şeffaf İzleme</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Şirket içindeki ortak ağ sürücülerinde (Z: sürücüsü gibi) binlerce döküman bulunur. "X klasörüne kim baktı?" veya "Bu dosyayı kim kopyaladı?" soruları, veri mahremiyeti için temel sorulardır. Sadece yetki vermek yetmez, bu yetkinin nasıl kullanıldığını da izlemek gerekir.</p>
       
       <h3>İzleme Stratejisi</h3>
@@ -85,9 +76,6 @@ export const userDataSecurityArticles = {
     description: "Excel versiyon geçmişi dışında, sunucu loglarından dosya değişimlerini yakalama ve veri bütünlüğü.",
     content: `
       <h2>Veri Bütünlüğü Takibi: Excel ve Kritik Belgeler</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Maaş listesi, fiyat teklifleri veya müşteri listesi gibi kritik Excel dosyalarında yapılan değişiklikler, şirketin kaderini etkileyebilir. Excel'in kendi içindeki "Değişiklikleri İzle" özelliği sınırlıdır ve dosya bozulduğunda veya farklı kaydedildiğinde veri kaybına uğrayabilir.</p>
       
       <h3>Profesyonel Takip Yöntemi</h3>
@@ -107,9 +95,6 @@ export const userDataSecurityArticles = {
     description: "FIM nedir? Neden her şirket dosya bütünlüğünü izlemelidir? Güvenlik duvarından daha fazlası.",
     content: `
       <h2>FIM: Dosya Bütünlük İzleme Nedir?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>FIM (File Integrity Monitoring), bir bilişim altyapısındaki kritik sistem dosyalarının, uygulama dosyalarının ve veri dosyalarının üzerinde yapılan yetkisiz değişiklikleri tespit etme sürecidir. Bir hacker sunucunuza sızdığında yapacağı ilk iş, kendini gizlemek için sistem dosyalarını değiştirmektir.</p>
       
       <h3>FIM Neyi İzler?</h3>
@@ -128,9 +113,6 @@ export const userDataSecurityArticles = {
     description: "Kişisel veriler ve gizli dökümanlar için erişim denetim stratejileri ve KVKK teknik tedbirler.",
     content: `
       <h2>Veri Mahremiyeti: Hassas Veri Denetim Rehberi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p><a href="/wiki/kvkk-siem-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">KVKK</a> ve GDPR süreçlerinde en çok sorulan soru şudur: "Hassas verilere erişimi nasıl kısıtlıyorsunuz ve bu erişimi nasıl raporluyorsunuz?" Sadece "Adminlerin yetkisi var" demek denetçiler için yeterli bir cevap değildir. Adminlerin bile bu verilere ne zaman ve neden eriştiğini kanıtlamanız gerekir.</p>
 
       <h3>Denetim Kriterleri</h3>
@@ -148,9 +130,6 @@ export const userDataSecurityArticles = {
     description: "Şirket verilerinin dışarı sızmasını önlemek için en etkili yöntemler ve SIEM entegrasyonu.",
     content: `
       <h2>Data Loss Prevention (DLP) Stratejileri</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Veri sızıntısı (DLP), sadece yazılımsal bir engel değil, bir süreçtir. "E-posta ile veri gönderimini yasakladım" demek yeterli değildir; kullanıcılar USB, bulut depolama veya ekran görüntüsü gibi onlarca farklı yolla verinizi kaçırabilir.</p>
       
       <h3>En Etkili 3 Yöntem</h3>
@@ -172,9 +151,6 @@ export const userDataSecurityArticles = {
     description: "Sunucu ve kullanıcı bilgisayarlarına takılan USB aygıtların izini sürme ve engelleme.",
     content: `
       <h2>USB Güvenlik Denetimi: Gizli Tehditi Yakalayın</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Bir personelin "Sadece bu dosyayı evde çalışmak için aldım" dediği o USB bellek, şirketinize fidye yazılımı (Ransomware) bulaştırabilir veya tüm müşteri portföyünüzün çalınmasına neden olabilir. Windows üzerinde USB takılma kayıtları loglansa da, bu kayıtlar oldukça karmaşık bir yapıdadır.</p>
       
       <h3>Teknik Takip (Event Viewer)</h3>
@@ -192,9 +168,6 @@ export const userDataSecurityArticles = {
     description: "BT yöneticileri için otomatik yetki raporu oluşturma rehberi ve denetim hazırlığı.",
     content: `
       <h2>Otomatik Raporlama ve Güvenlik Denetimi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Denetçiler kapıya geldiğinde soracakları ilk döküman "Aylık Yetki Denetim Raporu"dur. BT ekipleri genellikle saatlerini manuel 'AccessEnum' araçlarıyla veya PowerShell scriptleriyle harcayarak bu raporları hazırlamaya çalışır.</p>
       
       <h3>Rapor İçeriğinde Olması Gerekenler</h3>
@@ -212,9 +185,6 @@ export const userDataSecurityArticles = {
     description: "Dosyalarınız şifrelenmeden önce saldırıyı durdurmanın yolları ve erken uyarı sistemleri.",
     content: `
       <h2>Fidye Yazılımı Tespiti: Zamana Karşı Yarış</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>CryptoLocker bir sunucuya girdiğinde ilk yaptığı iş, dosyaları 'Sifreleme' işlemine başlamaktır. Eğer sunucunuzda saniyede 100 dosyanın isminin değiştiğini anında fark edemezseniz, backup'larınıza dahi erişemeden tüm şirketiniz kilitlenebilir.</p>
       
       <h3>Erken Uyarı Belirtileri</h3>
@@ -236,9 +206,6 @@ export const userDataSecurityArticles = {
     description: "AD login loglarını anlamlandırma, sahte login tespiti ve kimlik hırsızlığına karşı önlemler.",
     content: `
       <h2>AD Login Takibi: Kimlik Güvenliğinin Temeli</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Şirket ağınıza giren bir saldırganın ana hedefi bir kullanıcı hesabını ele geçirmektir. Active Directory (AD) üzerindeki binlerce "Logon" kaydı içerisindeki tek bir "Anormal" giriş, felaketin habercisi olabilir.</p>
       
       <h3>Kritik Event ID'ler</h3>
@@ -260,9 +227,6 @@ export const userDataSecurityArticles = {
     description: "Kritik gruplara yapılan eklemeleri anında nasıl görürüz? Yetki yükseltme saldırılarını (Privilege Escalation) durdurun.",
     content: `
       <h2>Kritik Grup Denetimi: En Üst Yetki Takibi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Domain Administrator yetkisi, krallığın anahtarıdır. Sistem yöneticilerinin dahi bu gruba yeni birini eklemesi mutlaka onay ve kayıt altında olmalıdır. Bir saldırganın ilk işi kendine bir 'Backdoor' açmak için geçici bir admin hesabı oluşturmaktır.</p>
       
       <h3>Nasıl Takip Edilir?</h3>
@@ -280,9 +244,6 @@ export const userDataSecurityArticles = {
     description: "Sunuculara yapılan RDP erişimlerini görselleştirme, IP bazlı takip ve kaba kuvvet saldırısı engelleme.",
     content: `
       <h2>RDP Güvenliği: Açık Kapı Yı Kapatın</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
       <p>RDP (Remote Desktop) protokolü, siber saldırganların ağınıza sızmak için en çok kullandığı yöntemdir. Şifresi zayıf (veya çalınmış) bir kullanıcının RDP üzerinden sunucunuza girmesi, kaleyi içeriden fethetmesi demektir.</p>
       
       <h3>İzlenmesi Gereken Metrikler</h3>
@@ -304,9 +265,6 @@ export const userDataSecurityArticles = {
     description: "Anomali tespiti: Neden gece saat 03:00'da dosya kopyalandı? İç tehditleri (Insider Threat) yakalama.",
     content: `
       <h2>İç Tehdit Analizi: Zaman Bazlı Anomali</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
       <p>Dışarıdan gelen saldırılar kadar, "İçerideki" tehlikeler de kritiktir. Bir çalışanın istifa etmeden önceki gece sistemlere girip veri kopyalaması, en yaygın veri sızıntısı senaryolarından biridir.</p>
       
       <h3>İzleme Teknikleri</h3>
@@ -324,9 +282,6 @@ export const userDataSecurityArticles = {
     description: "Kaba kuvvet (Brute Force) ve şifre püskürtme (Password Spraying) saldırılarının analizi.",
     content: `
       <h2>Güvenli Kimlik Doğrulama: Hatalı Şifre Takibi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Herkes şifresini unutabilir ve 1-2 kez yanlış girebilir. Ancak 10 farklı kullanıcı hesabı için aynı sunucuya 3'er kez yanlış şifre giriliyorsa, bu kesinlikle bir "Password Spraying" saldırısıdır.</p>
       
       <h3>Sistem Yöneticisi İçin Kritik Sorular</h3>
@@ -348,10 +303,7 @@ export const userDataSecurityArticles = {
     description: "Sürekli kilitlenen hesapların asıl kaynağını (source machine) bulma ve kullanıcı deneyimini iyileştirme.",
     content: `
       <h2>Lockout Analizi: Bitmeyen Şifre Sorunları</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
-      <p>Sistem yöneticilerinin mesailerinin %20'si "Hesabım kilitlendi, açar mısınız?" talepleriyle geçer. Kullanıcı şifresini değiştirdikten sonra telefonunda, tabletinde veya eski bir servisinde kalan kayıtlar hesabı sürekli kilitler.</p>
+      <p>Sistem yöneticilerinin mesaisinin azımsanmayacak bir kısmı "Hesabım kilitlendi, açar mısınız?" talepleriyle geçer. Kullanıcı şifresini değiştirdikten sonra telefonunda, tabletinde veya eski bir servisinde kalan kayıtlar hesabı sürekli kilitler.</p>
       
       <h3>Kaynağı Nasıl Bulursunuz?</h3>
       <p>AD Domain Controller üzerindeki Event ID 4740 kayıtlarını incelemelisiniz. Ancak bu log her zaman "Asıl Kaynağı" (Caller Computer Name) vermeyebilir.</p>
@@ -368,9 +320,6 @@ export const userDataSecurityArticles = {
     description: "Uzaktan erişim yapan kullanıcıların trafik, oturum ve coğrafi takibi. VPN güvenliği rehberi.",
     content: `
       <h2>Remote Work Denetimi: VPN Görünürlüğü</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Pandemi sonrası şirketlerin sınırları ofis duvarlarından taştı. Şu an ağınıza VPN ile bağlı olan 50 personelin gerçekten o kişiler olduğundan emin misiniz? VPN erişimi, en kritik "Giriş Kapısı"dır.</p>
       
       <h3>İzleme Kriterleri</h3>
@@ -388,9 +337,6 @@ export const userDataSecurityArticles = {
     description: "Admin hesaplarını kontrol altına tutmanın yolları, PAM çözümleri ve SIEM denetimi.",
     content: `
       <h2>PAM ve SIEM: Birlikte Daha Güçlü</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>PAM (Privileged Access Management), admin yetkilerini bir "Kasa" içinde tutar ve şifrelerin çalınmasını zorlaştırır. Ancak PAM, yetkiyi verdikten sonra adminin içeride ne yaptığını her zaman detaylı raporlamaz. İşte burada SIEM devreye girer.</p>
       
       <h3>Neden İkisi De Lazım?</h3>
@@ -404,9 +350,6 @@ export const userDataSecurityArticles = {
     description: "Kullanıcı bilgisayarlarında admin yetkisi olmamasının 10 faydası ve yanal hareket (Lateral Movement) önleme.",
     content: `
       <h2>Uç Nokta Güvenliği: Local Admin Riskleri</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Kullanıcılara "İşimi yapamıyorum" dedikleri için Local Admin yetkisi vermek, siber saldırganlara ağınızda yürümeleri için bir yol haritası sunmaktır. Bir bilgisayar hacklendiğinde, saldırganın ilk yapacağı iş o bilgisayardaki 'Admin Hash'lerini çalıp yandaki bilgisayara geçmektir.</p>
       
       <h3>Güvenli Geçiş Adımları</h3>
@@ -428,9 +371,6 @@ export const userDataSecurityArticles = {
     description: "İş yerinde izleme yaparken hukuki sınırlar, çalışan mahremiyeti ve loglama gereksinimleri.",
     content: `
       <h2>Hukuk ve Güvenlik Dengesi: Çalışan İzleme</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Çalışanları 7/24 ekran görüntüsü alarak izlemek hem etik hem de KVKK açısından ciddi riskler barındırır. Ancak şirketin bilişim kaynaklarının ve ticari sırlarının korunması için "Güvenlik Odaklı Loglama" yapmak yasal bir zorunluluktur.</p>
       
       <h3>KVKK Uyumlu İzleme Nasıl Olmalı?</h3>
@@ -444,9 +384,6 @@ export const userDataSecurityArticles = {
     description: "Kurum içi siber tim nasıl kurulur? Yasal zorunluluklar ve siber olay yönetimi.",
     content: `
       <h2>Kurumsal Savunma: SOME Timi Rehberi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Türkiye'de Kritik Altyapılar ve Kamu Kurumları için SOME (Siber Olay Müdahale Ekibi) kurulumu yasal bir zorunluluktur. Peki bir SOME ekibi ne yapar? Sadece beklemek yetmez, olay anında 'Nasıl Reaksiyon' verileceği önceden planlanmalıdır.</p>
       
       <h3>SOME Ekibinin 3 Ana Görevi</h3>

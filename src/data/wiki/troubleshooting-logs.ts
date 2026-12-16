@@ -77,9 +77,6 @@ Detailed Authentication Information:
     description: "SIEM sistemlerinde disk doluluk sorunlarını giderme, log rotasyonu ve arşivleme stratejileri.",
     content: `
       <h2>Kapasite Sorunu: Log Yönetiminde Disk Yönetimi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>SIEM sistemlerinde en sık karşılaşılan sorun disk alanının hızla dolmasıdır. Disk dolar ise log akışı durur ve yasal (5651) olarak suçlu duruma düşebilirsiniz.</p>
       
       <h3>Acil Müdahale ve Kalıcı Çözümler</h3>
@@ -97,9 +94,6 @@ Detailed Authentication Information:
     description: "Fortigate firewall loglarının SIEM dashboard'una düşmeme nedenleri ve adım adım debug rehberi.",
     content: `
       <h2>Bağlantı Sorunu: Fortigate Loglarım Neden Gelmiyor?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Fortigate yapılandırmanızı yaptınız ama SIEM tarafında log göremiyorsunuz. Bu durum genellikle ağdaki bir engelden veya cihaz ayarlarından kaynaklanır.</p>
       
       <h3>Debug Checklist</h3>
@@ -121,9 +115,6 @@ Detailed Authentication Information:
     description: "Linux sunucularda kimlik doğrulama loglarının yazılmama sorunları ve rsyslog yapılandırması.",
     content: `
       <h2>Log Kaybı: Linux Auth.log Neden Yazmıyor?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Linux sistemlerde (Ubuntu, Debian vb.) tüm login denemeleri <code>/var/log/auth.log</code> dosyasına yazılır. Eğer bu dosya boşsa, sisteminiz kör uçuşu yapıyor demektir.</p>
       
       <h3>Olası Nedenler</h3>
@@ -168,9 +159,6 @@ Detailed Authentication Information:
     description: "Web sunucusu (IIS/Apache/Nginx) loglarında SQLi atak belirtilerini yakalama teknikleri.",
     content: `
       <h2>Saldırı Tespiti: Loglardaki SQLi Ayak İzleri</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Hackerlar veritabanınızı çalmak için SQL Injection (SQLi) yapar. Bu saldırılar web loglarınızda (Access Log) çok net ama gizli karakterlerle görünür.</p>
       
       <h3>Loglardaki Karakterler</h3>
@@ -193,9 +181,6 @@ Detailed Authentication Information:
     description: "SIEM ekranlarındaki gecikmeleri giderme, indexleme ve arama hızlandırma stratejileri.",
     content: `
       <h2>Performans Kaybı: SIEM Neden Yavaşlar?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>SIEM sistemi terabaytlarca veri ile uğraşır. Eğer bir sorgu (query) 10 saniyeden uzun sürüyorsa, altyapınızda bir 'darboğaz' vardır.</p>
       
       <h3>Hızlandırma İpuçları</h3>
@@ -213,9 +198,6 @@ Detailed Authentication Information:
     description: "Cisco cihazlarda logları bellekten okuma sorunları ve doğru yapılandırma adımları.",
     content: `
       <h2>Network Troubleshoot: Cisco Log Belleği Sorunları</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Cisco ağ cihazlarında <code>show logging</code> dediğinizde log gelmiyorsa, belleğe yazma özelliği (buffering) kapalı olabilir veya boyutu yetersizdir.</p>
       
       <h3>Çözüm Adımları</h3>
@@ -236,9 +218,6 @@ Detailed Authentication Information:
     description: "SIEM sistemlerinde EPS (Events Per Second) kısıtlamaları ve veri kaybını önleme yolları.",
     content: `
       <h2>Kritik Soru: EPS Limiti Veri Siltir Mi?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
       <p>Çoğu yabancı SIEM (QRadar, Splunk vb.) EPS bazlı lisanslanır. Eğer saniyede 1000 log alma limitiniz varsa ve bir saldırı anında 5000 log gelirse, aradaki 4000 log 'çöpe' gider. Bu, bir saldırı anında kör kalmak demektir.</p>
       
       <h3>ACKLOG'un Farkı</h3>
@@ -259,9 +238,6 @@ Detailed Authentication Information:
     description: "Https tabanlı sistemlerde sertifika hatalarının siber güvenlik ve loglama boyutu.",
     content: `
       <h2>Güvenli Bağlantı Sorunu: SSL Errors</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Sisteminizde 'SSL Handshake Failed' hatası görüyorsanız, bu hem bir kullanıcı hatası hem de bir 'Man-in-the-Middle' saldırısı işareti olabilir.</p>
       
       <h3>Nedenleri</h3>

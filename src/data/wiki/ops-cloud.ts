@@ -4,9 +4,6 @@ export const opsCloudArticles = {
     description: "İşlemci yükündeki anormal artışları saniyeler içinde fark edin. Alarm kurma ve aksiyon planı.",
     content: `
       <h2>Sistem Sağlığı: CPU Yükü Neden İzlenmeli?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Bir sunucunun CPU kullanımı %90'ın üzerine çıktığında sistem kilitlenir ve tüm iş süreçleri durur. Bu artış hatalı bir yazılımdan, disk darboğazından veya aktif bir siber saldırıdan (DDoS) kaynaklanıyor olabilir.</p>
       
       <h3>Alarm Kurma Adımları</h3>
@@ -24,9 +21,6 @@ export const opsCloudArticles = {
     description: "Disklerin dolması nedeniyle servis kesintisi yaşamayın! Akıllı kota yönetimi.",
     content: `
       <h2>Kesintisiz Hizmet: Disk Alanı Analizi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>BT dünyasının en yaygın ama en kolay önlenebilir sorunu "Disk dolması"dır. Bir veritabanı sunucusunun diski dolduğunda log yazamaz ve veri kaybına neden olabilir.</p>
       
       <h3>İzleme Stratejisi</h3>
@@ -40,9 +34,6 @@ export const opsCloudArticles = {
     description: "Switch, Router ve Firewall cihazlarından SNMP ile nasıl veri toplanır? Adım adım rehber.",
     content: `
       <h2>Ağ Görünürlüğü: SNMP Protokolünün Gücü</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>SNMP (Simple Network Management Protocol), ağ cihazlarının sağlık verilerini (Trafik, sıcaklık, uptime) toplamak için evrensel bir dildir. Switch'in bir portunun aniden kapanması SNMP trap ile anında raporlanabilir.</p>
       
       <h3>Yapılandırma Adımları</h3>
@@ -60,9 +51,6 @@ export const opsCloudArticles = {
     description: "Görmediğiniz şeyi koruyamazsınız! BT varlıklarını keşfetme ve loglama.",
     content: `
       <h2>Varlık Yönetimi: Envanter Bilginiz Güncel Mi?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Siber saldırıların çoğu, "BT ekibinin varlığından haberdar olmadığı" unutulmuş eski bir sunucudan veya test makinesinden başlar. Envanter yönetimi, güvenliğin temelidir.</p>
       
       <h3>Envanterde Olması Gerekenler</h3>
@@ -84,9 +72,6 @@ export const opsCloudArticles = {
     description: "Help Desk ekiplerinin kullandığı uzak bağlantı araçlarındaki siber riskler ve denetim.",
     content: `
       <h2>Uzak Bağlantı: Açık Kapı Yı İzleyin</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
       <p>AnyDesk, TeamViewer gibi araçlar BT desteği için hayatidir. Ancak bir saldırganın bu araçları kullanarak sistemlerinize sızması (ve antivirüsü kapatması) en yaygın saldırı yöntemlerinden biridir.</p>
       
       <h3>Denetim Kriterleri</h3>
@@ -108,9 +93,6 @@ export const opsCloudArticles = {
     description: "Yönetime sunulacak profesyonel BT raporu nasıl hazırlanır? Örnek şablonlar.",
     content: `
       <h2>Kurumsal Hafıza: BT Raporlama Kültürü</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Sistemler tıkır tıkır çalışıyorsa yönetici "BT ne yapıyor?" diye sorabilir. Profesyonel bir BT raporu, ekibin harcadığı emeği ve sistemlerin güvenliğini sayılarla ispatlamalıdır.</p>
       
       <h3>Rapordaki Temel Başlıklar</h3>
@@ -133,9 +115,6 @@ export const opsCloudArticles = {
     description: "Dijital güvenliğin fiziksel bacağı: Veri merkezi (Data Center) izleme sistemleri.",
     content: `
       <h2>Fiziksel Güvenlik: Sunucularınız Yanmasın</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Siber bir saldırı kadar, bozulan bir klima da şirketinizi durdurabilir. Sistem odasının sıcaklığı 30 derecenin üzerine çıktığında donanımlar kalıcı hasar görebilir.</p>
       
       <h3>İzlencek Parametreler</h3>
@@ -153,9 +132,6 @@ export const opsCloudArticles = {
     description: "Elektrik kesintileri ve UPS akü sağlığını SIEM üzerinden takip etme.",
     content: `
       <h2>Enerji Güvenliği: UPS'lerinizi Konuşturun</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Jeneratör ve UPS devrede mi? Akülerin ömrü ne kadar kaldı? Birçok BT yöneticisi UPS üzerindeki arıza ışığını ancak cihaz ötmeye başladığında fark eder. Oysa ağ kartı (SNMP) olan her UPS size bilgi gönderebilir.</p>
       
       <h3>Takip Edilecek Veriler</h3>
@@ -177,9 +153,6 @@ export const opsCloudArticles = {
     description: "Yedek aldığınızı sanmayın, emin olun! Yedekleme loglarının merkezi analizi.",
     content: `
       <h2>Geri Dönüş Bileti: Yedekleme Denetimi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>BT dünyasının en büyük trajedisi, bir saldırı sonrası yedeğe dönmek isteyip "Yedekleme 3 aydır hata veriyormuş" gerçeğiyle karşılaşmaktır. Yedekleme yazılımları (Veeam, Acronis vb.) her gün rapor üretir ancak bu mailler çoğu zaman okunmadan silinir.</p>
       
       <h3>Kritik Analiz</h3>
@@ -193,9 +166,6 @@ export const opsCloudArticles = {
     description: "%99.9 Uptime nedir? Sunucu ayakta kalma süresini yasal raporlama.",
     content: `
       <h2>Performans Ölçütü: Uptime Oranı Nedir?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Uptime, bir sistemin yıl boyunca ne kadar süre kesintisiz hizmet verdiğini gösteren % bir değerdir. Üst yönetim için en önemli BT metriği budur. "Kaç saat kapalı kaldık?" sorusuna kesin cevap vermelisiniz.</p>
       
       <h3>Uptime Formülü</h3>
@@ -213,9 +183,6 @@ export const opsCloudArticles = {
     description: "Amazon Web Services üzerindeki bulut kaynaklarınızın (EC2, RDS) loglarını merkezileştirme.",
     content: `
       <h2>Bulut Güvenliği: AWS Loglarını Toplamak</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>AWS kullanıyorsanız, tüm logların (CloudTrail, VPC Flow Logs, Application Logs) tek bir merkezde toplandığı yer CloudWatch'tur. Ancak bu logları sadece AWS içinde bırakmak, büyük resmi görmenizi engeller.</p>
       
       <h3>CloudWatch'tan SIEM'e Aktarım</h3>
@@ -237,9 +204,6 @@ export const opsCloudArticles = {
     description: "Microsoft Azure üzerindeki her tıklamayı ve yetki değişimini nasıl loglarsınız?",
     content: `
       <h2>Microsoft Cloud: Azure Log Yönetimi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Azure portalı üzerinden yapılan her bir işlem (Bir VM'in silinmesi, bir Network Security Group kuralının değişmesi) 'Activity Log' içine kaydedilir. Güvenlik için bu logların silinmemesi ve analiz edilmesi şarttır.</p>
       
       <h3>Azure Monitor ve SIEM</h3>
@@ -257,9 +221,6 @@ export const opsCloudArticles = {
     description: "GCP üzerindeki konteyner ve sunucu loglarını merkezi analize dahil etme.",
     content: `
       <h2>Google Cloud: Log Explorer ve Ötesi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
       <p>GCP (Google Cloud Platform) üzerindeki her bir işlem saniyelik kaydedilir. Ancak Google'ın kendi araçları sadece Google bulutunu görür. Gerçek bir güvenlik mimarisi için tüm bulutların logları tek bir SIEM'de birleşmelidir.</p>
       
       <h3>GCP Log Export Yöntemi</h3>
@@ -281,9 +242,6 @@ export const opsCloudArticles = {
     description: "Cloud computing dünyasındaki en büyük siber tehlikeler ve önleme stratejileri.",
     content: `
       <h2>Siber Risk Analizi: Bulutun Karanlık Yüzü</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Bulut sistemleri esnektir ama "Sorumluluk Paylaşımı" modeliyle çalışır. Yani Google/Amazon altyapıyı korur, veriyi ve erişimi korumak SİZİN görevinizdir.</p>
       
       <h3>En Büyük 3 Bulut Riski</h3>
@@ -305,10 +263,7 @@ export const opsCloudArticles = {
     description: "Office 365 ortamınızı siber saldırılara karşı zırhlayın! Güvenlik skorunu iyileştirme.",
     content: `
       <h2>E-posta ve İşbirliği Güvenliği: M365 Secure Score</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
-      <p>Microsoft 365, kurumunuzun ne kadar güvende olduğunu gösteren bir "Secure Score" sunar. Bu skoru artırmak demek, bir hacker'ın içeri girmesini 10 kat zorlaştırmak demektir.</p>
+      <p>Microsoft 365, kurumunuzun ne kadar güvende olduğunu gösteren bir "Secure Score" sunar. Bu skoru artırmak, saldırganın işini belirgin şekilde zorlaştırır.</p>
       
       <h3>Skoru Artıracak 3 Kritik Hamle</h3>
       <ul class="list-disc pl-6 space-y-4 mb-6">
@@ -329,9 +284,6 @@ export const opsCloudArticles = {
     description: "Şirket verilerinizin OneDrive linkleri üzerinden dışarı sızmasını nasıl engellersiniz?",
     content: `
       <h2>Gizli Sızıntı: OneDrive Paylaşımları</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Bir personelin "İşini bitirmek için" bir klasörü "Herkesle Paylaş" (Public) modunda link olarak açması, o veriyi tüm internete açmak demektir. Bu link arama motorlarına düşerse verileriniz çalınmış sayılır.</p>
       
       <h3>Denetleme Yöntemi</h3>
@@ -345,9 +297,6 @@ export const opsCloudArticles = {
     description: "Bulut yazılımlarındaki kullanıcı davranışlarını analiz ederek veri kaçırmayı durdurun.",
     content: `
       <h2>Buluttaki Hareketler: SaaS İzleme</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>SaaS platformlarında (CRM, Chat vb.) veri sızıntısı en çok "Kullanıcı Davranışı" üzerinden olur. Ayrılacak bir personelin Salesforce'tan tüm müşteri listesini indirmesini nasıl fark edersiniz?</p>
       
       <h3>UEBA'nın Rolü</h3>
@@ -361,9 +310,6 @@ export const opsCloudArticles = {
     description: "MFA bypass saldırılarını ve onay yorgunluğu (MFAPush Fatigue) ataklarını durdurun.",
     content: `
       <h2>Güvenli Giriş: MFA Loglarını Okumak</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>MFA tek başına %100 güvenlik sağlamaz. Saldırganlar personelin telefonuna yüzlerce "Onayla" bildirimi göndererek onu bıktırabilir (Push Fatigue). Personel yanlışlıkla birini onayladığında sızıntı başlar.</p>
       
       <h3>İzleme Kriterleri</h3>
@@ -381,9 +327,6 @@ export const opsCloudArticles = {
     description: "Hem kendi sunucusu olan hem de bulut kullanan şirketler için merkezi siber güvenlik.",
     content: `
       <h2>İki Dünya Arasında: Hibrit Bulut Riski</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Hibrit bulut kullanan kurumlarda güvenlik "Kör Noktalara" gebedir. Kendi sunucunuzdaki bir log ile AWS'deki bir logu eşleştiremiyorsanız, saldırganın ağınızda nasıl gezdiğini bulamazsınız.</p>
       
       <h3>Çözüm: Merkezi Göz (SIEM)</h3>
@@ -401,9 +344,6 @@ export const opsCloudArticles = {
     description: "Bulut verilerinin yasal olarak nasıl tutulması gerektiği ve zaman damgası gerekliliği.",
     content: `
       <h2>Yasal Uyumluluk: Buluttaki Veri Loglanmalı Mı?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>KVKK gereği kişisel veriler nerede durursa dursun erişim kayıtları (Loglar) tutulmalıdır. Verinizin bulutta olması sizi yasal sorumluluktan kurtarmaz, aksine "Yurt dışı aktarımı" riski nedeniyle sorumluluğunuzu artırır.</p>
       
       <h3>Saklama Kriterleri</h3>

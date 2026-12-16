@@ -4,9 +4,6 @@ export const complianceGeneralArticles = {
     description: "Kişisel Veri İşleme Envanteri ve VERBİS kayıt süreci öncesi teknik hazırlıklar.",
     content: `
       <h2><a href="/wiki/kvkk-siem-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">KVKK</a> Uyum Süreci: VERBİS Nedir ve Kimler Kaydolmalıdır?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>VERBİS (Veri Sorumluları Sicil Bilgi Sistemi), kişisel veri işleyen kurumların beyan vermesi gereken devlet sistemidir. Ancak VERBİS'e sadece "Veri kategorilerini" girmek yetmez, bu verilerin güvenliğini nasıl sağladığınızı ispatlamanız istenir.</p>
       
       <h3>Teknik Gereklilikler</h3>
@@ -28,9 +25,6 @@ export const complianceGeneralArticles = {
     description: "Veri sızıntısında Kurul'a yapılacak bildirimde logların rolü ve form doldurma rehberi.",
     content: `
       <h2>Alarm Anı: İhlal Olduğunda Ne Yapmalısınız?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Bir veri ihlali tespit edildiğinde, KVKK Kuruluna <strong>72 saat içinde</strong> bildirim yapma zorunluluğu vardır. Bu formun en kritik sorularından biri: "İhlal ne zaman başladı, ne zaman bitti ve ne kadar veri sızdı?"</p>
       
       <h3>Logların Hayati Önemi</h3>
@@ -48,9 +42,6 @@ export const complianceGeneralArticles = {
     description: "KVKK Kurulunun yayınladığı teknik tedbirler rehberindeki maddelerin BT analizi.",
     content: `
       <h2>Zırhlanma: KVKK İçin Olmazsa Olmaz Maddeler</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>KVKK Teknik Tedbirler rehberi, sadece bir tavsiye değil, denetimlerde uygulanan bir checklisttir. Bu listenin tam ortasında "İz Kayıtlarının Loglanması" ve "Kullanıcı Hareketlerinin Takibi" yer alır.</p>
       
       <h3>Temel Maddeler</h3>
@@ -68,9 +59,6 @@ export const complianceGeneralArticles = {
     description: "Kurumsal siber güvenlik yönergesi nasıl hazırlanır? Standartlar ve pratik şablonlar.",
     content: `
       <h2>Yönetişim: Güvenlik Sadece Yazılımla Olmaz</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Dünyanın en iyi firewall cihazını da alsanız, personeliniz şifresini masasına yazıyorsa güvende değilsinizdir. "Siber Güvenlik Politikası", şirketin dijital kurallar kitabıdır.</p>
       
       <h3>Politikada Olması Gerekenler</h3>
@@ -92,10 +80,7 @@ export const complianceGeneralArticles = {
     description: "Personelin siber güvenlik bilincini artırmak için eğitim stratejileri ve içerik önerileri.",
     content: `
       <h2>İnsan Faktörü: En Zayıf Halkayı Güçlendirin</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
-      <p>Siber saldırıların %90'ı insan hatasıyla (Oltalama mailleri, zayıf şifre vb.) başlar. Personelinize siber güvenliği anlatmak, en az teknik yatırım kadar değerlidir.</p>
+      <p>Siber saldırıların büyük kısmı insan hatasıyla (oltalama e-postaları, zayıf şifre vb.) başlar. Personelinize siber güvenliği anlatmak, en az teknik yatırım kadar değerlidir.</p>
       
       <h3>Eğitim İçeriği Önerileri</h3>
       <ul class="list-disc pl-6 space-y-2 mb-6">
@@ -112,9 +97,6 @@ export const complianceGeneralArticles = {
     description: "Kritik verilerin dışarı kaçmasını engellemek için proaktif savunma stratejileri.",
     content: `
       <h2>Data Leakage: Hazinenizi Korumak</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Veri sızıntısı bir şirketin sadece parasını değil, itibarını da silip bitirebilir. Sızıntıyı "Durdurmak" (DLP) önemlidir ama sızma "Girişimini" fark etmek (SIEM) daha hayati bir önleme adımıdır.</p>
       
       <h3>Önleme Stratejileri</h3>
@@ -132,9 +114,6 @@ export const complianceGeneralArticles = {
     description: "Personel takibi yaparken uyulması gereken hukuki sınırlar ve mahremiyet kuralları.",
     content: `
       <h2>Hukuki Dengeler: İzleme Mi, Güvenlik Mi?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Bir işverenin şirket bilgisayarlarını izlemesi "Güvenlik ve Ticari Sırların Korunması" amacıyla yasaldır. Ancak, personelin özel mesajlarını okumak veya 7/24 ekran kaydı almak KVKK'ya göre suç sayılabilir.</p>
       
       <h3>Yasal İzleme Formülü</h3>
@@ -156,9 +135,6 @@ export const complianceGeneralArticles = {
     description: "2026 yılı güncel KVKK ceza miktarları ve en çok ceza yenen maddelerin teknik analizi.",
     content: `
       <h2>Ekonomik Risk: <a href="/wiki/kvkk-siem-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">KVKK</a> Cezaları Katlanıyor</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>KVKK ihlalleri artık "Bir uyarı alıp geçeriz" aşamasını çoktan geçti. 2026 yılı itibarıyla idari para cezaları milyonlarca TL seviyesine ulaşmış durumda. Özellikle "Veri Güvenliğine İlişkin Teknik Tedbirleri Almamak" en yüksek ceza kategorisindedir.</p>
       
       <h3>Ceza Almamak İçin 3 Altın Kural</h3>
@@ -176,9 +152,6 @@ export const complianceGeneralArticles = {
     description: "Sertifikasyon sürecinde siber güvenlik altyapısının rolü ve denetim hazırlığı.",
     content: `
       <h2>Global Standart: ISO 27001 Sertifikasyon Yolculuğu</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>ISO 27001, kurumsal bilgi güvenliğini dünyaya ispat etmektir. Denetçiler sadece belgelerinize değil, o belgelerdeki kuralları "Teknik olarak nasıl denetlediğinize" bakarlar. İşte burada SIEM (Log yönetimi) devreye girer.</p>
       
       <h3>BT Denetçisi Ne Sorar?</h3>
@@ -196,9 +169,6 @@ export const complianceGeneralArticles = {
     description: "Hangi log ne kadar saklanmalı? KVKK ve 5651 arasındaki süre farkları ve saklama stratejileri.",
     content: `
       <h2>Zamanlama: Loglar Ne Zaman Silinmeli?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Logları sonsuza kadar saklamak disk maliyetidir, erken silmek ise hapis ve para cezası riskidir. <a href="/wiki/kvkk-siem-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">KVKK</a> gereği loglar "Gerektiği kadar" (Genellikle 2 yıl) saklanmalıdır.</p>
       
       <h3>Süre Standartları</h3>
@@ -220,9 +190,6 @@ export const complianceGeneralArticles = {
     description: "Deprem, yangın veya siber saldırı sonrası sistemleri hızla ayağa kaldırma rehberi.",
     content: `
       <h2>Şirket Yaşam Hattı: Disaster Recovery (DR) Planı</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Büyük bir felaket anında (Sunucu odasının yanması veya Tüm ağın hacklenmesi) sistemlerinizi ne kadar sürede geri getirebilirsiniz? DR planı, bu soruya verilen yanıttır ve provası mutlaka yapılmalıdır.</p>
       
       <h3>Planın Temel Taşları</h3>
@@ -240,9 +207,6 @@ export const complianceGeneralArticles = {
     description: "Operasyonel kesintilere karşı kurumsal direnç nasıl oluşturulur?",
     content: `
       <h2>Süreklilik: Business Continuity Management (BCM)</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>İş sürekliliği, kurumun kriz anlarında dahi temel fonksiyonlarını yerine getirebilme yeteneğidir. Sadece BT değil, tüm departmanları kapsar. Ancak dijital dünyada BT sürekliliği yoksa, BCM de yoktur.</p>
       
       <h3>BCM'de SIEM Neden Önemli?</h3>
@@ -260,9 +224,6 @@ export const complianceGeneralArticles = {
     description: "Siber sigorta poliçesi alırken istenen siber güvenlik standartları ve SIEM zorunluluğu.",
     content: `
       <h2>Finansal Korunma: Siber Sigorta Nedir?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Siber sigorta, bir veri sızıntısı veya fidye yazılımı saldırısı sonrası oluşacak mali zararları (Fidye, Hukuki gider, Tazminat) karşılayan sigorta türüdür. Ancak sigorta şirketleri herkesi sigortalamazlar.</p>
       
       <h3>Sigortacının Checklist'i</h3>
@@ -280,9 +241,6 @@ export const complianceGeneralArticles = {
     description: "Whitebox, Blackbox ve Greybox sızma testleri arasındaki farklar ve seçim kriterleri.",
     content: `
       <h2>Zafiyet Avı: Sızma Testi Nedir?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Pentes (Penetrasyon Testi), etik hackerların sistemlerinize saldırarak açıklarınızı önceden bulmasıdır. Yılda en az 1 kez (KVKK gereği) yapılması şarttır.</p>
       
       <h3>Test Çeşitleri</h3>
@@ -304,9 +262,6 @@ export const complianceGeneralArticles = {
     description: "Sistem açıkları saptanmadan siber saldırganlar tarafından kullanılmasın! Zafiyet yönetimi.",
     content: `
       <h2>Proaktif Defans: Kapılarınızın Kilidini Kontrol Edin</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Hacking işlemleri genellikle "Bilinen bir açığın" (CVE) kapatılmamasıyla başlar. Zafiyet tarama araçları, sistemlerinizi 7/24 tarayarak güncel olmayan yazılımları ve konfigürasyon hatalarını bulur.</p>
       
       <h3>Otomatik Tarama Stratejisi</h3>
@@ -324,9 +279,6 @@ export const complianceGeneralArticles = {
     description: "Kendi güvenlik merkezinizi kurmak mı, yoksa hizmet almak mı ekonomik?",
     content: `
       <h2>Güvenlik Merkezi: Neden SOC as a Service?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>SOC (Security Operations Center), 7/24 log izleyen uzmandır. Küçük ve orta ölçekli şirketler için 3 vardiya uzman çalıştırmak çok maliyetlidir. SOC as a Service, bu uzmanlığı aylık bir hizmet bedeliyle almanızı sağlar.</p>
       
       <h3>SOC Hizmetinde Olması Gerekenler</h3>
@@ -348,9 +300,6 @@ export const complianceGeneralArticles = {
     description: "Kamu ve kritik altyapılar için SOME timi nasıl kurulur? USOM ile koordinasyon.",
     content: `
       <h2>Milli Savunma: Kurum İçi SOME Timi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Türkiye'de siber olaylara müdahale hiyerarşisinde en alt ve en kritik birim SOME'dir. Bir saldırı olduğunda USOM'a (Ulusal Siber Olaylara Müdahale Merkezi) raporlama yapan birim burasıdır.</p>
       
       <h3>SOME Görevleri</h3>
@@ -372,16 +321,13 @@ export const complianceGeneralArticles = {
     description: "Dosyalarınız şifrelendiğinde ne yapmalısınız? Fidye ödemeden önce bu rehberi okuyun.",
     content: `
       <h2>Felaket Anı: Fidye Yazılımı Bulaştığında İlk 10 Adım</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Ransomware (Fidye yazılımı) bir sisteme girdikten sonra sadece dosyaları şifrelemez, yedekleri ve logları da siler. Veri kurtarmadan önce saldırganın hala içeride olup olmadığını bulmalısınız.</p>
       
       <h3>İlk Müdahale Checklist'i</h3>
       <ol class="list-decimal pl-6 space-y-2 mb-6">
         <li>Enfekte olan sunucuyu ağdan izole edin (Fişini çekmeyin, RAM'deki veriler önemli!).</li>
         <li>Log kayıtlarını (Eğer SIEM'e akıyorsa) ayrı bir güvenli kasanın içine koyun.</li>
-        <li>Fidye ödemeyin; ödeme sonrası verilerin gelme garnatisi %50'den azdır.</li>
+        <li>Fidye ödemeyin; ödeme yapmak verilerin geri geleceğini garanti etmez.</li>
       </ol>
 
       <p><strong>ACKLOG Ransomware Recovery:</strong> ACKLOG logları sunucudan bağımsız bir yerde sakladığı için saldırgan sunucudaki logları silsede siz ACKLOG üzerinden "Saldırgan nereden sızdı?" sorusuna yanıt bulabilirsiniz. ACKLOG ile kök neden analizini yapın ve aynı felaketi tekrar yaşamayın. Manuel kurtarma risklidir, veriye dayalı müdahale hayat kurtarır.</p>
@@ -392,9 +338,6 @@ export const complianceGeneralArticles = {
     description: "Sakin kalın! Bir saldırı sonrası adli analiz, temizlik ve yasal bildirim süreci.",
     content: `
       <h2>Kriz Yönetimi: Saldırı Tespit Edildiğinde Ne Yapmalı?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>BT odasında panik başladıysa güvenlik çökmüş demektir. Profesyonel bir BT ekibi, saldırı anında "Neyin, nasıl yapılacağına" dair bir kontrol listesine (Playbook) sahip olmalıdır.</p>
       
       <h3>Checklist</h3>
@@ -412,9 +355,6 @@ export const complianceGeneralArticles = {
     description: "Savaşa barışta hazırlanın! Personel ve sistemlerin test edilmesi için tatbikat rehberi.",
     content: `
       <h2>Strateji: Siber Tatbikat Neden Gereklidir?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Uçağa binmeden önce yapılan güvenlik brifingi ne kadar önemliyse, siber tatbikatlar da o kadar önemlidir. Amaç, ekiplerin gerçek bir saldırı anındaki reaksiyon hızını ve soğukkanlılığını ölçmektir.</p>
       
       <h3>Senaryo Örnekleri</h3>

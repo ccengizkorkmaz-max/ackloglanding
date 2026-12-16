@@ -4,9 +4,6 @@ export const trainingCareerArticles = {
     description: "Siber güvenlik alanında uzmanlaşmak isteyenler için en iyi SIEM eğitim kanalları ve ücretsiz ders listesi.",
     content: `
       <h2>Kariyer Başlangıcı: SIEM Öğrenmeye Nereden Başlamalı?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>SIEM (Security Information and Event Management), siber güvenliğin bel kemiğidir. Bir siber güvenlik analisti olmak istiyorsanız, log okumayı ve <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yazmayı bilmeniz şarttır. İnternetteki İngilizce kaynakların yanında artık Türkçe içerikler de hızla artmaktadır.</p>
       
       <h3>Takip Edilmesi Gereken Kanallar ve İçerikler</h3>
@@ -34,9 +31,6 @@ export const trainingCareerArticles = {
     description: "Sıfırdan siber güvenlik analisti (SOC Analyst) olmak için gereken teknik beceriler ve sertifika listesi.",
     content: `
       <h2>Kariyere Giriş: <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> Analisti Yol Haritası</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Siber güvenlik dünyası devasa bir okyanustur. Doğru sırayla öğrenmemek vakit kaybına neden olur. Bir "Güvenlik Operasyon Merkezi" (SOC) analisti olmak için şu 4 aşamayı takip etmelisiniz:</p>
       
       <h3>1. Temel Altyapı (Networking & OS)</h3>
@@ -59,9 +53,6 @@ export const trainingCareerArticles = {
     description: "Log analizi uzmanlığı için başucu kaynakları, cheat-sheet dosyaları ve teknik okuma listesi.",
     content: `
       <h2>Okuma Listesi: Log Analizinde Derinleşin</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Eğitim videoları hızlı öğrenmenizi sağlasa da, teknik detaylar ancak kaliteli dökümanlardan (Whitepapers) öğrenilir. Log analizi yaparken elinizin altında olması gereken dökümanlar şunlardır:</p>
       
       <h3>Önerilen Kaynaklar</h3>
@@ -83,9 +74,6 @@ export const trainingCareerArticles = {
     description: "SIEM sistemlerinde sahte alarmları (False Positive) azaltan güçlü korelasyon yazma rehberi.",
     content: `
       <h2>Mantıksal Güç: <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">Korelasyon</a> Nedir?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Korelasyon, farklı cihazlardan gelen alakasız gibi görünen logları birleştirip bir anlam (saldırı) çıkarmaktır. Örn: "Kapı kartı basılmadı" + "Bilgisayar açıldı" = "Şüpheli Giriş".</p>
       
       <h3>Etkili Kural Yazma Adımları</h3>
@@ -107,9 +95,6 @@ export const trainingCareerArticles = {
     description: "SPL (Search Processing Language) temelleri ve ACKLOG ile benzerlik/farklılık analizi.",
     content: `
       <h2>Veri Sorgulama: SPL Temelleri</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Splunk üzerinde arama yapmak için SPL (Search Processing Language) kullanılır. Boru (pipe |) işaretiyle filtrelenen bu dil, veri analizinin anahtarıdır.</p>
       
       <h3>Yaygın SPL Komutları</h3>
@@ -126,9 +111,6 @@ export const trainingCareerArticles = {
     description: "Open source SIEM çözümü Wazuh'un Linux sunuculara kurulumu ve yapılandırma zorlukları.",
     content: `
       <h2>Open Source Seçeneği: Wazuh Kurulumu</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Wazuh, ELK tabanlı popüler bir açık kaynak SIEM'dir. Ancak kurulum süreci ve bağımlılıkları (Dependencies) teknik uzmanlık gerektirir.</p>
       
       <h3>Zorluklar ve Riskler</h3>
@@ -142,9 +124,6 @@ export const trainingCareerArticles = {
     description: "Kriz anında ateş hattındaki profesyonel olmak için kariyer tavsiyeleri.",
     content: `
       <h2>Kriz Yönetimi: Incident Response Kariyere Giriş</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Bir hacklenme anında şirketi kurtaran kişiye Incident Responder denir. Bu rol için sadece "bilmek" yetmez, "hızlı karar vermek" kritiktir.</p>
       
       <h3>Beceriler</h3>
@@ -162,9 +141,6 @@ export const trainingCareerArticles = {
     description: "Siber savunmacılar için en iyi firewall, EDR ve SIEM araçları karşılaştırması.",
     content: `
       <h2>Savunma Takımı: Blue Team Kimdir?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Saldırıya (Red Team) karşı sistemi koruyan ekibe Blue Team denir. Blue Team'in ana silahı SIEM sistemidir; çünkü görmediğiniz bir şeyi savunamazsınız.</p>
       
       <h3>Popüler Araçlar</h3>
@@ -186,9 +162,6 @@ export const trainingCareerArticles = {
     description: "Proaktif savunma yöntemleri: Alarmların gelmesini beklemeden tehdidi bulma teknikleri.",
     content: `
       <h2>Proaktif Defans: Tehdit Avcılığı</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Tehdit avcılığı, "Şu an içeri sızmış biri olabilir" varsayımıyla sistemlerde iz sürmektir. Pasif kalmak yerine saldırganı aktif olarak arama işidir.</p>
       
       <h3>Avcılık Teknikleri</h3>
@@ -202,9 +175,6 @@ export const trainingCareerArticles = {
     description: "Yeni başlayanlar için SOC operasyonlarında SIEM operatörünün günlük iş akışı ve sorumlulukları.",
     content: `
       <h2>İş Hayatı: SIEM Operatörü Ne Yapar?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>SIEM operatörü, ekrana düşen alarmları ilk karşılayan kişidir (Tier 1). Alarmların "Gerçek Saldırı" mı yoksa "Sahte Alarm" mı olduğuna karar verir.</p>
       
       <h3>Sorumluluklar</h3>

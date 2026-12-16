@@ -4,9 +4,6 @@ export const windowsIOTArticles = {
     description: "AD üzerinden silinen kullanıcı hesaplarını takip etme. Event ID 4726 ile adli analiz rehberi.",
     content: `
       <h2>Hesap Silinmesi: AD Üzerindeki İzleri Takip Edin</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Bir kullanıcı hesabının silinmesi, özellikle de yetkili bir hesapsa, ciddi bir güvenlik ihlali veya operasyonel hatadır. Windows Event Loglarında bu olayı yakalamak için 'Account Management' denetiminin açık olması gerekir.</p>
       
       <h3>Takip Edilecek Olay: Event ID 4726</h3>
@@ -24,9 +21,6 @@ export const windowsIOTArticles = {
     description: "Windows siber güvenlik loglarından Event ID 4625 takibi ile şüpheli giriş denemelerini engelleme.",
     content: `
       <h2>Siber Savunma Hattı: Hatalı Girişlerin Analizi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Başarısız oturum açma denemeleri (Failed Logins), genellikle bir kaba kuvvet (Brute Force) saldırısının ilk adımıdır. Saniyeler içinde peş peşe gelen onlarca hata, bir botun şifre denediğinin kesin kanıtıdır.</p>
       
       <h3>Kritik Veri: Event ID 4625</h3>
@@ -48,9 +42,6 @@ export const windowsIOTArticles = {
     description: "Domain Admins gibi kritik gruplara kimin eklendiğini 4728, 4732 ve 4756 olaylarıyla bulma ve her üyelik değişikliğini anında izleme rehberi.",
     content: `
       <h2>Kritik Yetki Artışı: Domain Admin Gruplarının Denetimi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Bir kullanıcının 'Domain Admins' grubuna eklenmesi, o kullanıcıya tüm ağdaki en üst yetkileri vermek demektir. Bu işlem her zaman büyük bir dikkatle izlenmelidir. Bir saldırganın ilk hedefi kendine yetkili bir hesap yaratmaktır.</p>
       
       <h3>İzlencek Loglar: 4728, 4732, 4756</h3>
@@ -64,9 +55,6 @@ export const windowsIOTArticles = {
     description: "Şirket politikalarındaki (GPO) her oynamayı nasıl yakalarsınız? GPO denetim teknikleri.",
     content: `
       <h2>Politika Sabotajı: GPO Değişikliklerinin Önemi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Hackerlar içeri sızdıktan sonra antivirüsleri kapatmak veya RDP'yi herkese açmak için Group Policy Object (GPO) yapılandırmalarını değiştirebilirler. GPO üzerindeki yetkisiz bir değişiklik, tüm şirket bilgisayarlarının güvenliğini saniyeler içinde yok edebilir.</p>
       
       <h3>GPO Denetim Adımları</h3>
@@ -84,9 +72,6 @@ export const windowsIOTArticles = {
     description: "Sistem ve uygulama loglarındaki kritik hataların (Critical/Error) anlamlandırılması.",
     content: `
       <h2>Sistem Sağlığı Raporu: Event Viewer Analitiği</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
       <p>Windows Event Viewer, sisteminizde olup biten her şeyi kaydeden dev bir kara kutudur. Ancak günde binlerce "Bilgi" logu arasında asıl önemli olan "Kritik" (Critical) hataları bulmak zordur.</p>
       
       <h3>Önemli Hata Kategorileri</h3>
@@ -108,10 +93,7 @@ export const windowsIOTArticles = {
     description: "Windows File Server üzerinde dosya okuma, yazma ve silme işlemlerini izleme yöntemleri.",
     content: `
       <h2>Veri Mahremiyeti: Dosya Erişim Takibi (FIM)</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
-      <p>Şirket verilerinin %80'i dosya sunucularında durur. "Müşteri listesine kim baktı?" sorusu KVKK uyumu için temel bir sorudur. Sadece yetki vermek yetmez, bu yetkinin nasıl kullanıldığını da izlemek gerekir.</p>
+      <p>Şirket verilerinin büyük kısmı dosya sunucularında durur. "Müşteri listesine kim baktı?" sorusu KVKK uyumu için temel bir sorudur. Sadece yetki vermek yetmez, bu yetkinin nasıl kullanıldığını da izlemek gerekir.</p>
       
       <h3>Denetim Ayarları</h3>
       <p>Windows üzerinde 'Audit File System' denetimini aktif etmeli ve ilgili klasörlerin 'Gelişmiş Denetim Ayarları'ndan izlenecek kullanıcı gruplarını seçmelisiniz.</p>
@@ -124,9 +106,6 @@ export const windowsIOTArticles = {
     description: "Silinen dosyaların failini Event ID 4663 ve 4660 ile nasıl teşhis edersiniz?",
     content: `
       <h2>Olay Yeri İnceleme: Silinen Dosyanın İzini Sürmek</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Kritik bir dosya silindiğinde herkes "Ben silmedim" der. Faili bulmanın tek yolu yerleşik Windows loglarını analiz etmektir. Ancak bu loglar saniyeler içinde binlerce yeni logun altında kalarak silinip gidebilir.</p>
       
       <h3>Analiz Formülü: 4663 + 4660</h3>
@@ -140,9 +119,6 @@ export const windowsIOTArticles = {
     description: "Uzak masaüstü erişimleri (Event ID 4624 Type 10) üzerinden siber güvenlik analizi.",
     content: `
       <h2>Giriş Kapısı: RDP Erişimlerini Denetleyin</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Uzak masaüstü (RDP), siber saldırganların sisteminize sızmak için en çok kullandığı yöntemdir. Şifresi ele geçirilen bir hesap üzerinden RDP ile giren bir saldırganın iç ağdaki hareketlerini mutlaka izlemelisiniz.</p>
       
       <h3>Kritik Veri: Logon Type 10</h3>
@@ -160,9 +136,6 @@ export const windowsIOTArticles = {
     description: "Personelin login/logout saatlerini Event ID 4624 ve 4634 ile otomatik raporlama.",
     content: `
       <h2>Personel Hareket Analizi: Login/Logout Denetimi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Personelin login ve logout saatlerini raporlamak sadece mesai takibi değil, aynı zamanda anomali tespiti için de kullanılır. "Dün gece 03:00'da sisteme giren kimdi?" sorusu bir siber güvenlik sorusudur.</p>
       
       <h3>İzleme Formülü</h3>
@@ -183,9 +156,6 @@ export const windowsIOTArticles = {
     description: "Kendi Windows makinelerinizden PowerShell ile nasıl veri toplarsınız? Log toplama scriptleri.",
     content: `
       <h2>BT Otomasyonu: PowerShell Gücünü SIEM İle Birleştirin</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>PowerShell, sistem yöneticilerine her şeyi otomatiğe bağlama imkanı verir. Ancak toplanan bu logları TXT dosyalarında bırakmak güvenlik açısından risklidir. Bu verilerin merkezi bir SIEM'e (ACKLOG) akması gerekir.</p>
       
       <h3>Örnek Script Mantığı</h3>
@@ -199,9 +169,6 @@ export const windowsIOTArticles = {
     description: "CPU, RAM ve Disk değerlerini SIEM üzerinden 7/24 takip etme ve alarm kurma.",
     content: `
       <h2>Sistem Verimliliği: Sunucu Performans Denetimi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Siz fark etmeden dolan bir disk veya aşırı ısınan bir CPU, saatlerce sürecek servis kesintilerine neden olabilir. Performans izleme, sadece donanım değil, aynı zamanda siber bir "Anomali" (örn: kripto madencilik virüsü) tespitidir.</p>
       
       <h3>İzleme Kriterleri</h3>
@@ -223,9 +190,6 @@ export const windowsIOTArticles = {
     description: "Kritik servisler (IIS, SQL, Print Spooler) durduğunda BT ekibini anında haberdar etme.",
     content: `
       <h2>Süreklilik: Kritik Servislerin Takibi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Bir web sunucusunun (IIS) veya veritabanının (SQL) durması, şirket operasyonunun durması demektir. BT ekipleri bu durumlardan ancak "İnternet/Program çalışmıyor" şikayeti gelince haberdar olur. Oysa sistem, servis durmadan saniyeler önce 'System Log' içine bir hata bırakır.</p>
       
       <h3>İzlencek Olay: Event ID 7036</h3>
@@ -243,9 +207,6 @@ export const windowsIOTArticles = {
     description: "Şirket maillerinden dışarıya dosya sızıntısı ve izinsiz mailbox erişimlerini yakalama.",
     content: `
       <h2>E-posta Denetimi: Exchange Loglarının Önemi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Şirket sırlarının büyük çoğunluğu e-postalar üzerinden akar. Bir personelin tüm şirket dökümanlarını kendi özel mailine "BCC" yaparak gönderdiğini biliyor muydunuz? Exchange logları bu tür sızıntıların tek kanıtıdır.</p>
       
       <h3>Analiz Edilecek Loglar</h3>
@@ -263,9 +224,6 @@ export const windowsIOTArticles = {
     description: "Hassas sunuculara (DC, ERP, SQL) yapılan erişimleri sıkılaştırma ve denetleme.",
     content: `
       <h2>Erişim Kontrolü: Kritik Sunuculara Kim Giriyor?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Herkesin her sunucuya RDP veya SMB ile girmesine izin vermek siber bir felakettir. "Sıfır Güven" (Zero Trust) felsefesi gereği, sadece yetkilendirilmiş personelin sadece belirli sunuculara, belirli saatlerde erişmesi izlenmelidir.</p>
       
       <h3>Takip Stratejisi</h3>
@@ -283,9 +241,6 @@ export const windowsIOTArticles = {
     description: "Veritabanında Drop/Delete işlemlerini yapan kullanıcıyı 'SQL Server Audit' ile bulma.",
     content: `
       <h2>Veritabanı Güvenliği: Kritik Tabloları Kim Siliyor?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>SQL Server üzerinde bir tablonun veya tüm veritabanının silinmesi (Drop Database) genellikle bir saldırı veya ciddi bir operasyonel hatadır. Standart hata logları bu faili size söylemez, bunun için özel bir Audit (Denetim) yapısı kurmalısınız.</p>
       
       <h3>Audit Kurulum Kriterleri</h3>
@@ -303,9 +258,6 @@ export const windowsIOTArticles = {
     description: "Endüstriyel kontrol sistemlerindeki (ICS/SCADA) anormallikleri loglar üzerinden yakalama rehberi.",
     content: `
       <h2>Endüstriyel Güvenlik: Kritik Altyapıyı Koruma</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Fabrikalar, santraller ve enerji hatlarını yöneten SCADA sistemleri, siber savaşın en kritik hedefidir. Fiziksel bir cihazın siber yolla kapatılması, milyonlarca dolarlık hasara neden olabilir.</p>
       
       <h3>İzleme Kriterleri</h3>
@@ -327,9 +279,6 @@ export const windowsIOTArticles = {
     description: "NVR ve IP kameraların güvenliği, ağ trafiği analizi ve izinsiz görüntü erişim tespiti.",
     content: `
       <h2>Fiziksel Güvenlik Sızıntısı: Kamera Cihazları (NVR/DVR)</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
       <p>IP kameralar siber saldırılara en açık IT varlıklarıdır. Güncellenmeyen ve zayıf şifreli bir NVR cihazı, tüm ağınıza sızmak için bir "Köprü" olarak kullanılabilir.</p>
       
       <h3>Güvenlik Adımları</h3>
@@ -351,9 +300,6 @@ export const windowsIOTArticles = {
     description: "Asansörlerden klimalara kadar akıllı bina (BMS) sistemlerindeki siber riskler ve izleme.",
     content: `
       <h2>Akıllı Altyapı: Bina Yönetim Sistemleri (BMS)</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Artık tüm modern binalar "Akıllı". Aydınlatma, havalandırma, yangın alarmı ve asansör sistemleri ortak bir ağda buluşuyor. Peki bu sistemlerin siber güvenliği kimin kontrolünde?</p>
       
       <h3>BMS Risk Faktörleri</h3>
@@ -371,9 +317,6 @@ export const windowsIOTArticles = {
     description: "Akıllı ampullerden kahve makinelerine, ağdaki tüm IoT varlıklarını keşfetme ve koruma.",
     content: `
       <h2>Shadow IT: IoT Sorunsalı</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Personelin getirdiği akıllı saatler veya ofisteki kahve makinesi ağ şifrenizi çalmak için bir aracı olabilir mi? IoT cihazları BT envanterinde genellikle "Görünmez" oldukları için siber güvenlik için en zayıf halkadır.</p>
       
       <h3>Ağ Seviyesinde İzleme</h3>
@@ -395,9 +338,6 @@ export const windowsIOTArticles = {
     description: "Endüstri 4.0 dünyasında fabrikaları kilitlenmekten (Ransomware) nasıl koruruz?",
     content: `
       <h2>Endüstri 4.0'da Güvenlik: Otomasyon Hatlarını Koruma</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Yeni nesil fabrikalarda tüm üretim hattı internete ve BT ağına bağlıdır. Bu da fabrikaları siber saldırıların (özellikle Ransomware) açık hedefi haline getirir. 1 hafta duran bir fabrikanın ekonomik zararı geri döndürülemez olabilir.</p>
       
       <h3>Otomasyon Savunma Katmanları</h3>

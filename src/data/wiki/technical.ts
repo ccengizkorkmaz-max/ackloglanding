@@ -4,9 +4,6 @@ export const technicalArticles = {
     description: "Windows sunucularınızdan log toplarken sisteminizi kilitlemeyin. En iyi Windows event log toplama yöntemleri ve performans ipuçları.",
     content: `
       <h2>Teknik Analiz: Windows Event Log Toplama Yöntemleri ve Verimlilik</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>
         Birçok sistem yöneticisi, tüm Windows loglarını "bas gitsin" mantığıyla SIEM'e gönderir. Sonuç? CPU tavan yapar, network şişer ve diskler dolar. <strong>Windows event log toplama yöntemleri</strong> arasından doğru olanı seçmek, siber güvenliğin sürdürülebilirliği için hayati önem taşır.
       </p>
@@ -36,9 +33,6 @@ export const technicalArticles = {
     description: "Merkezi log yönetimi için profesyonel syslog-ng yapılandırma rehberi. Filtreleme, yönlendirme ve güvenli veri iletimi teknikleri.",
     content: `
       <h2>Uzman Rehberi: Syslog-ng Yapılandırma Rehberi ve Püf Noktaları</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Linux dünyasında log yönetimi denince akla gelen ilk isim syslog-ng'dir. Ancak yanlış bir konfigürasyon, sistemin tıkanmasına veya kritik logların uçup gitmesine neden olabilir. <strong>Syslog-ng yapılandırma rehberi</strong> ile sadece veri toplamakla kalmayıp, veriyi zenginleştirmeyi de öğrenmelisiniz.
       </p>
@@ -68,9 +62,6 @@ export const technicalArticles = {
     description: "Firewall loglarını SIEM'e aktarma süreçlerinde dikkat edilmesi gerekenler. Tehditleri gerçek zamanlı yakalamak için teknik altyapı rehberi.",
     content: `
       <h2>Network Güvenliği: Firewall Loglarını SIEM'e Aktarma Stratejileri</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>
         Güvenlik duvarınız saniyede binlerce paket engeller (drop). Peki bu engellemeler bir port taraması mı yoksa hedeflenmiş bir saldırı mı? <strong>Firewall loglarını SIEM'e aktarma</strong> yapmadığınız sürece bu soruya asla cevap veremezsiniz. Loglar, kapınızdaki hırsızın ayak sesleridir.
       </p>
@@ -98,9 +89,6 @@ export const technicalArticles = {
     description: "Terminal başında saatlerce kaybolmayın. Linux log analizi nasıl yapılır? grep, tail ve journalctl komutlarıyla hızlı analiz teknikleri.",
     content: `
       <h2>Sistem Yöneticisinin Silahı: Linux Log Analizi Nasıl Yapılır?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>
         Linux sunucunuz yavaşladıysa veya şüpheli bir süreç (process) gördüyseniz, cevap loglardadır. <strong>Linux log analizi nasıl yapılır?</strong> araması yapanlar için en pratik yöntem, olaylar arasındaki zaman bağını kurmaktır. Manuel yöntemler başınızı ağrıtabilir.
       </p>
@@ -128,9 +116,6 @@ export const technicalArticles = {
     description: "Kimlik hırsızlığına karşı Active Directory log izleme rehberi. Kritik Event ID'ler ve şüpheli kullanıcı hareketleri takibi.",
     content: `
       <h2>Kurumsal Güvenlik: Active Directory Log İzleme ve Otorite Denetimi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>
         Şirketinize giren bir saldırganın ilk yapacağı iş, bir kullanıcıyı "Domain Admin" grubuna dahil etmektir. Eğer <strong>active directory log izleme</strong> yapmıyorsanız, şirketinizin anahtarını saldırgana kendi ellerinizle teslim etmiş olursunuz. Kimlik güvenliği, ağ güvenliğinden önce gelir.
       </p>
@@ -156,9 +141,6 @@ export const technicalArticles = {
     description: "Müşteri verileriniz güvende mi? SQL server audit log toplama teknikleri ve hassas sorgu (select/delete) izleme rehberi.",
     content: `
       <h2>Veriye Erişim Denetimi: SQL Server Audit Log Toplama ve Güvenlik</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Uygulama sunucunuzun logları temiz görünebilir, peki ya veritabanına doğrudan (backdoor) erişenler? <strong>SQL server audit log toplama</strong>, veritabanı yöneticisinin (DBA) bile her hareketini kayıt altına alarak kurumsal hafızayı korur. Veri hırsızlığı veritabanında biter.
       </p>
@@ -186,9 +168,6 @@ export const technicalArticles = {
     description: "SIEM sisteminizin beynini güçlendirin. Log korelasyon kuralları örnekleri ve modern SOC merkezleri için alarm senaryoları.",
     content: `
       <h2>Zeki Güvenlik: Log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">Korelasyon</a> Kuralları Örnekleri ve Analizi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Log toplamak "kayıt memurluğudur", korelasyon yapmak ise "dedektifliktir". <strong>Log korelasyon kuralları örnekleri</strong>, basit olayları birleştirerek büyük resmi görmenizi sağlar. Bir başarısız login tek başına hata olabilir, ama 5 ülkeden gelen 500 başarısız login bir savaştır.
       </p>
@@ -212,9 +191,6 @@ export const technicalArticles = {
     description: "Kaba kuvvet saldırılarını henüz başlamadan engelleyin. Brute force saldırısı tespit kuralları ve otomatik IP bloklama stratejileri.",
     content: `
       <h2>Aktif Savunma: Brute Force Saldırısı Tespit Kuralları ve Önleme</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Saldırganlar robotlar kullanarak saniyede binlerce şifre denerler. Manuel olarak bu IP'leri engellemeye çalışmak boşa vakit kaybıdır. <strong>Brute force saldırısı tespit kuralları</strong>, bu otomatize saldırılara karşı otomatize bir cevap vermelidir.
       </p>
@@ -244,9 +220,6 @@ export const technicalArticles = {
     description: "Bir SOC analisti için en iyi SIEM dashboard tasarımı örnekleri. Görselleştirme teknikleriyle tehditleri anında fark edin.",
     content: `
       <h2>Görsel Güç: SIEM Dashboard Tasarımı Örnekleri ve En İyi Pratikler</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Veri yığınları arasında boğulmayın. <strong>SIEM dashboard tasarımı örnekleri</strong>, kurumunuzun siber sağlık durumunu bir bakışta anlamanızı sağlamalıdır. Kötü tasarlanmış bir dashboard, kritik bir alarmın gözden kaçmasına neden olabilir.
       </p>
@@ -274,9 +247,6 @@ export const technicalArticles = {
     description: "Log verilerini anlamlı alanlara bölmek için en iyi log ayrıştırma (parsing) teknikleri. Veri işlemede hız ve doğruluk rehberi.",
     content: `
       <h2>Veri Mühendisliği: Log Ayrıştırma (Parsing) Teknikleri ve Performans</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>
         SIEM sistemlerinin en zor ve yorucu işi parsing'dir. Logları doğru alanlara (Source, Destination, Action vb.) bölemezseniz, ne korelasyon yapabilirsiniz ne de rapor alabilirsiniz. <strong>Log ayrıştırma (parsing) teknikleri</strong> konusunda uzmanlaşmak, bir siber güvenlik uzmanı için altın bileziktir.
       </p>
@@ -306,9 +276,6 @@ export const technicalArticles = {
     description: "SIEM veritabanınızı gereksiz loglardan arındırın. RegEx ile log temizleme ve filtreleme teknikleri ile depolama tasarrufu.",
     content: `
       <h2>Veri Hijyeni: RegEx İle Log Temizleme ve Optimizasyon Stratejisi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>
         Bir Firewall her gün milyonlarca "Keep-Alive" veya "TCP Connection Closed" mesajı üretir. Bu loglar genellikle güvenliğe bir katkı sağlamaz ama diskinizi şişirir. <strong>RegEx ile log temizleme</strong> yaparak, sadece siber güvenlik değeri olan verileri sistemde tutmalısınız.
       </p>
@@ -336,9 +303,6 @@ export const technicalArticles = {
     description: "Sadece loglara bakarak her şeyi anlayamazsınız. Netflow verisi analizi SIEM sistemleri için neden vazgeçilmezdir? Trafik analizi rehberi.",
     content: `
       <h2>Ağ Trafiği İzleme: Netflow Verisi Analizi SIEM Entegrasyonu Analizi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>
         Loglar size hırsızın kapıyı açtığını söyler, Netflow ise hırsızın içeride hangi odalara girdiğini ve hangi çantayı dışarı çıkardığını gösterir. <strong>Netflow verisi analizi SIEM</strong> sistemlerinde kullanıldığında, ağınızdaki alışılmadık veri transferlerini ve "Shadow IT" (Kayıt dışı cihazlar) hareketlerini kabak gibi ortaya çıkarır.
       </p>
@@ -364,9 +328,6 @@ export const technicalArticles = {
     description: "Altyapıda siber güvenlik switch'ten başlar. Switch ve router loglarını izleme teknikleri ve port bazlı güvenlik takibi rehberi.",
     content: `
       <h2>Altyapı Güvencesi: Switch ve Router Loglarını İzleme ve Önemi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>
         Bir saldırgan şirketinize gelip bir switch portuna kablo taktığında ne olur? Eğer <strong>switch ve router loglarını izleme</strong> yapmıyorsanız, her şeyi izole ettiğiniz güvenli ağınız saniyeler içinde tehlikeye düşer. Omurga cihazlarınız, ağın en temel ve en kritik noktalarıdır.
       </p>
@@ -390,9 +351,6 @@ export const technicalArticles = {
     description: "Ofis dışında güvenlik zafiyeti bırakmayın. VPN loglari takibi ile hesap ele geçirme ve siber sızıntı tespiti rehberi.",
     content: `
       <h2>Remote Güvenlik: VPN Logları Takibi ve Anomali Analizi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>
         Pandemi sonrası "Remote Work" (Uzaktan Çalışma) kalıcı hale geldi. Ancak bu durum, şifresi çalınan her çalışanın ağınıza doğrudan tünel açması riskini getirdi. <strong>VPN loglari takibi</strong>, bu tünelin güvenli mi yoksa bir Truva atı mı olduğunu belirlemenizi sağlar.
       </p>
@@ -416,9 +374,6 @@ export const technicalArticles = {
     description: "Analistlerinizin 'Alarm Yorgunluğu' (Alert Fatigue) yaşamasını engelleyin. Etkili SIEM üzerinde alarm oluşturma stratejileri.",
     content: `
       <h2>Siber Operasyon: SIEM Üzerinde Alarm Oluşturma Stratejileri</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Günde 10.000 alarm üreten bir sistem, alarm üretmiyordur; gürültü yapıyordur. <strong>SIEM üzerinde alarm oluşturma</strong> süreci, "az ama öz" prensibine dayanmalıdır. Sadece analistin müdahale etmesi gereken olaylar "kritik" olarak atanmalıdır.
       </p>

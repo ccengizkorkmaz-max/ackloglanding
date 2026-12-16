@@ -101,7 +101,7 @@ export default function MttdMttrPage() {
             </div>
 
             <div className="p-5 rounded-2xl bg-emerald-950/10 border border-emerald-900/20 text-xs text-slate-400 leading-relaxed">
-              <strong>Global Raporlara Göre:</strong> 2026 yılı siber güvenlik raporlarına göre, dünya genelinde ortalama MTTD 200 günden fazla sürmektedir. Saldırganlar ağda haftalarca fark edilmeden kalabilmektedir.
+              <strong>Karşılaştırma için:</strong> IBM&apos;in yıllık veri ihlali maliyeti raporlarına göre bir ihlalin fark edilmesi son yıllarda ortalama altı ay civarında sürmektedir. Saldırganlar ağda uzun süre fark edilmeden kalabilmektedir.
             </div>
           </div>
 

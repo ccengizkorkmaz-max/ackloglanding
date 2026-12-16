@@ -4,9 +4,6 @@ export const trendsFutureArticles = {
     description: "Generatif AI ve Makine Öğrenmesinin siber güvenlik operasyonlarındaki (SOC) devrimsel etkisi.",
     content: `
       <h2>Yeni Bir Dönem: Akıllı SIEM Sistemleri</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Yapay zeka artık bir 'Trend' değil, siber güvenliğin zorunlu bir parçasıdır. Her gün üretilen terabaytlarca logu bir insanın analiz etmesi fiziksel olarak imkansızdır. Gelecekte SIEM sistemleri sadece 'Kayıt Tutan' değil, 'Karar Veren' yapılara dönüşecek.</p>
       
       <h3>AI Destekli Log Analizinin 3 Katmanı</h3>
@@ -28,9 +25,6 @@ export const trendsFutureArticles = {
     description: "İnsan müdahalesi olmadan siber tehditleri tespit eden ve engelleyen otonom yapıların geleceği.",
     content: `
       <h2>Müdahale Hızı: Otonom Savunma (SOAR)</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Siber saldırılar 'Milisaniye' hızında gerçekleşirken, bir analistin loga bakıp karar vermesi 'Dakikalar' sürer. Geleceğin SOC mimarisi otonomdur.</p>
       
       <h3>Otonom Sistemlerin Bileşenleri</h3>
@@ -48,9 +42,6 @@ export const trendsFutureArticles = {
     description: "XDR ve SIEM arasındaki farklar ve hibrit güvenliğin kurumsaldaki yükselişi.",
     content: `
       <h2>Güvenlik Karmaşası: SIEM vs XDR</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Sektörde "SIEM öldü, yaşasın XDR" diyen bir grup olsa da, gerçekler çok daha farklıdır. XDR uç nokta odaklıdır (EDR+NDR), oysa SIEM kurumsal hafızadır (Compliance + Log Storage).</p>
       
       <h3>Kritik Farklar</h3>
@@ -71,9 +62,6 @@ export const trendsFutureArticles = {
     description: "Azure, AWS ve Google Cloud üzerindeki logları tek bir SIEM üzerinden yönetme teknikleri.",
     content: `
       <h2>Veri Dağınıklığı: Çoklu Bulut Yönetimi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Modern şirketler verilerini tek bir yerde tutmuyor. Hibrit bulut yapıları, log yönetimini bir kabusa çevirebilir.</p>
       
       <h3>Merkezi Yönetim Şart</h3>
@@ -87,9 +75,6 @@ export const trendsFutureArticles = {
     description: "Büyük veri havuzları ile siber güvenlik loglarını birleştirerek derinlemesine analiz yapma.",
     content: `
       <h2>Devasa Veri: Data Lake Power</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Şirketinizin tüm ham verilerini (Sales, Marketing, IT) topladığınız yere Data Lake denir. SIEM'in bu havuzla konuşması, "Satış grafiğindeki düşüşün sebebi siber bir saldırı mı?" gibi 'Business-level' soruları yanıtlamanızı sağlar.</p>
       
       <h3>Entegrasyon Avantajları</h3>
@@ -107,9 +92,6 @@ export const trendsFutureArticles = {
     description: "Sistemlere yazılım kurmadan log toplama yöntemleri; performans ve güvenlik analizi.",
     content: `
       <h2>Sistem Yükünden Kurtulun: Agentless Logging</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Her sunucuya bir ajan yazılımı (Agent) kurmak, özellikle binlerce makineniz varsa yönetilemez hale gelebilir. Ajansız (Agentless) loglama burada devreye girer.</p>
       
       <h3>Neden Ajansız?</h3>
@@ -131,9 +113,6 @@ export const trendsFutureArticles = {
     description: "KVKK, GDPR ve sektör tebliğleri sonrası kurumların yapması gereken teknolojik hamleler.",
     content: `
       <h2>Yasa Emrediyor: Yatırım Öncelikleri</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
       <p>Regülasyonlar artık "Log tut" demiyor, "Logun güvenliğini sağla ve raporla" diyor. Ceza ödemek yerine güvenliğe yatırım yapmak her zaman daha Karlıdır.</p>
       
       <h3>Yatırım Kalemleri</h3>
@@ -151,9 +130,6 @@ export const trendsFutureArticles = {
     description: "Hybrid SOC, Virtual SOC ve Yapay Zeka destekli operasyon merkezlerinin evrimi.",
     content: `
       <h2>Evrim: <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> 3.0 Modeli</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Geleneksel SOC modelleri artık yetersiz kalıyor. Geleceğin SOC'ları fiziksel odalardan, her yerde (Anywhere-SOC) çalışabilen otonom sistemlere evriliyor.</p>
       
       <h3>SOC 3.0 Özellikleri</h3>
@@ -175,9 +151,6 @@ export const trendsFutureArticles = {
     description: "Logların değiştirilemezliğini garanti altına almak için Blockchain teknolojisinin kullanımı.",
     content: `
       <h2>Değiştirilemezlik Zirvesi: Blockchain-Logging</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Siber bir saldırıda ilk yapılan şey 'Logların silinmesidir'. Log kayıtlarını bir Blockchain ağına yazmak, onları silinemez ve değiştirilemez kılar.</p>
       
       <h3>Teknik Yaklaşım</h3>
@@ -195,9 +168,6 @@ export const trendsFutureArticles = {
     description: "Geleceğin şifreleme dertleri: Kuantum sonrası (PQC) dönemde loglarınızın güvenliği.",
     content: `
       <h2>Gelecek Tehdidi: Kuantum Saldırıları</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Kuantum bilgisayarlar, bugünkü çoğu şifreleme algoritmasını (RSA vb.) saniyeler içinde kırabilecek güce sahip olacak. Bu durum, log arşivlerinizin gelecekteki güvenliğini tehdit ediyor.</p>
       
       <h3>Kriptografik Çeviklik</h3>

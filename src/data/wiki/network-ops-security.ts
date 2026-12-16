@@ -4,9 +4,6 @@ export const networkOpsSecurityArticles = {
     description: "Wireshark ötesinde profesyonel şüpheli trafik analizi yöntemleri, L7 görünürlük ve ağ güvenliği.",
     content: `
       <h2>Ağ Görünürlüğü: Veri Paketlerinin Gizemini Çözün</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Ağ trafiği izleme, bir BT yöneticisinin "gözü" gibidir. Ağınızdan geçen veriyi görmüyorsanız, onu yönetemez ve koruyamazsınız. Çoğu yönetici sadece Wireshark bilir ancak Wireshark anlık bir araçtır; oysa kurumsal ağlarda **geçmişe dönük (historical)** trafik analizi hayat kurtarır.</p>
       
       <h3>Analiz Yöntemleri</h3>
@@ -30,9 +27,6 @@ export const networkOpsSecurityArticles = {
     description: "Cloud backup mı yoksa gizli bir download mı? İnternet trafiği tespiti ve kullanıcı bazlı raporlama.",
     content: `
       <h2>İnternet Yavaşlığı: Sorunun Kaynağını Bulun</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>BT departmanlarına gelen en yaygın şikayet: "İnternet çok yavaş!". Genellikle sorun servis sağlayıcıda değil, içerideki bir kullanıcının veya bir sunucunun kontrolsüz bant genişliği tüketimidir. 100 Mbps hattın tamamını tek bir kişi bitiriyor olabilir.</p>
       
       <h3>Nasıl Tespit Edilir?</h3>
@@ -52,9 +46,6 @@ export const networkOpsSecurityArticles = {
     description: "Saniyedeki paket sayısındaki (PPS) ani artışları anlama, botnet tespiti ve önleme stratejileri.",
     content: `
       <h2>Trafik Anomali Analizi: Görünmez Tehditler</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Bir sabah ofise geldiğinizde internetin tamamen kesik olduğunu görebilirsiniz. Bu bir altyapı sorunu değil, ağınıza yönelik bir DDoS saldırısı veya içeriden yayılan bir solucan (Worm) olabilir. Anormal trafik artışlarını (Anomalies) tespit etmek, siber savunmanın en kritik safhasıdır.</p>
       
       <h3>Belirtiler</h3>
@@ -76,9 +67,6 @@ export const networkOpsSecurityArticles = {
     description: "Bir cihazınız hacklendi ve diğerlerini mi tarıyor? Yanal hareket (Lateral Movement) tespiti ve güvenliği.",
     content: `
       <h2>İç Ağdaki Casusu Yakalayın: Port Scanning</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Bir siber saldırgan ağınıza tek bir kullanıcı bilgisayarı üzerinden girer. Oradan diğer bilgisayarlara ve sunuculara yayılmak için (Lateral Movement) önce ağda ne olduğunu keşfetmek zorundadır. Bu işi yapan araçlara (nmap vb.) port tarayıcı denir.</p>
       
       <h3>Nasıl Yakalanır?</h3>
@@ -96,9 +84,6 @@ export const networkOpsSecurityArticles = {
     description: "Cisco, HP, Aruba switch loglarını Syslog ile SIEM'e çekme ve Omurga Güvenliği stratejileri.",
     content: `
       <h2>Omurga Güvenliği: Switch Loglarının Önemi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Genellikle BT yöneticileri Firewall loglarına odaklanır ancak asıl hareket omurga switchlerde döner. Bir kullanıcının kabloyu başka bir porta takması, ağda loop (döngü) oluşması veya bir portun 'Security Violation' nedeniyle kapanması, switch loglarında gizlidir.</p>
       
       <h3>Neden Merkezi Bir Yer?</h3>
@@ -120,9 +105,6 @@ export const networkOpsSecurityArticles = {
     description: "Hangi kurallar en çok trafiğe neden oluyor? Kural optimizasyonu ve engellenen saldırıları görme.",
     content: `
       <h2>Firewall Analizi: Kural Karmaşasından Kurtulun</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Firewall kuralları zamanla birikir ve hangisinin ne işe yaradığı unutulur. Gereksiz açık bırakılmış bir "Any-Any" kuralı, tüm güvenliğinizi sıfıra indirebilir. Log analizi yaparken sadece izin verilen değil, engellenen (Drop) trafikleri incelemek size saldırı rotasını gösterir.</p>
       
       <h3>Optimizasyon İpuçları</h3>
@@ -144,9 +126,6 @@ export const networkOpsSecurityArticles = {
     description: "Kurumsal kablosuz ağlarda izinsiz cihaz tespiti, Radius loglama ve güvenli Wi-Fi stratejileri.",
     content: `
       <h2>Wi-Fi Güvenliği: Kablosuz Sınırlarda Koruma</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Şirket Wi-Fi şifresi elden ele dolaşabilir veya ayrılan bir personel şifreyi hala biliyor olabilir. Misafir ağınız (Guest Wi-Fi) ile ana ağınız arasında bir sızıntı varsa, verileriniz tehlikededir.</p>
       
       <h3>Güvenli Wi-Fi İçin 3 Altın Kural</h3>
@@ -168,9 +147,6 @@ export const networkOpsSecurityArticles = {
     description: "İnternet hattınızı büyütmeli misiniz? Verilere dayalı karar verin ve maliyetleri düşürün.",
     content: `
       <h2>Kapasite Planlama: Doğru Yatırım İçin Raporlama</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>İnternet faturanız her ay artıyor ama hızı hala yetmiyor mu? Sorun hattın küçüklüğü değil, trafiğin kötü yönetimi olabilir. Kapasite planlaması yapmadan alınan her 100 Mbps, boşa harcanmış paradır.</p>
       
       <h3>Doğru Bir Rapor Neleri İçermeli?</h3>
@@ -192,9 +168,6 @@ export const networkOpsSecurityArticles = {
     description: "Zararlı sitelere giden istekleri yakalayın, DNS tünelleme saldırılarını durdurun.",
     content: `
       <h2>DNS Güvenliği: Siber Yol Haritası</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Saldırganlar veriyi firewall'dan kaçıramadıklarında, "DNS Tünelleme" yöntemini kullanırlar. DNS trafiği genellikle "güvenli" kabul edildiği için çoğu BT yöneticisi tarafından izlenmez. Oysa her zararlı yazılım (Malware) komuta kontrol merkezine gitmek için önce bir DNS sorgusu yapar.</p>
       
       <h3>İzlenmesi Gereken Çizgi</h3>
@@ -216,9 +189,6 @@ export const networkOpsSecurityArticles = {
     description: "Siber istihbarat verileriyle sistemlerinizi nasıl korursunuz? Güncel zararlı IP takibi rehberi.",
     content: `
       <h2>Siber İstihbarat: Tehlikeyi Önceden Bilin</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Siber saldırılar tek bir merkeze değil, dünyaya yayılır. Bugün Amerika'da bir sisteme saldıran IP adresi, yarın sizin ağınıza yönelebilir. Bu IP'lerin bilgisini önceden alıp engellemeye **Threat Intelligence (Siber İstihbarat)** denir.</p>
       
       <h3>İstihbarat Kaynakları</h3>
@@ -232,9 +202,6 @@ export const networkOpsSecurityArticles = {
     description: "Yönetime sunabileceğiniz profesyonel bir örnek IT raporu dökümü ve otomasyon yöntemleri.",
     content: `
       <h2>Görünürlük Kazanın: Profesyonel BT Raporlama</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Eğer yönetime ne yaptığınızı raporlamıyorsanız, BT departmanı sadece "sorun çıktığında hatırlanan" bir yer olarak kalır. İyi bir rapor, hem başarılarınızı (engellenen saldırılar) hem de ihtiyaçlarınızı (ek bütçe gereksinimi) verilerle anlatmalıdır.</p>
       
       <h3>Raporun İçeriği (Altın Liste)</h3>
@@ -256,9 +223,6 @@ export const networkOpsSecurityArticles = {
     description: "Fiziksel çevre birimlerini merkezi izleme sistemiyle takip etme ve sensör loglama önemi.",
     content: `
       <h2>Fiziksel Güvenlik: Loglama Sadece Yazılımla Olmaz</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>En pahalı firewall'u alsanız dahi, sistem odasındaki bir klima arızası sunucularınızın yanmasına neden olabilir. Sistem odası sıcaklığı ve nem seviyesi, iş sürekliliğinin fiziksel temelidir.</p>
       
       <h3>Loglamanın Avantajları</h3>
@@ -276,9 +240,6 @@ export const networkOpsSecurityArticles = {
     description: "Cihazlarda hangi yazılımlar yüklü? Manuel Excel takibine son verin, siber riski azaltın.",
     content: `
       <h2>BT Varlık Yönetimi: Bilmediğiniz Cihazı Koruyamazsınız</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Ağınızda kaç adet laptop var? Kaç tanesinde lisanssız Office yüklü? Bu soruların cevabı Excel dosyalarında kalıyorsa, envanteriniz güncel değildir. Lisanssız yazılımlar sadece hukuki risk değil, içine gizlenmiş 'Backdoor'lar nedeniyle ciddi siber riskler de taşır.</p>
       
       <h3>Nasıl Yapılır?</h3>
@@ -300,9 +261,6 @@ export const networkOpsSecurityArticles = {
     description: "Problemleri nasıl çözersiniz ve siber olaylara nasıl müdahale edersiniz? İş sürekliliği stratejileri.",
     content: `
       <h2>ITIL Uyumlu BT Yönetimi: Kesintisiz Hizmet</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>ITIL (Information Technology Infrastructure Library), BT hizmetlerinin dünya standardıdır. Bu süreçte "Olay Yönetimi", hizmetin bir an önce normale döndürülmesi sürecidir. Peki bir olay (Incident) gerçekleştiğini nasıl anlarsınız?</p>
       
       <h3>SIEM ve ITIL Sinerjisi</h3>
@@ -326,9 +284,6 @@ export const networkOpsSecurityArticles = {
     description: "Hizmet sağlayıcılarınızın (ISP, Veri Merkezi vb.) performansını denetleme ve raporlama rehberi.",
     content: `
       <h2>SLA Denetimi: Hizmet Kalitenizi Ölçün</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Şirketiniz internet veya bulut hizmeti alırken "Ayda en fazla 5 dakika kesinti" (99.9% uptime) sözü almış olabilir. Peki bu sözün tutulduğunu nasıl biliyorsunuz? Çoğu BT yöneticisi hizmet sağlayıcının kendi portalındaki raporlara güvenir; oysa bağımsız bir denetim şarttır.</p>
       
       <h3>Kritik Metrikler</h3>
@@ -350,9 +305,6 @@ export const networkOpsSecurityArticles = {
     description: "BT destek ekibinizin başarısını rakamlarla ölçün, iş yükünü dengeleyin ve verimliliği artırın.",
     content: `
       <h2>BT Destek Ekibi Yönetimi: Rakamların Gücü</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Help Desk ekibiniz çok mu çalışıyor yoksa sadece "yoğun" mu görünüyor? Bunu ölçmenin yolu atılan biletlerin (ticket) sayısından değil, bu biletlerin tipinden ve çözüm hızından geçer.</p>
       
       <h3>Takip Edilmesi Gereken KPI'lar</h3>
@@ -370,9 +322,6 @@ export const networkOpsSecurityArticles = {
     description: "Bütçe onaylatmak için yönetime sunulacak veriler, risk analizleri ve ROI (Yatırım Getirisi) hesabı.",
     content: `
       <h2>Siber Güvenlik Bütçesi: Korkuyla Değil Veriyle Onaylatın</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Yönetime "DDoS saldırısı alabiliriz, hacklenebiliriz" demek artık bütçe almak için yeterli değil. Yöneticiler sayı ve risk analizi görmek ister. "Geçen ay 5000 saldırıyı durdurduk" demekle "Güvenliğe 10 bin dolar lazım" demek arasındaki fark, verinin gücüdür.</p>
       
       <h3>Bütçe Dosyasında Neler Olmalı?</h3>
@@ -390,9 +339,6 @@ export const networkOpsSecurityArticles = {
     description: "Siber güvenliğinizi sigortalatırken aranan teknik kriterler ve SIEM/Loglama gereksinimleri.",
     content: `
       <h2>Siber Sigorta: Şartları Karşılıyor musunuz?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Şirketinizi bir siber saldırıya karşı sigortalatmak istediğinizde, sigorta şirketleri sizden bir "Güvenlik Olgunluk Testi" ister. Eğer loglarınız merkezi bir yerde tutulmuyor ve değiştirilemez değilse, sigorta poliçeniz reddedilebilir veya çok yüksek prim çıkar.</p>
       
       <h3>Sigortacıların Beklediği Loglama Standartları</h3>
@@ -414,9 +360,6 @@ export const networkOpsSecurityArticles = {
     description: "Denetime girmeden önce yapmanız gereken teknik kontroller, şifre politikaları ve log denetimi.",
     content: `
       <h2>Kalıcı Hazırlık: BT Denetim Listesi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Denetim yılı geldiğinde yaşanan paniği durdurmanın yolu, "Sürekli Özdenetim"dir. Bir denetimde en çok "Evet/Hayır" şeklinde sorulan 20 kritik soru vardır. Bu soruların çoğunun cevabı 'Log Yönetiminiz'dedir.</p>
       
       <h3>Checklist'in En Önemli Maddeleri</h3>
@@ -435,9 +378,6 @@ export const networkOpsSecurityArticles = {
     description: "Sistemlerinizi en kötü duruma (Yangın, Deprem, Hacker) nasıl hazırlarsınız? Loglamanın rolü.",
     content: `
       <h2>İş Sürekliliği: Felaketten Sonraki İlk Saatler</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Bir yangın veya büyük bir siber saldırı (Ransomware) sonucu tüm verileriniz gittiğinde, elinizde kalan en değerli şey "Loglarınız"dır. Loglar olmadan neyin, ne zaman ve nasıl olduğunu asla bilemezsiniz. Felaket Kurtarma (DR) sadece 'Backup' değil, aynı zamanda 'Görünürlük'tür.</p>
       
       <h3>Başarılı Bir DR Planının Loglama Adımları</h3>

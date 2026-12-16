@@ -4,9 +4,6 @@ export const firewallCareerArticles = {
     description: "Fortigate firewall loglarını Syslog ile SIEM'e aktarma ve gelişmiş rapor oluşturma teknikleri.",
     content: `
       <h2>Fortigate Log Yönetimi: Veriyi Bilgiye Dönüştürün</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Fortigate, dünyada en çok kullanılan firewall cihazlarından biridir. Ancak cihazın kendi üzerindeki (Disk/Memory) log tutma kapasitesi sınırlıdır. Gerçek bir güvenlik analizi için logların harici bir SIEM sistemine aktarılması şarttır.</p>
       
       <h3>Syslog Yapılandırma Adımları</h3>
@@ -29,9 +26,6 @@ export const firewallCareerArticles = {
     description: "Sophos XG/XGS Firewall loglarını Syslog ile SIEM'e veya log sunucusuna aktarma adımları, log yönetimi ve depolama önerileri.",
     content: `
       <h2>Sophos Güvenlik Denetimi: Loglarınızı Özgür Bırakın</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Sophos firewall cihazları (XG/XGS), ağ trafiğini engelleme konusunda başarılıdır ancak log saklama süresi yasal gerekliliklerin (5651 Sayılı Kanun) gerisinde kalabilir. Loglarınızı dışarı aktarmak hem yasal uyum hem de siber olay müdahalesi için hayatidir.</p>
       
       <h3>Sophos Log Export Adımları</h3>
@@ -50,9 +44,6 @@ export const firewallCareerArticles = {
     description: "Palo Alto Networks firewall logları üzerinden uygulama ve kullanıcı bazlı trafik analizi teknikleri.",
     content: `
       <h2>Palo Alto Log Analitiği: Uygulama Katmanında Görünürlük</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Palo Alto'nun en güçlü özelliği olan App-ID (Uygulama Tanıma), ağınızda hangi uygulamanın (Tor, BitTorrent, SSH vb.) ne kadar trafik tükettiğini söyler. Ancak bu veriyi bir SIEM ile korele etmezseniz, sadece geçmiş trafikte kaybolursunuz.</p>
       
       <h3>Palo Alto Log Analiz Kriterleri</h3>
@@ -70,9 +61,6 @@ export const firewallCareerArticles = {
     description: "Karmaşık firewall kurallarını nasıl temizlersiniz? Kullanılmayan kuralları tespit etme ve performans artırma.",
     content: `
       <h2>Firewall Performansı: Kurallarınızı Sadeleştirin</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Yıllar içinde biriken "Any-Any" kuralları veya artık kapalı olan sunucular için açılmış portlar, firewall cihazınızı yorar ve güvenlik açığı oluşturur. Kural optimizasyonu, hem güvenliğiniz hem de cihaz performansınız için kritiktir.</p>
       
       <h3>Optimizasyon Adımları</h3>
@@ -94,9 +82,6 @@ export const firewallCareerArticles = {
     description: "Olağandışı ağ hareketlerini yakalama, Beaconing tespiti ve veri sızıntısı (Exfiltration) belirtileri.",
     content: `
       <h2>Siber Avcılık: Ağınızdaki Sessiz Düşmanı Bulun</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Saldırganlar içeri sızdıktan sonra genellikle sessiz kalır ve yavaşça veri çalarlar. "Şüpheli trafik" tespiti, bu sessiz sızıntıları yakalamanın tek yoludur.</p>
       
       <h3>Tespit Edilmesi Gereken Belirtiler</h3>
@@ -118,9 +103,6 @@ export const firewallCareerArticles = {
     description: "Uzaktan erişim yapan kullanıcıların login saatleri, IP adresleri ve yaptıkları işlemlerin takibi.",
     content: `
       <h2>Remote Work Güvenliği: VPN Login Denetimi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>VPN bağlantıları, kurum ağınıza dışarıdan açılan resmi tünellerdir. Bu tünellerin kimler tarafından ve nereden kullanıldığını izlemiyorsanız, kapıların anahtarını sokağa bırakmışsınız demektir.</p>
       
       <h3>İzleme Kriterleri</h3>
@@ -142,9 +124,6 @@ export const firewallCareerArticles = {
     description: "Hacker'ların kapınızı tıklatmasını durdurun. Port tarama tespiti ve otomatik engelleme sistemleri.",
     content: `
       <h2>Keşif Saldırıları: Port Tarama Belirtileri</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Bir saldırgan, ağınızdaki açıkları bulmadan önce mutlaka "kapıları tıklatır". Peş peşe birçok porta (SSH, RDP, SQL vb.) yapılan başarısız bağlantı denemeleri bir port tarama saldırısıdır.</p>
       
       <h3>Engelleme Stratejileri</h3>
@@ -162,9 +141,6 @@ export const firewallCareerArticles = {
     description: "Sistemlerinizi erişilemez kılan DDOS ataklarını nasıl fark edersiniz? Trafik analizi ve koruma.",
     content: `
       <h2>Kapasite Zorlama: DDOS Ataklarını Durdurun</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>DDOS (Distributed Denial of Service) saldırıları, sunucularınızı aşırı istek (request) yağmuruna tutarak hizmet veremez hale getirir. Bu saldırılar başladığında bant genişliğinizin veya CPU'nuzun neden %100 olduğunu anlamak için saniyeleriniz vardır.</p>
       
       <h3>Tespit Yöntemleri</h3>
@@ -186,9 +162,6 @@ export const firewallCareerArticles = {
     description: "Port bazlı engelleme artık yetmiyor. Uygulama katmanında (L7) kural yazma ve analiz.",
     content: `
       <h2>Yeni Nesil Filtreleme: Layer 7 Kuralları</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Artık saldırganlar 80 ve 443 gibi standart portları kullanarak kendilerini gizliyorlar. Klasik bir firewall "Bu trafik 443'ten geliyor, geçsin" der. Ancak Layer 7 firewall "Bu trafik 443'ten geliyor ama içindeki veri bir SQL Injection saldırısı!" diyerek engeller.</p>
       
       <h3>L7 Avantajları</h3>
@@ -210,9 +183,6 @@ export const firewallCareerArticles = {
     description: "Sadece internet trafiğini izlemek yetmez! Yasal 5651 ve siber güvenlik için iç ağ takibi.",
     content: `
       <h2>Kör Nokta: İç Ağ Trafiği Neden Önemli?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Çoğu şirket sadece Firewall üzerinden internete giden trafiği izler. Oysa bir saldırgan içeri girdiğinde "Yanal Hareket" (Lateral Movement) yaparak sunucudan sunucuya (Dahili trafik) yayılır. Firewall bu trafiği çoğu zaman görmez.</p>
       
       <h3>Dahili İzleme Teknikleri</h3>
@@ -234,9 +204,6 @@ export const firewallCareerArticles = {
     description: "İnternetim neden yavaş? Bant genişliğini sömüren uygulamaları ve kullanıcıları bulun.",
     content: `
       <h2>İnternet Performansı: Kim Bu Bant Genişliğini Sömürüyor?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Şirket internetinde yaşanan yavaşlıklar sadece iş kaybı değil, aynı zamanda siber bir riskin (veri çıkışı) de habercisi olabilir. "İnternet yavaş" şikayetini "X kullanıcısı şu an dosya yüklüyor" verisine dönüştürmelisiniz.</p>
       
       <h3>Rapor Detayları</h3>
@@ -258,9 +225,6 @@ export const firewallCareerArticles = {
     description: "Şirket içi web trafiği denetimi, yasal sorumluluklar ve verimlilik analizi.",
     content: `
       <h2>Web Denetimi: Kim Nerede Geziyor?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
       <p><a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> sayılı kanun gereği, şirket internetini kullanan her bireyin girdiği sitelerin kaydı tutulmalıdır. Bu sadece verimlilik değil, yasal bir "Zırh"tır. Bir çalışan sizin IP'niz üzerinden suç işlerse, faili ispat etmek BT yöneticisinin görevidir.</p>
       
       <h3>Analiz Yöntemleri</h3>
@@ -282,9 +246,6 @@ export const firewallCareerArticles = {
     description: "Ziyaretçilerinize internet sunarken yasal risk almayın. SMS onaylı Hotspot ve loglama.",
     content: `
       <h2>Misafir Ağı: Risk Mi, Hizmet Mi?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Şirketinize gelen misafirlere Wi-Fi şifresini doğrudan paylaşmak siber bir intihardır. Misafirin kendi bilgisayarındaki bir virüs tüm ağınıza yayılabilir veya misafir sizin internetinizden suç işleyebilir.</p>
       
       <h3>Güvenli Wi-Fi Şartları</h3>
@@ -307,9 +268,6 @@ export const firewallCareerArticles = {
     description: "Tehdit istihbaratı ile ağınıza yaklaşan bilinen zararlı IP'leri otomatik durdurun.",
     content: `
       <h2>Otomatik Savunma: Kara Listelerin (Blacklist) Gücü</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Dünya üzerinde milyonlarca "Zararlı" olduğu bilinen IP adresi vardır (Botnetler, C&C merkezleri vb.). Bu IP'leri tek tek elle Firewall'a girmek imkansızdır. Savunma, dinamik ve güncel olmalıdır.</p>
       
       <h3>Tehdit İstihbaratı Entegrasyonu</h3>
@@ -323,9 +281,6 @@ export const firewallCareerArticles = {
     description: "Deha log verileri altında ezilmekten kurtulun! Gürültü azaltma (Noise reduction) yöntemleri.",
     content: `
       <h2>Veri Yönetimi: Gereksiz Loglardan Kurtulun</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Firewall cihazları saniyede binlerce "İzin Verildi" (Allowed) logu üretir. Bu durum disk alanınızı hızla bitirir ve asıl önemli olan saldırı loglarının (Denied) aralarda kaybolmasına neden olur.</p>
       
       <h3>Gürültü Azaltma Stratejileri</h3>
@@ -347,9 +302,6 @@ export const firewallCareerArticles = {
     description: "2026'da Türkiye'de siber güvenlik uzmanı ve SOC analisti maaşları: Junior, Mid ve Senior seviyeler için tahmini maaş aralıkları ve kariyer yolu.",
     content: `
       <h2>Kariyer Planlama: Siber Güvenlik Ekonomisi 2026</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Siber güvenlik uzmanlığı, dijitalleşmenin artışıyla birlikte dünyanın en çok talep gören ve en yüksek kazançlı mesleklerinden biri haline geldi. 2026 yılı itibarıyla, sadece teknik bilgi değil, "Analiz Yeteneği" maaşları belirleyen ana unsur olmuştur.</p>
       
       <h3>Maaş Aralıkları (Tahmini)</h3>
@@ -371,9 +323,6 @@ export const firewallCareerArticles = {
     description: "Etik hacker olma yolunda ilk adım. CEH sınav içeriği, hazırlık süreci ve çalışma kaynakları.",
     content: `
       <h2>Siber Savunma Eğitimi: Etik Hacker Yolculuğu</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>CEH (Certified Ethical Hacker), siber güvenlik profesyonelleri için global çapta en tanınan sertifikalardan biridir. "Bir hacker gibi düşünmek" prensibine dayanır ve adaylara en güncel saldırı tekniklerini öğretir.</p>
       
       <h3>Sınav Hazırlık Tavsiyeleri</h3>
@@ -395,9 +344,6 @@ export const firewallCareerArticles = {
     description: "Siber güvenliğe yeni başlayanlar için en kapsamlı başlangıç sertifikası ve eğitim içeriği.",
     content: `
       <h2>Temel Güvenlik: CompTIA Security+ Neden Önemli?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Eğer siber güvenliğe sıfırdan başlıyorsanız, Security+ sertifikası sizin için doğru hareket noktasıdır. Tehditler, saldırılar, kriptografi ve ağ mimarisi gibi konuları en temelinden öğreterek sağlam bir temel oluşturur.</p>
       
       <h3>Eğitim Konuları</h3>
@@ -415,9 +361,6 @@ export const firewallCareerArticles = {
     description: "Genç yetenekler için siber güvenlik sektörüne giriş kapısı. Staj ararken nelere dikkat edilmeli?",
     content: `
       <h2>Geleceğin Yetenekleri: Staj Yol Haritası</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Üniversite öğrencileri veya yeni mezunlar için siber güvenlik stajı, teorik bilginin "Gerçek Dünya" verileriyle çarpıştığı yerdir. Doğru kurumda staj yapmak, profesyonel hayatınızda size 5 yıl kazandırabilir.</p>
       
       <h3>Başarılı Staj İçin 3 Tavsiye</h3>
@@ -435,9 +378,6 @@ export const firewallCareerArticles = {
     description: "Bilginizi güncel tutmak için yerli ve yabancı en iyi siber güvenlik haber kaynakları listesi.",
     content: `
       <h2>Sürekli Öğrenme: En İyi Kaynaklar</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Siber güvenlik dünyasında bilgi her hafta eskiyor. Bu yüzden en iyi uzmanlar, her sabah en az 30 dakikasını güncel haberleri okuyarak geçirirler. Bilginiz sizin en güçlü kalkanınızdır.</p>
       
       <h3>Takip Edilecek Kaynak Tipleri</h3>

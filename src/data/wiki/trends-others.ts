@@ -4,9 +4,6 @@ export const trendsOthersArticles = {
     description: "Yapay zeka siber savunmayı nasıl değiştiriyor? Yapay zeka destekli SIEM (AI-Driven) sistemlerinin otonom yetenekleri ve SOC ekiplerine katkısı.",
     content: `
       <h2>Gelecek Burada: Yapay Zeka Destekli SIEM (AI-SIEM) Teknolojileri</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>
         Klasik "Eğer A olursa B yap" kuralları artık siber saldırganları durdurmaya yetmiyor. <strong>Yapay zeka destekli SIEM (AI-Driven)</strong> sistemleri, milyarlarca log verisi içinden "normal olmayan" sapmaları, henüz bir kural yazılmamış olsa bile fark edebiliyor. Siber savunma artık bir satranç maçına dönüştü ve yapay zeka sizin en iyi hamleniz.
       </p>
@@ -30,9 +27,6 @@ export const trendsOthersArticles = {
     description: "Siber güvenlikte davranışsal analiz devrimi. Makine öğrenmesi ile anomali tespiti nasıl çalışır? İstatistiksel modellerle tehdit avcılığı.",
     content: `
       <h2>İstatistiksel Savunma: Makine Öğrenmesi İle Anomali Tespiti Stratejileri</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>
         Kurallar bellidir, ama saldırganlar kuralları çiğnemeyi sever. <strong>Makine öğrenmesi ile anomali tespiti</strong>, sistemin "dijital nabzını" tutar. Eğer bir kullanıcı normalde günde 10 MB veri gönderirken aniden 10 GB gönderiyorsa, sistem bunu saniyeler içinde "anormal" olarak damgalar.
       </p>
@@ -62,9 +56,6 @@ export const trendsOthersArticles = {
     description: "Düşman kapıda değil, içeride olabilir. UEBA (Kullanıcı ve Varlık Davranış Analizi) nedir? Hesap ele geçirme saldırılarını durdurma teknikleri.",
     content: `
       <h2>Siber Psikoloji: UEBA Nedir ve Neden Hayatidir?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>
         Çoğu siber saldırı, çalınmış bir "geçerli şifre" ile yapılır. Dışarıdan bakıldığında her şey normaldir; ta ki <strong>UEBA (Kullanıcı davranış analizi) nedir?</strong> sorusuna cevap veren sistemleri kuruna kadar. UEBA, "Admin Ahmet"in her zamanki Ahmet mi yoksa o hesabı ele geçirmiş bir hacker mı olduğunu davranışlarından anlar.
       </p>
@@ -92,9 +83,6 @@ export const trendsOthersArticles = {
     description: "SIEM altyapınızı buluta taşıyın. Bulut tabanlı log yönetimi (SaaS) avantajları, maliyet analizi ve güvenli arşivleme rehberi.",
     content: `
       <h2>Hızlı ve Esnek: Bulut Tabanlı Log Yönetimi (SaaS) Neden Yükselişte?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>
         Geleneksel sunucu kurulumları haftalar sürerken, <strong>bulut tabanlı log yönetimi (SaaS)</strong> ile dakikalar içinde log toplamaya başlayabilirsiniz. Üstelik sunucu bakımı, soğutma masrafı veya disk yenileme gibi dertlerle uğraşmazsınız. Gelecek "Hizmet Olarak Güvenlik" (SECaaS) modelinde.
       </p>
@@ -118,9 +106,6 @@ export const trendsOthersArticles = {
     description: "Konteyner yapılarınızdaki loglar uçup gitmesin. Containers ve Kubernetes loglama teknikleri: Sidecar vs DaemonSet karşılaştırması.",
     content: `
       <h2>Modern Altyapı: Containers ve Kubernetes Loglama ve Takibi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Kubernetes üzerinde çalışan uygulamalarınız saniyeler içinde doğar ve ölür. Eğer bu kısa yaşam döngüsünde oluşan logları merkezi bir yere almıyorsanız, bir hata oluştuğunda "neden kapandı?" sorusuna asla cevap bulamazsınız. <strong>Containers ve Kubernetes loglama</strong>, modern yazılım ekipleri için bir opsiyon değil, zorunluluktur.
       </p>
@@ -144,9 +129,6 @@ export const trendsOthersArticles = {
     description: "AWS Lambda, Azure Functions ve Google Cloud Functions loglarını nasıl izlersiniz? Serverless mimari log izleme rehberi.",
     content: `
       <h2>Yeni Nesil İzleme: Serverless Mimari Log İzleme ve Analizi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>
         Bir sunucunuz yoksa logları nereden alacaksınız? <strong>Serverless mimari log izleme</strong>, fonksiyonel programlama dünyasında güvenliğin en büyük "kör noktası" haline geldi. Fonksiyonlar çalışıp yok olurken bıraktıkları izleri (trace) gerçek zamanlı yakalamak şarttır.
       </p>
@@ -170,9 +152,6 @@ export const trendsOthersArticles = {
     description: "Analistlerin elini hızlandırın. SOAR (Security Orchestration, Automation and Response) avantajları ve SOC ekipleri için otomasyon rehberi.",
     content: `
       <h2>Hız Kazandırır: SOAR (Güvenlik Otomasyonu) Avantajları ve Yatırım Getirisi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>
         İnsanlar yorulur, uyur ve hata yapar; ama otomasyon asla. <strong>SOAR (Güvenlik Otomasyonu) avantajları</strong>, siber saldırıların tespiti ile engellenmesi arasındaki süreyi (MTTR) saatlerden saniyelere indirir. Saldırgan kapıyı açmaya çalışırken, SOAR sistemi kapıyı ona sormadan kilitler.
       </p>
@@ -196,9 +175,6 @@ export const trendsOthersArticles = {
     description: "Sıfır Güven (Zero Trust) stratejisinin kalbinde neden SIEM var? Zero Trust mimarisinde SIEM'in rolü ve görünürlük analizleri.",
     content: `
       <h2>Savunma Dönüşümü: Zero Trust Mimarisinde SIEM'in Rolü ve Önemi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>
         Artık "İç ağ güvenlidir" algısı tarih oldu. <strong>Zero Trust mimarisinde SIEM'in rolü</strong>, yapılan her bir erişim isteğinin, her bir şifre denemesinin "kimlik doğrulama" ile eşleştirilip kaydedilmesini sağlar. Bir kullanıcı sadece "bir kullanıcı" değil, her an bir risk faktörüdür.
       </p>
@@ -228,9 +204,6 @@ export const trendsOthersArticles = {
     description: "Tek platformdan yüzlerce şubeyi veya müşteriyi yönetin. Multi-tenancy SIEM mimarisi avantajları ve veri izolasyonu teknikleri.",
     content: `
       <h2>Ölçeklenebilir Güç: Multi-tenancy SIEM Mimarisi ve Verimlilik</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>
         Büyük bir holdingin 50 farklı markası mı var? Veya 100 farklı müşterisi olan bir MSSP misiniz? Her biri için ayrı sunucu kurmak bir kabustur. <strong>Multi-tenancy SIEM mimarisi</strong>, tek bir ana sistem üzerinde her bir birimin verilerini "birbirine değmeden" ve yüksek güvenlikle yönetmenizi sağlar.
       </p>
@@ -258,11 +231,8 @@ export const trendsOthersArticles = {
     description: "Modern bulut dünyasında veri çekme sanatı. API tabanlı log toplama teknikleri ve zengin veri analizi rehberi.",
     content: `
       <h2>Veri Derinliği: API Tabanlı Log Toplama ve Analiz Avantajları</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>
-        Eski moda cihazlardan syslog alıyoruz, peki ya modern bulut uygulamalarımız? <strong>API tabanlı log toplama</strong>, Office 365, AWS veya Salesforce gibi sistemlerden sadece "bir mesaj" değil, o olayın tüm hikayesini (Context) çekmenizi sağlar. JSON formatındaki bu temiz veri, analiz hızını 10 kat artırır.
+        Eski moda cihazlardan syslog alıyoruz, peki ya modern bulut uygulamalarımız? <strong>API tabanlı log toplama</strong>, Office 365, AWS veya Salesforce gibi sistemlerden sadece "bir mesaj" değil, o olayın tüm hikayesini (Context) çekmenizi sağlar. JSON formatındaki bu temiz veri, analizi belirgin şekilde hızlandırır.
       </p>
 
       <h3>API Loglamanın 3 Güçlü Yanı</h3>
@@ -288,9 +258,6 @@ export const trendsOthersArticles = {
     description: "Dashboardların dönen halkasından sıkıldınız mı? SIEM neden yavaş çalışıyor sorusuna 5 teknik çözüm ve optimizasyon yolları.",
     content: `
       <h2>Performans Krizi: SIEM Neden Yavaş Çalışıyor? İşte Gerçek Nedenler</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Bir dashboard açılana kadar kahve alıp geliyorsanız, o SIEM projesi ölü doğmuştur. <strong>SIEM neden yavaş çalışıyor?</strong> sorusunun cevabı genellikle yanlış kurgulanmış veritabanı mimarisi veya disk I/O yetersizliğidir. Log verisi büyüdükçe yavaşlamayan bir sistem seçmediyseniz, sorunlarınız her gün katlanacaktır.
       </p>
@@ -318,9 +285,6 @@ export const trendsOthersArticles = {
     description: "Saldırgan logları silebilir ama sistemi silemez mi? Log kaybı nasıl önlenir? Buffer yönetimi ve yedekli loglama stratejileri.",
     content: `
       <h2>Kanıtları Korumak: Log Kaybı Nasıl Önlenir ve Önemi?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>
         Bir siber saldırıdan sonra yapılacak adli analiz (Forensics) için en önemli şey log verisidir. <strong>Log kaybı nasıl önlenir?</strong> sorusu, felaket anında saldırganın kimliğini belirleyip belirleyemeyeceğinizi seçer. Log gelmiyorsa, siber güvenlikte "körsünüz" demektir.
       </p>
@@ -350,9 +314,6 @@ export const trendsOthersArticles = {
     description: "Diskinizde yer kalmadı mı? Hangi loglar mutlaka tutulmalı? Stratejik log toplama checklist'i ve maliyet tasarrufu yolları.",
     content: `
       <h2>Akıllı Filtreleme: Hangi Loglar Mutlaka Tutulmalı? Öncelik Sıralaması</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Dünyadaki tüm dijital ayak izlerini toplamanız imkansızdır. <strong>Hangi loglar mutlaka tutulmalı?</strong> sorusuna verilen cevap, sizin siber dayanıklılığınızı belirler. Çöp veri (noise) toplamak, gerçek bir alarmı (signal) görmenizi engeller.
       </p>
@@ -381,9 +342,6 @@ export const trendsOthersArticles = {
     description: "Disk bütçeniz tükendi mi? Log veritabanı şişmesi çözümü, veri sıkıştırma teknikleri ve arşivleme otomasyonu rehberi.",
     content: `
       <h2>Veritabanı Sağlığı: Log Veritabanı Şişmesi Çözümü ve Alan Tasarrufu</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Log verisi bir kartopu gibi büyür ve bir gün sisteminizi kilitler. <strong>Log veritabanı şişmesi çözümü</strong> araması yapanlar için en pratik yol, veri sıkıştırma (Compression) ve etkili bir purgalama (temizlik) politikası uygulamaktır. Yer kaplayan her gereksiz log, bir siber güvenlik bütçesi hırsızıdır.
       </p>
@@ -407,9 +365,6 @@ export const trendsOthersArticles = {
     description: "EPS limitlerinizi verimli kullanın: SIEM EPS değerini nasıl düşürürüm? Gereksiz gürültüyü ezip gerçek alarmlara odaklanma yolları.",
     content: `
       <h2>Maliyet Optimizasyonu: SIEM EPS Değerini Nasıl Düşürürüm? Rehberi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>
         Global SIEM üreticileri saniye başına olay (EPS) sayısına göre fatura keser. Peki bu faturayı ödemeye gerçekten mecbur musunuz? <strong>SIEM EPS değerini nasıl düşürürüm?</strong> sorusu, aslında "Gereksiz logları nasıl elerim?" sorusudur. Akıllı bir filtreleme ile faturanızı %50 düşürebilirsiniz.
       </p>
@@ -437,9 +392,6 @@ export const trendsOthersArticles = {
     description: "Açık kaynak dünyasının en iyi üyeleri. Ücretsiz SIEM yazılımları nelerdir? Wazuh, ELK ve Graylog karşılaştırmalı analizi.",
     content: `
       <h2>Açık Kaynak Rehberi: Ücretsiz SIEM Yazılımları Nelerdir?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>
         Siber güvenliğe yeni başlayan bir KOBİ veya meraklı bir uzmansanız, <strong>ücretsiz SIEM yazılımları nelerdir?</strong> sorusu ilk adımınızdır. Topluluk desteğiyle büyüyen bu araçlar, profesyonel bir SIEM'in temellerini hiçbir ücret ödemeden öğrenmenizi sağlar.
       </p>
@@ -467,9 +419,6 @@ export const trendsOthersArticles = {
     description: "KVKK ve 5651 kapsamında log tutma süreleri. Logları kaç yıl saklamalıyız? Dijital arşivleme kuralları ve cezai yaptırımlar rehberi.",
     content: `
       <h2>Yasal Uyumluluk: Logları Kaç Yıl Saklamalıyız? Süreler ve Cezalar</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>
         Denetim anında "Loglarımız silinmiş" demek, yasal olarak ağır yaptırımlarla karşılaşmanıza neden olur. <strong>Logları kaç yıl saklamalıyız?</strong> sorusunun cevabı siber güvenlikten çok, hukuk biriminizin ilgi alanındadır. Türkiye'de bu süreler net çizgilerle belirlenmiştir.
       </p>
@@ -498,9 +447,6 @@ export const trendsOthersArticles = {
     description: "Microsoft IIS web sunucusu izlemede hayati sorun giderme rehberi. IIS logları neden SIEM'e düşmüyor? Sık yaşanan 5 teknik hata.",
     content: `
       <h2>Hızlı Çözüm: IIS Logları Neden SIEM'e Düşmüyor? Problem Analizi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
       <p>
         Web sitelerinize yapılan saldırıları göremiyor musunuz? <strong>IIS logları neden SIEM'e düşmüyor?</strong> problemi genellikle bir konfigürasyon hatası değil, Windows'un log dosyası kilit sisteminden kaynaklanır. Hackerlar web sunucunuza sızarken sizin logları izleyemiyor olmanız büyük bir felakettir.
       </p>
@@ -528,9 +474,6 @@ export const trendsOthersArticles = {
     description: "Uzak şubelerden log toplarken internetinizi yormayın. Log toplarken bant genişliği kullanımı nasıl azaltılır? Optimizasyon teknikleri rehberi.",
     content: `
       <h2>Verimli Veri Akışı: Log Toplarken Bant Genişliği Kullanımı ve Çözümler</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>
         Yüzlerce şubeden merkeze log akıtırken ana hattın (uplink) sature olması işlerinizi durdurabilir. <strong>Log toplarken bant genişliği kullanımı</strong> yönetimi, siber güvenlikte "Ağ Dostu" bir yaklaşım gerektirir. Veriyi sıkıştırmadan göndermek, otobanda boş kamyon sürmek gibidir.
       </p>
@@ -558,9 +501,6 @@ export const trendsOthersArticles = {
     description: "SIEM projeniz neden başarısız olur? SIEM kurulumunda dikkat edilmesi gerekenler ve siber güvenlik yöneticileri için stratejik planlama.",
     content: `
       <h2>Yatırımınızı Koruyun: SIEM Kurulumunda Dikkat Edilmesi Gerekenler Rehberi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>
         Birçok SIEM projesi, kurulumdan 6 ay sonra "anlamsız alarmlar ürettiği" gerekçesiyle terk edilir. <strong>SIEM kurulumunda dikkat edilmesi gerekenler</strong> listesinin başında teknik özellikler değil, "Kullanım Amacı" gelmelidir. Neyi, neden izlediğinizi bilmeden kurulan her sistem çöptür.
       </p>
@@ -589,9 +529,6 @@ export const trendsOthersArticles = {
     description: "Hacker avına çıkmadan önce bu araçları kurun. Siber güvenlik uzmanı log yönetimi araçları, analiz yazılımları ve terminal komutları listesi.",
     content: `
       <h2>Usta İşi Savunma: Siber Güvenlik Uzmanı Log Yönetimi Araçları Listesi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>
         Sadece bir SIEM kullanarak uzman olunmaz; bazen ham logun içine girmek, bir hex editörle veriyi incelemek gerekebilir. <strong>Siber güvenlik uzmanı log yönetimi araçları</strong>, bir analistin yeteneklerini sınırsız hale getiren yardımcı güçlerdir.
       </p>
@@ -617,9 +554,6 @@ export const trendsOthersArticles = {
     description: "Sektörün en yeni oyuncuları ve devleri karşı karşıya. En iyi log analiz araçları 2026 raporu ve kullanıcı deneyimi incelemeleri.",
     content: `
       <h2>Pazar Analizi: En İyi Log Analiz Araçları 2026 ve Trendler</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>
         Eski hantal sistemlerin yerini yapay zeka ve yüksek hız alan modern çözümler alıyor. <strong>En iyi log analiz araçları 2026</strong> listesinde, sadece veri toplayanlar değil, veriye "akıl" katanlar ön plana çıkıyor. Kurumlar artık statik dashboardlar yerine yaşayan, aktif savunma yapan sistemler istiyor.
       </p>
@@ -647,9 +581,6 @@ export const trendsOthersArticles = {
     description: "Network trafiğinizde neler olup bittiğini gerçekten biliyor musunuz? Ağ trafiği izleme ve kayıt altına alma teknikleri ile tam güvenlik.",
     content: `
       <h2>Network Görünürlüğü: Ağ Trafiği İzleme ve Kayıt Altına Alma Analizi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>
         Sistem logları manipüle edilebilir, ama ağ trafiği yalan söylemez. <strong>Ağ trafiği izleme ve kayıt altına alma</strong>, siber saldırganın ağdaki hareketlerini (Lateral Movement) ve veri sızdırma (Exfiltration) girişimlerini saniyeler içinde deşifre eder. Görmediğiniz şeyi koruyamazsınız.
       </p>
@@ -673,9 +604,6 @@ export const trendsOthersArticles = {
     description: "Bilişim deneticilerinin en çok sorduğu sorular ve cevapları. Bilişim sistemleri denetimi loglama maddeleri ve uyumluluk rehberi.",
     content: `
       <h2>Standartlara Uyum: Bilişim Sistemleri Denetimi Loglama ve Raporlama</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>
         İster finans kuruluşu olun ister üretim tesisi, bir gün bilişim denetçisi kapınızı çalacaktır. <strong>Bilişim sistemleri denetimi loglama</strong> aşaması, kurumun kurallara ne kadar uyduğunun dijital ispatıdır. Eğer loglarınız güvenilir değilse, tüm denetimden "başarısız" çıkabilirsiniz.
       </p>
@@ -699,9 +627,6 @@ export const trendsOthersArticles = {
     description: "Kuantum sonrası siber savunma ve otonom SOC merkezleri. Geleceğin SIEM teknolojileri ve yapay zeka tabanlı öngörü rehberi.",
     content: `
       <h2>Geleceği İnşa Etmek: Geleceğin SIEM Teknolojileri ve UEBA Vizyonu</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>
         Siber saldırılar ışık hızında gerçekleşiyor, hantal yazılımların artık hükmü kalmadı. <strong>Geleceğin SIEM teknolojileri</strong>, sadece log saklamayacak; otonom birer siber asker gibi tehditlere karşı kendi kendine savaşacak. UEBA (Kullanıcı Davranış Analizi) bu geleceğin kalbinde yer alıyor.
       </p>

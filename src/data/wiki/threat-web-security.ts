@@ -4,9 +4,6 @@ export const threatWebSecurityArticles = {
     description: "Bilgisayarınızda casus yazılım (spyware, keylogger, RAT) olup olmadığını anlamanın 10 belirtisi, Görev Yöneticisi kontrolü ve temizleme adımları.",
     content: `
       <h2>Casus Yazılım İzlerini Sürmek: Görünmez Düşmanı Yakalayın</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Casus yazılımlar (Spyware, Keylogger ve RAT), kendilerini gizlemek üzerine tasarlanmıştır. Ancak ne kadar gizlenirlerse gizlensinler, işletim sisteminde, Görev Yöneticisi'nde ve ağ trafiğinde mutlaka somut izler bırakırlar. Kameranızın kendi kendine açılması, fanın boşta yüksek devirde çalışması veya tarayıcının beklenmedik sayfalara yönlenmesi kritik uyarı işaretleridir.</p>
       
       <h3>Bilgisayarda Casus Yazılım Olduğunu Gösteren 10 Net Belirti</h3>
@@ -35,9 +32,6 @@ export const threatWebSecurityArticles = {
     description: "Mail hesaplarınıza yabancı bir IP mi girdi? İş e-postası ihlallerini (BEC) saptama ve önleme.",
     content: `
       <h2>E-posta Güvenliği: Siber Hırsızın Mail Kutunuzda Olduğunu Saptayın</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Şirket maillerinin hacklenmesi (Business Email Compromise - BEC), en pahalı siber saldırı türüdür. Saldırgan mail kutunuza girdiğinde şifreyi değiştirmez; bunun yerine bekler, yazışmalarınızı okur ve tam para transferi (fatura) anında sahte bir IBAN gönderir.</p>
       
       <h3>Saldırı Belirtileri</h3>
@@ -59,9 +53,6 @@ export const threatWebSecurityArticles = {
     description: "Hangi IP'lerden saldırı alıyorsunuz? Saldırgan IP'leri otomatik engelleme ve karantina stratejileri.",
     content: `
       <h2>Brute Force İle Mücadele: Kaleyi Savunun</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Brute Force, bir saldırganın "şifreyi kırmak" için binlerce kelimeyi saniyeler içinde denemesi işlemidir. Bu saldırılar sisteminizi sadece güvenlik açısından değil, aynı zamanda aşırı yük (CPU/RAM tüketimi) nedeniyle de tehlikeye atar.</p>
       
       <h3>Savunma Adımları</h3>
@@ -79,9 +70,6 @@ export const threatWebSecurityArticles = {
     description: ".encrypted, .locked, .wannacry ve diğer yaygın fidye uzantıları takibi. Veri kurtarma stratejileri.",
     content: `
       <h2>Fidye Yazılımı Sözlüğü: Uzantıları Tanıyın</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Sunucunuzda aniden dosya isimlerinin sonuna <code>.wannacry</code>, <code>.ryuk</code> veya <code>.locked</code> gibi uzantılar eklendiğini görüyorsanız, çok kritik bir durum içindesiniz demektir. Ransomware (Fidye Yazılımı), verilerinizi şifreleyerek sizden para (Bitcoin) talep eden bir virüstür.</p>
       
       <h3>En Tehlikeli Uzantılar (2026 Listesi)</h3>
@@ -99,9 +87,6 @@ export const threatWebSecurityArticles = {
     description: "Fatura süsü verilmiş zararlı yazılımlardan personeli koruma, sandbox kullanımı ve siber analiz.",
     content: `
       <h2>E-posta Analizi: "Fatura.pdf.exe" Tuzağına Düşmeyin</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Bir sabah gelen "Ödenmemiş Faturanız" konulu e-postadaki eke tıklamak, tüm şirketin hacklenmesine neden olabilir. Modern zararlı yazılımlar genellikle e-posta ekleri üzerinden bulaşır. Peki bir eki açmadan önce güvenli olup olmadığını nasıl anlarsınız?</p>
       
       <h3>Analiz Listesi</h3>
@@ -123,9 +108,6 @@ export const threatWebSecurityArticles = {
     description: "Web sunucu loglarından saldırganın amacını belirleme, SQL Injection ve XSS saldırılarına karşı ilk yardım.",
     content: `
       <h2>Web Güvenliği: Kırmızı Alarm Anında Müdahale</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Web sitenizin ana sayfası mı değişti? Yoksa arka planda "Database Error"lar mı havada uçuşuyor? Web siteleri, dünyaya açılan pencerelerdir ve her an otomatik botların saldırısı altındadır. Bir saldırıyı durdurmak için önce tipini bilmelisiniz.</p>
       
       <h3>Adım Adım Kurtarma</h3>
@@ -143,9 +125,6 @@ export const threatWebSecurityArticles = {
     description: "Zombi bilgisayarların kontrol merkezleriyle (C&C) iletişimini kesme ve ağ temizleme teknikleri.",
     content: `
       <h2>Ağdaki Zombiler: Botnet Tehlikesi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Botnet, bir saldırganın binlerce bilgisayarı (belki sizinkini de!) köleleştirerek başka bir yere saldırtmasıdır. Bilgisayarınız normalden daha yavaş çalışıyorsa ve ağ trafiğinde sürekli "beklenmedik" yerlere bağlanmaya çalışıyorsa, bir 'Botnet' parçası olmuş olabilirsiniz.</p>
       
       <h3>Nasıl Tespit Edilir?</h3>
@@ -159,9 +138,6 @@ export const threatWebSecurityArticles = {
     description: "Sahte giriş sayfalarını personelinize nasıl öğretirsiniz? Sosyal mühendislik savunma stratejileri.",
     content: `
       <h2>Oltalama: En Büyük Siber Tuzak</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
       <p>En gelişmiş siber güvenlik sistemleri bile tek bir hatayla (bir kullanıcının sahte bir sayfaya şifresini girmesiyle) bypass edilebilir. Phishing (Oltalama), teknik bir açık yerine "insan psikolojisini" hedef alır.</p>
       
       <h3>Korunma Yollar</h3>
@@ -183,15 +159,12 @@ export const threatWebSecurityArticles = {
     description: "Hizmet kesintisini en aza indirme, trafik analizi ve servis sağlayıcı (ISP) koordinasyonu.",
     content: `
       <h2>DDoS Reaksiyonu: Panik Yapmayın, Verilere Güvenin</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>İnternet hattınızın %100 dolması ve sistemlerin erişilemez olması BT dünyasının en stresli anlarından biridir. Panik yapıp kabloları çekmek yerine bu 3 adımı izleyin:</p>
       
       <ol class="list-decimal pl-6 space-y-2 mb-6">
         <li><strong>Trafiğin Tipini Belirleyin:</strong> Saldırı Katman 3 mü (Genel yük) yoksa Katman 7 mi (Uygulamaya özel sorgu)? ACKLOG ekranından bunu saniyeler içinde görebilirsiniz.</li>
         <li><strong>ISP İle İletişime Geçin:</strong> Servis sağlayıcınızdan "Clean Pipe" veya "Blackhole" hizmetini aktif etmesini isteyin.</li>
-        <li><strong>Coğrafi IP Bloklama:</strong> Saldırı %90 yurt dışı kaynaklıdır. Yurt dışı trafiğini geçici olarak kesmek hayat kurtarır.</li>
+        <li><strong>Coğrafi IP Bloklama:</strong> Saldırı trafiği çoğu zaman yurt dışı kaynaklıdır. Hizmetinizin yalnızca yurt içine açık olması yeterliyse yurt dışı trafiğini geçici olarak kesmek yükü hızla azaltır.</li>
       </ol>
 
       <p><strong>Neden SIEM?</strong> Saldırının ne zaman başladığını ve hangi IP'lerden geldiğini manuel raporlamak imkansızdır. ACKLOG SIEM, saldırı anında size "DDoS Başladı!" uyarısı gönderir ve tüm trafiği görselleştirerek yöneticilerinize sunacağınız siber raporu otomatik hazırlar. ACKLOG ile saldırıyı profesyonelce yönetin.</p>
@@ -206,9 +179,6 @@ export const threatWebSecurityArticles = {
     description: "Siber güvenlikte IP itibar sorgulama sistemi (IP Reputation) ve otomatik veritabanı kullanımı.",
     content: `
       <h2>IP İtibarı: Kimin Kapınıza Dayandığını Bilin</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>İnternetten gelen her bağlantı isteği aynı değildir. Bazı IP'ler yıllardır "spam" veya "saldırı" amacıyla kullanılmaktadır. Bu listenin tutulduğu sistemlere 'Abuse Database' denir.</p>
       
       <h3>Nerede Sorgulanır?</h3>
@@ -222,9 +192,6 @@ export const threatWebSecurityArticles = {
     description: "Kimler siteyi yönetiyor? Adli kayıt tutma, WordPress/Joomla panel güvenliği ve izleme.",
     content: `
       <h2>Web Yönetim Denetimi: Admin Paneli Güvenliği</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>E-ticaret sitinizin veya kurumsal sayfanızın <code>/admin</code> paneline bir başkası girerse, tüm müşteri verileriniz çalınabilir. Sadece şifre yetmez, bu panele kimlerin girdiğini yasal olarak saklamanız şarttır.</p>
       
       <h3>Takip Yöntemleri</h3>
@@ -246,9 +213,6 @@ export const threatWebSecurityArticles = {
     description: "API'leri siber korsanlara karşı nasıl zırhlarsınız? OWASP API Security Top 10 ve izleme.",
     content: `
       <h2>API Security: Görünmez Kapıları Koruyun</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Modern yazılımlar API'ler üzerinden konuşur. Çoğu zaman mobil uygulamalar veya web frontendleri arka plandaki API'lere güvenir ancak bu API'ler doğrudan internete açıktır ve doğru korunmazsa "Veri Sızıntısı"nın ana kaynağı olurlar.</p>
       
       <h3>Analiz Araçları ve Yöntemler</h3>
@@ -266,9 +230,6 @@ export const threatWebSecurityArticles = {
     description: "En yaygın 10 yazılım zafiyeti, SQL Injection, Broken Access Control ve SIEM koruması.",
     content: `
       <h2>OWASP Top 10: Yazılımcının Güvenlik Pusulası</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>OWASP (Open Web Application Security Project), dünyadaki web güvenliği standartlarını belirleyen bir topluluktur. Her birkaç yılda bir "Dünyayı en çok tehdit eden 10 açık" listesini yayınlar. Bir yazılımcı veya BT yöneticisi için bu liste bir zorunluluktur.</p>
       
       <h3>Kritik Maddeler</h3>
@@ -290,9 +251,6 @@ export const threatWebSecurityArticles = {
     description: "Veritabanına sızma girişimlerini durdurma yöntemleri, Parameterized Queries ve WAF/SIEM kullanım.",
     content: `
       <h2>Veritabanı Savunması: SQL Injection'u Durdurun</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>SQL Injection (SQLi), bir saldırganın web sitesindeki giriş kutularına özel komutlar yazarak veritabanınızdan tüm verileri (müşteriler, şifreler vb.) çekebilmesi saldırısıdır. Yıllardır bilinmesine rağmen hala en yaygın açıkların başındadır.</p>
       
       <h3>Teknik Çözüm Yolları</h3>
@@ -310,10 +268,7 @@ export const threatWebSecurityArticles = {
     description: "Spam, veri kazıma (scraping) ve brute-force botlarını ayırt etme ve durdurma yöntemleri.",
     content: `
       <h2>Bot Yönetimi: İnsan mı Makine mi?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
-      <p>İnternet trafiğinin %40'ından fazlası botlar tarafından oluşturulur. Bazıları iyidir (Google Bot), ancak çoğu kötüdür (Veri kazıyıcılar, şifre deneme botları). Sitenizin yavaşlamasını ve verilerinizin çalınmasını önlemek için botları yönetmelisiniz.</p>
+      <p>İnternet trafiğinin büyük bir kısmı botlardan gelir. Bazıları iyidir (Google Bot), ancak çoğu kötüdür (Veri kazıyıcılar, şifre deneme botları). Sitenizin yavaşlamasını ve verilerinizin çalınmasını önlemek için botları yönetmelisiniz.</p>
       
       <h3>Bot Engelleme Yöntemleri</h3>
       <ul class="list-disc pl-6 space-y-2 mb-6 text-muted-foreground">
@@ -334,9 +289,6 @@ export const threatWebSecurityArticles = {
     description: "Saldırgan logları silebilir mi? Dijital delil güvenliği, hashleme ve 5651 yasal uyumu.",
     content: `
       <h2>Dijital Delil Güvenliği: Loglar Silinirse Ne Olur?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Bir saldırgan sunucuya girdiğinde ilk yapacağı şey, arkasında iz bırakmamak için <code>Windows Security Log</code> veya <code>/var/log/auth.log</code> dosyalarını silmektir. Eğer loglarınız sadece sunucuda duruyorsa, mahkemede sunabileceğiniz hiçbir deliliniz kalmaz.</p>
       
       <h3>Değişmezlik (Immutability) Nasıl Sağlanır?</h3>
@@ -358,9 +310,6 @@ export const threatWebSecurityArticles = {
     description: "Error logların merkezi takibi ile sistem sağlığını koruma, developer işbirliği ve hata tespiti.",
     content: `
       <h2>Merkezi Hata Yönetimi: Yazılımınızı Sağlıklı Tutun</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Kendi yazdığınız veya kullandığınız kurumsal yazılımlar hata (Bug/Exception) verdiğinde, bu hataların sunucu içindeki dosyalarda kalması BT ekibinin haberdar olmasını geciktirir. "Sunucu çöktü" dendiğinde nedenini bulmak için 10 farklı sunucunun loglarını gezmek bir devirdir.</p>
       
       <h3>Merkezi Loglamanın 3 Faydası</h3>
@@ -378,9 +327,6 @@ export const threatWebSecurityArticles = {
     description: "Kullanıcıların 'Bağlantınız Güvenli Değil' hatası almasını önleyin, SSL/TLS güvenliğini yönetin.",
     content: `
       <h2>SSL Sertifika Takibi: Prestijinizi Koruyun</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Unutulan bir SSL sertifikası süresi, web sitenize giren müşterilerin karşısına "Bu bağlantı güvenli değil" uyarısının çıkmasına neden olur. Bu durum hem marka itibarınızı hem de SEO skorunuzu saniyeler içinde yerle bir eder.</p>
       
       <h3>Takip Yöntemleri</h3>
@@ -394,9 +340,6 @@ export const threatWebSecurityArticles = {
     description: "Statik ve dinamik kod analizi (SAST/DAST) yöntemleri, güvenli yazılım geliştirme döngüsü.",
     content: `
       <h2>Güvenli Yazılım Geliştirme (SDLC)</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Hacklenen sistemlerin çoğu, yazılım kodundaki basit bir mantık hatasından (Logic bug) dolayı sızdırılır. Yazılım yayına çıkmadan önce güvenlik testlerinden geçmelidir.</p>
       
       <h3>Analiz Türleri</h3>
@@ -414,9 +357,6 @@ export const threatWebSecurityArticles = {
     description: "Katman 7 saldırılarına karşı en iyi koruma araçları maliyeti, WAF vs SIEM karşılaştırması.",
     content: `
       <h2>WAF: Web Sitenizin Zırhı</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Klasik firewalllar sadece port seviyesinde koruma sağlar (Örn: 80-443 açık). Ancak WAF (Web Application Firewall), bu porttan geçen HTTP paketinin içeriğine bakar. SQL Injection veya Cross-Site Scripting (XSS) saldırılarını ancak bir WAF ile durdurabilirsiniz.</p>
       
       <h3>WAF Seçerken Dikkat Edilmesi Gerekenler</h3>

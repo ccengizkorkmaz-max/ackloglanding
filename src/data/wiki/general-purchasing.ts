@@ -4,9 +4,6 @@ export const generalPurchasingArticles = {
     description: "Hangi SIEM sizin için doğru? En iyi SIEM çözümleri 2026 listesi: ACKLOG, Splunk, IBM QRadar ve Logsign karşılaştırmalı analizi.",
     content: `
       <h2>Pazar Rehberi: En İyi SIEM Çözümleri 2026 Karşılaştırması</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>
         Bütçenizi doğru yönetmek için siber güvenlik pazarındaki devleri tanımanız gerekir. <strong>En iyi SIEM çözümleri 2026</strong> araştırmalarında, hantal sistemlerin yerini otonom ve bulut uyumlu yerli çözümlerin aldığını görüyoruz. Splunk'ın derinliği mi, ACKLOG'un hızı mı? Karar sizin.
       </p>
@@ -34,9 +31,6 @@ export const generalPurchasingArticles = {
     description: "Bir saldırı anında sigorta şirketi ödeme yapacak mı? Siber güvenlik sigortası loglama şartları ve poliçe uyumluluk rehberi.",
     content: `
       <h2>Poliçenizi Güvenceye Alın: Siber Güvenlik Sigortası Loglama Şartları Analizi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>
         Siber güvenlik sigortası yaptırmak sadece başlangıçtır. Bir olay (incident) anında "Biz saldırıyı tespit edemedik çünkü loglar tutulmamış" derseniz, tazminat hakkınızı kaybedersiniz. <strong>Siber güvenlik sigortası loglama şartları</strong>, poliçenizin en kritik maddelerini oluşturur.
       </p>
@@ -64,9 +58,6 @@ export const generalPurchasingArticles = {
     description: "Hangi sunucu, hangi disk? Log yönetimi için donanım tavsiyeleri: CPU, RAM ve NVMe SSD seçiminde dikkat edilmesi gerekenler.",
     content: `
       <h2>Performans Mimari: Log Yönetimi İçin Donanım Tavsiyeleri ve Hesaplamalar</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Yazılım motorunuz harika olabilir ama altındaki "motor" (Donanım) zayıfsa sisteminiz teklecektir. <strong>Log yönetimi için donanım tavsiyeleri</strong>, özellikle saniyede binlerce logun işlendiği (EPS) yapılarda hayati önem taşır. Yanlış disk seçimi, SIEM projenizi çöp edebilir.
       </p>
@@ -94,9 +85,6 @@ export const generalPurchasingArticles = {
     description: "Milyonluk yatırımları boşa harcamayın. SIEM satın alma rehberi: Gizli maliyetler, lisanslama modelleri ve teknik destek kriterleri.",
     content: `
       <h2>Stratejik Yatırım: Profesyonel SIEM Satın Alma Rehberi ve İpuçları</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>
         SIEM satın almak, sadece bir kutu yazılım almak değildir; bu bir siber güvenlik partneri seçmektir. <strong>SIEM satın alma rehberi</strong> araştırmalarınızda göreceksiniz ki, en pahalı ürün her zaman en iyisi değildir. Önemli olan sizin ihtiyaçlarınıza ve Türkiye'deki yasalara ne kadar uyum sağladığıdır.
       </p>
@@ -126,9 +114,6 @@ export const generalPurchasingArticles = {
     description: "Döviz kurları karşısında siber güvenlik bütçenizi koruyun. Yerli SIEM mi, global SIEM mi? performans ve maliyet analizi.",
     content: `
       <h2>Karar Vakti: Yerli SIEM mi, Global SIEM mi? Avantajlar ve Dezavantajlar</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         "Global marka olsun içimiz rahat etsin" mantığı, saniyede 10.000 loga çıktığınızda bütçenizi tüketebilir. <strong>Yerli SIEM mi, global SIEM mi?</strong> tartışmasında asıl konu sadece marka değil, "Türkiye vizyonudur". Global markaların <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> imzalama için ek cihaz istemesi, maliyeti 2 katına çıkarır.
       </p>
@@ -156,9 +141,6 @@ export const generalPurchasingArticles = {
     description: "Siber güvenliği sağlarken çalışan haklarını çiğnemeyin. Log toplama ve analizinde gizlilik politikaları ve veri maskeleme rehberi.",
     content: `
       <h2>Hukuki Denge: Log Toplama ve Analizinde Gizlilik Politikaları Neden Önemli?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Görüntüleme yetkisi olan bir sistem analisti, tüm personelin özel mesajlarını veya dosyalarını görebiliyor mu? <strong>Log toplama ve analizinde gizlilik politikaları</strong>, bir kurumun IT disiplinini gösterir. KVKK kapsamında "gereğinden fazla veri toplamak" ciddi bir suçtur.
       </p>
@@ -186,9 +168,6 @@ export const generalPurchasingArticles = {
     description: "IT denetimine hazır mısınız? BT altyapı denetimi ve loglama standartları, denetimden başarıyla geçme yolları ve raporlama tüyoları.",
     content: `
       <h2>Denetimden Tam Not: BT Altyapı Denetimi ve Loglama Stratejileri</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Denetçiler kapıyı çaldığında ilk sordukları şey: "Geçen ayki admin girişlerini ispatlayabilir misiniz?" olur. <strong>BT altyapı denetimi ve loglama</strong>, kurumun şeffaflık dökümanıdır. Eksik log, denetim raporunda "Kritik Bulgusal Hata" olarak yer alır.
       </p>
@@ -217,9 +196,6 @@ export const generalPurchasingArticles = {
     description: "Hibrit çalışma döneminde görünürlüğü kaybetmeyin. Uzaktan çalışma güvenliği log izleme, VPN analizi ve evden çalışma riskleri.",
     content: `
       <h2>Sınırları Olmayan Güvenlik: Uzaktan Çalışma Güvenliği Log İzleme Rehberi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>
         Şirket laptopları ofis dışına çıktığında "Kör Nokta" artar. <strong>Uzaktan çalışma güvenliği log izleme</strong>, personelin evdeki korunmasız ağından gelen tehditleri yakalamanın tek yoludur. VPN logları tek başına yeterli değildir; cihazın içindeki hareketleri de görmelisiniz.
       </p>
@@ -243,9 +219,6 @@ export const generalPurchasingArticles = {
     description: "Hassas dosyalar, müşteri verileri ve planlar... Veri sızıntısı tespiti (DLP) logları ile sızıntıyı saniyesinde durdurma yolları.",
     content: `
       <h2>Sessiz Tehlikeyi Durdurun: Veri Sızıntısı Tespiti (DLP) Logları Analizi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Bir hacker için altın madeni, sizin verilerinizdir. Bir personelin USB'ye dosya kopyalaması veya Cloud'a veri yüklemesi siber güvenliğin en zayıf halkasıdır. <strong>Veri sızıntısı tespiti (DLP) logları</strong>, bu gizli hareketleri gün yüzüne çıkaran dijital tanıklardır.
       </p>
@@ -275,9 +248,6 @@ export const generalPurchasingArticles = {
     description: "Yapay zeka SOC analistlerinin yerine mi geçiyor? SIEM operasyonunda yapay zeka kullanımı, triyaj ve akıllı alarm yönetimi.",
     content: `
       <h2>Akıllı Savunma: SIEM Operasyonunda Yapay Zeka Kullanımı ve Verimlilik</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
       <p>
         İnsan beyni, saniyede akan milyonlarca logu analiz etmek için tasarlanmamıştır. <strong>SIEM operasyonunda yapay zeka kullanımı</strong>, bu devasa verinin içinde "Samanlıkta iğne arama" işini bir yapay zeka ajanına devreder. Analistler sadece yapay zekanın "doğruladığı" gerçek tehditlerle ilgilenir.
       </p>
@@ -305,14 +275,11 @@ export const generalPurchasingArticles = {
     description: "Kariyer rehberi: Siber güvenlik uzmanı maaşları ve SIEM uzmanlığının maaş skalasındaki belirleyici rolü.",
     content: `
       <h2>Geleceğin Kariyeri: Siber Güvenlik Uzmanı Maaşları ve Gerekli Yetkinlikler</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>
         Sektördeki en büyük açık yetkin personeldir. <strong>Siber güvenlik uzmanı maaşları</strong> incelendiğinde, sadece yazılım kullananların değil, o yazılımın (SIEM) içindeki veriyi yorumlayan "Avcıların" (Hunters) zirvede olduğunu görüyoruz. Log yönetimi bilmek, siber güvenliğin "okuma-yazmasıdır".
       </p>
 
-      <h3>Maaşınızı %50 Artıracak 3 Teknik Beceri</h3>
+      <h3>Maaşınızı Artıracak 3 Teknik Beceri</h3>
       <ul class="list-disc pl-6 space-y-2 mb-6 text-muted-foreground">
         <li>Gelişmiş <strong>Log Correlation</strong> (Korelasyon) kuralı yazma yeteneği.</li>
         <li><strong><a href="/wiki/threat-hunting-nedir" class="text-blue-400 hover:underline font-bold">Threat Hunting</a></strong> (Tehdit Avcılığı) metodolojilerine hakimiyet.</li>
@@ -335,9 +302,6 @@ export const generalPurchasingArticles = {
     description: "Türkiye siber güvenlik pazarı 2026 beklentileri, yeni regülasyonlar ve yerli SIEM yazılımlarının siber vatan savunmasındaki yeri.",
     content: `
       <h2>Ulusal Güvenlik: Türkiye Siber Güvenlik Pazarı 2026 Raporu</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>
         Siber vatan savunması artık bir slogandan ibaret değil. <strong>Türkiye siber güvenlik pazarı 2026</strong> öngörüleri, devletin kritik altyapılarda "Yerli SIEM zorunluluğu" getireceğini işaret ediyor. Bu durum, kurumların hem güvenliğini hem de bağımsızlığını garanti altına alacak.
       </p>
@@ -365,9 +329,6 @@ export const generalPurchasingArticles = {
     description: "Milyonluk yatırımlar neden çöpe gidiyor? Log yönetimi yazılımı seçerken yapılan 5 hata ve IT yöneticileri için uyarılar.",
     content: `
       <h2>Pişman Olmayın: Log Yönetimi Yazılımı Seçerken Yapılan 5 Hata ve Çözümler</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         "En büyük marka en iyisidir" yanılgısı, birçok siber güvenlik projesinin sonu oldu. <strong>Log yönetimi yazılımı seçerken yapılan 5 hata</strong> listesini bilmek, kurumunuzu hem finansal hem de prestij kaybından kurtaracaktır. Siber güvenlik bir ürün değil, bir süreçtir.
       </p>
@@ -397,9 +358,6 @@ export const generalPurchasingArticles = {
     description: "Karmaşık altyapılar için hibrit bulut log yönetimi stratejileri. Dağınık veriyi merkezi bir SIEM'de nasıl toplarsınız?",
     content: `
       <h2>Merkezi Görünürlük: Hibrit Bulut Log Yönetimi Stratejileri ve Uygulama</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>
         Şirketinizin ayak izi hem bulutta hem de ofisinizde olabilir. <strong>Hibrit bulut log yönetimi stratejileri</strong>, bu iki farklı dünyadan gelen veriyi "normalize" ederek tek bir siber dilde konuşmanızı sağlar. Bulutun hızıyla yerelin kontrolü bir arada.
       </p>
@@ -423,9 +381,6 @@ export const generalPurchasingArticles = {
     description: "Doğru araca yatırım yapın. SIEM ile ağ trafiği izleme farkı nedir? Siber güvenlik mimarisinde her iki aracın doğru konumlandırılması rehberi.",
     content: `
       <h2>Temel Karşılaştırma: SIEM ile Ağ Trafiği İzleme Farkı Analizi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>
         "SIEM'imiz var, neden ağ trafiğini izleyelim?" sorusu en yaygın yanılgılardan biridir. <strong>SIEM ile ağ trafiği izleme farkı</strong>, birinin sistemlerin "beyanını" (Log), diğerinin ise sitemlerin "aksiyonunu" (Packet) izlemesidir. Tam güvenlik için ikisi de şarttır.
       </p>
@@ -450,9 +405,6 @@ export const generalPurchasingArticles = {
     description: "Olay anını kanıtlayamazsanız mahkemeyi kaybedersiniz. Log yönetiminde zaman damgası neden kritik? TÜBİTAK Zaman Damgası uyumu.",
     content: `
       <h2>Hukuki Otorite: Log Yönetiminde Zaman Damgası Neden Kritik? Sırrı</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>
         Bir siber saldırı mahkemeye taşındığında, savcının ilk bakacağı şey logların manipüle edilmediğinin ispatıdır. <strong>Log yönetiminde zaman damgası neden kritik?</strong> sorusuna en iyi cevap: "Hukuki Geçerlilik"tir. Zaman damgası olmayan bir log, bir kağıt parçasından farksızdır.
       </p>

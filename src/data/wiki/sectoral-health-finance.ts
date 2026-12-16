@@ -4,9 +4,6 @@ export const sectoralHealthFinanceArticles = {
     description: "HBYS kayıtlarının güvenliği, kullanıcı erişim takibi ve Sağlık Bakanlığı siber güvenlik kriterleri için tam teknik rehber.",
     content: `
       <h2>Sağlık Bilişimi: HBYS Güvenliği Neden Stratejiktir?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>HBYS (Hastane Bilgi Yönetim Sistemi), bir hastanenin beynidir. Hasta kayıtlarından reçetelere, tahlil sonuçlarından finansal verilere kadar her şey burada işlenir. Bu verilerin yetkisiz kişilerce görülmesi veya manipüle edilmesi sadece yasal bir suç değil, doğrudan hasta hayatını tehdit eden bir risk faktörüdür.</p>
       
       <h3>HBYS Loglama Standartları ve Kriterleri</h3>
@@ -49,9 +46,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Sağlık kuruluşları için zorunlu olan DDO ve Sağlık Bakanlığı siber güvenlik rehberi uyum süreçleri.",
     content: `
       <h2>Mevzuat Analizi: Sağlıkta Yeni Dönem Güvenlik Standartları</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>T.C. Sağlık Bakanlığı, tüm sağlık kuruluşları (Kamu/Özel Hastaneler, Tıp Merkezleri) için kapsamlı bir siber güvenlik rehberi yayınlayarak teknik standartları belirlemiştir. Bu rehber, özellikle "Veri Mahremiyeti" ve "İş Sürekliliği" üzerine kuruludur.</p>
       
       <h3>Rehberdeki En Kritik 5 Teknik Madde</h3>
@@ -81,9 +75,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Kişisel sağlık verilerinin (Özel nitelikli veri) KVKK kapsamında SIEM ile korunması.",
     content: `
       <h2>Özel Nitelikli Veri Koruması: Sağlıkta SIEM Gerekliliği</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>KVKK'ya göre sağlık verileri "Özel Nitelikli Kişisel Veri" kategorisindedir. Bu verilerin sızdırılması durumunda hapis cezası dahil ağır yaptırımlar mevcuttur. Hastanelerin kalesi SIEM sistemleridir.</p>
       
       <h3>SIEM Hastanelere Ne Katar?</h3>
@@ -101,9 +92,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Klinik araştırmalar ve laboratuvar verilerinin yasal loglama zorunlulukları.",
     content: `
       <h2>Veri Bütünlüğü: Klinik Araştırmaların Siber Güvenliği</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Klinik çalışmalarda elde edilen verilerin doğruluğu ve gizliliği, çalışmanın bilimsel ve yasal geçerliliği için kritiktir. Bir araştırmacının veriler üzerinde yaptığı her bir dokunuş (Edit/Modify) mutlaka kayıt altına alınmalıdır.</p>
       
       <h3>Denetim Metrikleri</h3>
@@ -117,9 +105,6 @@ export const sectoralHealthFinanceArticles = {
     description: "LIS ve tıbbi analizörler arasındaki veri trafiğinin siber güvenliği ve anomali tespiti.",
     content: `
       <h2>Modern Laboratuvarlar: Dijital Tehditler ve LIS Güvenliği</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Analizörler ve LIS (Laboratuvar Bilgi Sistemi) arasındaki veri akışı, yanlış teşhise yol açabilecek siber sabotajlara açıktır. Bir saldırganın tahlil sonuçlarını ağ üzerinden değiştirmesi, doğrudan bir sağlık felaketidir.</p>
       
       <h3>İzleme Stratejisi</h3>
@@ -137,9 +122,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Merkezi sağlık sistemleri (E-Nabız) ile veri paylaşırken uyulması gereken siber güvenlik rehberi.",
     content: `
       <h2>Ulusal Servis Entegrasyonu: E-Nabız Güvenliği</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>E-Nabız sistemine veri aktarımı yapan Web Servislerin güvenliği, ulusal sağlık veri havuzunun korunması için stratejik öneme sahiptir. Bu bağlantılar sıklıkla 'Brute-Force' ve 'Injection' saldırılarının hedefidir.</p>
       
       <h3>İzleme Kontrol Listesi</h3>
@@ -161,9 +143,6 @@ export const sectoralHealthFinanceArticles = {
     description: "MR, Tomografi ve Termometre gibi tıbbi IoT cihazlarının siber saldırılara karşı korunması.",
     content: `
       <h2>IoMT (Tıbbi Nesnelerin İnterneti): Yeni Tehdit Yüzeyi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log <a href="/wiki/siem-nedir" class="text-blue-400 hover:underline font-bold">korelasyon</a> yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>Tıbbi cihazlar genellikle eski işletim sistemleriyle çalışır ve güvenlik güncellemesi alamazlar. Bir saldırganın MR cihazını şifrelemesi (Ransomware), hastaneyi kilitler.</p>
       
       <h3>Korunma Yöntemleri</h3>
@@ -185,9 +164,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Sağlık sektörü regülasyonlarına tam uyumlu, maliyet etkin SIEM seçim rehberi.",
     content: `
       <h2>SIEM Seçimi: Sağlık Sektöründe Karar Verme Kriterleri</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir SOC merkezine sahip değil.*
-      </blockquote>
       <p>Özel hastaneler kısıtlı bütçe ile maksimum regülasyon uyumu yakalamak zorundadır. Seçeceğiniz çözümün sağlık protokollerini (HL7, PACS) desteklemesi ve Bakanlık raporlarını hazır sunması gerekir.</p>
       
       <h3>Seçim Kriterleri</h3>
@@ -205,9 +181,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Hasta verilerini çalmaya yönelik sinsi girişimleri DLP ve SIEM ile nasıl durdurursunuz?",
     content: `
       <h2>Veri Hırsızlığı: Sağlık Datası Neden Hedefte?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Sağlık verileri karaborsada finansal verilerden daha değerlidir. DLP sistemleri veriyi yakalar ama SIEM (ACKLOG) bu yakalamayı "Kim, neden yapı?" sorularıyla anlamlandırır.</p>
       
       <h3>Korelasyon Örneği</h3>
@@ -225,9 +198,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Radyolojik görüntülerin gizliliği ve PACS sunucularının güvenli log yönetimi.",
     content: `
       <h2>Radyoloji Güvenliği: PACS Loglarının İzlenmesi Neden Önemli?</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Araştırmalar, log korelasyon yeteneği olmayan firmaların siber saldırıları fark etmesinin ortalama 200 günden fazla sürdüğünü gösteriyor.*
-      </blockquote>
       <p>PACS (Picture Archiving and Communication System), MR ve Röntgen gibi gigabaytlarca boyutundaki görüntüleri saklar. Bu görüntülere yetkisiz erişim, <a href="/wiki/kvkk-siem-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">KVKK</a> m.6 kapsamında 'özel nitelikli veri' ihlalidir.</p>
       
       <h3>Loglanması Gereken Hareketler</h3>
@@ -249,9 +219,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Bankacılık ve ödeme kuruluşları için 2026 yılı loglama ve siber güvenlik kriterleri analizi.",
     content: `
       <h2>Finansal Otorite Standartları: 2026 BDDK Tebliği</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>BDDK, finans kuruluşları için log yönetim standartlarını güncelleyerek "Gerçek Zamanlı İzleme" ve "Log Bütünlüğü" şartlarını sıkılaştırmıştır. Bu tebliğ, finansal sistemlerin siber dayanıklılığını artırmayı hedefler.</p>
       
       <h3>Tebliğdeki 3 Devrimsel Madde</h3>
@@ -283,9 +250,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Finansal bir saldırı anında (Fraud/Hacking) loglar üzerinden nasıl aksiyon alınır?",
     content: `
       <h2>Kriz Anı: Bankalarda Siber Müdahale Disiplini</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *İstatistiklere göre, fidye yazılımı (ransomware) saldırılarına maruz kalan kurumların %60'ı proaktif bir <a href="/wiki/soc-kurulum-rehberi-maliyetler" class="text-blue-400 hover:underline font-bold">SOC</a> merkezine sahip değil.*
-      </blockquote>
       <p>Finansal sistemler siber saldırganların ana hedefidir. Bir saldırı başladığında banka BT ekiplerinin dakikalar içinde saldırganı durdurması gerekir. Bu hızın tek kaynağı **doğru yapılandırılmış loglardır**.</p>
       
       <h3>Olay Müdahale Adımları</h3>
@@ -307,9 +271,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Kredi kartı verisi işleyen kurumlar için global güvenlik standardı loglama teknikleri.",
     content: `
       <h2>PCI-DSS Standartları: Kredi Kartı Loglama Kuralları</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Kredi kartı verisi saklayan her kurum PCI-DSS standardının 10. maddesine uymak zorundadır. Bu madde, tüm ağ bileşenlerine yapılan erişimlerin izlenmesini ve loglanmasını emreder.</p>
       
       <h3>PCI-DSS Log Gereksinimleri</h3>
@@ -327,9 +288,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Ödeme altyapılarında kredi kartı verisinin maskelenmesi ve yasal loglama esasları.",
     content: `
       <h2>Dijital Ödeme: Loglarda Veri Güvenliği ve Maskeleme</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Log tutarken yapılan en büyük hata, müşterinin tam kart numarasını log dosyasına yazmaktır. Bu bir veri sızıntısı davetiyesidir. Gerçek loglama, veriyi maskelemeli fakat eylemi gerçekleştireni kaydetmelidir.</p>
       
       <h3>Güvenli Loglama Formülü</h3>
@@ -351,9 +309,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Uluslararası para transferi altyapısının (SWIFT) siber saldırılara karşı 7/24 izlenmesi.",
     content: `
       <h2>Finansal Egemenlik: SWIFT Güvenliği Stratejiktir</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>SWIFT ağına yapılan saldırılar ülke ekonomilerini sarsabilir. SWIFT, tüm finans kurumlarına CSCF (Customer Security Controls Framework) adı altında zorunlu kontroller getirmiştir.</p>
       
       <h3>İzleme Kritikleri</h3>
@@ -371,9 +326,6 @@ export const sectoralHealthFinanceArticles = {
     description: "SIEM ve UEBA analitiği ile finansal sahteciliği saniyeler içinde yakalama rehberi.",
     content: `
       <h2>Sahtecilikle Mücadele: Dolandırıcılığı Loglardan Yakalamak</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Uzman analizlerine göre, KVKK <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> teknik tedbirlerini otomatize eden kurumlar cezai risklerini %99 oranında düşürmektedir.*
-      </blockquote>
       <p>Modern dolandırıcılık tespiti bir 'İz Sürme' işidir. Kullanıcı hareketlerinin (Login, İşlem, Çıkış) birbiriyle olan zamansal tutarlılığı siber güvenlik analitiği ile ölçülür.</p>
       
       <h3>Anomali Örnekleri</h3>
@@ -395,9 +347,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Mobil şube üzerinden yapılan işlemlerin ve API çağrılarının siber izleme teknikleri.",
     content: `
       <h2>Yeni Nesil Finans: Mobil Uygulama Güvenliği</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Kullanıcıların en çok kullandığı kanal olan mobil bankacılık, 'API' (Arayüz) üzerinden haberleşir. Bu API'lerin siber güvenliği, uygulamanın kendisinden daha kritiktir.</p>
       
       <h3>İzlencek Mobil Hareketler</h3>
@@ -419,9 +368,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Sermaye Piyasası Kurulu (SPK) denetimleri için gerekli loglama ve siber güvenlik teknikleri.",
     content: `
       <h2>Sermaye Piyasaları: SPK Denetimlerine Tam Hazırlık</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Borsa aracı kurumları hem finansal hem de dijital operasyonları için SPK tarafından sıkı denetlenir. Veri güvenliği ve loglamada hata yapma lüksünüzün olmadığı bir sektördür.</p>
       
       <h3>SPK Teknik Kriterleri</h3>
@@ -439,9 +385,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Hızlı büyüyen fintech şirketleri için yatırım maliyeti (CAPEX) gerektirmeyen Cloud SIEM çözümleri.",
     content: `
       <h2>Girişimci Gücü: Fintechlerde Cloud SIEM Devrimi</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Siber güvenlik raporlarına göre, SIEM kullanılan altyapılarda tehdit tespit süresi (MTTD) %80 oranında kısalmaktadır.*
-      </blockquote>
       <p>Yeni kurulan fintech'ler için sunucu bakımı ve donanım yatırımı yerine işe odaklanmak kritiktir. Cloud SIEM, saniyeler içinde güvenliğinizi dünya standartlarına taşır.</p>
       
       <h3>Fintechler Neden ACKLOG Cloud Seçmeli?</h3>
@@ -463,9 +406,6 @@ export const sectoralHealthFinanceArticles = {
     description: "Saha operasyonları için ATM güvenlik loglarının merkezi yönetimi ve saldırı tespiti.",
     content: `
       <h2>ATM Güvenliği: Skimming ve Jackpotting Saldırılarını Durdurun</h2>
-      <blockquote class="border-l-4 border-blue-500 pl-4 py-2 my-6 bg-slate-900/50 italic text-gray-300">
-        *Global verilere göre, yeni nesil In-Memory SIEM çözümleri sorgu performansını eski nesil disklere göre 500 kat artırıyor.*
-      </blockquote>
       <p>Sokaktaki ATM'ler siber saldırganlar için nakit para demektir. ATM cihazının işletim sistemine yapılacak bir müdahale (Jackpotting) bankanızı büyük zarara uğratabilir.</p>
       
       <h3>İzleme Metrikleri</h3>
