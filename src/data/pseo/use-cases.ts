@@ -2,6 +2,7 @@ import { SEOData } from '../programmatic-seo';
 
 export const useCasePages: Record<string, SEOData> = {
   "brute-force-saldirisi-tespiti": {
+    publishedAt: "2026-06-16",
     title: "Brute Force Saldırısı Tespiti – SIEM ile Kaba Kuvvet Engelleme | ACKLOG",
     description: "SIEM ile brute force (kaba kuvvet) saldırı tespiti, korelasyon kuralları ve otomatik engelleme yöntemleri.",
     badge: "Kullanım Senaryosu",
@@ -33,6 +34,7 @@ export const useCasePages: Record<string, SEOData> = {
     ]
   },
   "ransomware-erken-uyari": {
+    publishedAt: "2026-06-16",
     title: "Ransomware (Fidye Yazılımı) Erken Uyarı Sistemi – SIEM Tespiti | ACKLOG",
     description: "SIEM ile fidye yazılımı (ransomware) saldırılarını şifreleme başlamadan önce tespit etme ve durdurma yöntemleri.",
     badge: "Kullanım Senaryosu",
@@ -60,6 +62,7 @@ export const useCasePages: Record<string, SEOData> = {
     ]
   },
   "veri-sizintisi-dlp-izleme": {
+    publishedAt: "2026-06-16",
     title: "Veri Sızıntısı (DLP) İzleme ve Engelleme – SIEM Tespiti | ACKLOG",
     description: "SIEM ile veri sızıntısı önleme (DLP), iç tehdit tespiti ve hassas veri erişim izleme yöntemleri.",
     badge: "Kullanım Senaryosu",
@@ -86,6 +89,7 @@ export const useCasePages: Record<string, SEOData> = {
     ]
   },
   "yetkisiz-erisim-tespiti": {
+    publishedAt: "2026-06-16",
     title: "Yetkisiz Erişim Tespiti – SIEM ile Kimlik ve Erişim İzleme | ACKLOG",
     description: "Yetkisiz erişim girişimlerinin SIEM ile tespiti, kullanıcı davranış analizi ve erişim anomalisi izleme.",
     badge: "Kullanım Senaryosu",
@@ -111,6 +115,7 @@ export const useCasePages: Record<string, SEOData> = {
     ]
   },
   "lateral-movement-tespiti": {
+    publishedAt: "2026-06-16",
     title: "Lateral Movement (Yanal Hareket) Tespiti – SIEM İzleme | ACKLOG",
     description: "Ağ içinde yanal hareket (lateral movement) saldırılarının SIEM ile tespiti ve engelleme stratejileri.",
     badge: "Kullanım Senaryosu",
@@ -139,6 +144,7 @@ export const useCasePages: Record<string, SEOData> = {
     ]
   },
   "privilege-escalation-izleme": {
+    publishedAt: "2026-06-16",
     title: "Privilege Escalation (Yetki Yükseltme) İzleme – SIEM Tespiti | ACKLOG",
     description: "SIEM ile yetki yükseltme (privilege escalation) saldırılarının tespiti ve önleme stratejileri.",
     badge: "Kullanım Senaryosu",
@@ -163,6 +169,7 @@ export const useCasePages: Record<string, SEOData> = {
     ]
   },
   "phishing-maili-tespiti": {
+    publishedAt: "2026-06-16",
     title: "Phishing E-posta Tespiti ve SIEM ile İzleme | ACKLOG",
     description: "Oltalama (phishing) e-posta saldırılarının SIEM korelasyonu ile tespiti ve otomatik müdahale.",
     badge: "Kullanım Senaryosu",
@@ -187,6 +194,7 @@ export const useCasePages: Record<string, SEOData> = {
     ]
   },
   "dns-tunelleme-tespiti": {
+    publishedAt: "2026-06-16",
     title: "DNS Tünelleme Tespiti – SIEM ile Gizli Veri Çıkışı İzleme | ACKLOG",
     description: "DNS tünelleme ile gizli veri sızıntısı tespiti, anormal DNS sorgu analizi ve SIEM izleme stratejileri.",
     badge: "Kullanım Senaryosu",
@@ -211,6 +219,7 @@ export const useCasePages: Record<string, SEOData> = {
     ]
   },
   "hesap-ele-gecirme-tespiti": {
+    publishedAt: "2026-06-16",
     title: "Hesap Ele Geçirme (Account Takeover) Tespiti – SIEM İzleme | ACKLOG",
     description: "Hesap ele geçirme saldırılarının SIEM ile tespiti, impossible travel analizi ve MFA bypass izleme.",
     badge: "Kullanım Senaryosu",

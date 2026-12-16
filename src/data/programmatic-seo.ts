@@ -19,6 +19,7 @@ export interface SEOData extends PageDateFields {
 
 export const programmaticSectors: Record<string, SEOData> = {
   "bankalar-icin-siem": {
+    publishedAt: "2026-06-01",
     title: "Bankacılık Sektörü İçin SIEM ve Siber Güvenlik | ACKLOG",
     description: "Finans kuruluşları ve bankalar için BDDK, PCI DSS ve KVKK uyumlu, yüksek performanslı in-memory siber tehdit algılama platformu.",
     badge: "Finans & Bankacılık",
@@ -44,6 +45,7 @@ export const programmaticSectors: Record<string, SEOData> = {
     features: ["BDDK Mevzuat Uyumluluğu", "PCI DSS Raporlama Setleri", "Columnar Database Performansı"]
   },
   "hastaneler-icin-siem": {
+    publishedAt: "2026-06-01",
     title: "Hastaneler İçin KVKK Sağlık Verisi SIEM Log Yönetimi | ACKLOG",
     description: "Sağlık kuruluşları ve hastaneler için özel nitelikli kişisel sağlık verilerinin (KVKK) korunması ve erişim denetimi loglama platformu.",
     badge: "Sağlık Sektörü",
@@ -66,6 +68,8 @@ export const programmaticSectors: Record<string, SEOData> = {
     ]
   },
   "universiteler-icin-siem": {
+    publishedAt: "2026-06-01",
+    updatedAt: "2026-12-14",
     title: "Üniversiteler ve Eğitim Kurumları İçin SIEM Çözümleri | ACKLOG",
     description: "Kampüs içi binlerce öğrencinin internet loglarının 5651 uyumlu saklanması ve akademik ağların siber saldırılardan korunması.",
     badge: "Eğitim & Kampüs Güvenliği",
@@ -88,6 +92,8 @@ export const programmaticSectors: Record<string, SEOData> = {
     ]
   },
   "belediyeler-icin-siem": {
+    publishedAt: "2026-06-01",
+    updatedAt: "2026-12-16",
     title: "Belediyeler ve Yerel Yönetimler İçin Yerli SIEM | ACKLOG",
     description: "Yerel yönetimler ve belediyeler için 5651 Sayılı Kanun log yükümlülüğü ve KVKK uyumlu uygun maliyetli SIEM sistemi.",
     badge: "Kamu & Yerel Yönetimler",
@@ -110,6 +116,7 @@ export const programmaticSectors: Record<string, SEOData> = {
     ]
   },
   "e-ticaret-icin-siem": {
+    publishedAt: "2026-06-01",
     title: "E-Ticaret Firmaları İçin SIEM ve Kart Güvenliği (PCI DSS) | ACKLOG",
     description: "E-ticaret platformları, ödeme geçitleri ve perakende siteleri için PCI DSS, KVKK ve anlık siber saldırı tespit çözümleri.",
     badge: "E-Ticaret & Perakende",
@@ -132,6 +139,7 @@ export const programmaticSectors: Record<string, SEOData> = {
     ]
   },
   "enerji-firmalari-icin-siem": {
+    publishedAt: "2026-06-01",
     title: "Enerji ve Altyapı Şirketleri İçin OT/SCADA SIEM Çözümü | ACKLOG",
     description: "Elektrik, gaz, su dağıtım ve enerji üretim tesisleri için EPDK siber güvenlik yönetmeliği uyumlu kritik altyapı log izleme.",
     badge: "Enerji & Kritik Altyapılar",
@@ -154,6 +162,7 @@ export const programmaticSectors: Record<string, SEOData> = {
     ]
   },
   "uretim-tesisleri-icin-siem": {
+    publishedAt: "2026-06-01",
     title: "Üretim Tesisleri ve Fabrikalar İçin OT/IT SIEM | ACKLOG",
     description: "Endüstriyel üretim tesisleri için IT (Bilgi Teknolojileri) ve OT (Operasyonel Teknolojiler/SCADA) loglarının birleşik izlenmesi.",
     badge: "Sanayi & Endüstri 4.0",
@@ -176,6 +185,7 @@ export const programmaticSectors: Record<string, SEOData> = {
     ]
   },
   "telekom-operatorleri-icin-siem": {
+    publishedAt: "2026-06-01",
     title: "Telekom Operatörleri ve ISP'ler İçin SIEM Çözümü | ACKLOG",
     description: "Telekomünikasyon sektörü, internet servis sağlayıcılar (ISP) için BTK regülasyonları uyumlu yüksek kapasiteli log analizi.",
     badge: "Telekomünikasyon & ISP",
@@ -201,6 +211,8 @@ export const programmaticSectors: Record<string, SEOData> = {
 
 export const programmaticRegulations: Record<string, SEOData> = {
   "5651-uyumlu-log-yonetimi": {
+    publishedAt: "2026-06-01",
+    updatedAt: "2026-12-14",
     title: "5651 Sayılı Kanun Uyumlu Log Yönetim Çözümleri | ACKLOG",
     description: "İnternet toplu kullanım sağlayıcıları için erişim kayıtlarının toplanması, 2 yıl saklanması ve imza, hash ve isteğe bağlı KamuSM zaman damgasıyla bütünlüğünün kanıtlanması.",
     badge: "Yasal Mevzuat",
@@ -223,6 +235,8 @@ export const programmaticRegulations: Record<string, SEOData> = {
     ]
   },
   "5651-log-saklama-sureleri": {
+    publishedAt: "2026-06-01",
+    updatedAt: "2026-12-14",
     title: "5651 Log Saklama ve TÜBİTAK Zaman Damgalı Arşivleme Çözümü | ACKLOG",
     description: "5651 mevzuatına göre 2 yıllık log arşivleme maliyetini %80 sıkıştırmayla düşürün. Log imzalama, SHA-256 bütünlük kontrolü, isteğe bağlı KamuSM zaman damgası ve değiştirilemez (WORM) log saklama.",
     badge: "Hukuki Mevzuat",
@@ -247,6 +261,7 @@ export const programmaticRegulations: Record<string, SEOData> = {
     ]
   },
   "kvkk-teknik-tedbirler-siem": {
+    publishedAt: "2026-06-01",
     title: "KVKK Teknik Tedbirler SIEM ve Log Analizi Uyumluluğu | ACKLOG",
     description: "Kişisel Verilerin Korunması Kanunu (KVKK) teknik tedbirler kılavuzuna uyum için yerli SIEM ve kullanıcı erişim denetimi çözümü.",
     badge: "Veri Koruma Kanunu",
@@ -269,6 +284,7 @@ export const programmaticRegulations: Record<string, SEOData> = {
     ]
   },
   "iso-27001-log-yonetimi": {
+    publishedAt: "2026-06-01",
     title: "ISO 27001 Bilgi Güvenliği Standartları ve Log Yönetimi | ACKLOG",
     description: "ISO 27001:2022 bilgi güvenliği yönetim sistemi sertifikasyonu için zorunlu log izleme ve olay yönetimi kriterleri.",
     badge: "Global Standartlar",
@@ -291,6 +307,7 @@ export const programmaticRegulations: Record<string, SEOData> = {
     ]
   },
   "iso-27001-siem-gereksinimleri": {
+    publishedAt: "2026-06-01",
     title: "ISO 27001:2022 SIEM Gereksinimleri ve Log İzleme | ACKLOG",
     description: "ISO 27001 Ek-A kontrolleri doğrultusunda SIEM sistemlerinin rolü, korelasyon kuralları ve olay yönetimi altyapısı.",
     badge: "BGYS Standartları",
@@ -313,6 +330,7 @@ export const programmaticRegulations: Record<string, SEOData> = {
     ]
   },
   "pci-dss-log-yonetimi": {
+    publishedAt: "2026-06-01",
     title: "PCI DSS Ödeme Kartları Güvenliği ve Log İzleme | ACKLOG",
     description: "Kredi kartı kabul eden kurumlar için PCI DSS standardına uyumlu 10. Bölüm log takibi ve tehdit algılama çözümleri.",
     badge: "Finansal Güvenlik",
@@ -335,6 +353,7 @@ export const programmaticRegulations: Record<string, SEOData> = {
     ]
   },
   "bddk-siber-guvenlik-gereksinimleri": {
+    publishedAt: "2026-06-01",
     title: "BDDK Bilgi Sistemleri Yönetmeliği ve SIEM Altyapısı | ACKLOG",
     description: "Finansal kiralama, faktoring ve bankacılık kuruluşları için BDDK bilgi sistemleri denetimine uyumlu log ve alarm yönetimi.",
     badge: "BDDK Mevzuatı",
@@ -357,6 +376,7 @@ export const programmaticRegulations: Record<string, SEOData> = {
     ]
   },
   "swift-csp-ve-siem": {
+    publishedAt: "2026-06-01",
     title: "SWIFT CSP (Müşteri Güvenlik Programı) ve SIEM Entegrasyonu | ACKLOG",
     description: "SWIFT ödeme sistemi kullanan bankalar ve finansal kuruluşlar için SWIFT CSP standartları uyumlu SIEM log takibi.",
     badge: "Finansal Regülasyon",
@@ -379,6 +399,7 @@ export const programmaticRegulations: Record<string, SEOData> = {
     ]
   },
   "nis2-uyum-rehberi": {
+    publishedAt: "2026-06-01",
     title: "NIS2 Uyum Rehberi ve SIEM Gereksinimleri | ACKLOG",
     description: "Avrupa Birliği siber güvenlik direktifi NIS2 kapsamında kritik altyapıların siber olay izleme ve yasal raporlama yükümlülükleri.",
     badge: "AB Direktifleri",
@@ -401,6 +422,7 @@ export const programmaticRegulations: Record<string, SEOData> = {
     ]
   },
   "dora-uyum-rehberi": {
+    publishedAt: "2026-06-01",
     title: "DORA (Dijital Operasyonel Dayanıklılık Yasası) ve SIEM | ACKLOG",
     description: "Finans sektörü için AB DORA regülasyonuna uyumlu siber risk yönetimi, olay tespiti ve dayanıklılık testi altyapısı.",
     badge: "Finansal Uyum",
@@ -426,6 +448,7 @@ export const programmaticRegulations: Record<string, SEOData> = {
 
 export const programmaticComparisons: Record<string, SEOData> = {
   "splunk-vs-acklog": {
+    publishedAt: "2026-06-01",
     title: "Splunk vs ACKLOG Karşılaştırmalı Analizi | ACKLOG",
     description: "Splunk log analizi ile ACKLOG SIEM & USO platformunun veri saklama maliyetleri ve arama hızları açısından kıyaslama raporu.",
     badge: "Teknik Kıyaslama",
@@ -448,6 +471,7 @@ export const programmaticComparisons: Record<string, SEOData> = {
     ]
   },
   "qradar-vs-acklog": {
+    publishedAt: "2026-06-01",
     title: "IBM QRadar vs ACKLOG Detaylı Karşılaştırma | ACKLOG",
     description: "QRadar ile ACKLOG arasındaki lisanslama, donanım kaynak tüketimi ve Türkiye mevzuat uyumluluğu farklarının teknik analizi.",
     badge: "Teknik Kıyaslama",
@@ -470,6 +494,7 @@ export const programmaticComparisons: Record<string, SEOData> = {
     ]
   },
   "sentinel-vs-acklog": {
+    publishedAt: "2026-06-01",
     title: "Microsoft Sentinel vs ACKLOG Bulut SIEM Kıyaslaması | ACKLOG",
     description: "Bulut tabanlı Microsoft Sentinel'in veri çekme ve saklama maliyetlerine karşı yerli bulut ve on-premise ACKLOG kıyaslaması.",
     badge: "Bulut SIEM Kıyaslaması",
@@ -492,6 +517,7 @@ export const programmaticComparisons: Record<string, SEOData> = {
     ]
   },
   "elastic-siem-vs-acklog": {
+    publishedAt: "2026-06-01",
     title: "Elastic SIEM (ELK) vs ACKLOG Karşılaştırması | ACKLOG",
     description: "Elasticsearch tabanlı siber güvenlik çözümleri ile in-memory Complex Event Processing (CEP) motoruna sahip ACKLOG farkları.",
     badge: "Teknik Kıyaslama",
@@ -514,6 +540,7 @@ export const programmaticComparisons: Record<string, SEOData> = {
     ]
   },
   "logsign-vs-acklog": {
+    publishedAt: "2026-06-01",
     title: "Logsign vs ACKLOG SIEM Karşılaştırması | ACKLOG",
     description: "Yerli SIEM arayışınızda Logsign ile ACKLOG'un Big Data mimarisi, in-memory performansı ve modern arayüz farkı.",
     badge: "Yerli SIEM Karşılaştırması",
@@ -536,6 +563,7 @@ export const programmaticComparisons: Record<string, SEOData> = {
     ]
   },
   "wazuh-vs-acklog": {
+    publishedAt: "2026-06-01",
     title: "Wazuh vs ACKLOG SIEM Karşılaştırması | ACKLOG",
     description: "Açık kaynaklı Wazuh XDR/SIEM yazılımı ile profesyonel destek, KamuSM zaman damgası ve SOAR yeteneklerine sahip yerli ACKLOG karşılaştırması.",
     badge: "Teknik Kıyaslama",
@@ -558,6 +586,7 @@ export const programmaticComparisons: Record<string, SEOData> = {
     ]
   },
   "graylog-vs-acklog": {
+    publishedAt: "2026-06-01",
     title: "Graylog vs ACKLOG SIEM & Log Karşılaştırması | ACKLOG",
     description: "Graylog log yönetim yazılımı ile siber olay korelasyonu, SOAR ve yasal 5651 KamuSM imzalama yeteneklerine sahip ACKLOG kıyaslaması.",
     badge: "Teknik Kıyaslama",
@@ -580,6 +609,7 @@ export const programmaticComparisons: Record<string, SEOData> = {
     ]
   },
   "alienvault-vs-acklog": {
+    publishedAt: "2026-06-01",
     title: "AlienVault USM vs ACKLOG SIEM Karşılaştırması | ACKLOG",
     description: "AT&T AlienVault USM (Unified Security Management) ile yerli ve in-memory mimariye sahip ACKLOG SIEM & USO platformu karşılaştırması.",
     badge: "Teknik Kıyaslama",
@@ -605,6 +635,8 @@ export const programmaticComparisons: Record<string, SEOData> = {
 
 export const programmaticIntegrations: Record<string, SEOData> = {
   "fortinet-log-yonetimi": {
+    publishedAt: "2026-06-01",
+    updatedAt: "2026-12-16",
     title: "Fortinet FortiGate Log Yönetimi ve Entegrasyonu | ACKLOG",
     description: "FortiGate firewall cihazlarından Syslog üzerinden log toplama, parse etme ve yasal 5651 zaman damgasıyla imzalama rehberi.",
     badge: "Cihaz Entegrasyonu",
@@ -635,6 +667,7 @@ export const programmaticIntegrations: Record<string, SEOData> = {
     features: ["Hazır FortiGate Parser", "NAT/DHCP Otomatik Eşleştirme", "5651 Zaman Damgası Mühürleme"]
   },
   "palo-alto-siem-entegrasyonu": {
+    publishedAt: "2026-06-01",
     title: "Palo Alto Networks SIEM Entegrasyonu | ACKLOG",
     description: "Palo Alto Next-Generation Firewall loglarının ACKLOG SIEM platformuyla entegrasyonu ve tehdit analizi.",
     badge: "Cihaz Entegrasyonu",
@@ -657,6 +690,8 @@ export const programmaticIntegrations: Record<string, SEOData> = {
     ]
   },
   "sophos-log-analizi": {
+    publishedAt: "2026-06-01",
+    updatedAt: "2026-12-16",
     title: "Sophos UTM / XG Firewall Log Analizi | ACKLOG",
     description: "Sophos XG Firewall cihazlarından log toplama, kullanıcı VPN hareketlerinin izlenmesi ve 5651 yasal arşivlemesi.",
     badge: "Cihaz Entegrasyonu",
@@ -679,6 +714,7 @@ export const programmaticIntegrations: Record<string, SEOData> = {
     ]
   },
   "microsoft-365-admin-loglari": {
+    publishedAt: "2026-06-01",
     title: "Microsoft 365 Admin ve Exchange Log Yönetimi | ACKLOG",
     description: "M365, Azure Active Directory ve Exchange Online admin hareketlerinin API entegrasyonuyla ACKLOG SIEM'e aktarılması.",
     badge: "Bulut Entegrasyonu",
@@ -701,6 +737,7 @@ export const programmaticIntegrations: Record<string, SEOData> = {
     ]
   },
   "aws-cloudtrail-siem": {
+    publishedAt: "2026-06-01",
     title: "AWS CloudTrail Log Entegrasyonu ve SIEM Analizi | ACKLOG",
     description: "Amazon Web Services (AWS) altyapınızdaki API çağrılarının ve CloudTrail loglarının ACKLOG ile analiz edilmesi rehberi.",
     badge: "Bulut Entegrasyonu",
@@ -723,6 +760,7 @@ export const programmaticIntegrations: Record<string, SEOData> = {
     ]
   },
   "azure-log-yonetimi": {
+    publishedAt: "2026-06-01",
     title: "Microsoft Azure Cloud Log Yönetimi ve SIEM | ACKLOG",
     description: "Azure sanal makineleri, SQL veritabanları ve Azure Monitor loglarının ACKLOG yerli SIEM platformuyla izlenmesi.",
     badge: "Bulut Entegrasyonu",
@@ -745,6 +783,7 @@ export const programmaticIntegrations: Record<string, SEOData> = {
     ]
   },
   "windows-server-event-log-siem": {
+    publishedAt: "2026-06-01",
     title: "Windows Server Event Log Toplama ve SIEM Analizi | ACKLOG",
     description: "Windows Server Event Log (Active Directory, Security, System, Application) kayıtlarının Winlogbeat veya Agent ile SIEM entegrasyonu.",
     badge: "Sunucu Entegrasyonu",
@@ -767,6 +806,7 @@ export const programmaticIntegrations: Record<string, SEOData> = {
     ]
   },
   "linux-syslog-siem": {
+    publishedAt: "2026-06-01",
     title: "Linux Syslog Toplama ve Siber Güvenlik Analizi | ACKLOG",
     description: "Linux (RHEL, Ubuntu, CentOS) sunucu loglarının, auth loglarının ve SSH bağlantı geçmişlerinin Syslog ile ACKLOG'a aktarılması.",
     badge: "Sunucu Entegrasyonu",

@@ -2,6 +2,7 @@ import { SEOData } from '../programmatic-seo';
 
 export const partnerPages: Record<string, SEOData> = {
   "bursa-bilgisayar-firmalari-5651-log-bayilik": {
+    publishedAt: "2026-06-29",
     title: "Bursa Bilgisayar ve Bilişim Firmaları İçin 5651 Log Bayilik | ACKLOG",
     description: "Bursa'daki bilgisayar ve IT firmaları için müşterilerine satabilecekleri, yüksek marjlı ve yasal KamuSM zaman damgalı 5651 loglama çözümü bayilik programı.",
     badge: "Bursa Bilişim Ortaklığı",
@@ -27,6 +28,7 @@ export const partnerPages: Record<string, SEOData> = {
     ]
   },
   "ankara-sistem-entegratorleri-siem-partnerlik": {
+    publishedAt: "2026-06-29",
     title: "Ankara Bilişim Entegratörleri Yerli SIEM Çözüm Ortaklığı | ACKLOG",
     description: "Ankara'daki sistem entegratörleri için kamu ihalelerinde yerli malı avantajı sunan, yüksek kâr marjlı ACKLOG SIEM iş ortaklığı.",
     badge: "Ankara Sistem Entegratörleri",
@@ -52,6 +54,7 @@ export const partnerPages: Record<string, SEOData> = {
     ]
   },
   "izmir-bilisim-firmalari-siber-guvenlik-ortakligi": {
+    publishedAt: "2026-06-29",
     title: "İzmir Bilişim Firmaları İçin Siber Güvenlik Ortaklığı | ACKLOG",
     description: "İzmir ve Ege bölgesindeki BT entegratörleri için müşterilerine sunabilecekleri 5651/KVKK uyumlu yerli SIEM/Log bayiliği.",
     badge: "İzmir Bilişim",
@@ -74,6 +77,7 @@ export const partnerPages: Record<string, SEOData> = {
     ]
   },
   "istanbul-mssp-log-altyapisi-is-birligi": {
+    publishedAt: "2026-06-29",
     title: "İstanbul MSSP Firmaları İçin Log ve SIEM Altyapı İş Birliği | ACKLOG",
     description: "İstanbul'daki yönetilen güvenlik hizmet sağlayıcıları (MSSP) için multi-tenant bulut uyumlu yerli SIEM altyapı iş ortaklığı.",
     badge: "MSSP Altyapısı",
@@ -96,6 +100,7 @@ export const partnerPages: Record<string, SEOData> = {
     ]
   },
   "logsign-bayileri-icin-acklog-gecis-programi": {
+    publishedAt: "2026-06-29",
     title: "Logsign Bayileri İçin ACKLOG Geçiş ve Yüksek Marj Programı | ACKLOG",
     description: "Logsign satışı yapan bilişim bayileri için ACKLOG'a göç ve daha yüksek kâr marjlı geçiş programı detayları.",
     badge: "Bayi Geçiş Programı",
@@ -118,6 +123,7 @@ export const partnerPages: Record<string, SEOData> = {
     ]
   },
   "fortilogger-bayileri-icin-siem-gecis-firsati": {
+    publishedAt: "2026-06-29",
     title: "Fortilogger Bayileri İçin SIEM Geçiş & Üst Seviye Partnerlik | ACKLOG",
     description: "Fortilogger log yönetimi kullanan müşterilerinizi tam kapsamlı ACKLOG SIEM'e yükseltirken kazanacağınız bayi marjları.",
     badge: "Ürün Yükseltme",
@@ -140,6 +146,7 @@ export const partnerPages: Record<string, SEOData> = {
     ]
   },
   "kamu-ihalesi-siem-sartname-hazirlama-rehberi": {
+    publishedAt: "2026-06-29",
     title: "Kamu İhalesi SIEM ve Log Şartnamesi Hazırlama Kılavuzu | ACKLOG",
     description: "Reseller ve bayiler için kamu kurumları ve belediye ihalelerine özel siber güvenlik ve SIEM teknik şartname hazırlama rehberi.",
     badge: "İhale Kılavuzu",
@@ -166,6 +173,9 @@ export const partnerPages: Record<string, SEOData> = {
 // Programmatic Turkey Target Cities Page Generator
 function generateCityPartnerPage(city: string, region: string, keyword: string): SEOData {
   return {
+    // The 19 cities below were all added on 2026-06-29 (606df4d) and have not
+    // changed since. A city added later needs its own date, not this one.
+    publishedAt: "2026-06-29",
     title: `${city} Bilgisayar ve Bilişim Firmaları İçin 5651 Log Bayilik | ACKLOG`,
     description: `${city}'deki bilgisayar, IT ve siber güvenlik firmaları için müşterilerine sunabilecekleri yüksek marjlı ve yasal KamuSM zaman damgalı 5651 loglama çözümü bayilik programı.`,
     badge: `${city} Bilişim Ortaklığı`,
