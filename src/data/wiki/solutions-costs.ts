@@ -1,5 +1,7 @@
 export const solutionsCostsArticles = {
   "yerli-siem-yazilimlari-listesi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Yerli SIEM Yazılımları Listesi 2026: Özellik, Hız ve Maliyet Karşılaştırması",
     description: "2026 Türkiye yerli SIEM yazılımları karşılaştırması: ACKLOG (MCP destekli), Logsign, Cryptosim ve diğer çözümlerin performans, 5651 uyumu ve lisans maliyeti analizi.",
     content: `
@@ -27,6 +29,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "en-iyi-turk-siem-firmalari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "En İyi Türk SIEM Firmaları: Sadece Yazılım Değil, Partner Seçimi",
     description: "Siber güvenlikte çözüm ortağı ararken bakmanız gereken en iyi Türk SIEM firmaları ve sundukları profesyonel hizmetlerin analizi.",
     content: `
@@ -54,6 +58,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "yerli-log-yonetimi-cozumleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Yerli Log Yönetimi Çözümleri: 5651 ve KVKK Kabusundan Kurtulun",
     description: "Log toplama ve imzalama süreçlerini otomatiğe bağlayın. Yerli log yönetimi çözümleri ile denetimlerden tam not almanın pratik yolları.",
     content: `
@@ -77,6 +83,8 @@ export const solutionsCostsArticles = {
     `
   },
   "milli-siem-projeleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Milli SIEM Projeleri: Siber Vatan Savunmasında Yeni Nesil Teknolojiler",
     description: "Türkiye'nin siber bağımsızlığı için yürütülen milli SIEM projeleri. Savunma sanayii ve kritik altyapılarda yerli yazılımın stratejik önemi.",
     content: `
@@ -99,6 +107,8 @@ export const solutionsCostsArticles = {
     `
   },
   "turkiye-merkezli-siber-guvenlik-firmalari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Türkiye Merkezli Siber Güvenlik Firmaları: Dünyaya Meydan Okuyan Yazılımlar",
     description: "Türk mühendislik dehasının küresel pazardaki temsilcileri. Türkiye merkezli siber güvenlik firmaları ve ihraç edilen başarı hikayeleri.",
     content: `
@@ -124,6 +134,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "yerli-ve-milli-loglama-yazilimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Neden Yerli ve Milli Loglama Yazılımı? Bir Güven ve Gelecek Meselesi",
     description: "Yerli ve milli loglama yazılımı kullanmanın sadece yasal değil, stratejik ve teknik nedenleri. ACKLOG ile güvende kalın.",
     content: `
@@ -147,6 +159,8 @@ export const solutionsCostsArticles = {
     `
   },
   "siber-kumelenme-siem-uyeleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Kümelenme SIEM Üyeleri: Milli Güvenliğin Onaylı Markaları",
     description: "Türkiye Siber Güvenlik Kümelenmesi'ne üye olan SIEM markaları ve bu üyeliğin kurumlar için anlamı. Güvenli teknoloji rehberi.",
     content: `
@@ -172,6 +186,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "yerli-soar-ve-siem-entegrasyonu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Yerli SOAR ve SIEM Entegrasyonu: İnsan Hızını Aşan Bir Savunma",
     description: "Siber saldırılara milisaniyeler içinde cevap verin. Yerli SOAR ve SIEM entegrasyonu ile otonom güvenlik operasyon merkezi (SOC) rehberi.",
     content: `
@@ -199,6 +215,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "turk-muhendislerin-gelistirdigi-siem": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Tamamen Türk Mühendislerin Geliştirdiği SIEM: Teknolojiye Hükmedin",
     description: "Dışa bağımlılığa son. Türk mühendislerin geliştirdiği SIEM altyapısı ve yenilikçi in-memory teknolojisinin teknik analizi.",
     content: `
@@ -222,6 +240,8 @@ export const solutionsCostsArticles = {
     `
   },
   "kamu-ihale-mevzuatina-uygun-siem": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kamu İhale Mevzuatına Uygun SIEM: Satın Almacılar İçin Kritik Rehber",
     description: "Kamu kurumları için siber güvenlik ihale süreçleri. Kamu ihale mevzuatına uygun SIEM seçiminde yerli malı belgesinin yasal üstünlüğü.",
     content: `
@@ -245,6 +265,8 @@ export const solutionsCostsArticles = {
     `
   },
   "siem-yazilim-fiyatlari-2026": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Yazılım Fiyatları 2026: Maliyeti Düşüren 5 Akıllı Strateji",
     description: "2026 yılı siber güvenlik bütçenizi yönetin. SIEM yazılım fiyatları araştırmasında gizli maliyetlerden korunmanın ve tasarruf etmenin yolları.",
     content: `
@@ -268,6 +290,8 @@ export const solutionsCostsArticles = {
     `
   },
   "uygun-fiyatli-log-yonetimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Uygun Fiyatlı Log Yönetimi: Küçük Şirketler İçin Dev Koruma",
     description: "Yasal loglama zorunluluğunu bütçenizi sarsmadan yerine getirin. Uygun fiyatlı log yönetimi paketleri ve KOBİ dostu çözümler.",
     content: `
@@ -291,6 +315,8 @@ export const solutionsCostsArticles = {
     `
   },
   "eps-bazli-lisanslama-vs-log-boyutu-lisanslama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "EPS Bazlı Lisanslama vs. Log Boyutu: Hangi Model Cüzdanınızı Korur?",
     description: "SIEM lisanslamasında en büyük tartışma. EPS bazlı lisanslama vs log boyutu lisanslama arasındaki gizli farklar ve finansal riskler.",
     content: `
@@ -317,6 +343,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "siem-yillik-bakim-maliyetleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Yıllık Bakım Maliyetleri: İmzayı Atmadan Önce 3 Yıllık Plan Yapın",
     description: "SIEM alırken sadece ilk faturaya bakmayın. SIEM yıllık bakım maliyetleri (Maintenance) ve sürpriz artışlardan korunma yolları.",
     content: `
@@ -344,6 +372,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "log-yonetimi-donanim-gereksinimleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Log Yönetimi Donanım Gereksinimleri: Sunucu Seçiminde IOPS Krizi",
     description: "SIEM yavaşlığının gerçek sebebi nedir? Log yönetimi donanım gereksinimleri, disk hızları ve CPU optimizasyonu hakkında teknik makale.",
     content: `
@@ -371,6 +401,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "siem-yatirim-getirisi-roi-hesaplama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Yatırım Getirisi (ROI) Nasıl Hesaplanır? Finansal Güvenlik Analizi",
     description: "SIEM yatırımının kendini kaç ayda amorti ettiğini öğrenin. SIEM yatırım getirisi (ROI) hesaplama ve siber saldırı maliyet analizi rehberi.",
     content: `
@@ -398,6 +430,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "kurumsal-siem-cozumleri-karsilastirma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kurumsal SIEM Çözümleri Karşılaştırma 2026: Liderler vs. Yenilikçiler",
     description: "Global SIEM devleri ile yerli ACKLOG karşı karşıya. Kurumsal SIEM çözümleri karşılaştırma raporu ve performans sonuçları.",
     content: `
@@ -426,6 +460,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "kobiler-icin-loglama-cozumleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "KOBİ'ler İçin Loglama Çözümleri: Uygun Fiyat, Tam Güvenlik",
     description: "Küçük ve orta boy işletmelerin siber güvenlik sorunu çözüldü. KOBİ'ler için loglama çözümleri ve basit kurulum adımları.",
     content: `
@@ -453,6 +489,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "open-source-siem-vs-commercial-siem": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Open Source SIEM vs. Commercial SIEM: Bedava Yazılım Gerçekten Bedava mı?",
     description: "ELK ve Wazuh gibi açık kaynaklı sistemlerin gizli maliyetleri. Open Source SIEM vs Commercial SIEM teknik ve finansal analizi.",
     content: `
@@ -480,6 +518,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "siem-demo-talebi-formlari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Demo Talebi Formları: Karar Vermeden Önce Ürünü Kendi Ağınızda Test Edin",
     description: "ACKLOG SIEM demo talebi formları ve POC (Proof of Concept) süreçleri. Yazılımı test etmenin ve sonuçları ölçmenin avantajları.",
     content: `
@@ -507,6 +547,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "en-ucuz-5651-loglama-cozumu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "En Ucuz 5651 Loglama Çözümü: Ucuz Etin Yahnisi Olmasın!",
     description: "Piyasadaki en ucuz 5651 loglama çözümü seçenekleri ve yasal riskler. Şirketinizi riskten korurken tasarruf etmenin yolları.",
     content: `
@@ -528,6 +570,8 @@ export const solutionsCostsArticles = {
     `
   },
   "siem-lisans-yenileme-ucretleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Lisans Yenileme Ücretleri: Bütçe Şoklarına Son Verin",
     description: "SIEM projelerinde lisans yenileme süreçleri ve maliyet yönetimi. SIEM lisans yenileme ücretleri araştırmasında yerli yazılımın sabit fiyat gücü.",
     content: `
@@ -555,6 +599,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "msp-ler-icin-siem-kiralama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "MSP'ler İçin SIEM Kiralama: Kendi MSSP Hizmetinizi Yarın Başlatın",
     description: "Hizmet sağlayıcılar için gelir fırsatı. MSP'ler için SIEM kiralama (SaaS) modeli ve multi-tenant yönetim rehberi.",
     content: `
@@ -578,6 +624,8 @@ export const solutionsCostsArticles = {
     `
   },
   "bulut-siem-maliyet-avantajlari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bulut SIEM Maliyet Avantajları: Altyapı Dertlerinden Kurtulun, Tasarruf Edin",
     description: "Cloud SIEM neden daha ekonomik? Bulut SIEM maliyet avantajları, operasyonel hız ve ölçeklenebilirlik analizi.",
     content: `
@@ -605,6 +653,8 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "siem-teknik-destek-hizmeti-veren-firmalar": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Teknik Destek Hizmeti Veren Firmalar: Deneyimli Bir El Her Zaman Yanınızda",
     description: "Siber olay anında kiminle iletişime geçeceksiniz? Türkiye'de SIEM teknik destek hizmeti veren firmalar ve uzmanlık kriterleri.",
     content: `

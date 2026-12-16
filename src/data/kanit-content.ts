@@ -1,4 +1,6 @@
-export interface KanitData {
+import type { PageDateFields } from "@/lib/page-dates";
+
+export interface KanitData extends PageDateFields {
   title: string;
   subtitle: string;
   description: string;
@@ -13,6 +15,7 @@ export interface KanitData {
 
 export const kanitArticles: Record<string, KanitData> = {
   "performans-testleri": {
+    publishedAt: "2026-06-01",
     title: "ACKLOG Performans Testleri: 0ms Algılama Gecikmesi",
     subtitle: "In-Memory mimarisiyle siber olayların milisaniyeler altında tespit edilmesi ve alarm üretilmesi süreci.",
     description: "ACKLOG'un 0ms algılama gecikmesi iddiasının arkasındaki teknik mimariyi, performans benchmark sonuçlarını ve real-time log korelasyon testlerini inceleyin.",
@@ -82,6 +85,7 @@ export const kanitArticles: Record<string, KanitData> = {
     ]
   },
   "benchmark-raporu": {
+    publishedAt: "2026-06-01",
     title: "SIEM Benchmark Raporu: %99.9 Tehdit Algılama Doğruluğu",
     subtitle: "ACKLOG UEBA ve Yapay Zeka motorunun hatalı alarm (false positive) oranını düşürme ve tehdit yakalama başarısı.",
     description: "MITRE ATT&CK matrisiyle uyumlu tehdit avcılığı yetenekleri ve makine öğrenmesi destekli UEBA analizimizin doğruluk skorlarını içeren benchmark belgesi.",
@@ -111,6 +115,7 @@ export const kanitArticles: Record<string, KanitData> = {
     ]
   },
   "sikistirma-teknolojisi": {
+    publishedAt: "2026-06-01",
     title: "Maliyetleri %80 Düşüren Sıkıştırma Teknolojisi",
     subtitle: "ACKLOG Superpower Data Lake mimarisi ve Columnar Database (ClickHouse) entegrasyonu ile depolama devrimi.",
     description: "Log verilerinizi performanstan ödün vermeden nasıl 5 kat daha az alanda sakladığımızı ve donanım bütçelerinde nasıl %80 tasarruf sağladığımızı öğrenin.",
@@ -140,6 +145,7 @@ export const kanitArticles: Record<string, KanitData> = {
     ]
   },
   "qradar-karsilastirmasi": {
+    publishedAt: "2026-06-01",
     title: "ACKLOG ve IBM QRadar Karşılaştırma Sonuçları",
     subtitle: "QRadar'ın yüksek donanım ve lisans maliyetleri karşısında ACKLOG'un performans ve bütçe test sonuçları.",
     description: "IBM QRadar ile ACKLOG SIEM platformunun işlemci, bellek tüketimi, EPS kararlılığı ve yıllık toplam maliyet (TCO) analiz raporu.",
@@ -166,6 +172,7 @@ export const kanitArticles: Record<string, KanitData> = {
     ]
   },
   "splunk-karsilastirmasi": {
+    publishedAt: "2026-06-01",
     title: "ACKLOG ve Splunk Karşılaştırma Sonuçları",
     subtitle: "Splunk'ın günlük veri limitleri (Data Cap) ve fahiş lisans faturaları karşısında ACKLOG bütçe analizi.",
     description: "Splunk Enterprise ile ACKLOG SIEM & USO platformunun günlük veri işleme maliyetleri ve depolama sıkıştırma yeteneklerinin teknik kıyası.",
@@ -192,6 +199,7 @@ export const kanitArticles: Record<string, KanitData> = {
     ]
   },
   "siem-maliyet-analizi": {
+    publishedAt: "2026-06-01",
     title: "SIEM ve Log Yönetimi Maliyet Analiz Raporu",
     subtitle: "Geleneksel lisanslama tuzakları, gizli donanım maliyetleri ve ACKLOG'un toplam sahip olma maliyeti (TCO) avantajı.",
     description: "EPS başı lisanslama, donanım kaynak tüketimi, veri sıkıştırma verimliliği ve yerli desteğin kurumsal siber güvenlik bütçelerine etkisi.",

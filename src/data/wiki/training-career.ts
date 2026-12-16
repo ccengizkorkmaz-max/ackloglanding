@@ -1,5 +1,7 @@
 export const trainingCareerArticles = {
   "ucretsiz-siem-egitim-videolari-turkce": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Ücretsiz SIEM Eğitim Videoları ve Türkçe Kaynak Rehberi 2026",
     description: "Siber güvenlik alanında uzmanlaşmak isteyenler için en iyi SIEM eğitim kanalları ve ücretsiz ders listesi.",
     content: `
@@ -27,6 +29,8 @@ export const trainingCareerArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "siber-guvenlik-analisti-yol-haritasi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Güvenlik Analisti Nasıl Olunur? (2026 Kariyer Yol Haritası)",
     description: "Sıfırdan siber güvenlik analisti (SOC Analyst) olmak için gereken teknik beceriler ve sertifika listesi.",
     content: `
@@ -49,6 +53,8 @@ export const trainingCareerArticles = {
     `
   },
   "log-analizi-egitimi-pdf-kaynaklar": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Log Analizi Eğitimi: Ücretsiz PDF ve Teknik Döküman Listesi",
     description: "Log analizi uzmanlığı için başucu kaynakları, cheat-sheet dosyaları ve teknik okuma listesi.",
     content: `
@@ -70,6 +76,8 @@ export const trainingCareerArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "korelasyon-kurali-yazma-teknikleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Korelasyon Kuralı Yazma Teknikleri: Senaryodan Tespite",
     description: "SIEM sistemlerinde sahte alarmları (False Positive) azaltan güçlü korelasyon yazma rehberi.",
     content: `
@@ -91,6 +99,8 @@ export const trainingCareerArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "splunk-spl-sorgu-dili-ornekleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Splunk SPL Sorgu Dili Örnekleri ve SIEM Sorgu Mantığı",
     description: "SPL (Search Processing Language) temelleri ve ACKLOG ile benzerlik/farklılık analizi.",
     content: `
@@ -107,6 +117,8 @@ export const trainingCareerArticles = {
     `
   },
   "wazuh-manager-kurulumu-ubuntu-rehberi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Wazuh Manager Kurulumu Ubuntu (Adım Adım Kurulum Rehberi)",
     description: "Open source SIEM çözümü Wazuh'un Linux sunuculara kurulumu ve yapılandırma zorlukları.",
     content: `
@@ -120,6 +132,8 @@ export const trainingCareerArticles = {
     `
   },
   "siber-olay-mudahele-uzmani-nasil-olunur-career": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Olay Müdahale Uzmanı (Incident Responder) Nasıl Olunur?",
     description: "Kriz anında ateş hattındaki profesyonel olmak için kariyer tavsiyeleri.",
     content: `
@@ -137,6 +151,8 @@ export const trainingCareerArticles = {
     `
   },
   "blue-team-mavi-takim-araclari-listesi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Blue Team (Mavi Takım) Araçları Listesi: Defansın Kalesi",
     description: "Siber savunmacılar için en iyi firewall, EDR ve SIEM araçları karşılaştırması.",
     content: `
@@ -158,6 +174,8 @@ export const trainingCareerArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "threat-hunting-tehdit-avciligi-kursu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Threat Hunting (Tehdit Avcılığı) Nedir? Ücretsiz Giriş Kursu",
     description: "Proaktif savunma yöntemleri: Alarmların gelmesini beklemeden tehdidi bulma teknikleri.",
     content: `
@@ -171,6 +189,8 @@ export const trainingCareerArticles = {
     `
   },
   "siem-operatoru-gorev-tanimi-ve-beklentiler": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Operatörü Görev Tanımı ve Sektörel Beklentiler",
     description: "Yeni başlayanlar için SOC operasyonlarında SIEM operatörünün günlük iş akışı ve sorumlulukları.",
     content: `

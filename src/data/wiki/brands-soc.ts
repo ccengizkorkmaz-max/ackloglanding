@@ -1,5 +1,7 @@
 export const brandsSOCArticles = {
   "logsign-kurulum-rehberi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Logsign Kurulum Rehberi ve ACKLOG ile Karşılaştırmalı Performans Analizi",
     description: "Yerli SIEM dünyasında Logsign kurulum rehberi ve teknik detaylar. Kurulum adımları ve ACKLOG ile hız/maliyet farkları.",
     content: `
@@ -27,6 +29,8 @@ export const brandsSOCArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "splunk-turkiye-distributoru": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Splunk Türkiye Distribütörü ve Lisans Maliyetlerini %70 Düşürme Yolları",
     description: "Splunk Türkiye distribütörü üzerinden hizmet alan kurumlar için bütçe optimizasyonu. Splunk vs. Yerli SIEM (ACKLOG) karşılaştırması.",
     content: `
@@ -58,6 +62,8 @@ export const brandsSOCArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "ibm-qradar-sertifika-egitimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "IBM QRadar Sertifika Eğitimi: Siber Güvenlik Kariyerinizde Zirveye Çıkın",
     description: "SOC analistlerinin en çok aradığı IBM QRadar sertifika eğitimi rehberi. Sınav tüyoları ve kariyer fırsatları hakkında uzman görüşleri.",
     content: `
@@ -85,6 +91,8 @@ export const brandsSOCArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "fortisiem-konfigurasyonu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "FortiSIEM Konfigürasyonu: Fortinet Cihazlarıyla %100 Uyumlu SOC",
     description: "FortiSIEM konfigürasyonu ve log toplama ayarları. FortiGate firewall sahipleri için bütünleşik güvenlik izleme rehberi.",
     content: `
@@ -112,6 +120,8 @@ export const brandsSOCArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "microsoft-sentinel-turkiye-fiyati": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Microsoft Sentinel Türkiye Fiyatı: Bulut SIEM Gerçekten Ucuz mu?",
     description: "Azure Sentinel maliyet analizi. Microsoft Sentinel Türkiye fiyatı hesaplanırken yapılan hatalar ve bütçeyi %50 düşürme yöntemleri.",
     content: `
@@ -139,6 +149,8 @@ export const brandsSOCArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "elastic-stack-elk-kurulumu-turkce": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Elastic Stack (ELK) Kurulumu Türkçe: Kendi Log Sunucunuzu İnşa Edin",
     description: "Ücretsiz SIEM arayanlar için Elastic Stack (ELK) kurulumu Türkçe adım adım rehber. Logstash, Elasticsearch ve Kibana yapılandırması.",
     content: `
@@ -164,6 +176,8 @@ export const brandsSOCArticles = {
     `
   },
   "wazuh-ajan-kurulumu-windows": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Wazuh Ajan Kurulumu (Windows): Komutlar ve Ayarlar",
     description: "Wazuh ajanını Windows'a kurma: MSI ile sessiz kurulum, 1514/1515 portları, ossec.conf ile Security ve Sysmon loglarını toplama ve alarmları SIEM'e aktarma.",
     content: `
@@ -204,6 +218,8 @@ msiexec.exe /i $env:TEMP\\wazuh-agent.msi /q WAZUH_MANAGER="10.0.0.10" WAZUH_AGE
     `
   },
   "graylog-log-yonetimi-egitimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Graylog Log Yönetimi Eğitimi: No-Code Log İşleme Sanatı",
     description: "Neden Graylog öğrenmelisiniz? Graylog log yönetimi eğitimi içeriği, pipeline yapılandırması ve performanslı dashboard oluşturma.",
     content: `
@@ -227,6 +243,8 @@ msiexec.exe /i $env:TEMP\\wazuh-agent.msi /q WAZUH_MANAGER="10.0.0.10" WAZUH_AGE
     `
   },
   "arcsight-turkiye-destegi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "ArcSight Türkiye Desteği: Enterprise SIEM'de Neden Yalnız Kalmamalısınız?",
     description: "Siber güvenlikte büyük ölçekli yapılar için ArcSight Türkiye desteği ve kurumsal bakım hizmetleri. Verim artırma rehberi.",
     content: `
@@ -250,6 +268,8 @@ msiexec.exe /i $env:TEMP\\wazuh-agent.msi /q WAZUH_MANAGER="10.0.0.10" WAZUH_AGE
     `
   },
   "manageengine-eventlog-analyzer-inceleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "ManageEngine EventLog Analyzer İnceleme: IT Yöneticilerinin Favori Aracı",
     description: "Hızlı kurulum ve bol özellik. ManageEngine EventLog Analyzer inceleme ve analiz raporu. SIEM dünyasındaki yeri ve eksikleri.",
     content: `
@@ -272,6 +292,8 @@ msiexec.exe /i $env:TEMP\\wazuh-agent.msi /q WAZUH_MANAGER="10.0.0.10" WAZUH_AGE
     `
   },
   "soc-merkezi-nasil-kurulur": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SOC Merkezi Nasıl Kurulur? 5 Adımda Kendi Siber Savunma Karargahınız",
     description: "Siber saldırılara 72 saat yerine 72 saniyede müdahale edin. SOC merkezi nasıl kurulur? Personel, bütçe ve teknoloji planlama rehberi.",
     content: `
@@ -301,6 +323,8 @@ msiexec.exe /i $env:TEMP\\wazuh-agent.msi /q WAZUH_MANAGER="10.0.0.10" WAZUH_AGE
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "7-24-log-izleme-hizmeti-mdr": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "7/24 Log İzleme Hizmeti (MDR): Kendi Ordunuzu Kurmak Yerine Kiralayın",
     description: "Görünmez saldırıları yakalayan profesyoneller. 7/24 log izleme hizmeti (MDR) ile managed SOC avantajları ve maliyet analizi.",
     content: `
@@ -328,6 +352,8 @@ msiexec.exe /i $env:TEMP\\wazuh-agent.msi /q WAZUH_MANAGER="10.0.0.10" WAZUH_AGE
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "soc-analisti-gorev-tanimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SOC Analisti Görev Tanımı: Yeni Nesil Siber Güvenlik Uzmanlığı Rehberi",
     description: "Geleceğin mesleğine hazır olun. SOC analisti görev tanımı, maaş beklentileri ve öğrenilmesi gereken en iyi SIEM araçları.",
     content: `
@@ -351,6 +377,8 @@ msiexec.exe /i $env:TEMP\\wazuh-agent.msi /q WAZUH_MANAGER="10.0.0.10" WAZUH_AGE
     `
   },
   "threat-hunting-terimleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Tehdit Avcılığı (Threat Hunting) Terimleri: Saldırganın Elinden Kaçış Yok",
     description: "Siber dedektiflerin gizli dili. Threat hunting terimleri, TTP analizi ve siber saldırganları yakalama teknikleri rehberi.",
     content: `
@@ -374,6 +402,8 @@ msiexec.exe /i $env:TEMP\\wazuh-agent.msi /q WAZUH_MANAGER="10.0.0.10" WAZUH_AGE
     `
   },
   "siber-tehdit-istihbarati-entegrasyonu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Tehdit İstihbaratı Entegrasyonu: Tehdit Size Gelmeden Onu Engelleyin",
     description: "Küresel tehdit verilerini SIEM'e bağlayın. Siber tehdit istihbaratı entegrasyonu (CTI) ile proaktif güvenlik stratejileri.",
     content: `
@@ -397,6 +427,8 @@ msiexec.exe /i $env:TEMP\\wazuh-agent.msi /q WAZUH_MANAGER="10.0.0.10" WAZUH_AGE
     `
   },
   "olay-mudahale-incident-response-plani": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Olay Müdahale (Incident Response) Planı: Kaosta Sakin Kalmanın Yolu",
     description: "Siber saldırı anında yapılacak ilk 10 şey. Olay müdahale (incident response) planı hazırlama ve kriz yönetimi için uzman tavsiyeleri.",
     content: `
@@ -424,6 +456,8 @@ msiexec.exe /i $env:TEMP\\wazuh-agent.msi /q WAZUH_MANAGER="10.0.0.10" WAZUH_AGE
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "siem-uzerinden-zararli-ip-tespiti": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Üzerinden Zararlı IP Tespiti: Hırsızın Parmak İzlerini Yakalayın",
     description: "Network trafiğinizdeki kara listeye alınmış adresleri nasıl bulursunuz? SIEM üzerinden zararlı IP tespiti ve itibar analizi rehberi.",
     content: `
@@ -447,6 +481,8 @@ msiexec.exe /i $env:TEMP\\wazuh-agent.msi /q WAZUH_MANAGER="10.0.0.10" WAZUH_AGE
     `
   },
   "veri-sizintisi-onleme-dlp-ve-siem": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Veri Sızıntısı Önleme (DLP) ve SIEM: Verileriniz Dışarı mı Çıkıyor?",
     description: "Hassas dosyalarınızın güvenliği. Veri sızıntısı önleme (DLP) loglarını SIEM ile birleştirerek büyük resmi nasıl görürsünüz?",
     content: `
@@ -470,6 +506,8 @@ msiexec.exe /i $env:TEMP\\wazuh-agent.msi /q WAZUH_MANAGER="10.0.0.10" WAZUH_AGE
     `
   },
   "ayricalikli-hesap-yonetimi-pam-loglari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "PAM Logları: En Yetkili Kullanıcılarınızın İzlerini Takip Edin",
     description: "Yönetici (Admin) hesapları siber saldırganların ilk hedefidir. Ayrıcalıklı hesap yönetimi (PAM) logları ve SIEM ile denetim rehberi.",
     content: `
@@ -497,6 +535,8 @@ msiexec.exe /i $env:TEMP\\wazuh-agent.msi /q WAZUH_MANAGER="10.0.0.10" WAZUH_AGE
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "mitre-att-ck-matrisi-ve-siem": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "MITRE ATT&CK Matrisi ve SIEM: Bir Siber Saldırgan Gibi Düşünün",
     description: "Siber savunmanızı bilimsel bir temele oturtun. MITRE ATT&CK matrisi ve SIEM kuralları arasındaki stratejik ilişki ve uygulama rehberi.",
     content: `

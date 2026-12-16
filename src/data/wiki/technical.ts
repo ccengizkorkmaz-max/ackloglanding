@@ -1,5 +1,7 @@
 export const technicalArticles = {
   "windows-event-log-toplama-yontemleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Windows Event Log Toplarken Yapılan 5 Kritik Hata ve Çözümü",
     description: "Windows sunucularınızdan log toplarken sisteminizi kilitlemeyin. En iyi Windows event log toplama yöntemleri ve performans ipuçları.",
     content: `
@@ -29,6 +31,8 @@ export const technicalArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "syslog-ng-yapilandirma-rehberi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Syslog-ng Yapılandırma Rehberi: Linux Sistemlerde Log Kaybına Son",
     description: "Merkezi log yönetimi için profesyonel syslog-ng yapılandırma rehberi. Filtreleme, yönlendirme ve güvenli veri iletimi teknikleri.",
     content: `
@@ -58,6 +62,8 @@ export const technicalArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "firewall-loglarini-siem-e-aktarma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Firewall Loglarını SIEM'e Aktarma: Saldırganı Kapıda Durdurun",
     description: "Firewall loglarını SIEM'e aktarma süreçlerinde dikkat edilmesi gerekenler. Tehditleri gerçek zamanlı yakalamak için teknik altyapı rehberi.",
     content: `
@@ -85,6 +91,8 @@ export const technicalArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "linux-log-analizi-nasil-yapilir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Linux Log Analizi Nasıl Yapılır? Bir Analistin El Kitabı",
     description: "Terminal başında saatlerce kaybolmayın. Linux log analizi nasıl yapılır? grep, tail ve journalctl komutlarıyla hızlı analiz teknikleri.",
     content: `
@@ -112,6 +120,8 @@ export const technicalArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "active-directory-log-izleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Active Directory Log İzleme: 'Domain Admin' Yetkisini Kim Aldı?",
     description: "Kimlik hırsızlığına karşı Active Directory log izleme rehberi. Kritik Event ID'ler ve şüpheli kullanıcı hareketleri takibi.",
     content: `
@@ -137,6 +147,8 @@ export const technicalArticles = {
     `
   },
   "sql-server-audit-log-toplama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SQL Server Audit Log Toplama: Veritabanı Sızıntılarını Durdurun",
     description: "Müşteri verileriniz güvende mi? SQL server audit log toplama teknikleri ve hassas sorgu (select/delete) izleme rehberi.",
     content: `
@@ -164,6 +176,8 @@ export const technicalArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "log-korelasyon-kurallari-ornekleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Log Korelasyon Kuralları Örnekleri: Siber Tehditleri Nasıl Yakalarız?",
     description: "SIEM sisteminizin beynini güçlendirin. Log korelasyon kuralları örnekleri ve modern SOC merkezleri için alarm senaryoları.",
     content: `
@@ -187,6 +201,8 @@ export const technicalArticles = {
     `
   },
   "brute-force-saldirisi-tespit-kurallari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Brute Force Saldırısı Tespit Kuralları: Sistem Kapılarını Zırhlayın",
     description: "Kaba kuvvet saldırılarını henüz başlamadan engelleyin. Brute force saldırısı tespit kuralları ve otomatik IP bloklama stratejileri.",
     content: `
@@ -216,6 +232,8 @@ export const technicalArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "siem-dashboard-tasarimi-ornekleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Dashboard Tasarımı Örnekleri: Veriyi Bilgiye Dönüştürün",
     description: "Bir SOC analisti için en iyi SIEM dashboard tasarımı örnekleri. Görselleştirme teknikleriyle tehditleri anında fark edin.",
     content: `
@@ -243,6 +261,8 @@ export const technicalArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "log-ayristirma-parsing-teknikleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Log Ayrıştırma (Parsing) Teknikleri: Regex Karmaşasından Kurtulun",
     description: "Log verilerini anlamlı alanlara bölmek için en iyi log ayrıştırma (parsing) teknikleri. Veri işlemede hız ve doğruluk rehberi.",
     content: `
@@ -272,6 +292,8 @@ export const technicalArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "regex-ile-log-temizleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "RegEx İle Log Temizleme: Gereksiz Kayıtlarla Vedalaşın",
     description: "SIEM veritabanınızı gereksiz loglardan arındırın. RegEx ile log temizleme ve filtreleme teknikleri ile depolama tasarrufu.",
     content: `
@@ -299,6 +321,8 @@ export const technicalArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "netflow-verisi-analizi-siem": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Netflow Verisi Analizi SIEM: Ağınızdaki Sessiz Tehditleri Görün",
     description: "Sadece loglara bakarak her şeyi anlayamazsınız. Netflow verisi analizi SIEM sistemleri için neden vazgeçilmezdir? Trafik analizi rehberi.",
     content: `
@@ -324,6 +348,8 @@ export const technicalArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "switch-ve-router-loglarini-izleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Switch ve Router Loglarını İzleme: Omurga Ağınızı Korun",
     description: "Altyapıda siber güvenlik switch'ten başlar. Switch ve router loglarını izleme teknikleri ve port bazlı güvenlik takibi rehberi.",
     content: `
@@ -347,6 +373,8 @@ export const technicalArticles = {
     `
   },
   "vpn-loglari-takibi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "VPN Logları Takibi: Uzaktan Çalışanların Güvenliği Size Emanet",
     description: "Ofis dışında güvenlik zafiyeti bırakmayın. VPN loglari takibi ile hesap ele geçirme ve siber sızıntı tespiti rehberi.",
     content: `
@@ -370,6 +398,8 @@ export const technicalArticles = {
     `
   },
   "siem-uzerinde-alarm-olusturma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM Üzerinde Alarm Oluşturma: Yanlış Alarmları (False Positive) Bitirin",
     description: "Analistlerinizin 'Alarm Yorgunluğu' (Alert Fatigue) yaşamasını engelleyin. Etkili SIEM üzerinde alarm oluşturma stratejileri.",
     content: `

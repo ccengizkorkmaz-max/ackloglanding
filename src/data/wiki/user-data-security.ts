@@ -1,5 +1,7 @@
 export const userDataSecurityArticles = {
   "sunucuda-silinen-dosyalari-kim-sildi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Sunucuda Silinen Dosyaları Kimin Sildiğini Nasıl Görürüm?",
     description: "Windows File Server üzerinde silinen dosyaların izini sürmek. Event ID 4660 ve 4663 ile faili bulma rehberi.",
     content: `
@@ -24,6 +26,8 @@ export const userDataSecurityArticles = {
     `
   },
   "file-server-erisim-loglari-nerede": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Dosya Sunucusu (File Server) Erişim Logları Nerede Tutulur?",
     description: "Windows ve Linux dosya sunucusu kayıtlarının depolandığı yerler ve güvenli saklama yöntemleri.",
     content: `
@@ -47,6 +51,8 @@ export const userDataSecurityArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "paylasimdaki-klasore-kim-eristi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Paylaşımdaki Klasöre Kim Erişti? Adım Adım İzleme",
     description: "Network paylaşımlarında (Shared Folders) dosya erişimlerini takip etme teknikleri ve yetki denetimi.",
     content: `
@@ -72,6 +78,8 @@ export const userDataSecurityArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "excel-dosyasini-en-son-kim-degistirdi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Excel Dosyasını En Son Kim Değiştirdi? (Sistem Seviyesinde Takip)",
     description: "Excel versiyon geçmişi dışında, sunucu loglarından dosya değişimlerini yakalama ve veri bütünlüğü.",
     content: `
@@ -91,6 +99,8 @@ export const userDataSecurityArticles = {
     `
   },
   "file-integrity-monitoring-yazilimi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Dosya Değişiklik İzleme Yazılımları (File Integrity Monitoring) Nedir?",
     description: "FIM nedir? Neden her şirket dosya bütünlüğünü izlemelidir? Güvenlik duvarından daha fazlası.",
     content: `
@@ -109,6 +119,7 @@ export const userDataSecurityArticles = {
     `
   },
   "hassas-verilere-erisim-kontrolu": {
+    publishedAt: "2026-12-16",
     title: "Hassas Verilere Erişim Kontrolü Nasıl Yapılır?",
     description: "Kişisel veriler ve gizli dökümanlar için erişim denetim stratejileri ve KVKK teknik tedbirler.",
     content: `
@@ -126,6 +137,8 @@ export const userDataSecurityArticles = {
     `
   },
   "veri-sizintisi-dlp-engelleme-yontemleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Veri Sızıntısı (DLP) Engelleme Yöntemleri ve SIEM İlişkisi",
     description: "Şirket verilerinin dışarı sızmasını önlemek için en etkili yöntemler ve SIEM entegrasyonu.",
     content: `
@@ -147,6 +160,8 @@ export const userDataSecurityArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "usb-bellek-takilma-kayitlarini-gorme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "USB Bellek Takılma Kayıtlarını Görme: Kim Ne Zaman Taktı?",
     description: "Sunucu ve kullanıcı bilgisayarlarına takılan USB aygıtların izini sürme ve engelleme.",
     content: `
@@ -164,6 +179,8 @@ export const userDataSecurityArticles = {
     `
   },
   "klasor-yetkilendirme-ve-denetleme-raporu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Klasör Yetkilendirme ve Denetleme Raporu Nasıl Alınır?",
     description: "BT yöneticileri için otomatik yetki raporu oluşturma rehberi ve denetim hazırlığı.",
     content: `
@@ -181,6 +198,8 @@ export const userDataSecurityArticles = {
     `
   },
   "cryptolocker-saldirisi-nasil-tespit-edilir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "CryptoLocker Saldırısı Nasıl Tespit Edilir? Beliktiler ve Önlemler",
     description: "Dosyalarınız şifrelenmeden önce saldırıyı durdurmanın yolları ve erken uyarı sistemleri.",
     content: `
@@ -202,6 +221,8 @@ export const userDataSecurityArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "active-directory-oturum-acma-kayitlari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Active Directory Kullanıcı Oturum Açma Kayıtları Analiz Rehberi",
     description: "AD login loglarını anlamlandırma, sahte login tespiti ve kimlik hırsızlığına karşı önlemler.",
     content: `
@@ -223,6 +244,8 @@ export const userDataSecurityArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "domain-admin-yetkisi-alan-kullanicilari-listeleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Domain Admin Yetkisi Alan Kullanıcıları Listeleme ve İzleme",
     description: "Kritik gruplara yapılan eklemeleri anında nasıl görürüz? Yetki yükseltme saldırılarını (Privilege Escalation) durdurun.",
     content: `
@@ -240,6 +263,8 @@ export const userDataSecurityArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "rdp-uzak-masaustu-baglantilarini-izleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "RDP (Uzak Masaüstü) Bağlantılarını İzleme Yazılımı ve Güvenlik",
     description: "Sunuculara yapılan RDP erişimlerini görselleştirme, IP bazlı takip ve kaba kuvvet saldırısı engelleme.",
     content: `
@@ -261,6 +286,8 @@ export const userDataSecurityArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "mesai-saatleri-disinda-sisteme-giren-kullanicilar": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Mesai Saatleri Dışında Sisteme Giren Kullanıcılar: Şüpheli Hareket Takibi",
     description: "Anomali tespiti: Neden gece saat 03:00'da dosya kopyalandı? İç tehditleri (Insider Threat) yakalama.",
     content: `
@@ -278,6 +305,8 @@ export const userDataSecurityArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "sifresini-3-kez-yanlis-giren-kullanicilar": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Şifresini 3 Kez Yanlış Giren Kullanıcıları Görme ve Engelleme",
     description: "Kaba kuvvet (Brute Force) ve şifre püskürtme (Password Spraying) saldırılarının analizi.",
     content: `
@@ -299,6 +328,8 @@ export const userDataSecurityArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "kullanici-hesap-kilitleme-nedenleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kullanıcı Hesap Kilitleme (Account Lockout) Nedenleri ve Kesin Çözüm",
     description: "Active Directory hesabı neden sürekli kilitlenir? En sık 8 neden, Event ID 4740 ile kaynak bilgisayarı bulma, PowerShell komutları ve kilitlenme ilkesi.",
     content: `
@@ -337,6 +368,8 @@ Unlock-ADAccount -Identity ayse.kaya</code></pre>
     `
   },
   "vpn-uzerinden-kimler-bagli": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "VPN Üzerinden Kimler Bağlı? Canlı İzleme ve Loglama Kültürü",
     description: "Uzaktan erişim yapan kullanıcıların trafik, oturum ve coğrafi takibi. VPN güvenliği rehberi.",
     content: `
@@ -354,6 +387,8 @@ Unlock-ADAccount -Identity ayse.kaya</code></pre>
     `
   },
   "ayricalikli-hesap-yonetimi-pam-nedir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Ayrıcalıklı Hesap Yönetimi (PAM) Nedir ve SIEM ile Farkı?",
     description: "Admin hesaplarını kontrol altına tutmanın yolları, PAM çözümleri ve SIEM denetimi.",
     content: `
@@ -367,6 +402,8 @@ Unlock-ADAccount -Identity ayse.kaya</code></pre>
     `
   },
   "local-admin-yetkisi-kisitlama-yontemleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Local Admin Yetkisi Kısıtlama Yöntemleri ve Log Takibi",
     description: "Kullanıcı bilgisayarlarında admin yetkisi olmamasının 10 faydası ve yanal hareket (Lateral Movement) önleme.",
     content: `
@@ -388,6 +425,8 @@ Unlock-ADAccount -Identity ayse.kaya</code></pre>
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "personel-bilgisayar-takip-programlari-yasal-mi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Personel Bilgisayar Takip Programları Yasal mı? (KVKK Perspektifi)",
     description: "İş yerinde izleme yaparken hukuki sınırlar, çalışan mahremiyeti ve loglama gereksinimleri.",
     content: `
@@ -401,6 +440,8 @@ Unlock-ADAccount -Identity ayse.kaya</code></pre>
     `
   },
   "siber-olay-mudahale-ekibi-some-kurulumu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Olay Müdahale Ekibi (SOME) Kurulumu ve Görevleri",
     description: "Kurum içi siber tim nasıl kurulur? Yasal zorunluluklar ve siber olay yönetimi.",
     content: `

@@ -1,5 +1,7 @@
 export const trendsFutureArticles = {
   "yapay-zekai-log-yonetimini-nasil-degistirecek": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Yapay Zeka Log Yönetimini Nasıl Değiştirecek? (AI & SIEM 2026)",
     description: "Generatif AI ve Makine Öğrenmesinin siber güvenlik operasyonlarındaki (SOC) devrimsel etkisi.",
     content: `
@@ -21,6 +23,8 @@ export const trendsFutureArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "otonom-siber-guvenlik-sistemleri-ve-siem": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Otonom Siber Güvenlik Sistemleri: Kendi Kendini Savunan Ağlar",
     description: "İnsan müdahalesi olmadan siber tehditleri tespit eden ve engelleyen otonom yapıların geleceği.",
     content: `
@@ -38,6 +42,8 @@ export const trendsFutureArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "siemin-yerini-xdr-mi-alacak-karsilastirma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SIEM'in Yerini XDR Mı Alacak? (2026 Siber Güvenlik Tartışması)",
     description: "XDR ve SIEM arasındaki farklar ve hibrit güvenliğin kurumsaldaki yükselişi.",
     content: `
@@ -58,6 +64,8 @@ export const trendsFutureArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "bulut-ortaminda-multi-cloud-log-yonetimi-stratejisi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bulut Ortamında (Multi-cloud) Log Yönetimi Stratejisi",
     description: "Azure, AWS ve Google Cloud üzerindeki logları tek bir SIEM üzerinden yönetme teknikleri.",
     content: `
@@ -71,6 +79,8 @@ export const trendsFutureArticles = {
     `
   },
   "veri-golu-data-lake-ve-siem-entegrasyonu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Veri Gölü (Data Lake) ve SIEM Entegrasyonu Uygulamaları",
     description: "Büyük veri havuzları ile siber güvenlik loglarını birleştirerek derinlemesine analiz yapma.",
     content: `
@@ -88,6 +98,8 @@ export const trendsFutureArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "agentless-ajansiz-log-toplama-avantajlari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Agentless (Ajansız) Log Toplama Avantajları ve Dezavantajları",
     description: "Sistemlere yazılım kurmadan log toplama yöntemleri; performans ve güvenlik analizi.",
     content: `
@@ -109,6 +121,8 @@ export const trendsFutureArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "regulasyon-sonrasi-siber-guvenlik-yatirimlari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Regülasyon Sonrası (Post-regulation) Siber Güvenlik Yatırımları",
     description: "KVKK, GDPR ve sektör tebliğleri sonrası kurumların yapması gereken teknolojik hamleler.",
     content: `
@@ -126,6 +140,8 @@ export const trendsFutureArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "gelecegin-soc-guvenlik-operasyon-merkezi-mimarisi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Geleceğin SOC (Güvenlik Operasyon Merkezi) Mimarisi",
     description: "Hybrid SOC, Virtual SOC ve Yapay Zeka destekli operasyon merkezlerinin evrimi.",
     content: `
@@ -147,6 +163,8 @@ export const trendsFutureArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "siber-guvenlikte-blockchain-tabanli-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Güvenlikte Blockchain Tabanlı Loglama Mümkün Mü?",
     description: "Logların değiştirilemezliğini garanti altına almak için Blockchain teknolojisinin kullanımı.",
     content: `
@@ -164,6 +182,8 @@ export const trendsFutureArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "quantum-bilgisayarlar-ve-siber-guvenlik-riski": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Quantum Bilgisayarlar ve Siber Güvenlik Riski: Loglar Nasıl Korunacak?",
     description: "Geleceğin şifreleme dertleri: Kuantum sonrası (PQC) dönemde loglarınızın güvenliği.",
     content: `

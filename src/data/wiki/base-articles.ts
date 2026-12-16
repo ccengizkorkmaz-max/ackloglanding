@@ -1,5 +1,9 @@
-export const articles: Record<string, { title: string; description?: string; content: string; author?: { name: string; title: string; initials: string } }> = {
+import type { PageDateFields } from "@/lib/page-dates";
+
+export const articles: Record<string, PageDateFields & { title: string; description?: string; content: string; author?: { name: string; title: string; initials: string } }> = {
   "siem-nedir": {
+    publishedAt: "2026-01-19",
+    updatedAt: "2026-12-16",
     title: "SIEM Nedir? Kapsamlı Rehber (2026)",
     description: "SIEM (Security Information and Event Management) nedir? Çalışma mantığı, bileşenleri, SOC ile ilişkisi ve KVKK uyumluluğu hakkında en kapsamlı Türkçe rehber.",
     author: {
@@ -153,6 +157,8 @@ export const articles: Record<string, { title: string; description?: string; con
     `
   },
   "5651-log-yonetimi-rehberi": {
+    publishedAt: "2026-01-21",
+    updatedAt: "2026-12-16",
     title: "5651 Sayılı Kanun Log Yönetimi ve Kurulum Rehberi (2026)",
     description: "5651 sayılı kanun kapsamında kimler log tutmak zorunda? Şirket, otel, belediye ve kurumlar için adım adım 5651 loglama, TÜBİTAK zaman damgası ve uyumluluk rehberi.",
     author: {
@@ -264,6 +270,8 @@ export const articles: Record<string, { title: string; description?: string; con
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "soc-kurulum-rehberi-maliyetler": {
+    publishedAt: "2026-01-21",
+    updatedAt: "2026-12-16",
     title: "SOC (Güvenlik Operasyon Merkezi) Kurulum Rehberi: Maliyetler ve Süreçler",
     description: "Kendi SOC merkezinizi nasıl kurarsınız? Takım yapısı, gerekli teknolojiler (SIEM, SOAR, EDR), maliyet analizi ve in-house vs outsourced karşılaştırması.",
     content: `
@@ -337,6 +345,8 @@ export const articles: Record<string, { title: string; description?: string; con
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "threat-hunting-nedir": {
+    publishedAt: "2026-01-19",
+    updatedAt: "2026-12-16",
     title: "Threat Hunting (Tehdit Avcılığı) Nedir? Nasıl Yapılır?",
     description: "Threat hunting nedir, klasik alarm tabanlı tespitten farkı ne? Proaktif tehdit avcılığının adımları ve loglar üzerinden nasıl yapıldığı.",
     content: `
@@ -372,6 +382,8 @@ export const articles: Record<string, { title: string; description?: string; con
     `
   },
   "kvkk-siem-log-yonetimi-rehberi": {
+    publishedAt: "2026-01-21",
+    updatedAt: "2026-12-16",
     title: "KVKK Uyumluluğu İçin SIEM ve Log Yönetimi Rehberi",
     description: "KVKK teknik tedbirler kapsamında log yönetimi nasıl yapılır? Veri sorumlusu yükümlülükleri ve SIEM sistemlerinin rolü hakkında detaylı rehber.",
     content: `
@@ -474,6 +486,8 @@ export const articles: Record<string, { title: string; description?: string; con
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "siem-vs-log-yonetimi": {
+    publishedAt: "2026-01-19",
+    updatedAt: "2026-12-16",
     title: "SIEM vs. Log Yönetimi: Farklar Neler?",
     description: "SIEM ve Log Yönetimi arasındaki kritik farklar nelerdir? Kurumunuz için hangi çözüm daha uygun? Detaylı karşılaştırma rehberimizi okuyun.",
     content: `
@@ -529,6 +543,8 @@ export const articles: Record<string, { title: string; description?: string; con
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "qradar-alternatifi": {
+    publishedAt: "2026-01-19",
+    updatedAt: "2026-12-16",
     title: "Neden ACKLOG En İyi QRadar Alternatifidir?",
     description: "QRadar'dan ACKLOG'a geçmek için 5 neden: Karmaşıklıktan kurtulun, performansı artırın ve maliyetlerinizi optimize edin. En iyi yerli SIEM alternatifi.",
     content: `
@@ -593,6 +609,8 @@ export const articles: Record<string, { title: string; description?: string; con
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "log-parsing-nedir": {
+    publishedAt: "2026-01-21",
+    updatedAt: "2026-12-16",
     title: "Log Parsing Nedir? Veri Anlamlandırmada No-Code Dönemi",
     description: "Ham log verisi (Raw Data) nasıl işlenir? Log parsing teknikleri, Regex zorlukları ve ACKLOG'un kod yazmadan sürükle-bırak parsing teknolojisi.",
     content: `
@@ -660,6 +678,8 @@ export const articles: Record<string, { title: string; description?: string; con
     `
   },
   "siem-performans-analizi": {
+    publishedAt: "2026-01-21",
+    updatedAt: "2026-12-16",
     title: "SIEM Performans Savaşı: Disk Tabanlı vs. In-Memory Analiz",
     description: "SIEM performansını ne etkiler? Eski nesil disk tabanlı mimariler ile yeni nesil In-Memory (RAM) tabanlı analiz arasındaki dev farkı keşfedin.",
     content: `
@@ -719,6 +739,8 @@ export const articles: Record<string, { title: string; description?: string; con
     `
   },
   "siber-terimler-sozlugu": {
+    publishedAt: "2026-01-19",
+    updatedAt: "2026-12-16",
     title: "Siber Güvenlik Terimleri Sözlüğü: SIEM, SOC, EDR, SOAR",
     description: "SIEM, SOC, UEBA, SOAR, EDR, XDR ve daha fazlası: siber güvenlikte en çok kullanılan terimlerin Türkçe açıklamalı sözlüğü.",
     content: `
@@ -952,6 +974,8 @@ export const articles: Record<string, { title: string; description?: string; con
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "siem-nedir-kilavuzu": {
+    publishedAt: "2026-01-19",
+    updatedAt: "2026-12-16",
     title: "SIEM Nedir? Kapsamlı Rehber",
     description: "Kurumsal güvenlik için SIEM satın alma rehberi. SIEM hangi problemleri çözer, nerelerde kullanılır ve seçim yaparken nelere dikkat edilmeli?",
     content: `
@@ -1060,6 +1084,8 @@ export const articles: Record<string, { title: string; description?: string; con
     `
   },
   "siem-dunyasinda-neden-degisim-sart": {
+    publishedAt: "2026-01-20",
+    updatedAt: "2026-12-16",
     title: "Bölüm 1: SIEM Dünyasında Neden Değişim Şart?",
     description: "Eski nesil SIEM'lerin gizli maliyetleri ve modern güvenlik ihtiyaçları. Modern IT yöneticisinin mevcut SIEM yapısını sorgulamasını gerektiren 3 temel neden.",
     content: `
@@ -1137,6 +1163,8 @@ export const articles: Record<string, { title: string; description?: string; con
     `
   },
   "qradar-ve-global-devlerden-ackloga-gecis": {
+    publishedAt: "2026-01-20",
+    updatedAt: "2026-12-16",
     title: "Bölüm 2: QRadar ve Global Devlerden ACKLOG’a Geçiş",
     description: "Karmaşıklıktan Kurtulun: Global Çözümlerden Yerli Güce Geçmek İçin 5 Neden. Global devlerden ACKLOG’a geçişi bir 'risk' değil, bir 'modernizasyon' yapan 5 kritik neden.",
     author: {
@@ -1233,6 +1261,8 @@ export const articles: Record<string, { title: string; description?: string; con
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "yerli-siem-karsilastirmasi-ve-acklog-farki": {
+    publishedAt: "2026-01-20",
+    updatedAt: "2026-12-16",
     title: "Bölüm 3: Yerli SIEM Karşılaştırması ve ACKLOG Farkı",
     description: "Neden ACKLOG? Yerli Çözümler Arasında Neden 'Yeni Nesil' Olarak Anılıyoruz? Yerli rakiplerimizle aramızdaki keskin farklar ve karşılaştırma tablosu.",
     author: {
@@ -1353,6 +1383,8 @@ export const articles: Record<string, { title: string; description?: string; con
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "hibrit-altyapilarda-log-merkeziyeti": {
+    publishedAt: "2026-01-20",
+    updatedAt: "2026-12-16",
     title: "Hibrit Altyapılarda Log Merkeziyeti: Neden Uyumluluk Testi Yapmalısınız?",
     description: "Karmaşık BT altyapılarında güvenlik açığı yaratan 'kör noktalar' nasıl yok edilir? 5651, KVKK ve LogSIEM uyumluluk testinin işletmenize sağladığı ROI ve güvenlik avantajları.",
     author: {
@@ -1414,6 +1446,8 @@ export const articles: Record<string, { title: string; description?: string; con
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "dijital-ayak-izi-ve-saldiri-yuzeyi-yonetimi": {
+    publishedAt: "2026-01-20",
+    updatedAt: "2026-12-16",
     title: "Dijital Ayak İzi ve Saldırı Yüzeyi Yönetimi: Hackerlar Sizi Nasıl Görüyor?",
     description: "Kurumunuzun dijital dünyada bıraktığı izler siber saldırganlar için birer davetiye olabilir. EASM (Saldırı Yüzeyi Yönetimi), açık port riskleri ve ACKLog ile proaktif savunma.",
     author: {
@@ -1483,6 +1517,8 @@ export const articles: Record<string, { title: string; description?: string; con
     `
   },
   "siem-log-maliyetleri-nasil-dusurulur": {
+    publishedAt: "2026-01-20",
+    updatedAt: "2026-12-16",
     title: "SIEM ve Log Yönetiminde Gizli Maliyetler: Bütçenizi Nasıl Optimize Edersiniz?",
     description: "SIEM projelerinin 'buzdağının görünmeyen yüzü' olan donanım ve depolama maliyetlerini nasıl yönetirsiniz? EPS lisanslama tuzakları ve sıkıştırma teknolojisinin önemi.",
     author: {
@@ -1565,6 +1601,8 @@ export const articles: Record<string, { title: string; description?: string; con
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "zafiyet-tarama-ve-sizma-testi-farki": {
+    publishedAt: "2026-01-20",
+    updatedAt: "2026-12-16",
     title: "Zafiyet Tarama vs. Sızma Testi (Pentest): Fark Nedir?",
     description: "Zafiyet taraması (Vulnerability Scan) ile Sızma Testi (Pentest) arasındaki farklar nelerdir? Hangisine ne zaman ihtiyacınız var? Otomatik taramaların siber savunmadaki rolü.",
     author: {
@@ -1623,6 +1661,8 @@ export const articles: Record<string, { title: string; description?: string; con
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "neden-modern-siem": {
+    publishedAt: "2026-01-21",
+    updatedAt: "2026-12-16",
     title: "Neden Modern SIEM? Güvenlik Operasyonlarında Çağ Atlayın",
     description: "Klasik SIEM'ler artık yetersiz. Veri hacmi, hız ve yapay zeka ihtiyacı için yeni nesil teknolojilere geçiş rehberi.",
     author: {
@@ -1697,6 +1737,8 @@ export const articles: Record<string, { title: string; description?: string; con
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "ucretsiz-siem-vs-ticari-siem": {
+    publishedAt: "2026-01-22",
+    updatedAt: "2026-12-16",
     title: "Ücretsiz SIEM Tuzakları: Açık Kaynak vs. Ticari Çözümler",
     description: "Açık kaynak (Open Source) SIEM yazılımları gerçekten ücretsiz mi? Gizli maliyetler, bakım zorlukları ve neden ticari bir çözüm (ACKLOG) tercih etmelisiniz?",
     author: {

@@ -1,5 +1,7 @@
 export const templatesChecklistsArticles = {
   "siem-sartnamesi-ornegi-indir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Ücretsiz SIEM Teknik Şartnamesi Örneği ve Hazırlama Rehberi",
     description: "Kurumunuz için SIEM alımı yaparken kullanabileceğiniz güncel ve kapsamlı teknik şartname taslağı.",
     content: `
@@ -18,6 +20,8 @@ export const templatesChecklistsArticles = {
     `
   },
   "kvkk-teknik-tedbirler-kontrol-listesi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "KVKK Teknik Tedbirler Kontrol Listesi (Checklist) 2026",
     description: "Kişisel Verileri Koruma Kurulu'nun yayınladığı teknik kriterlere tam uyum için denetim listesi.",
     content: `
@@ -36,6 +40,8 @@ export const templatesChecklistsArticles = {
     `
   },
   "bilgi-islem-log-tutma-proseduru-taslagi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bilgi İşlem Log Tutma Prosedürü Taslağı ve Uygulama Rehberi",
     description: "Şirket içi bilgi güvenliği politikalarınız için profesyonel log yönetimi prosedür dökümanı.",
     content: `
@@ -58,6 +64,8 @@ export const templatesChecklistsArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "log-yonetimi-hizmet-alimi-teknik-sartnamesi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Log Yönetimi Hizmet Alımı Teknik Şartnamesi Hazırlama",
     description: "Dışarıdan (Outsource/MSSP) log yönetimi hizmeti alırken dikkat edilmesi gereken kriterler.",
     content: `
@@ -71,6 +79,8 @@ export const templatesChecklistsArticles = {
     `
   },
   "adli-bilisim-imaj-alma-tutanagi-ornegi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Adli Bilişim İmaj Alma Tutanağı Örneği ve Teknik Detaylar",
     description: "Siber olay sonrası kanıt toplarken hukuki olarak geçerli olan imaj alma tutanağı taslağı.",
     content: `
@@ -92,6 +102,8 @@ export const templatesChecklistsArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "iso-27001-loglama-maddeleri-check-list-rehberi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "ISO 27001 Loglama Maddeleri Check-list ve Uyum Rehberi",
     description: "ISO 27001:2022 standartlarına göre zorunlu log izleme ve kayıt tutma maddeleri.",
     content: `
@@ -109,6 +121,8 @@ export const templatesChecklistsArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "siber-olay-mudahale-plani-irp-taslagi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Olay Müdahale Planı (IRP) Taslağı ve Uygulama Adımları",
     description: "Kurumunuzda bir siber saldırı olduğunda 'Kim, neyi, nasıl yapacak?' planının hazır dökümanı.",
     content: `
@@ -128,6 +142,8 @@ export const templatesChecklistsArticles = {
     `
   },
   "bt-envanter-listesi-tablosu-indir-excel": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "BT Envanter Listesi Tablosu ve Varlık Yönetimi Şablonu",
     description: "Siber güvenliğin temeli olan envanter yönetimi için Excel şablonu ve otomatik takip yöntemleri.",
     content: `
@@ -141,6 +157,7 @@ export const templatesChecklistsArticles = {
     `
   },
   "sifre-politikasi-ve-guvenlik-proseduru-ornegi": {
+    publishedAt: "2026-12-16",
     title: "Şifre Politikası ve Güvenlik Prosedürü Örneği: Kurumsal Standartlar",
     description: "Hangi şifreler güvenli? Kurumsal şifre politikası taslağı ve teknik zorunluluklar.",
     content: `
@@ -162,6 +179,8 @@ export const templatesChecklistsArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "veri-siniflandirma-ve-etiketleme-proseduru": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Veri Sınıflandırma ve Etiketleme Prosedürü: KVKK Uyumu",
     description: "Gizli, Kurumsal ve Halka Açık verilerin nasıl ayrılacağını belirleyen kurumsal rehber.",
     content: `

@@ -1,5 +1,7 @@
 export const windowsIOTArticles = {
   "active-directory-kullanici-silinme-logu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Active Directory Kullanıcı Silinme Logu: Faili Nasıl Buluruz?",
     description: "AD üzerinden silinen kullanıcı hesaplarını takip etme. Event ID 4726 ile adli analiz rehberi.",
     content: `
@@ -17,6 +19,8 @@ export const windowsIOTArticles = {
     `
   },
   "basarisiz-login-denemeleri-takibi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Başarısız Login Denemeleri Takibi ve Kaba Kuvvet Tespiti",
     description: "Windows siber güvenlik loglarından Event ID 4625 takibi ile şüpheli giriş denemelerini engelleme.",
     content: `
@@ -38,6 +42,8 @@ export const windowsIOTArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "domain-admin-yetkisi-verilen-kullanicilari-bulma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Domain Admins Grubuna Eklenenleri Bulma (4728, 4732)",
     description: "Domain Admins gibi kritik gruplara kimin eklendiğini 4728, 4732 ve 4756 olaylarıyla bulma ve her üyelik değişikliğini anında izleme rehberi.",
     content: `
@@ -73,6 +79,8 @@ export const windowsIOTArticles = {
     `
   },
   "gpo-group-policy-degisiklik-izleme-ve-guvenlik": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "GPO (Group Policy) Değişiklik İzleme ve Sistem Güvenliği",
     description: "Şirket politikalarındaki (GPO) her oynamayı nasıl yakalarsınız? GPO denetim teknikleri.",
     content: `
@@ -90,6 +98,8 @@ export const windowsIOTArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "windows-event-viewer-hatalari-ve-cozum-yollari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Windows Event Viewer (Olay Görüntüleyicisi) Hataları ve Analizi",
     description: "Sistem ve uygulama loglarındaki kritik hataların (Critical/Error) anlamlandırılması.",
     content: `
@@ -111,6 +121,8 @@ export const windowsIOTArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "dosya-sunucusu-file-server-erisim-kayitlari": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Dosya Sunucusu (File Server) Erişim Kayıtları Nasıl Tutulur?",
     description: "Windows File Server üzerinde dosya okuma, yazma ve silme işlemlerini izleme yöntemleri.",
     content: `
@@ -124,6 +136,8 @@ export const windowsIOTArticles = {
     `
   },
   "klasorden-dosya-silen-kullaniciyi-bulma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Klasörden Dosya Silen Kullanıcıyı Bulma: Kesin Yöntem",
     description: "Silinen dosyaların failini Event ID 4663 ve 4660 ile nasıl teşhis edersiniz?",
     content: `
@@ -137,6 +151,8 @@ export const windowsIOTArticles = {
     `
   },
   "rdp-uzak-masaustu-baglanti-loglari-analizi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "RDP (Uzak Masaüstü) Bağlantı Logları: Kim, Nereden Bağlandı?",
     description: "Uzak masaüstü erişimleri (Event ID 4624 Type 10) üzerinden siber güvenlik analizi.",
     content: `
@@ -154,6 +170,8 @@ export const windowsIOTArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "oturum-acma-ve-kapatma-saatleri-raporu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Oturum Açma ve Kapatma Saatleri Raporu (Mesai Takibi ve Güvenlik)",
     description: "Personelin login/logout saatlerini Event ID 4624 ve 4634 ile otomatik raporlama.",
     content: `
@@ -174,6 +192,8 @@ export const windowsIOTArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "powershell-betigi-ile-log-toplama-yontemleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "PowerShell Betiği İle Log Toplama Yöntemleri ve Otomasyon",
     description: "Kendi Windows makinelerinizden PowerShell ile nasıl veri toplarsınız? Log toplama scriptleri.",
     content: `
@@ -187,6 +207,8 @@ export const windowsIOTArticles = {
     `
   },
   "sunucu-performans-izleme-araclari-ve-yontemleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Sunucu Performans İzleme Araçları ve Analiz Yöntemleri",
     description: "CPU, RAM ve Disk değerlerini SIEM üzerinden 7/24 takip etme ve alarm kurma.",
     content: `
@@ -208,6 +230,8 @@ export const windowsIOTArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "windows-servis-durmasi-uyarisi-alma-ve-loglama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Windows Servis Durması Uyarısı Alma ve Loglama Stratejisi",
     description: "Kritik servisler (IIS, SQL, Print Spooler) durduğunda BT ekibini anında haberdar etme.",
     content: `
@@ -225,6 +249,8 @@ export const windowsIOTArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "exchange-server-mail-loglari-analizi-ve-guvenlik": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Exchange Server Mail Logları Analizi ve Kurumsal E-posta Güvenliği",
     description: "Şirket maillerinden dışarıya dosya sızıntısı ve izinsiz mailbox erişimlerini yakalama.",
     content: `
@@ -242,6 +268,8 @@ export const windowsIOTArticles = {
     `
   },
   "kritik-sunucu-erisim-takibi-ve-whitelist": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Kritik Sunucu Erişim Takibi ve Beyaz Liste (Whitelist) Yönetimi",
     description: "Hassas sunuculara (DC, ERP, SQL) yapılan erişimleri sıkılaştırma ve denetleme.",
     content: `
@@ -259,6 +287,7 @@ export const windowsIOTArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "sql-server-veritabani-silme-logu-ve-audit": {
+    publishedAt: "2026-12-16",
     title: "SQL Server Veritabanı Silme Logu ve Audit Kurulumu",
     description: "Veritabanında Drop/Delete işlemlerini yapan kullanıcıyı 'SQL Server Audit' ile bulma.",
     content: `
@@ -276,6 +305,8 @@ export const windowsIOTArticles = {
     `
   },
   "scada-sistemleri-guvenligi-ve-izleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "SCADA Sistemleri Güvenliği: Fabrikalar Siber Saldırılardan Nasıl Korunur?",
     description: "Endüstriyel kontrol sistemlerindeki (ICS/SCADA) anormallikleri loglar üzerinden yakalama rehberi.",
     content: `
@@ -297,6 +328,8 @@ export const windowsIOTArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "ip-kamera-kayitlari-loglama-ve-guvenlik": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "IP Kamera Kayıtları Loglama: Kameralarınız Casusluk Mu Yapıyor?",
     description: "NVR ve IP kameraların güvenliği, ağ trafiği analizi ve izinsiz görüntü erişim tespiti.",
     content: `
@@ -318,6 +351,8 @@ export const windowsIOTArticles = {
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "akilli-bina-sistemleri-guvenligi-rehberi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Akıllı Bina Sistemleri Güvenliği: BMS Loglarını SIEM İle Yönetmek",
     description: "Asansörlerden klimalara kadar akıllı bina (BMS) sistemlerindeki siber riskler ve izleme.",
     content: `
@@ -335,6 +370,8 @@ export const windowsIOTArticles = {
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "iot-cihazlarini-agdan-izleme-ve-envanter": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "IoT Cihazlarını Ağdan İzleme: Ofisteki 'Görünmez' Düşmanlar",
     description: "Akıllı ampullerden kahve makinelerine, ağdaki tüm IoT varlıklarını keşfetme ve koruma.",
     content: `
@@ -356,6 +393,8 @@ export const windowsIOTArticles = {
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "fabrika-otomasyonu-siber-guvenligi-stratejileri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Fabrika Otomasyonu Siber Güvenlik Stratejileri ve Loglama Zorunluluğu",
     description: "Endüstri 4.0 dünyasında fabrikaları kilitlenmekten (Ransomware) nasıl koruruz?",
     content: `

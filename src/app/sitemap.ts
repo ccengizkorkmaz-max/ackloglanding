@@ -76,17 +76,17 @@ function getAllRoutes(): MetadataRoute.Sitemap {
     }));
 
     // Tüm Wiki makalelerini dinamik olarak ekle
-    const wikiRoutes = Object.keys(articles).map((slug) => ({
+    const wikiRoutes = Object.entries(articles).map(([slug, data]) => ({
         url: `${baseUrl}/wiki/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'monthly' as const,
         priority: 0.7,
     }));
 
     // Tüm Kanıt (Claim Proof) makalelerini dinamik olarak ekle
-    const kanitRoutes = Object.keys(kanitArticles).map((slug) => ({
+    const kanitRoutes = Object.entries(kanitArticles).map(([slug, data]) => ({
         url: `${baseUrl}/kanit/${slug}`,
-        lastModified: lastBuildDate,
+        lastModified: lastModifiedOf(data),
         changeFrequency: 'weekly' as const,
         priority: 0.85,
     }));

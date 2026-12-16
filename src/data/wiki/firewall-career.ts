@@ -1,5 +1,7 @@
 export const firewallCareerArticles = {
   "fortigate-log-raporlama-nasil-yapilir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Fortigate Log Raporlama Nasıl Yapılır? Adım Adım Rehber",
     description: "FortiGate loglarını syslog ile SIEM'e gönderme: GUI ve CLI ayarları, kural bazında trafik loglama, 5651 için NAT alanları ve hazır rapor sorguları.",
     content: `
@@ -50,6 +52,8 @@ end</code></pre>
     `
   },
   "sophos-firewall-loglarini-disari-aktarma": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Sophos Firewall Loglarını Syslog ile Dışarı Aktarma",
     description: "Sophos XG/XGS Firewall loglarını Syslog ile SIEM'e veya log sunucusuna aktarma adımları, log yönetimi ve depolama önerileri.",
     content: `
@@ -74,6 +78,8 @@ end</code></pre>
     `
   },
   "palo-alto-trafik-analizi-rehberi": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Palo Alto Trafik Analizi: Ağdaki Görünmez Tehditleri Yakalayın",
     description: "Palo Alto Networks firewall logları üzerinden uygulama ve kullanıcı bazlı trafik analizi teknikleri.",
     content: `
@@ -91,6 +97,8 @@ end</code></pre>
     `
   },
   "firewall-kural-yonetimi-optimizasyonu": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Firewall Kural Yönetimi Optimizasyonu ve Güvenlik Sıkılaştırma",
     description: "Karmaşık firewall kurallarını nasıl temizlersiniz? Kullanılmayan kuralları tespit etme ve performans artırma.",
     content: `
@@ -112,6 +120,8 @@ end</code></pre>
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "agdaki-supheli-trafik-nasil-tespit-edilir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Ağdaki Şüpheli Trafik Nasıl Tespit Edilir? Anomali Avcılığı",
     description: "Olağandışı ağ hareketlerini yakalama, Beaconing tespiti ve veri sızıntısı (Exfiltration) belirtileri.",
     content: `
@@ -133,6 +143,8 @@ end</code></pre>
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "vpn-baglanti-kayitlari-izleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "VPN Bağlantı Kayıtları İzleme ve Güvenlik Analizi",
     description: "Uzaktan erişim yapan kullanıcıların login saatleri, IP adresleri ve yaptıkları işlemlerin takibi.",
     content: `
@@ -154,6 +166,8 @@ end</code></pre>
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "port-tarama-saldirisi-nasil-engellenir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Port Tarama (Port Scanning) Saldırısı Nasıl Engellenir?",
     description: "Port tarama nedir, firewall loglarında nasıl görünür? Dikey ve yatay taramayı ayırt etme, tarama korumaları ve SIEM sorgularıyla tespit.",
     content: `
@@ -178,6 +192,8 @@ end</code></pre>
     `
   },
   "ddos-saldirisi-tespiti-ve-onleme": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "DDOS Saldırısı Tespiti ve Önleme Yöntemleri Rehberi",
     description: "Sistemlerinizi erişilemez kılan DDOS ataklarını nasıl fark edersiniz? Trafik analizi ve koruma.",
     content: `
@@ -199,6 +215,8 @@ end</code></pre>
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "layer-7-firewall-kurallari-ve-guvenlik": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Layer 7 Firewall Kuralları: Uygulama Katmanında Tam Hakimiyet",
     description: "Port bazlı engelleme artık yetmiyor. Uygulama katmanında (L7) kural yazma ve analiz.",
     content: `
@@ -220,6 +238,8 @@ end</code></pre>
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "ic-ag-trafigi-izleme-ve-internal-monitoring": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "İç Ağ Trafiği İzleme (Internal Monitoring) Neden Kritik?",
     description: "Sadece internet trafiğini izlemek yetmez! Yasal 5651 ve siber güvenlik için iç ağ takibi.",
     content: `
@@ -241,6 +261,8 @@ end</code></pre>
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "bant-genisligi-kullanimi-raporlama": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Bant Genişliği Kullanımı Raporlama ve Darboğaz Analizi",
     description: "İnternetim neden yavaş? Bant genişliğini sömüren uygulamaları ve kullanıcıları bulun.",
     content: `
@@ -262,6 +284,8 @@ end</code></pre>
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "hangi-kullanici-hangi-siteye-girmis": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Hangi Kullanıcı Hangi Siteye Girmiş? Web Erişim Takibi",
     description: "Şirket içi web trafiği denetimi, yasal sorumluluklar ve verimlilik analizi.",
     content: `
@@ -283,6 +307,8 @@ end</code></pre>
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
   },
   "wi-fi-misafir-kullanici-loglama-cozumleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Wi-Fi Misafir Kullanıcı Loglama Çözümleri (Hotspot Güvenliği)",
     description: "Ziyaretçilerinize internet sunarken yasal risk almayın. SMS onaylı Hotspot ve loglama.",
     content: `
@@ -305,6 +331,8 @@ end</code></pre>
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "ip-tabanli-engelleme-listeleri-blacklist": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "IP Tabanlı Engelleme Listeleri (Blacklist) ve SIEM Kullanımı",
     description: "Tehdit istihbaratı ile ağınıza yaklaşan bilinen zararlı IP'leri otomatik durdurun.",
     content: `
@@ -318,6 +346,8 @@ end</code></pre>
     `
   },
   "firewall-log-boyutu-kucultme-teknikleri": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Firewall Log Boyutu Küçültme ve Disk Alanı Kazanma Teknikleri",
     description: "Deha log verileri altında ezilmekten kurtulun! Gürültü azaltma (Noise reduction) yöntemleri.",
     content: `
@@ -339,6 +369,8 @@ end</code></pre>
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
   "siber-guvenlik-uzmani-maaslari-2026": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Güvenlik Uzmanı Maaşları 2026: Junior, Mid, Senior",
     description: "2026'da Türkiye'de siber güvenlik uzmanı ve SOC analisti maaşları: Junior, Mid ve Senior seviyeler için tahmini maaş aralıkları ve kariyer yolu.",
     content: `
@@ -360,6 +392,8 @@ end</code></pre>
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "ceh-ethical-hacker-sertifikasi-nasil-alinir": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "CEH (Certified Ethical Hacker) Sertifikası Nasıl Alınır? 2026 Rehberi",
     description: "Etik hacker olma yolunda ilk adım. CEH sınav içeriği, hazırlık süreci ve çalışma kaynakları.",
     content: `
@@ -381,6 +415,8 @@ end</code></pre>
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "comptia-security-plus-egitimi-turkce": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "CompTIA Security+ Eğitimi Türkçe ve Sınav Hazırlık Rehberi",
     description: "Siber güvenliğe yeni başlayanlar için en kapsamlı başlangıç sertifikası ve eğitim içeriği.",
     content: `
@@ -398,6 +434,8 @@ end</code></pre>
     `
   },
   "siber-guvenlik-staj-ilanlari-ve-kariyer-baslangici": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "Siber Güvenlik Staj İlanları ve Kariyer Başlangıcı İçin İpuçları",
     description: "Genç yetenekler için siber güvenlik sektörüne giriş kapısı. Staj ararken nelere dikkat edilmeli?",
     content: `
@@ -415,6 +453,8 @@ end</code></pre>
     `
   },
   "en-iyi-siber-guvenlik-bloglari-ve-kaynaklar": {
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-12-16",
     title: "En İyi Siber Güvenlik Blogları ve Takip Edilmesi Gereken Kaynaklar",
     description: "Bilginizi güncel tutmak için yerli ve yabancı en iyi siber güvenlik haber kaynakları listesi.",
     content: `
