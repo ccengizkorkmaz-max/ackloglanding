@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>SIEM alırken sorulacak 7 soru: EPS, lisans, saklama</title>
+<style>
+  @page { size: 1080px 1350px; margin: 0; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body { margin: 0; padding: 0; background: #020617; }
+  body { font-family: "Segoe UI", sans-serif; color: #f8fafc; }
+
+  .slide {
+    width: 1080px; height: 1350px; position: relative; overflow: hidden;
+    break-after: page; page-break-after: always;
+    padding: 92px 88px 170px; display: flex; flex-direction: column;
+    background:
+      radial-gradient(900px 720px at 105% -5%, rgba(56, 189, 248, 0.20), transparent 62%),
+      radial-gradient(820px 720px at -5% 105%, rgba(129, 140, 248, 0.18), transparent 62%),
+      #020617;
+  }
+  .slide::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.055) 1px, transparent 1px);
+    background-size: 54px 54px;
+  }
+  .slide > * { position: relative; }
+
+  .kicker {
+    align-self: flex-start; display: inline-flex; align-items: center; gap: 14px;
+    padding: 12px 28px; border-radius: 999px;
+    border: 2px solid rgba(56, 189, 248, 0.5); background: rgba(15, 23, 42, 0.85);
+    box-shadow: 0 0 34px rgba(56, 189, 248, 0.25);
+    font-weight: 700; font-size: 28px; letter-spacing: 0.06em; color: #7dd3fc; text-transform: uppercase;
+  }
+  h1 { font-weight: 900; font-size: 96px; line-height: 1.02; margin: 46px 0 0; letter-spacing: -0.01em; }
+  h2 { font-weight: 900; font-size: 76px; line-height: 1.06; margin: 40px 0 0; letter-spacing: -0.01em; }
+  .accent { color: #38bdf8; text-shadow: 0 0 40px rgba(56, 189, 248, 0.45); }
+  .lead { font-size: 37px; line-height: 1.42; color: #cbd5e1; margin: 34px 0 0; }
+  .src { font-size: 26px; color: #64748b; margin-top: 22px; }
+  .mono { font-family: Consolas, monospace; }
+
+  .card {
+    background: rgba(15, 23, 42, 0.9); border: 2px solid rgba(56, 189, 248, 0.28);
+    border-radius: 28px; padding: 34px 38px;
+  }
+  .card h3 { margin: 0 0 12px; font-size: 36px; font-weight: 800; color: #f8fafc; }
+  .card p { margin: 0; font-size: 32px; line-height: 1.4; color: #cbd5e1; }
+  .card .tag { font-size: 24px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; margin-bottom: 10px; }
+
+  .footer {
+    position: absolute; left: 88px; right: 88px; bottom: 62px;
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 26px; border-top: 2px solid rgba(148, 163, 184, 0.18);
+    font-size: 28px; color: #94a3b8;
+  }
+  .brand { font-weight: 800; letter-spacing: 0.1em; color: #e2e8f0; }
+  .brand i { font-style: normal; color: #38bdf8; }
+  .pg { font-family: Consolas, monospace; color: #64748b; margin-left: 22px; }
+
+  /* 1 kapak */
+  .trio { margin-top: auto; display: flex; flex-direction: column; gap: 26px; }
+  .trio div { display: flex; align-items: center; gap: 36px; }
+  .trio b {
+    width: 170px; font-size: 168px; line-height: 1; font-weight: 900; text-align: center;
+    color: #38bdf8; text-shadow: 0 0 50px rgba(56, 189, 248, 0.55);
+  }
+  .trio span { font-size: 52px; font-weight: 800; color: #f8fafc; }
+  .trio small { display: block; font-size: 30px; font-weight: 500; color: #94a3b8; margin-top: 4px; }
+  .swipe { color: #7dd3fc; font-weight: 700; }
+
+  /* 2 kapsam */
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 40px; }
+  .tile {
+    display: flex; align-items: center; gap: 20px; padding: 20px 28px; border-radius: 24px;
+    background: rgba(15, 23, 42, 0.9); border: 2px solid rgba(129, 140, 248, 0.3);
+    font-size: 33px; font-weight: 700;
+  }
+  .tile .dot { width: 18px; height: 18px; border-radius: 50%; background: #38bdf8; box-shadow: 0 0 18px #38bdf8; flex: none; }
+  .quote {
+    margin-top: 38px; padding: 30px 36px; border-left: 8px solid #38bdf8; border-radius: 0 24px 24px 0;
+    background: rgba(56, 189, 248, 0.08); font-size: 32px; line-height: 1.42; color: #e2e8f0;
+  }
+
+  /* 3 süre */
+  .big { font-size: 250px; font-weight: 900; line-height: 0.9; margin-top: 40px; color: #38bdf8; text-shadow: 0 0 70px rgba(56, 189, 248, 0.55); }
+  .big small { font-size: 96px; color: #f8fafc; text-shadow: none; margin-left: 18px; }
+  .stack { display: flex; flex-direction: column; gap: 22px; margin-top: 44px; }
+  .formula {
+    margin-top: auto; padding: 26px 32px; border-radius: 22px; background: rgba(2, 6, 23, 0.9);
+    border: 2px dashed rgba(251, 191, 36, 0.55); font-size: 31px; color: #fde68a; line-height: 1.4;
+  }
+
+  /* 4 parçalar */
+  .parts { display: flex; flex-direction: column; gap: 24px; margin-top: 48px; }
+  .part {
+    display: flex; align-items: center; gap: 32px; padding: 28px 34px; border-radius: 28px;
+    background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(56, 189, 248, 0.28);
+  }
+  .num {
+    flex: none; width: 92px; height: 92px; border-radius: 50%; display: grid; place-items: center;
+    font-size: 50px; font-weight: 900; color: #020617; background: linear-gradient(135deg, #38bdf8, #818cf8);
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.45);
+  }
+  .part p { margin: 0; font-size: 37px; line-height: 1.3; font-weight: 700; }
+  .part p small { display: block; font-size: 28px; font-weight: 500; color: #94a3b8; margin-top: 6px; }
+
+  /* 5 kaynaklar */
+  .rows { display: flex; flex-direction: column; gap: 18px; margin-top: 46px; }
+  .row {
+    display: grid; grid-template-columns: 330px 1fr; gap: 26px; align-items: center;
+    padding: 24px 30px; border-radius: 24px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(148, 163, 184, 0.18);
+  }
+  .row .k { font-size: 33px; font-weight: 800; color: #38bdf8; }
+  .row .v { font-size: 30px; line-height: 1.35; color: #e2e8f0; }
+  .row .v b { color: #f8fafc; }
+  .pill { display: inline-block; min-width: 46px; padding: 2px 12px; margin-right: 6px; border-radius: 999px; background: rgba(56, 189, 248, 0.18); color: #7dd3fc; font-weight: 800; font-size: 26px; text-align: center; }
+
+  /* 6 soru */
+  .term {
+    margin-top: 44px; border-radius: 26px; overflow: hidden; border: 2px solid rgba(56, 189, 248, 0.35);
+    background: rgba(2, 6, 23, 0.95); box-shadow: 0 0 60px rgba(56, 189, 248, 0.18);
+  }
+  .term .bar { display: flex; gap: 12px; padding: 18px 24px; background: rgba(15, 23, 42, 0.95); }
+  .term .bar i { width: 18px; height: 18px; border-radius: 50%; display: block; }
+  .term .body { padding: 30px 36px 34px; font-family: Consolas, monospace; font-size: 40px; line-height: 1.45; }
+  .term .body .q { color: #fbbf24; }
+  .chain { display: flex; flex-direction: column; align-items: stretch; margin-top: 38px; }
+  .link {
+    padding: 20px 30px; border-radius: 22px; background: rgba(15, 23, 42, 0.92);
+    border: 2px solid rgba(129, 140, 248, 0.38); font-size: 34px; font-weight: 800; text-align: center;
+  }
+  .via { text-align: center; font-size: 26px; color: #94a3b8; padding: 8px 0; }
+  .via::before { content: "↓  "; color: #38bdf8; font-weight: 900; }
+
+  /* 7 hatalar */
+  .errs { display: flex; flex-direction: column; gap: 26px; margin-top: 50px; }
+  .err { display: flex; gap: 30px; padding: 32px 36px; border-radius: 28px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(248, 113, 113, 0.35); }
+  .x { flex: none; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; font-size: 44px; font-weight: 900; color: #fff; background: #ef4444; box-shadow: 0 0 26px rgba(239, 68, 68, 0.5); }
+  .err h3 { margin: 4px 0 10px; font-size: 38px; font-weight: 800; }
+  .err p { margin: 0; font-size: 30px; line-height: 1.4; color: #cbd5e1; }
+
+  .test { display: flex; gap: 30px; margin-top: auto; padding: 32px 36px; border-radius: 28px; background: rgba(34, 197, 94, 0.08); border: 2px dashed rgba(110, 231, 183, 0.55); }
+  .ok { flex: none; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; font-size: 44px; font-weight: 900; color: #022c22; background: #6ee7b7; box-shadow: 0 0 26px rgba(110, 231, 183, 0.45); }
+  .test h3 { margin: 4px 0 10px; font-size: 38px; font-weight: 800; color: #6ee7b7; }
+  .test p { margin: 0; font-size: 31px; line-height: 1.4; color: #d1fae5; }
+
+  /* 8 kapanış */
+  .note { margin-top: 40px; border-color: rgba(251, 191, 36, 0.5); }
+  .note .tag { color: #fbbf24; }
+  .cta {
+    margin-top: auto; padding: 40px 42px; border-radius: 30px;
+    background: linear-gradient(135deg, #0284c7, #4f46e5); box-shadow: 0 0 70px rgba(56, 189, 248, 0.35);
+  }
+  .cta h3 { margin: 0; font-size: 50px; font-weight: 900; }
+  .cta p { margin: 14px 0 0; font-size: 32px; line-height: 1.4; color: #e0f2fe; }
+  .cta .url { margin-top: 22px; font-family: Consolas, monospace; font-size: 36px; font-weight: 700; color: #fff; }
+  .legal { font-size: 25px; color: #64748b; margin-top: 24px; }
+
+  /* li02 ekleri */
+  .slide > * { flex-shrink: 0; } /* sığmayan içerik sessizce ezilmesin, taşma önizlemede görünsün */
+  h2.one { font-size: 68px; }
+  .trio b { font-size: 150px; }
+  .codes .row { grid-template-columns: 290px 1fr; padding: 20px 30px; }
+  .codes .row .k { font-family: Consolas, monospace; font-size: 34px; }
+  .codes .row.hot { border-color: rgba(56, 189, 248, 0.55); background: rgba(56, 189, 248, 0.08); }
+  .status { margin-top: 30px; font-size: 31px; line-height: 1.4; color: #cbd5e1; }
+  .status b { font-family: Consolas, monospace; color: #fde68a; }
+  .types { gap: 18px; margin-top: 40px; }
+  .types .part { padding: 22px 32px; }
+  .types .num { font-size: 46px; }
+  .pat { border-color: rgba(251, 191, 36, 0.4); }
+  .pat .x { background: linear-gradient(135deg, #f59e0b, #ef4444); box-shadow: 0 0 26px rgba(245, 158, 11, 0.45); font-size: 38px; }
+  .pat h3 small { font-size: 26px; font-weight: 600; color: #fbbf24; margin-left: 10px; }
+  .term .body.sm { font-size: 31px; }
+  .term .body .ok2 { color: #6ee7b7; }
+  .sum { display: flex; flex-direction: column; gap: 18px; margin-top: 44px; }
+  .sum .row { grid-template-columns: 210px 1fr; }
+  .cta .url.sm { font-size: 29px; }
+
+  /* li03 ekleri */
+  .chat { margin-top: auto; display: flex; flex-direction: column; gap: 22px; }
+  .bubble {
+    align-self: flex-start; max-width: 860px; padding: 28px 34px; border-radius: 30px 30px 30px 8px;
+    background: rgba(56, 189, 248, 0.14); border: 2px solid rgba(56, 189, 248, 0.45);
+    font-size: 38px; line-height: 1.35; font-weight: 700; color: #f8fafc;
+  }
+  .bubble small { display: block; font-size: 24px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; margin-bottom: 10px; }
+  .term.q2 .body { font-size: 30px; }
+  .term .body .dim { color: #64748b; }
+  .roles { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-top: 34px; }
+  .role { padding: 22px 22px; border-radius: 22px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(129, 140, 248, 0.35); }
+  .role b { display: block; font-size: 30px; color: #38bdf8; }
+  .role span { display: block; font-size: 25px; line-height: 1.35; color: #cbd5e1; margin-top: 6px; }
+  .flow .part { padding: 22px 30px; }
+  .flow .part p { font-size: 34px; }
+  .cmp { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 40px; }
+  .cmp .card h3 { font-size: 34px; }
+  .cmp .card p { font-size: 28px; }
+  .cmp .card .who { margin-top: 18px; font-size: 26px; font-weight: 800; color: #fbbf24; }
+  .qa { display: flex; flex-direction: column; gap: 18px; margin-top: 36px; }
+  .qa .bad { border-color: rgba(248, 113, 113, 0.45); }
+  .qa .bad .tag { color: #fca5a5; }
+  .qa .good { border-color: rgba(110, 231, 183, 0.5); }
+  .qa .good .tag { color: #6ee7b7; }
+  .qa .card p { font-size: 30px; }
+  .qa mark { background: none; color: #fbbf24; font-weight: 800; }
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+  .legend span { padding: 8px 18px; border-radius: 999px; background: rgba(251, 191, 36, 0.12); border: 2px solid rgba(251, 191, 36, 0.4); font-size: 25px; font-weight: 700; color: #fde68a; }
+  .checks { display: flex; flex-direction: column; gap: 16px; margin-top: 40px; }
+  .chk { display: flex; align-items: center; gap: 26px; padding: 22px 30px; border-radius: 24px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(110, 231, 183, 0.3); }
+  .chk .ok { width: 62px; height: 62px; font-size: 34px; }
+  .chk p { margin: 0; font-size: 33px; font-weight: 700; line-height: 1.3; }
+  .chk p small { display: block; font-size: 26px; font-weight: 500; color: #94a3b8; margin-top: 4px; }
+  .errs.notes { gap: 20px; margin-top: 40px; }
+  .notes .err { padding: 26px 32px; }
+  .notes .err h3 { font-size: 34px; }
+  .notes .err p { font-size: 28px; }
+  .notes .x { width: 66px; height: 66px; font-size: 36px; background: linear-gradient(135deg, #f59e0b, #ef4444); }
+  .notes .err { border-color: rgba(251, 191, 36, 0.35); }
+  .vid { margin-top: 40px; display: flex; gap: 30px; align-items: center; padding: 30px 34px; border-radius: 28px; background: rgba(239, 68, 68, 0.1); border: 2px solid rgba(248, 113, 113, 0.45); }
+  .vid .play { flex: none; width: 96px; height: 96px; border-radius: 26px; background: #ef4444; display: grid; place-items: center; box-shadow: 0 0 34px rgba(239, 68, 68, 0.45); }
+  .vid .play i { width: 0; height: 0; border-left: 34px solid #fff; border-top: 21px solid transparent; border-bottom: 21px solid transparent; margin-left: 8px; }
+  .vid h3 { margin: 0; font-size: 38px; font-weight: 900; }
+  .vid p { margin: 8px 0 0; font-size: 29px; line-height: 1.38; color: #fecaca; }
+  /* li04 ekleri */
+  h1.h1s { font-size: 84px; }
+  .lead.sm { font-size: 33px; }
+  .tree .body { font-size: 33px; line-height: 1.55; white-space: pre; }
+  .tree .f { color: #f8fafc; font-weight: 700; }
+  .tree .b { color: #475569; }
+  .tree .e { color: #38bdf8; }
+  .tree .q { color: #fbbf24; }
+  .law .row { grid-template-columns: 300px 1fr; }
+  .law .row .k { font-size: 30px; line-height: 1.25; }
+  .law .row .k small { display: block; font-size: 24px; font-weight: 600; color: #94a3b8; margin-top: 4px; }
+  .law .row .v { font-size: 29px; }
+  .who .row { grid-template-columns: 1fr 1fr; padding: 17px 28px; }
+  .rows.who { margin-top: 34px; gap: 14px; }
+  .who .row .k { font-size: 29px; line-height: 1.3; color: #f8fafc; }
+  .who .row .v { font-size: 28px; }
+  .who .yes { color: #6ee7b7; font-weight: 800; }
+  .who .mid { color: #fde68a; font-weight: 800; }
+  .who .no { color: #94a3b8; font-weight: 800; }
+  .who .row.hd { background: none; border: none; padding: 0 28px; }
+  .who .row.hd .k, .who .row.hd .v { font-size: 23px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; }
+  .quote.sm { font-size: 29px; margin-top: 30px; }
+  .three .part { padding: 24px 30px; align-items: flex-start; }
+  .three .num { width: 80px; height: 80px; font-size: 40px; }
+  .three .part p { font-size: 35px; }
+  .three .part p em { font-style: normal; color: #38bdf8; }
+  .three .part p small { font-size: 27px; line-height: 1.38; }
+  .chain.ts .link { font-size: 31px; padding: 18px 26px; }
+  .chain.ts .link small { display: block; font-size: 25px; font-weight: 500; color: #94a3b8; margin-top: 4px; }
+  .chain.ts .link.hot { border-color: rgba(110, 231, 183, 0.5); }
+  .term .body.xs { font-size: 27px; line-height: 1.5; padding: 26px 32px 30px; white-space: pre-wrap; }
+  .term .body .c { color: #64748b; }
+  .term .body .p { color: #7dd3fc; }
+  .fails .row { grid-template-columns: 330px 1fr; padding: 20px 28px; }
+  .fails .row .k { font-size: 30px; line-height: 1.25; color: #fca5a5; }
+  .fails .row .v { font-size: 28px; }
+  .fails .row.hot { border-color: rgba(251, 191, 36, 0.5); background: rgba(251, 191, 36, 0.07); }
+  .fails .row.hot .k { color: #fbbf24; }
+  .checks.c5 { gap: 12px; margin-top: 30px; margin-bottom: 26px; }
+  .checks.c5 .chk { padding: 14px 26px; }
+  .checks.c5 .chk p { font-size: 30px; }
+  .checks.c5 .chk p small { font-size: 24px; }
+  .cta.sm { padding: 32px 38px; }
+  .cta.sm h3 { font-size: 42px; }
+  .cta.sm p { font-size: 28px; }
+  /* li05 ekleri */
+  .loop .body { font-size: 33px; line-height: 1.55; white-space: pre; }
+  .loop .body .t { color: #64748b; }
+  .loop .body .r { color: #fca5a5; }
+  .loop .body .g { color: #6ee7b7; }
+  .loop .body .h { color: #f8fafc; font-weight: 700; }
+  .loop .body .q { color: #fbbf24; font-weight: 700; }
+  .pol .row { grid-template-columns: 300px 1fr; padding: 22px 28px; }
+  .pol .row .k { font-size: 34px; line-height: 1.2; }
+  .pol .row .k small { display: block; font-size: 23px; font-weight: 600; color: #94a3b8; margin-top: 6px; line-height: 1.3; }
+  .pol .row .v { font-size: 29px; }
+  .pol .row .v b { color: #fde68a; }
+  .ev .body { font-size: 29px; line-height: 1.5; white-space: pre; padding: 26px 32px 30px; }
+  .ev .body .k { color: #94a3b8; }
+  .ev .body .h { color: #f8fafc; font-weight: 700; }
+  .ev .body .hl { color: #fbbf24; font-weight: 700; }
+  .ev .body .tip { color: #fbbf24; }
+  .term.qy .body { font-size: 27px; line-height: 1.5; padding: 22px 30px 26px; white-space: pre-wrap; }
+  .term.qy .bar span { margin-left: 14px; font-size: 22px; font-weight: 700; letter-spacing: 0.06em; color: #7dd3fc; text-transform: uppercase; }
+  .read .row { grid-template-columns: 300px 1fr; padding: 20px 28px; }
+  .read .row .k { font-size: 30px; line-height: 1.25; }
+  .read .row .v { font-size: 28px; }
+  .read .row.hot { border-color: rgba(251, 191, 36, 0.5); background: rgba(251, 191, 36, 0.07); }
+  .read .row.hot .k { color: #fbbf24; }
+  .steps { gap: 12px; margin-top: 32px; }
+  .steps .part { padding: 16px 28px; align-items: flex-start; gap: 26px; }
+  .steps .num { width: 72px; height: 72px; font-size: 36px; }
+  .steps .part p { font-size: 32px; }
+  .steps .part p em { font-style: normal; color: #38bdf8; }
+  .steps .part p small { font-size: 25px; line-height: 1.4; }
+  .steps .part p small b { font-family: Consolas, monospace; font-weight: 700; color: #fde68a; }
+  .why { grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+  .why .card { padding: 28px 30px; }
+  .why .card .tag { margin-bottom: 14px; }
+  .why ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; }
+  .why li { font-size: 28px; line-height: 1.3; font-weight: 700; color: #f8fafc; padding-left: 30px; position: relative; }
+  .why li::before { content: ""; position: absolute; left: 0; top: 12px; width: 14px; height: 14px; border-radius: 50%; background: #38bdf8; box-shadow: 0 0 12px #38bdf8; }
+  .why li small { display: block; font-size: 23px; font-weight: 500; color: #94a3b8; margin-top: 3px; }
+  .alert { display: flex; gap: 26px; align-items: center; margin-top: 24px; padding: 24px 30px; border-radius: 26px; background: rgba(239, 68, 68, 0.08); border: 2px solid rgba(248, 113, 113, 0.45); }
+  .alert .x { width: 64px; height: 64px; font-size: 36px; }
+  .alert p { margin: 0; font-size: 29px; line-height: 1.38; color: #fecaca; }
+  .alert p b { color: #fff; }
+  .lesson .row { grid-template-columns: 1fr 200px; padding: 12px 28px; }
+  .rows.lesson { gap: 10px; margin-top: 22px; }
+  .lesson .row .k { font-size: 29px; color: #f8fafc; font-weight: 700; }
+  .lesson .row .k span { font-family: Consolas, monospace; color: #38bdf8; margin-right: 12px; }
+  .lesson .row .v { text-align: right; font-size: 30px; font-weight: 800; }
+  .lesson .has { color: #6ee7b7; }
+  .lesson .zero { color: #f87171; font-family: Consolas, monospace; font-size: 34px; }
+  .lesson .row.zr { border-color: rgba(248, 113, 113, 0.45); background: rgba(239, 68, 68, 0.07); }
+  .lesson .row.hd { background: none; border: none; padding: 0 28px; }
+  .lesson .row.hd .k, .lesson .row.hd .v { font-size: 22px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; }
+  .quote.xs { font-size: 27px; margin-top: 24px; padding: 22px 30px; }
+  /* li06 ekleri */
+  .cfg .body { font-size: 30px; line-height: 1.5; white-space: pre; padding: 26px 32px 30px; }
+  .cfg .body .kw { color: #7dd3fc; }
+  .cfg .body .v { color: #fde68a; }
+  .cfg .body .c { color: #64748b; }
+  .cfg.sm .body { font-size: 27px; }
+  .why4 { gap: 18px; margin-top: 40px; }
+  .why4 .part { padding: 24px 30px; align-items: flex-start; }
+  .why4 .num { width: 76px; height: 76px; font-size: 38px; }
+  .why4 .part p { font-size: 35px; }
+  .why4 .part p small { font-size: 28px; line-height: 1.38; }
+  .types .row { grid-template-columns: 300px 1fr; padding: 18px 28px; }
+  .rows.types { gap: 12px; margin-top: 30px; }
+  .types .row .k { font-size: 32px; }
+  .types .row .k small { display: block; font-family: Consolas, monospace; font-size: 22px; font-weight: 600; color: #94a3b8; margin-top: 4px; }
+  .types .row .v { font-size: 27px; }
+  .fwd .body { font-size: 26px; line-height: 1.55; white-space: pre; padding: 22px 30px 26px; }
+  .fwd .body .f { color: #7dd3fc; }
+  .fwd .body .hl { color: #fbbf24; font-weight: 700; }
+  .fwd .body .c { color: #64748b; }
+  .modes .row { grid-template-columns: 330px 1fr; padding: 20px 28px; }
+  .rows.modes { gap: 14px; margin-top: 36px; }
+  .modes .row .k { font-family: Consolas, monospace; font-size: 30px; line-height: 1.25; }
+  .modes .row .k small { display: block; font-family: "Segoe UI", sans-serif; font-size: 23px; font-weight: 600; color: #94a3b8; margin-top: 4px; }
+  .modes .row .v { font-size: 28px; }
+  .modes .row.hot { border-color: rgba(110, 231, 183, 0.5); background: rgba(34, 197, 94, 0.07); }
+  .notes3 { display: flex; flex-direction: column; gap: 12px; margin-top: 26px; }
+  .notes3 .chk { padding: 16px 26px; }
+  .notes3 .chk p { font-size: 28px; }
+  .notes3 .chk p code { font-family: Consolas, monospace; color: #fde68a; font-size: 27px; }
+  .fails.f5 .row { grid-template-columns: 290px 1fr; padding: 15px 26px; }
+  .rows.fails.f5 { gap: 10px; margin-top: 30px; }
+  .fails.f5 .row .k { font-size: 28px; }
+  .fails.f5 .row .v { font-size: 26px; }
+  .fails.f5 .row .v code { font-family: Consolas, monospace; color: #fde68a; }
+  .tiles.t6 { gap: 14px; margin-top: 36px; }
+  .tiles.t6 .tile { font-size: 29px; padding: 22px 24px; gap: 16px; }
+  .lab { margin-top: 34px; padding: 26px 30px; border-radius: 26px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(251, 191, 36, 0.45); }
+  .lab .tag { font-size: 23px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #fbbf24; margin-bottom: 14px; }
+  .lab .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .lab .pair div { padding: 18px 22px; border-radius: 20px; background: rgba(2, 6, 23, 0.7); border: 2px solid rgba(148, 163, 184, 0.2); }
+  .lab .pair b { display: block; font-size: 30px; font-weight: 900; color: #f8fafc; line-height: 1.2; }
+  .lab .pair span { display: block; font-size: 25px; color: #cbd5e1; margin-top: 8px; line-height: 1.35; }
+  .lab .pair em { font-style: normal; color: #38bdf8; font-weight: 800; }
+  .map .row { grid-template-columns: 1fr 1fr; padding: 14px 26px; }
+  .rows.map { gap: 10px; margin-top: 28px; }
+  .map .row .k { font-size: 27px; line-height: 1.25; color: #f8fafc; }
+  .map .row .v { font-size: 26px; }
+  .map .row .v code { font-family: Consolas, monospace; color: #fde68a; }
+  .map .row.dh .v { color: #7dd3fc; }
+  .map .row.tr .v { color: #6ee7b7; }
+  .map .row.hd { background: none; border: none; padding: 0 26px; }
+  .map .row.hd .k, .map .row.hd .v { font-size: 22px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; }
+  .cta .url.xs { font-size: 26px; }
+  /* li07 ekleri */
+  .boot .body { font-size: 30px; line-height: 1.55; white-space: pre; padding: 26px 32px 30px; }
+  .boot .body .p { color: #7dd3fc; }
+  .boot .body .h { color: #fbbf24; font-weight: 700; }
+  .boot .body .c { color: #64748b; }
+  .idx { display: flex; flex-direction: column; gap: 18px; margin-top: 44px; }
+  .idx > div { display: grid; grid-template-columns: 290px 1fr; align-items: center; gap: 28px; padding: 22px 30px; border-radius: 28px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(56, 189, 248, 0.28); }
+  .idx b { font-size: 84px; line-height: 1; font-weight: 900; color: #38bdf8; text-shadow: 0 0 40px rgba(56, 189, 248, 0.5); }
+  .idx b.sm { font-size: 54px; white-space: nowrap; }
+  .idx span { font-size: 40px; font-weight: 800; color: #f8fafc; line-height: 1.2; }
+  .idx small { display: block; font-size: 27px; font-weight: 500; color: #94a3b8; margin-top: 6px; line-height: 1.35; }
+  .ev .body.e7 { font-size: 26px; }
+  .notes3.n7 .chk p { font-size: 27px; }
+  .codes.c7 { gap: 12px; margin-top: 34px; }
+  .codes.c7 .row { grid-template-columns: 270px 1fr; padding: 16px 28px; }
+  .codes.c7 .row .k { font-size: 32px; color: #fde68a; }
+  .codes.c7 .row .v { font-size: 29px; }
+  .dec { margin-top: 26px; display: flex; flex-direction: column; gap: 12px; }
+  .dec div { padding: 18px 26px; border-radius: 22px; background: rgba(2, 6, 23, 0.9); border: 2px dashed rgba(56, 189, 248, 0.45); font-size: 27px; line-height: 1.4; color: #e2e8f0; }
+  .dec code { font-family: Consolas, monospace; color: #fde68a; font-weight: 700; }
+  .dec em { font-style: normal; color: #7dd3fc; font-weight: 700; }
+  .pair2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 34px; }
+  .pair2 .card { padding: 26px 28px; }
+  .pair2 .card h3 { font-size: 50px; color: #38bdf8; margin-bottom: 4px; }
+  .pair2 .card .tag { margin-bottom: 12px; }
+  .pair2 .card p { font-size: 27px; }
+  .seq .row { grid-template-columns: 1fr 190px 330px; gap: 18px; padding: 15px 26px; }
+  .rows.seq { gap: 10px; margin-top: 26px; }
+  .seq .row .k { font-size: 27px; color: #f8fafc; line-height: 1.25; }
+  .seq .row .v { font-family: Consolas, monospace; font-size: 26px; color: #fde68a; }
+  .seq .row .v.n { color: #64748b; }
+  .seq .row.hd { background: none; border: none; padding: 0 26px; }
+  .seq .row.hd .k, .seq .row.hd .v { font-family: "Segoe UI", sans-serif; font-size: 21px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; }
+  .read.r41 { gap: 12px; margin-top: 26px; }
+  .read.r41 .row { grid-template-columns: 330px 1fr; padding: 18px 28px; }
+  .read.r41 .row .k { font-size: 28px; }
+  .read.r41 .row .k code { display: block; font-family: Consolas, monospace; font-size: 24px; font-weight: 600; color: #94a3b8; margin-top: 4px; }
+  .ps .body { font-size: 26px; line-height: 1.55; white-space: pre; padding: 24px 30px 28px; }
+  .ps .body .kw { color: #7dd3fc; }
+  .ps .body .v { color: #fde68a; }
+  .ps .body .c { color: #64748b; }
+  .lim { display: flex; gap: 24px; align-items: flex-start; margin-top: 22px; padding: 22px 28px; border-radius: 24px; background: rgba(251, 191, 36, 0.07); border: 2px solid rgba(251, 191, 36, 0.45); }
+  .lim .x { width: 60px; height: 60px; font-size: 32px; background: linear-gradient(135deg, #f59e0b, #ef4444); box-shadow: none; }
+  .lim p { margin: 0; font-size: 27px; line-height: 1.4; color: #fde68a; }
+  .lim p b { color: #fff; }
+  .lesson.l7 .row { grid-template-columns: 1fr 240px; }
+  .notes3.n7 .chk p code { white-space: nowrap; }
+  .alert.a7 { margin-top: 20px; padding: 20px 28px; }
+  .alert.a7 p { font-size: 27px; }
+  /* li08 ekleri */
+  .offers { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; margin-top: auto; }
+  .offer { padding: 28px 26px 30px; border-radius: 26px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(129, 140, 248, 0.38); }
+  .offer .tag { font-size: 23px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; }
+  .offer b { display: block; font-size: 50px; font-weight: 900; color: #f8fafc; margin-top: 14px; line-height: 1.05; white-space: nowrap; }
+  .offer span { display: block; font-size: 25px; color: #94a3b8; margin-top: 8px; line-height: 1.35; }
+  .offer i { display: block; font-style: normal; font-size: 84px; font-weight: 900; color: #fbbf24; line-height: 1; margin-top: 20px; text-shadow: 0 0 30px rgba(251, 191, 36, 0.4); }
+  .verdict { margin-top: 26px; padding: 26px 32px; border-radius: 24px; border: 2px dashed rgba(251, 191, 36, 0.55); background: rgba(2, 6, 23, 0.9); font-size: 33px; line-height: 1.4; color: #fde68a; }
+  .verdict b { color: #fff; }
+  .q7 { display: flex; flex-direction: column; gap: 12px; margin-top: 36px; }
+  .q7 > div { display: grid; grid-template-columns: 72px 1fr; gap: 24px; align-items: center; padding: 13px 26px; border-radius: 22px; background: rgba(15, 23, 42, 0.92); border: 2px solid rgba(56, 189, 248, 0.28); }
+  .q7 b { width: 72px; height: 72px; border-radius: 50%; display: grid; place-items: center; font-size: 32px; font-weight: 900; color: #020617; background: linear-gradient(135deg, #38bdf8, #818cf8); box-shadow: 0 0 22px rgba(56, 189, 248, 0.4); }
+  .q7 span { font-size: 33px; font-weight: 800; color: #f8fafc; line-height: 1.2; }
+  .q7 small { display: block; font-size: 25px; font-weight: 500; color: #94a3b8; margin-top: 4px; }
+  .calc .body { font-size: 30px; line-height: 1.55; white-space: pre; padding: 24px 30px 28px; }
+  .calc .body .v { color: #fde68a; font-weight: 700; }
+  .calc .body .h { color: #f8fafc; font-weight: 700; }
+  .calc .body .c { color: #64748b; }
+  .lic .row { grid-template-columns: 230px 1fr 1fr; gap: 20px; padding: 18px 26px; }
+  .rows.lic { gap: 12px; margin-top: 32px; }
+  .lic .row .k { font-size: 30px; line-height: 1.2; }
+  .lic .row .v { font-size: 27px; }
+  .lic .row .v.w { color: #fde68a; }
+  .lic .row.hd { background: none; border: none; padding: 0 26px; }
+  .lic .row.hd .k, .lic .row.hd .v { font-size: 21px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; }
+  .lawbox { margin-top: 24px; padding: 22px 30px; border-radius: 0 24px 24px 0; background: rgba(56, 189, 248, 0.08); border-left: 8px solid #38bdf8; }
+  .lawbox .tag { font-size: 22px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7dd3fc; margin-bottom: 10px; }
+  .lawbox p { margin: 0; font-size: 28px; line-height: 1.42; color: #e2e8f0; }
+  .lawbox p b { color: #fde68a; }
+  .lawbox p q { color: #f8fafc; font-style: italic; }
+  .legend.tco { margin-top: 14px; }
+  .legend.tco span { font-size: 24px; }
+  .tcohd { margin-top: 30px; font-size: 22px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #fbbf24; }
+  .why.w8 { margin-top: 34px; }
+  .why.w8 li { font-size: 29px; }
+  .why.w8 li small { font-size: 24px; }
+  .y63 .row { grid-template-columns: 330px 1fr; padding: 20px 28px; }
+  .rows.y63 { gap: 12px; margin-top: 18px; }
+  .y63 .row .k { font-size: 29px; line-height: 1.25; color: #f8fafc; }
+  .y63 .row .v { font-size: 29px; font-weight: 800; }
+  .y63 .row.hot { border-color: rgba(110, 231, 183, 0.5); background: rgba(34, 197, 94, 0.07); }
+  .y63 .row.hot .v { color: #6ee7b7; }
+  .bars { display: flex; flex-direction: column; gap: 14px; margin-top: 34px; }
+  .bars > div { display: grid; grid-template-columns: 330px 1fr 110px; gap: 20px; align-items: center; }
+  .bars .k { font-size: 28px; font-weight: 700; color: #e2e8f0; line-height: 1.2; }
+  .bars .k small { display: block; font-size: 22px; font-weight: 500; color: #94a3b8; margin-top: 2px; }
+  .bars .t { height: 42px; border-radius: 12px; background: rgba(30, 41, 59, 0.8); overflow: hidden; }
+  .bars .t i { display: block; height: 100%; border-radius: 12px; background: linear-gradient(90deg, #0ea5e9, #818cf8); box-shadow: 0 0 22px rgba(56, 189, 248, 0.35); }
+  .bars .avg .t i { background: repeating-linear-gradient(135deg, #f59e0b 0 14px, #fbbf24 14px 28px); box-shadow: none; }
+  .bars .v { font-family: Consolas, monospace; font-size: 34px; font-weight: 800; color: #f8fafc; text-align: right; }
+  .bars .avg .v, .bars .avg .k { color: #fbbf24; }
+  .steps.s8 { gap: 10px; margin-top: 26px; }
+  .steps.s8 .part { padding: 12px 26px; align-items: center; }
+  .steps.s8 .num { width: 60px; height: 60px; font-size: 30px; }
+  .steps.s8 .part p { font-size: 30px; }
+  .steps.s8 .part p small { font-size: 24px; margin-top: 2px; }
+  .lic.l4 .row { grid-template-columns: 210px 0.85fr 1.25fr; padding: 16px 26px; }
+  .lic.l7 .row { grid-template-columns: 260px 1fr 1fr; padding: 16px 26px; }
+  .y63 .row { grid-template-columns: 410px 1fr; padding: 18px 28px; }
+  .y63 .row .k { font-size: 28px; }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide">
+  <div class="kicker">SIEM satın alma rehberi</div>
+  <h1 class="h1s">Üç SIEM teklifi, <span class="accent">üç ayrı ölçü.</span></h1>
+  <p class="lead sm">Biri EPS'e, biri günlük GB'a, biri cihaz sayısına göre fiyatlıyor. Hangisi ucuz?</p>
+  <div class="offers">
+    <div class="offer"><div class="tag">Teklif A</div><b>EPS</b><span>saniyedeki olay</span><i>?</i></div>
+    <div class="offer"><div class="tag">Teklif B</div><b>GB / gün</b><span>günde alınan veri</span><i>?</i></div>
+    <div class="offer"><div class="tag">Teklif C</div><b>Cihaz</b><span>log gönderen kaynak</span><i>?</i></div>
+  </div>
+  <div class="verdict">Bu haliyle <b>bilinemez.</b> Karşılaştırmadan önce üreticiden bağımsız 7 soru.</div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span class="swipe">Kaydırın →</span></div>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="kicker">Kontrol listesi</div>
+  <h2>Teklifleri yan yana koymadan <span class="accent">7 soru.</span></h2>
+  <div class="q7">
+    <div><b>1</b><span>Kaç EPS üretiyorum?<small>Ortalama ve tepe; tahminle değil, ölçümle</small></span></div>
+    <div><b>2</b><span>Lisans neye göre ölçülüyor?<small>EPS, günlük hacim ya da cihaz sayısı</small></span></div>
+    <div><b>3</b><span>Ne kadar, nerede saklayacağım?<small>Sıcak ve soğuk katman, depolama, KVKK</small></span></div>
+    <div><b>4</b><span>Kaynaklarımı ayrıştırabiliyor mu?<small>Sizin model ve sürümünüz, özel uygulamalar</small></span></div>
+    <div><b>5</b><span>Neyi tespit ediyor?<small>Senaryo listesi, alarm ayarını kim yapacak</small></span></div>
+    <div><b>6</b><span>Kendi sunucum mu, bulut mu?<small>Verinin yeri ve KVKK madde 9</small></span></div>
+    <div><b>7</b><span>Destek ve yerli ürün<small>Yanıt süresi, 4734 madde 63</small></span></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">2 / 9</span></span></div>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="kicker">Soru 1 · EPS</div>
+  <h2 class="one">Ortalamayla değil, <span class="accent">tepeyle</span> boyutlandırın.</h2>
+  <div class="term calc" style="margin-top:32px">
+    <div class="bar"><i style="background:#ef4444"></i><i style="background:#eab308"></i><i style="background:#22c55e"></i></div>
+    <div class="body"><span class="h">Ortalama EPS</span> = günlük olay ÷ <span class="v">86.400</span>
+8.640.000 olay / gün  →  <span class="v">100 EPS</span>
+<span class="c"># Tepe: mesai başı, yedek saati, saldırı anı</span></div>
+  </div>
+  <div class="parts steps s8">
+    <div class="part"><div class="num">1</div><p>Kaynakları türüne göre sayın<small>Firewall, etki alanı denetleyicisi, sunucu, ağ cihazı, uygulama</small></p></div>
+    <div class="part"><div class="num">2</div><p>Birkaç gün gerçek logu sayın<small>Her türden birkaç kaynağın günlük olay sayısı</small></p></div>
+    <div class="part"><div class="num">3</div><p>Ortalamayı ve en yoğun saati yazın<small>Tepe saati ayrıca not edin</small></p></div>
+    <div class="part"><div class="num">4</div><p>Büyüme payı ekleyin<small>Yeni kaynaklar ve ayrıntılı denetim ayarları EPS'i artırır</small></p></div>
+    <div class="part"><div class="num">5</div><p>Deneme kurulumunda doğrulayın<small>Tahmininizi ölçülen değerle karşılaştırın</small></p></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">3 / 9</span></span></div>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="kicker">Soru 2 · Lisans</div>
+  <h2 class="one">Aynı ortam, <span class="accent">üç ayrı fatura.</span></h2>
+  <div class="rows lic l4">
+    <div class="row hd"><div class="k">Model</div><div class="v">Neyi sayar</div><div class="v">Sorun</div></div>
+    <div class="row"><div class="k">EPS</div><div class="v">Saniyedeki olay</div><div class="v w">Tepe aşımında ne oluyor?</div></div>
+    <div class="row"><div class="k">GB / gün</div><div class="v">Günde alınan veri</div><div class="v w">Ham mı, sıkıştırılmış mı?</div></div>
+    <div class="row"><div class="k">Cihaz / node</div><div class="v">Log gönderen kaynak</div><div class="v w">Çok log üreten firewall da tek cihaz</div></div>
+  </div>
+  <div class="notes3">
+    <div class="chk"><div class="ok">✓</div><p>Limit aşılırsa: log düşüyor mu, kuyruğa mı alınıyor, ek ücret mi çıkıyor?</p></div>
+    <div class="chk"><div class="ok">✓</div><p>Kalıcı mı, abonelik mi? Bakım, yenileme ve ek kapasite fiyatı yazılı mı?</p></div>
+    <div class="chk"><div class="ok">✓</div><p>Korelasyon, UEBA, SOAR ve raporlama fiyata dahil mi?</p></div>
+  </div>
+  <div class="tcohd">En az 3 yıllık toplam maliyet</div>
+  <div class="legend tco"><span>Lisans</span><span>Donanım, depolama</span><span>Bakım, yenileme</span><span>Kurulum</span><span>İnsan</span><span>Eğitim</span></div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">4 / 9</span></span></div>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="kicker">Soru 3 · Saklama</div>
+  <h2 class="one">Depolama, <span class="accent">gözden kaçan kalem.</span></h2>
+  <div class="term calc" style="margin-top:32px">
+    <div class="bar"><i style="background:#ef4444"></i><i style="background:#eab308"></i><i style="background:#22c55e"></i></div>
+    <div class="body">1.000 EPS × 500 bayt  = <span class="v">500 KB / sn</span>
+× 86.400 sn           = <span class="v">43,2 GB / gün</span>
+× 365 gün             ≈ <span class="v">15,8 TB / yıl</span>
+<span class="c"># ham veri; sıkıştırma ve indeks ürüne göre değişir</span></div>
+  </div>
+  <div class="cmp">
+    <div class="card"><div class="tag">Sıcak katman</div><h3>Hızlı arama</h3><p>Korelasyon ve günlük arama burada. Disk daha pahalı.</p></div>
+    <div class="card"><div class="tag">Soğuk katman · arşiv</div><h3>Ucuz depolama</h3><p>Aramadan önce geri yükleme gerekebilir.</p></div>
+  </div>
+  <div class="lawbox">
+    <div class="tag">KVKK · madde 4/2-d</div>
+    <p><q>İlgili mevzuatta öngörülen veya işlendikleri amaç için gerekli olan süre kadar muhafaza edilme.</q> Loglardaki kullanıcı adları kişisel veri olabilir: <b>alt ve üst sınırı</b> yazılı politikaya bağlayın.</p>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">5 / 9</span></span></div>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="kicker">Soru 4 ve 5</div>
+  <h2 class="one">Kural sayısı değil, <span class="accent">kapsam.</span></h2>
+  <div class="cmp why w8">
+    <div class="card"><div class="tag">4 · Kaynaklar</div><ul>
+      <li>Kaynak listenizi verin<small>Her biri için ajan mı, syslog mu, API mi?</small></li>
+      <li>Hazır ayrıştırıcı<small>Sizin model ve sürümünüz için mi?</small></li>
+      <li>Özel uygulama logları<small>Ayrıştırmayı kim yazacak, ücretli mi?</small></li>
+      <li>Susan kaynak<small>Log gelmezse uyarı üretiyor mu?</small></li>
+    </ul></div>
+    <div class="card"><div class="tag">5 · Tespit</div><ul>
+      <li>Senaryo listesi isteyin<small>Kaba kuvvet, yetkili gruba ekleme, mesai dışı erişim</small></li>
+      <li>Kendi kuralınız<small>Gerçek zamanlı ve zamanlanmış kural</small></li>
+      <li>Alarm yağmuru<small>Eşikleme ve gruplama var mı?</small></li>
+      <li>İnce ayar<small>Sizin ekibiniz mi, üretici mi, iş ortağı mı?</small></li>
+    </ul></div>
+  </div>
+  <div class="quote sm">Ayrıştırılmayan log çoğu zaman yalnız metin olarak aranır; <b>alanlara dayalı kurallarda kullanılamaz.</b></div>
+  <div class="quote sm" style="margin-top:18px">Alarm yağmuru, ekibin alarmlara <b>güvenini hızla tüketir.</b></div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">6 / 9</span></span></div>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="kicker">Soru 6 · Kurulum yeri</div>
+  <h2 class="one">Sunucunuz mu, <span class="accent">bulut mu?</span></h2>
+  <div class="rows lic l7">
+    <div class="row hd"><div class="k"></div><div class="v">Kendi sunucunuz</div><div class="v">Bulut (SaaS)</div></div>
+    <div class="row"><div class="k">Verinin yeri</div><div class="v">Siz belirlersiniz</div><div class="v">Sağlayıcının bölgesi</div></div>
+    <div class="row"><div class="k">Donanım, bakım</div><div class="v">Sizde</div><div class="v">Sağlayıcıda</div></div>
+    <div class="row"><div class="k">Ölçekleme</div><div class="v">Donanım ekleyerek</div><div class="v">Abonelik değişikliğiyle</div></div>
+    <div class="row"><div class="k">Log gönderimi</div><div class="v">Yerel ağ üzerinden</div><div class="v">İnternet üzerinden</div></div>
+  </div>
+  <div class="lawbox">
+    <div class="tag">KVKK · madde 9 · 2024'te 7499 ile değişti</div>
+    <p>Yurt dışına aktarım için 5. ya da 6. maddedeki bir şart ve yeterlilik kararı gerekir; karar yoksa uygun güvencelerden biri, örneğin Kurul'un standart sözleşmesi. Standart sözleşme imzadan sonra <b>5 iş günü</b> içinde Kurum'a bildirilir.</p>
+  </div>
+  <div class="notes3">
+    <div class="chk"><div class="ok">✓</div><p>Loglar ve yedekler hangi ülkede duruyor? Yazılı sorun.</p></div>
+    <div class="chk"><div class="ok">✓</div><p>Destek ekibi verinize hangi ülkeden erişiyor?</p></div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">7 / 9</span></span></div>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="kicker">Soru 7 · Destek ve yerli ürün</div>
+  <h2 class="one">Sorun çıkınca <span class="accent">kim, ne kadar sürede?</span></h2>
+  <div class="notes3 n7" style="margin-top:34px">
+    <div class="chk"><div class="ok">✓</div><p>Kritik arızada yanıt ve çözüm süresi sözleşmede olsun.</p></div>
+    <div class="chk"><div class="ok">✓</div><p>Türkçe, yerinde destek: üretici mi, iş ortağı mı?</p></div>
+    <div class="chk"><div class="ok">✓</div><p>Yeni kaynak ve kural güncellemeleri ne sıklıkla?</p></div>
+  </div>
+  <div class="tcohd" style="color:#7dd3fc">Kamu ihalesi · 4734 sayılı Kanun, madde 63</div>
+  <div class="rows y63">
+    <div class="row"><div class="k">Mal alımı, yerli malı teklif</div><div class="v">%15'e kadar sağlanabilir</div></div>
+    <div class="row hot"><div class="k">Yerli yazılım ürünü teklif</div><div class="v">%15 fiyat avantajı mecburi</div></div>
+    <div class="row"><div class="k">Nasıl kanıtlanır?</div><div class="v">Yerli malı belgesiyle</div></div>
+  </div>
+  <div class="quote sm">Avantaj talep eden teklifte <b>yerli malı belgesini ve kapsamını</b> kontrol edin.</div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">8 / 9</span></span></div>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <div class="kicker">Gerçek bir ortamdan</div>
+  <h2 class="one">Ortalama 511, <span class="accent">mesai 822.</span></h2>
+  <div class="bars">
+    <div><div class="k">Hafta sonu<small>saatlik ortalama</small></div><div class="t"><i style="width:41.2%"></i></div><div class="v">361</div></div>
+    <div><div class="k">Hafta içi gece<small>00:00 - 07:00</small></div><div class="t"><i style="width:46.5%"></i></div><div class="v">408</div></div>
+    <div class="avg"><div class="k">7 günün ortalaması<small>307 milyon olay</small></div><div class="t"><i style="width:58.3%"></i></div><div class="v">511</div></div>
+    <div><div class="k">Hafta içi mesai<small>09:00 - 17:00</small></div><div class="t"><i style="width:93.7%"></i></div><div class="v">822</div></div>
+    <div><div class="k">En yoğun saat<small>pazartesi 13:00</small></div><div class="t"><i style="width:100%"></i></div><div class="v">877</div></div>
+  </div>
+  <div class="alert a7"><div class="x">!</div><p>Kapasiteyi ortalamaya göre seçseydik, her iş günü mesai boyunca gelen yük bunun <b>yaklaşık %60 üstünde</b> olurdu. Saniyelik tepeler saatlik ortalamadan da yüksektir.</p></div>
+  <p class="src">Saniyede olay (EPS). ACKLOG'a MCP ile soruldu: 10-17 Aralık 2026, saatlik olay sayısı. Kurum ve kaynak adları paylaşılmadı.</p>
+  <div class="cta sm" style="margin-top:auto">
+    <h3>9 Şubat, YouTube'da</h3>
+    <p>7 sorunun tamamı, toplam maliyet tablosu ve deneme kurulumu kontrol listesi videoda.</p>
+    <div class="url xs">logsiem.com/araclar/eps-hesaplayici</div>
+  </div>
+  <div class="footer"><span class="brand">BT <i>PROSES</i></span><span>logsiem.com<span class="pg">9 / 9</span></span></div>
+</section>
+
+<script>
+  // ?p=3 → yalnız o sayfayı göster (PNG önizleme için)
+  const p = new URLSearchParams(location.search).get('p');
+  if (p) document.querySelectorAll('.slide').forEach((s, i) => { if (String(i + 1) !== p) s.style.display = 'none'; });
+</script>
+</body>
+</html>
