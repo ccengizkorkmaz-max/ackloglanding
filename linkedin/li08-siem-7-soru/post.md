@@ -5,14 +5,14 @@
 - **Biçim:** Belge gönderisi (PDF karusel, 9 sayfa, 1080×1350)
 - **Dosya:** `out/BTProses-SIEM-7-soru-karusel.pdf`
 - **Belge başlığı (yüklerken istenir, en çok 58 karakter):** SIEM alırken sorulacak 7 soru: EPS, lisans, saklama
-- **Bağlantılı video:** w08 "SIEM Alırken Sorulacak 7 Soru: EPS, Lisans, Saklama Süresi, Yerli Ürün", 09.02.2027 19:00'da yayında: https://youtu.be/UIymIkyF1wc
+- **Bağlantılı video:** w08 "SIEM Alırken Sorulacak 7 Soru: EPS, Lisans, Saklama Süresi, Yerli Ürün", 09.02.2027 19:00'da yayında: https://youtu.be/285kvI7rf0o (17.12.2026'da 4734 m.63 düzeltmesiyle yeniden yüklendi; eski UIymIkyF1wc private, silinmedi)
 - **Takvim notu:** w07 videosu 02.02 19:00'da açılıyor, li07'nin video satırı görevi 02.02 19:15'te; bu gönderi ertesi sabah. Araya giren Short'lar: s07a 04.02, s07b 06.02. w08'in Short'ları: s08a 11.02 (SIEM nedir), s08b 13.02 (EPS nedir).
 
 ## Yayından önce
 
 1. Gönderi oluştur > Belge ekle > PDF'i seçin > belge başlığını yazın > metni yapıştırın > Gönderiyi planla (03.02 09:30).
 2. Paylaşıldıktan hemen sonra ilk yorumu BT Proses olarak ekleyin (ilk iki satır). Zamanlanmış görev: `linkedin-li08-ilk-yorum`, 03.02 09:40.
-3. 09.02 19:00'da video herkese açık olunca ilk yorumu düzenleyip video satırını ekleyin. Görev henüz kurulmadı: w08 videosu 4734 m.63 düzeltmesi için yeniden yüklenirse kimlik değişecek; görev o kimlikle kurulacak.
+3. 09.02 19:00'da video herkese açık olunca ilk yorumu düzenleyip video satırını ekleyin. Görev (`linkedin-li08-video-satiri`) henüz kurulmadı; kurulursa yeni kimliği (285kvI7rf0o) kullanmalı.
 
 ## Gönderi metni
 
@@ -58,7 +58,7 @@ Paylaşımda (03.02):
 09.02 19:00'dan sonra iki satırın arasına eklenecek:
 
 ```text
-🎬 Video (SIEM alırken sorulacak 7 soru): https://youtu.be/UIymIkyF1wc
+🎬 Video (SIEM alırken sorulacak 7 soru): https://youtu.be/285kvI7rf0o
 ```
 
 ## Ölçüm
@@ -85,6 +85,6 @@ Paylaşımda (03.02):
   - 63/c (Değişik: 18/06/2017-7033/74): mal alımında yerli malı teklif edene %15'e kadar fiyat avantajı sağlanabilir.
   - Aynı bentte, Bakanlıkça belirlenip Kurumca ilan edilen listedeki mallarda ve yerli yazılım ürünü teklif edene %15 avantaj mecburidir.
   - 63/e: yerli malı, yerli malı belgesiyle belgelendirilir.
-  - **Not:** w08 anlatımı (20-destek-yerli) yalnız "%15'e kadar sağlanabilir; uygulanıp uygulanmayacağı ihale dokümanında belirtilir" diyor; yerli yazılım ürünü için avantajın mecburi olduğu söylenmiyor. Karusel ve metin doğru hükmü kullanıyor; videonun düzeltilmesi ayrıca konuşulacak.
+  - **Not:** w08 anlatımı (20-destek-yerli) 17.12.2026'da düzeltildi: artık hem genel kuralı (%15'e kadar) hem yerli yazılım ürününde %15'in mecburi olduğunu söylüyor ve yerli malı belgesini istemeyi öneriyor. Video yeniden yüklendi (285kvI7rf0o); karusel, metin ve video aynı hükmü kullanıyor.
 - Sayfa 9'daki bulgu gerçek bir ortamın verisidir (ACKLOG, 17.12.2026'da MCP ile sorgulandı: `* | agg count | timespan 1h`, son 7 gün, alım zamanına göre). 10.12 09:00 ile 17.12 08:00 arasındaki 167 tam saatte 307,35 milyon olay. Saatlik ortalamaların EPS karşılıkları: 7 gün ortalaması 511; hafta içi 09:00-17:00 ortalaması 822; hafta içi 00:00-07:00 ortalaması 408; hafta sonu (12-13.12) ortalaması 361; en yoğun saat 877 (pazartesi 14.12, 13:00). 822 / 511 = 1,61, metinde "yaklaşık %60". Hafta içi günlük toplam 48-51 milyon, hafta sonu 31 milyon olay. Kurum ve kaynak adları kullanılmadı.
 - Karuselin kaynağı: `carousel.html`. Yeniden üretmek için: `node linkedin/scripts/render-carousel.mjs linkedin/li08-siem-7-soru BTProses-SIEM-7-soru-karusel.pdf`
