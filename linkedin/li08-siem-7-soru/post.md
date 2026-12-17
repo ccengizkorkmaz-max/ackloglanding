@@ -12,7 +12,7 @@
 
 1. Gönderi oluştur > Belge ekle > PDF'i seçin > belge başlığını yazın > metni yapıştırın > Gönderiyi planla (03.02 09:30).
 2. Paylaşıldıktan hemen sonra ilk yorumu BT Proses olarak ekleyin (ilk iki satır). Zamanlanmış görev: `linkedin-li08-ilk-yorum`, 03.02 09:40.
-3. 09.02 19:00'da video herkese açık olunca ilk yorumu düzenleyip video satırını ekleyin. Görev (`linkedin-li08-video-satiri`) henüz kurulmadı; kurulursa yeni kimliği (285kvI7rf0o) kullanmalı.
+3. 09.02 19:00'da video herkese açık olunca ilk yorumu düzenleyip video satırını ekleyin. Zamanlanmış görev: `linkedin-li08-video-satiri`, 09.02 19:15 (yeni kimlik 285kvI7rf0o; önce oEmbed ile videonun açık olduğunu kontrol eder).
 
 ## Gönderi metni
 
