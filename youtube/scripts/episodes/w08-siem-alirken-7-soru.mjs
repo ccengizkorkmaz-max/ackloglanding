@@ -6,7 +6,7 @@ export default {
   title: 'SIEM Alırken Sorulacak 7 Soru: EPS, Lisans, Saklama Süresi, Yerli Ürün',
   landing: 'https://logsiem.com/araclar/eps-hesaplayici',
   secondary: { label: 'Demo Talebi', url: 'https://logsiem.com/demo-talep' },
-  description: `SIEM tekliflerini karşılaştırırken neye bakmalısınız? Üreticiden bağımsız bu rehberde yedi soruyu ele alıyoruz: EPS nedir ve nasıl ölçülür, EPS, günlük hacim (GB/gün) ve cihaz bazlı lisans modelleri, sıcak ve soğuk saklama ile kaba depolama hesabı, log kaynakları ve ayrıştırma emeği, tespit içeriği ve alarm ayarı, kurum içi ve bulut kurulum ile KVKK madde 9 (yurt dışına aktarım), destek ve kamu ihalelerinde yerli malı fiyat avantajı. Sonunda toplam sahip olma maliyeti tablosu, deneme kurulumu (PoC) kontrol listesi ve gerçek bir ACKLOG ortamında canlı EPS ölçümü var.
+  description: `SIEM tekliflerini karşılaştırırken neye bakmalısınız? Üreticiden bağımsız bu rehberde yedi soruyu ele alıyoruz: EPS nedir ve nasıl ölçülür, EPS, günlük hacim (GB/gün) ve cihaz bazlı lisans modelleri, sıcak ve soğuk saklama ile kaba depolama hesabı, log kaynakları ve ayrıştırma emeği, tespit içeriği ve alarm ayarı, kurum içi ve bulut kurulum ile KVKK madde 9 (yurt dışına aktarım), destek ve kamu ihalelerinde yerli malı ile yerli yazılım fiyat avantajı (4734 madde 63). Sonunda toplam sahip olma maliyeti tablosu, deneme kurulumu (PoC) kontrol listesi ve gerçek bir ACKLOG ortamında canlı EPS ölçümü var.
 
 {{LINKS}}
 
@@ -47,7 +47,7 @@ export default {
       url: 'https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5',
     },
     {
-      label: '4734 sayılı Kamu İhale Kanunu, madde 63 (mevzuat.gov.tr)',
+      label: '4734 sayılı Kamu İhale Kanunu, madde 63/c (yerli yazılım ürününe yüzde 15 fiyat avantajı mecburi) ve 63/e (mevzuat.gov.tr)',
       url: 'https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4734&MevzuatTur=1&MevzuatTertip=5',
     },
   ],
@@ -306,11 +306,11 @@ export default {
         { text: 'Yanıt süresi yazılı mı?', sub: 'Kritik arızada ilk yanıt ve çözüm hedefi sözleşmede olsun' },
         { text: 'Türkçe ve yerinde destek', sub: 'Kim müdahale ediyor: üretici mi, iş ortağı mı?' },
         { text: 'Güncelleme ve yol haritası', sub: 'Yeni kaynak desteği ve kurallar ne sıklıkla geliyor?' },
-        { text: 'Kamu ihalesi: yerli malı', sub: '4734 madde 63: yerli malı teklife yüzde 15\'e kadar fiyat avantajı sağlanabilir' },
-        { text: 'İddiayı belgeyle isteyin', sub: 'Yerli malı avantajı talep eden teklifte belgeyi ve kapsamını kontrol edin' },
+        { text: 'Kamu ihalesi: yerli malı', sub: '4734 madde 63/c: mal alımında yüzde 15\'e kadar fiyat avantajı sağlanabilir' },
+        { text: 'Yerli yazılım: yüzde 15 mecburi', sub: 'Yerli yazılım ürünü teklif edene zorunlu; yerli malı belgesini isteyin' },
       ],
       narration:
-        'Destekte iki şeyi yazılı isteyin: kritik bir arızada ilk yanıt süresi ve çözüm hedefi. Türkçe ve yerinde destek veren kim, üretici mi, iş ortağı mı? Güncellemeler ve yeni kaynak desteği ne sıklıkla geliyor? Kamu kurumuysanız bir de yerli malı konusu var: 4734 sayılı Kamu İhale Kanunu\'nun altmış üçüncü maddesine göre mal alımı ihalelerinde yerli malı teklif edenlere yüzde 15\'e kadar fiyat avantajı sağlanabilir; uygulanıp uygulanmayacağı ihale dokümanında belirtilir. Bu avantajı talep eden teklifte, yerli malı iddiasını belgesiyle isteyin.',
+        'Destekte iki şeyi yazılı isteyin: kritik bir arızada ilk yanıt süresi ve çözüm hedefi. Türkçe ve yerinde destek veren kim, üretici mi, iş ortağı mı? Güncellemeler ve yeni kaynak desteği ne sıklıkla geliyor? Kamu kurumuysanız bir de yerli malı konusu var: 4734 sayılı Kamu İhale Kanunu\'nun altmış üçüncü maddesine göre mal alımı ihalelerinde yerli malı teklif edenlere yüzde 15\'e kadar fiyat avantajı sağlanabilir. Yerli yazılım ürünü teklif edenlere ise yüzde 15 fiyat avantajı sağlanması mecburidir; SIEM bir yazılım ürünü olduğu için bu kurala özellikle bakın. Avantajı talep eden teklifte yerliliği, yerli malı belgesiyle isteyin.',
     },
     {
       id: '21-s8-tco',
