@@ -158,9 +158,9 @@ export const articles: Record<string, PageDateFields & { title: string; descript
   },
   "5651-log-yonetimi-rehberi": {
     publishedAt: "2026-01-21",
-    updatedAt: "2026-12-16",
-    title: "5651 Sayılı Kanun Log Yönetimi ve Kurulum Rehberi (2026)",
-    description: "5651 sayılı kanun kapsamında kimler log tutmak zorunda? Şirket, otel, belediye ve kurumlar için adım adım 5651 loglama, TÜBİTAK zaman damgası ve uyumluluk rehberi.",
+    updatedAt: "2026-12-20",
+    title: "5651 Loglama Rehberi: Kim Log Tutmak Zorunda? (2026)",
+    description: "5651'e göre kimler log tutmak zorunda, hangi erişim kayıtları kaç yıl saklanır? Yaptırımlar, 2026 değişikliği ve adım adım 5651 loglama rehberi.",
     author: {
       name: "Mustafa Yılmaz",
       title: "Yasal Uyum Danışmanı",

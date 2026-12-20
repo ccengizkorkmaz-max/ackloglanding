@@ -1,8 +1,8 @@
 export const regulationArticles = {
   "5651-sayili-kanun-log-tutma-suresi": {
     publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
-    title: "5651 Log Saklama Süresi Ne Kadar? (2026 Güncel Kanun ve Yaptırımlar)",
+    updatedAt: "2026-12-20",
+    title: "5651 Log Tutma ve Saklama Süresi: 2 Yıl Kuralı (2026)",
     description: "5651'e göre loglar ne kadar saklanır? Toplu kullanım sağlayıcılar için 2 yıl; erişim kaydının tanımı, gereken kayıt kaynakları, yaptırımlar ve 2026 değişikliği.",
     content: `
 <h2>5651 Sayılı Kanuna Göre Loglar Ne Kadar Saklanır?</h2>
@@ -209,9 +209,9 @@ export const regulationArticles = {
   },
   "5651-uyumlu-firewall-loglama": {
     publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
-    title: "5651 Uyumlu Firewall Loglama: Fortigate, Sophos ve PfSense Rehberi",
-    description: "Ağ cihazlarınızdan 5651 uyumlu firewall loglama nasıl yapılır? IP eşleşmeleri ve Hotspot entegrasyonu için teknik rehber.",
+    updatedAt: "2026-12-20",
+    title: "5651 Firewall Loglama: FortiGate, Sophos, pfSense",
+    description: "FortiGate, Sophos ve pfSense firewall loglarını 5651'e uygun toplama: syslog (514/TCP) yönlendirme, IP-MAC-URL ayrıştırma, günlük imza ve zaman damgası.",
     content: `
       <h2>Teknik Uygulama: <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> Uyumlu Firewall Loglama Nasıl Yapılır?</h2>
       <p>
