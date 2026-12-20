@@ -18,6 +18,7 @@ export const trendsOthersArticles = {
       </ul>
 
       <p><strong>Magnet İçeriği:</strong> Kendi ağınızın AI hazır bulunuşluk puanını ölçmek için <strong>"AI-SIEM Maturity Assessment"</strong> testimizi yapın.</p>
+      <p><strong>Loglarla konuşmak:</strong> Yapay zekâ asistanlarının SIEM'e bağlanma standardı MCP'dir (Model Context Protocol). Hangi SIEM'in nasıl bir MCP sunucusu sunduğunu <a href="/wiki/siem-mcp-sunuculari-karsilastirma">SIEM MCP sunucuları karşılaştırmasında</a>, kurulum öncesi güvenlik kontrollerini <a href="/wiki/mcp-guvenligi-siem-yapay-zeka">MCP güvenliği</a> rehberinde bulabilirsiniz.</p>
 
       <p>
         <strong>ACKLOG</strong>, yerli mühendislik ve global <strong>yapay zeka destekli SIEM (AI-SIEM)</strong> vizyonuyla, 2026'nın en iddialı siber kalkanını sunuyor.

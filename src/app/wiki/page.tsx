@@ -34,6 +34,7 @@ import { trainingCareerArticles } from '@/data/wiki/training-career';
 import { comparisonsAlternativesArticles } from '@/data/wiki/comparisons-alternatives';
 import { trendsFutureArticles } from '@/data/wiki/trends-future';
 import { templatesChecklistsArticles } from '@/data/wiki/templates-checklists';
+import { aiMcpArticles } from '@/data/wiki/ai-mcp';
 import { Building2 } from "lucide-react";
 
 
@@ -76,7 +77,7 @@ export default function WikiIndexPage() {
             slug in opsCloudArticles
         ) categoryId = "sector";
         else if (slug in troubleshootingLogsArticles) categoryId = "tech";
-        else if (slug in trainingCareerArticles || slug in trendsFutureArticles) categoryId = "trends";
+        else if (slug in trainingCareerArticles || slug in trendsFutureArticles || slug in aiMcpArticles) categoryId = "trends";
         else if (slug in comparisonsAlternativesArticles) categoryId = "cost";
         else if (slug in templatesChecklistsArticles) categoryId = "reg";
 

@@ -14,6 +14,7 @@ export const trendsFutureArticles = {
         <li><strong>Chat-SOC:</strong> Analistler loglar arasında SQL yazmak yerine AI'ya "Dün geceki en riskli 3 olayı bana özetle" diyerek rapor alacak.</li>
         <li><strong>Otomatik Müdahale:</strong> Saldırı anında AI, firewall kuralını saniyeler içinde yazıp saldırıyı insan müdahalesi olmadan durduracak.</li>
       </ol>
+      <p>Chat-SOC'un bugünkü standart yolu MCP'dir (Model Context Protocol): yapay zekâ asistanı SIEM'e bu protokolle bağlanır, soruyu sorguya çevirir ve sonucu özetler. Ayrıntılar: <a href="/wiki/mcp-nedir-model-context-protocol">MCP nedir?</a> ve <a href="/wiki/dogal-dille-log-sorgulama-mcp-ornekleri">SIEM'e doğal dille sorulacak 20 soru</a>.</p>
 
       <p><strong>ACKLOG AI-Core:</strong> ACKLOG, yerleşik yapay zeka motoruyla geleceği bugünden sunar. Manuel kural yazma zahmetini azaltan 'Smart Correlation' teknolojimizle tanışın. Geleceği beklemeyin, ACKLOG ile yönetin.</p>
     

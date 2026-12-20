@@ -23,6 +23,8 @@ import {
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/footer";
 import { DemoModal } from "@/components/demo-modal";
+import Link from "next/link";
+import { mcpFaqs, mcpGuides } from "./faq";
 
 const scenarios = [
     {
@@ -324,6 +326,48 @@ export function McpClient() {
                                 </div>
                             );
                         })}
+                    </div>
+                </div>
+            </section>
+
+            {/* Guides + FAQ */}
+            <section className="py-24 border-b border-white/5">
+                <div className="container mx-auto px-4 max-w-5xl">
+                    <div className="text-center max-w-2xl mx-auto mb-12">
+                        <h2 className="text-3xl md:text-5xl font-black text-white mb-4">
+                            MCP <span className="text-gradient">Rehberleri</span>
+                        </h2>
+                        <p className="text-slate-400 text-lg">
+                            MCP&apos;nin temellerinden kuruluma, örnek sorulardan güvenlik kontrollerine.
+                        </p>
+                    </div>
+                    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-20">
+                        {mcpGuides.map((g) => (
+                            <Link
+                                key={g.href}
+                                href={g.href}
+                                className="group p-6 rounded-2xl border border-white/10 bg-slate-900/50 hover:border-cyan-500/30 transition-all"
+                            >
+                                <h3 className="text-lg font-bold text-white mb-2 flex items-center gap-2">
+                                    {g.title}
+                                    <ArrowRight className="w-4 h-4 text-cyan-400 group-hover:translate-x-1 transition-transform" />
+                                </h3>
+                                <p className="text-slate-400 text-sm leading-relaxed">{g.desc}</p>
+                            </Link>
+                        ))}
+                    </div>
+
+                    <h2 className="text-3xl md:text-4xl font-black text-white mb-8 text-center">Sıkça Sorulan Sorular</h2>
+                    <div className="space-y-4 max-w-3xl mx-auto">
+                        {mcpFaqs.map((f) => (
+                            <details key={f.q} className="group p-5 rounded-xl border border-white/10 bg-slate-900/50">
+                                <summary className="cursor-pointer font-semibold text-white list-none flex justify-between items-center gap-4">
+                                    {f.q}
+                                    <span className="text-cyan-400 group-open:rotate-45 transition-transform text-xl leading-none">+</span>
+                                </summary>
+                                <p className="mt-3 text-slate-400 text-sm leading-relaxed">{f.a}</p>
+                            </details>
+                        ))}
                     </div>
                 </div>
             </section>

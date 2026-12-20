@@ -26,6 +26,7 @@ import { trainingCareerArticles } from './wiki/training-career';
 import { comparisonsAlternativesArticles } from './wiki/comparisons-alternatives';
 import { trendsFutureArticles } from './wiki/trends-future';
 import { templatesChecklistsArticles } from './wiki/templates-checklists';
+import { aiMcpArticles } from './wiki/ai-mcp';
 
 
 export const articles: Record<string, PageDateFields & {
@@ -60,6 +61,7 @@ export const articles: Record<string, PageDateFields & {
   ...trainingCareerArticles,
   ...comparisonsAlternativesArticles,
   ...trendsFutureArticles,
-  ...templatesChecklistsArticles
+  ...templatesChecklistsArticles,
+  ...aiMcpArticles
 };
 
