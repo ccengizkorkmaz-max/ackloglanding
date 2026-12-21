@@ -13,7 +13,9 @@
 
 - Belge, başlık ve metin (SHA-256 376fa5c7…, 1702 karakter) eklendi, tarih "Yayınlama Çar, 10 Şub - 09:30" seçildi; Planla dört kez denendi, gönderi planlı listeye düşmedi (liste 14 gönderide, son gönderi li08 3 Şub).
 - İlk yüklenen belge "Belgeniz yükleniyor" durumunda kaldı (varlık durum sorgusu 403); belge kaldırılıp yeniden yüklendi (yükleme 201), yine planlanmadı.
-- Planlama tamamlanınca: ilk yorum görevi `linkedin-li09-ilk-yorum` (10.02 09:40) kurulacak.
+- Kullanıcı da kendi denemesinde aynı hatayı aldı. Sıfırdan açılan yeni bir taslakta (yükleme 201, belge durum sorgusu 200) Planla bir kez daha denendi: istek 200 döndü ama gönderi planlanmadı. Planlı listede hâlâ 14 gönderi var.
+- Tekrar: `linkedin-li09-planla` görevi 22.12.2026 10:00'da önce listeyi kontrol edip planlamayı yeniden deneyecek. O saatte 22.12 09:00 ve 09:30 gönderileri yayınlanmış olacak; LinkedIn'in planlı gönderi sayısına sınır koyduğu varsayımı da böylece sınanacak.
+- İlk yorum görevi `linkedin-li09-ilk-yorum` (10.02 09:40) henüz kurulmadı: otomatik izin denetimi reddetti, kullanıcı onayı bekleniyor.
 
 ## Yayından önce
 
