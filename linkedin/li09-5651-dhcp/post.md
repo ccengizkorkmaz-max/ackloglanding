@@ -15,7 +15,7 @@
 - İlk yüklenen belge "Belgeniz yükleniyor" durumunda kaldı (varlık durum sorgusu 403); belge kaldırılıp yeniden yüklendi (yükleme 201), yine planlanmadı.
 - Kullanıcı da kendi denemesinde aynı hatayı aldı. Sıfırdan açılan yeni bir taslakta (yükleme 201, belge durum sorgusu 200) Planla bir kez daha denendi: istek 200 döndü ama gönderi planlanmadı. Planlı listede hâlâ 14 gönderi var.
 - Tekrar: `linkedin-li09-planla` görevi 22.12.2026 10:00'da önce listeyi kontrol edip planlamayı yeniden deneyecek. O saatte 22.12 09:00 ve 09:30 gönderileri yayınlanmış olacak; LinkedIn'in planlı gönderi sayısına sınır koyduğu varsayımı da böylece sınanacak.
-- İlk yorum görevi `linkedin-li09-ilk-yorum` (10.02 09:40) henüz kurulmadı: otomatik izin denetimi reddetti, kullanıcı onayı bekleniyor.
+- İlk yorum görevi `linkedin-li09-ilk-yorum` (10.02.2027 09:40) kullanıcı onayıyla kuruldu ("Evet, kur", 21.12.2026). Gönderi yayınlanmamışsa hiçbir şey yapmadan durur.
 
 ## Yayından önce
 
