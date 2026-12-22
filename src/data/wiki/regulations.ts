@@ -1,13 +1,15 @@
 export const regulationArticles = {
   "5651-sayili-kanun-log-tutma-suresi": {
     publishedAt: "2026-03-16",
-    updatedAt: "2026-12-20",
+    updatedAt: "2026-12-22",
     title: "5651 Log Tutma ve Saklama Süresi: 2 Yıl Kuralı (2026)",
     description: "5651'e göre loglar ne kadar saklanır? Toplu kullanım sağlayıcılar için 2 yıl; erişim kaydının tanımı, gereken kayıt kaynakları, yaptırımlar ve 2026 değişikliği.",
     content: `
 <h2>5651 Sayılı Kanuna Göre Loglar Ne Kadar Saklanır?</h2>
 <p>Kısa cevap: <strong>iki yıl</strong>. İnternet Toplu Kullanım Sağlayıcıları Hakkında Yönetmelik, toplu kullanım sağlayıcılardan erişim kayıtlarını elektronik ortamda, kendi sistemlerinde iki yıl saklamasını ister (md. 4). Ücret karşılığı hizmet veren internet salonu gibi ticari amaçlı toplu kullanım sağlayıcılar için aynı süre 5. maddede tekrarlanır. Kanun ayrıca yer sağlayıcılar için 1 ile 2 yıl, erişim sağlayıcılar için 6 ay ile 2 yıl arasında saklama öngörür; kesin süreyi ilgili yönetmelik belirler.</p>
 <p>31 Temmuz 2026'da yürürlüğe giren 7590 sayılı Kanunla 5651'deki görevler Siber Güvenlik Başkanlığına geçti; yeni düzenleme çıkana kadar mevcut yönetmelikler uygulanıyor.</p>
+
+<p>İki yıl kuralı genişleyebilir: <a href="/regulasyon/siber-dayaniklilik-yonetmeligi" class="text-blue-400 hover:underline font-bold">Siber Dayanıklılık Yönetmeliği taslağı</a>, kamu kurumlarının, SOME yükümlülerinin ve kritik altyapıların sunucu, veritabanı ve uygulama loglarını da en az iki yıl saklamasını öngörüyor. Taslak Aralık 2026 itibarıyla yürürlükte değil.</p>
 <table><thead><tr><th>Kim?</th><th>Ne saklar?</th><th>Süre</th></tr></thead><tbody><tr><td>İnternet toplu kullanım sağlayıcı (çalışanına, misafirine veya müşterisine internet veren şirket, otel, hastane, okul, kafe)</td><td>Erişim kayıtları</td><td>2 yıl</td></tr><tr><td>Ticari amaçla toplu kullanım sağlayıcı (internet salonu ve benzeri)</td><td>Erişim kayıtları ile bu kayıtların doğruluğunu, bütünlüğünü ve gizliliğini teyit eden günlük değer</td><td>2 yıl</td></tr><tr><td>Erişim sağlayıcı ve yer sağlayıcı</td><td>Trafik bilgisi</td><td>Kanunda 6 ay–2 yıl ve 1–2 yıl aralığı; kesin süre yönetmelikte</td></tr></tbody></table>
 <h2>"Erişim Kaydı" Tam Olarak Nedir?</h2>
 <p>Yönetmelik (md. 3) erişim kaydını dört parçalı bir bilgi olarak tanımlar. Her parçanın ağda geldiği yer farklıdır:</p>
@@ -178,7 +180,7 @@ export const regulationArticles = {
   },
   "kamu-kurumlari-icin-yerli-siem-zorunlulugu": {
     publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-22",
     title: "Kamu Kurumları İçin Yerli SIEM Zorunluluğu: Milli Teknoloji Hamlesi",
     description: "Kamu kurumlarında yabancı yazılım riskleri ve yerli SIEM zorunluluğu. Cumhurbaşkanlığı genelgesi kapsamında siber güvenlik stratejileri.",
     content: `
@@ -186,6 +188,8 @@ export const regulationArticles = {
       <p>
         Veri güvenliğinin sınır ötesine çıkması, bir devlet için egemenlik meselesidir. <strong>Kamu kurumları için yerli SIEM zorunluluğu</strong>, stratejik verilerin yabancı şirketlerin kontrolünden çıkarılmasını hedefler.
       </p>
+
+      <p><a href="/regulasyon/siber-dayaniklilik-yonetmeligi" class="text-blue-400 hover:underline font-bold">Siber Dayanıklılık Yönetmeliği taslağı</a> bu konuyu yazılı hâle getiriyor: kamu kurumları ve SOME yükümlüleri siber güvenlik için öncelikle yerli ve milli ürün kullanacak (md. 28/3). Aralık 2026 itibarıyla taslak yürürlükte değil.</p>
 
       <h3>Neden ACKLOG?</h3>
       <p>

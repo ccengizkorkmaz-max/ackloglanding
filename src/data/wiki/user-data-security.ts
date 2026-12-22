@@ -441,12 +441,14 @@ Unlock-ADAccount -Identity ayse.kaya</code></pre>
   },
   "siber-olay-mudahale-ekibi-some-kurulumu": {
     publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-22",
     title: "Siber Olay Müdahale Ekibi (SOME) Kurulumu ve Görevleri",
     description: "Kurum içi siber tim nasıl kurulur? Yasal zorunluluklar ve siber olay yönetimi.",
     content: `
       <h2>Kurumsal Savunma: SOME Timi Rehberi</h2>
       <p>Türkiye'de Kritik Altyapılar ve Kamu Kurumları için SOME (Siber Olay Müdahale Ekibi) kurulumu yasal bir zorunluluktur. Peki bir SOME ekibi ne yapar? Sadece beklemek yetmez, olay anında 'Nasıl Reaksiyon' verileceği önceden planlanmalıdır.</p>
+
+      <p><strong>Yeni düzenleme:</strong> <a href="/regulasyon/siber-dayaniklilik-yonetmeligi" class="text-blue-400 hover:underline font-bold">Siber Dayanıklılık Yönetmeliği taslağı</a>, SOME kurma yükümlülüğü bildirilen kuruluşların bir ay içinde en az üç kişilik bir SOME kurmasını ve siber olayları 12 saat içinde bildirmesini öngörüyor. Aralık 2026 itibarıyla taslak yürürlükte değil.</p>
       
       <h3>SOME Ekibinin 3 Ana Görevi</h3>
       <ul class="list-disc pl-6 space-y-2 mb-6">

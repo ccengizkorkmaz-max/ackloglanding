@@ -328,12 +328,14 @@ export const complianceGeneralArticles = {
   },
   "siber-olay-mudahele-ekibi-some-kurulumu-yasal": {
     publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-22",
     title: "Siber Olay Müdahale Ekibi (SOME) Kurulumu: Yasal Zorunluluklar",
     description: "Kamu ve kritik altyapılar için SOME timi nasıl kurulur? USOM ile koordinasyon.",
     content: `
       <h2>Milli Savunma: Kurum İçi SOME Timi</h2>
       <p>Türkiye'de siber olaylara müdahale hiyerarşisinde en alt ve en kritik birim SOME'dir. Bir saldırı olduğunda USOM'a (Ulusal Siber Olaylara Müdahale Merkezi) raporlama yapan birim burasıdır.</p>
+
+      <p><strong>Yeni düzenleme:</strong> <a href="/regulasyon/siber-dayaniklilik-yonetmeligi" class="text-blue-400 hover:underline font-bold">Siber Dayanıklılık Yönetmeliği taslağı</a>, SOME kurma yükümlülüğü bildirilen kuruluşların bir ay içinde en az üç kişilik bir SOME kurmasını ve siber olayları 12 saat içinde bildirmesini öngörüyor. Aralık 2026 itibarıyla taslak yürürlükte değil.</p>
       
       <h3>SOME Görevleri</h3>
       <ul class="list-disc pl-6 space-y-2 mb-6 text-muted-foreground">

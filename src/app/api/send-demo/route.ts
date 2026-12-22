@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
 import { attributionEmailHtml, escapeHtml, getLeadAttribution, type LeadAttribution } from "@/lib/lead-attribution";
+import { REGULATION_PATH, SPEC_FILE } from "@/data/siber-dayaniklilik";
 
 // Initializing Resend with a fallback or conditionally to prevent build errors
 const resend = new Resend(process.env.RESEND_API_KEY || "re_123");
@@ -11,10 +12,47 @@ type DemoRequest = {
     phone: string;
     company?: string;
     message?: string;
+    /** Formun türü; verilmezse ya da tanınmazsa demo talebi sayılır. */
+    requestType?: string;
 };
 
+type RequestCopy = {
+    /** leads tablosundaki başlık */
+    leadTitle: string;
+    /** leads.answers.calculator: talebin hangi formdan geldiği */
+    source: string;
+    adminSubject: string;
+    customerSubject: string;
+    customerBody: string;
+};
+
+const DEMO_COPY: RequestCopy = {
+    leadTitle: "Demo Talebi",
+    source: "demo-request",
+    adminSubject: "Yeni Demo Talebi",
+    customerSubject: "Demo Talebiniz Alındı",
+    customerBody: `
+                    <p>ACKLOG SIEM ve Log Yönetimi platformuna gösterdiğiniz ilgi için teşekkür ederiz.</p>
+                    <p>Ekibimiz en kısa sürede sizinle iletişime geçerek detaylı bir sunum planlayacaktır.</p>`,
+};
+
+const REQUEST_COPY = new Map<string, RequestCopy>([
+    ["siber-dayaniklilik", {
+        leadTitle: "Yönetmelik Şartname Talebi",
+        source: "siber-dayaniklilik",
+        adminSubject: "Yeni Yönetmelik Şartname Talebi",
+        customerSubject: "SIEM ve log yönetimi şartname taslağı",
+        customerBody: `
+                    <p>İstediğiniz teknik şartname taslağını buradan indirebilirsiniz:
+                    <a href="https://logsiem.com${SPEC_FILE}">SIEM ve log yönetimi teknik şartname taslağı (Word)</a></p>
+                    <p>Yönetmelik henüz taslak. Güncel durumu ve madde madde açıklamayı
+                    <a href="https://logsiem.com${REGULATION_PATH}">bu sayfada</a> bulabilirsiniz.</p>
+                    <p>Kontrol listesindeki eksikleriniz için ekibimiz sizinle iletişime geçecek.</p>`,
+    }],
+]);
+
 // Stores the demo request in the leads table with its UTM source, so leads can be counted per channel.
-async function saveDemoLead(data: DemoRequest, attribution: LeadAttribution) {
+async function saveDemoLead(data: DemoRequest, attribution: LeadAttribution, copy: RequestCopy) {
     const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
     const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
     if (!supabaseUrl || !supabaseKey) {
@@ -27,13 +65,13 @@ async function saveDemoLead(data: DemoRequest, attribution: LeadAttribution) {
         const { error } = await supabase.from("leads").insert({
             full_name: data.name,
             company: data.company || "",
-            title: "Demo Talebi",
+            title: copy.leadTitle,
             email: data.email,
             score: 0,
             answers: {
                 phone: data.phone || "",
                 message: data.message || "",
-                calculator: "demo-request",
+                calculator: copy.source,
                 attribution,
             },
         });
@@ -45,10 +83,11 @@ async function saveDemoLead(data: DemoRequest, attribution: LeadAttribution) {
 
 export async function POST(req: Request) {
     try {
-        const { name, email, phone, company, message } = (await req.json()) as DemoRequest;
+        const { name, email, phone, company, message, requestType } = (await req.json()) as DemoRequest;
+        const copy = REQUEST_COPY.get(requestType ?? "") ?? DEMO_COPY;
         const attribution = await getLeadAttribution();
 
-        await saveDemoLead({ name, email, phone, company, message }, attribution);
+        await saveDemoLead({ name, email, phone, company, message }, attribution, copy);
 
         if (!process.env.RESEND_API_KEY) {
             console.error("RESEND_API_KEY is missing");
@@ -62,9 +101,9 @@ export async function POST(req: Request) {
         await resend.emails.send({
             from: sender,
             to: "ccengizkorkmaz@gmail.com",
-            subject: "Yeni Demo Talebi: " + name,
+            subject: copy.adminSubject + ": " + name,
             html: `
-                <h3>Yeni Demo Talebi</h3>
+                <h3>${copy.adminSubject}</h3>
                 <p><strong>İsim:</strong> ${escapeHtml(String(name ?? ""))}</p>
                 <p><strong>E-posta:</strong> ${escapeHtml(String(email ?? ""))}</p>
                 <p><strong>Telefon:</strong> ${escapeHtml(String(phone ?? ""))}</p>
@@ -80,11 +119,9 @@ export async function POST(req: Request) {
             await resend.emails.send({
                 from: sender,
                 to: email,
-                subject: "Demo Talebiniz Alındı",
+                subject: copy.customerSubject,
                 html: `
-                    <h3>Merhaba ${name},</h3>
-                    <p>ACKLOG SIEM ve Log Yönetimi platformuna gösterdiğiniz ilgi için teşekkür ederiz.</p>
-                    <p>Ekibimiz en kısa sürede sizinle iletişime geçerek detaylı bir sunum planlayacaktır.</p>
+                    <h3>Merhaba ${escapeHtml(String(name ?? ""))},</h3>${copy.customerBody}
                     <br/>
                     <p>Saygılarımızla,<br/>ACKLOG Ekibi</p>
                 `,

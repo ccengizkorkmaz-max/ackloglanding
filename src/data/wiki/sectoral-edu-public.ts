@@ -411,12 +411,14 @@ export const sectoralEduPublicArticles = {
   },
   "kamu-kurumlari-icin-siem-satin-alma-sartnamesi-haz": {
     publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-22",
     title: "Kamu Kurumları İçin SIEM Satın Alma Şartnamesi Hazırlama Rehberi",
     description: "İhale süreçlerinde doğru SIEM kriterlerini belirleme ve yerli ürün puanlaması.",
     content: `
       <h2>İhale Rehberi: Doğru SIEM Şartnamesi Nasıl Yazılır?</h2>
       <p>Yanlış yazılan bir şartname, kurumunuza yıllarca kullanamayacağınız karmaşık bir yazılımın girmesine neden olabilir. Şartnamede performansa, yerli desteğe ve DDO uyumuna odaklanılmalıdır.</p>
+
+      <p>Markadan bağımsız 40 maddelik Word taslağını <a href="/regulasyon/siber-dayaniklilik-yonetmeligi#sartname" class="text-blue-400 hover:underline font-bold">Siber Dayanıklılık Yönetmeliği sayfasından</a> alabilirsiniz. Her maddenin yanında yönetmelik taslağındaki dayanağı yazar.</p>
       
       <h3>Şartnameye Eklenmesi Gereken 5 Kritik Madde</h3>
       <ol class="list-decimal pl-6 space-y-2 mb-6 text-gray-400">

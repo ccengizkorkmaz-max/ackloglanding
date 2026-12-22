@@ -487,7 +487,7 @@ export const articles: Record<string, PageDateFields & { title: string; descript
   },
   "siem-vs-log-yonetimi": {
     publishedAt: "2026-01-19",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-22",
     title: "SIEM vs. Log Yönetimi: Farklar Neler?",
     description: "SIEM ve Log Yönetimi arasındaki kritik farklar nelerdir? Kurumunuz için hangi çözüm daha uygun? Detaylı karşılaştırma rehberimizi okuyun.",
     content: `
@@ -495,6 +495,8 @@ export const articles: Record<string, PageDateFields & { title: string; descript
       <p>
         Pek çok kurum "Loglarımı topluyorum, güvendeyim" yanılgısına düşmektedir. Ancak Log Yönetimi ve SIEM birbirinden çok farklı iki disiplindir.
       </p>
+
+      <p>Fark artık mevzuatta da görülüyor: <a href="/regulasyon/siber-dayaniklilik-yonetmeligi" class="text-blue-400 hover:underline font-bold">Siber Dayanıklılık Yönetmeliği taslağı</a> kamu kurumlarından ve SOME yükümlülerinden logları saklamasını, kritik altyapılardan ayrıca logları ilişkilendirip alarm üretmesini istiyor.</p>
 
       <h3>Karşılaştırma Tablosu</h3>
       <div class="overflow-x-auto my-6 border rounded-lg">
