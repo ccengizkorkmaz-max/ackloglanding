@@ -1,5 +1,22 @@
 import type { NextConfig } from "next";
 
+// Thin "best / domestic SIEM" wiki articles merged into the domestic SIEM comparison page (Dec 2026).
+const mergedIntoSiemComparison = [
+  'yerli-siem-yazilimlari-listesi',
+  'en-iyi-yerli-siem-yazilimi-hangisi',
+  'en-iyi-siem-cozumleri-2026-karsilastirma',
+  'kurumsal-siem-cozumleri-karsilastirma',
+  'siem-satin-alma-rehberi-dikkat-edilmesi-gerekenler',
+  'yerli-siem-mi-global-siem-mi',
+  'en-iyi-turk-siem-firmalari',
+  'turk-muhendislerin-gelistirdigi-siem',
+  'milli-siem-projeleri',
+  'log-yonetimi-yazilimi-secerken-yapilan-5-hata',
+  'yerli-ve-milli-loglama-yazilimi',
+  'yerli-log-yonetimi-cozumleri',
+  'en-iyi-log-analiz-araclari-2026',
+];
+
 const nextConfig: NextConfig = {
   /* config options here */
   async redirects() {
@@ -34,6 +51,11 @@ const nextConfig: NextConfig = {
       { source: '/karsilastirma/splunk-alternatifi', destination: '/karsilastirma/splunk-vs-acklog', permanent: true },
       { source: '/karsilastirma/microsoft-sentinel-vs-acklog', destination: '/karsilastirma/sentinel-vs-acklog', permanent: true },
       { source: '/event-id/4624-basarili-oturum-acma', destination: '/wiki/windows-event-id-4624-analizi-nasil-yapilir', permanent: true },
+      ...mergedIntoSiemComparison.map((slug) => ({
+        source: `/wiki/${slug}`,
+        destination: '/karsilastirma/yerli-siem-yazilimlari',
+        permanent: true,
+      })),
     ]
   },
 };

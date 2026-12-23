@@ -1,33 +1,4 @@
 export const generalPurchasingArticles = {
-  "en-iyi-siem-cozumleri-2026-karsilastirma": {
-    publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
-    title: "En İyi SIEM Çözümleri 2026: Marka, Özellik ve Fiyat Karşılaştırması",
-    description: "Hangi SIEM sizin için doğru? En iyi SIEM çözümleri 2026 listesi: ACKLOG, Splunk, IBM QRadar ve Logsign karşılaştırmalı analizi.",
-    content: `
-      <h2>Pazar Rehberi: En İyi SIEM Çözümleri 2026 Karşılaştırması</h2>
-      <p>
-        Bütçenizi doğru yönetmek için siber güvenlik pazarındaki devleri tanımanız gerekir. <strong>En iyi SIEM çözümleri 2026</strong> araştırmalarında, hantal sistemlerin yerini otonom ve bulut uyumlu yerli çözümlerin aldığını görüyoruz. Splunk'ın derinliği mi, ACKLOG'un hızı mı? Karar sizin.
-      </p>
-
-      <h3>Seçim Kriterleri: Neye Bakmalısınız?</h3>
-      <ul class="list-disc pl-6 space-y-2 mb-6">
-        <li><strong>EPS Bağımsızlığı:</strong> Log hacmi arttıkça faturanızın şişmemesi (ACKLOG avantajı).</li>
-        <li><strong>Analiz Hızı:</strong> TB'larca veride saniyelik sorgu performansı.</li>
-        <li><strong>Mevzuat Uyumu:</strong> Türkiye'deki <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> ve KVKK şartlarına kutudan çıktığı gibi destek.</li>
-      </ul>
-
-      <p><strong>Karşılaştırma Tablosu:</strong> "En Popüler 5 SIEM Markasının Teknik Farkları" dökümanımızı sitemizden indirin.</p>
-
-      <p>
-        ACKLOG, <strong>en iyi SIEM çözümleri 2026</strong> aramalarında hem fiyat hem de performans kategorisinde liderliği zorlayan bir yerli güçtür.
-      </p>
-    
-
-<h3 class="text-xl font-bold mt-8 mb-4">Sektörel Sorular</h3>
-<p><strong>Soru:</strong> KVKK ve 5651 için logların değiştirilemezliği nasıl ispatlanıyor?<br/><strong>Cevap:</strong> Toplanan loglar TÜBİTAK tabanlı zaman damgası (Time Stamp) ve SHA-256 Hashing algoritmaları ile mühürlenir.</p>
-<p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
-  },
   "siber-guvenlik-sigortasi-loglama-sartlari": {
     publishedAt: "2026-03-16",
     updatedAt: "2026-12-16",
@@ -85,66 +56,6 @@ export const generalPurchasingArticles = {
 <h3 class="text-xl font-bold mt-8 mb-4">Sektörel Sorular</h3>
 <p><strong>Soru:</strong> KVKK ve <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> için logların değiştirilemezliği nasıl ispatlanıyor?<br/><strong>Cevap:</strong> Toplanan loglar TÜBİTAK tabanlı zaman damgası (Time Stamp) ve SHA-256 Hashing algoritmaları ile mühürlenir.</p>
 <p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
-  },
-  "siem-satin-alma-rehberi-dikkat-edilmesi-gerekenler": {
-    publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
-    title: "SIEM Satın Alma Rehberi 2026: IT Yöneticilerinin Bilmesi Gereken 5 Şey",
-    description: "Milyonluk yatırımları boşa harcamayın. SIEM satın alma rehberi: Gizli maliyetler, lisanslama modelleri ve teknik destek kriterleri.",
-    content: `
-      <h2>Stratejik Yatırım: Profesyonel SIEM Satın Alma Rehberi ve İpuçları</h2>
-      <p>
-        SIEM satın almak, sadece bir kutu yazılım almak değildir; bu bir siber güvenlik partneri seçmektir. <strong>SIEM satın alma rehberi</strong> araştırmalarınızda göreceksiniz ki, en pahalı ürün her zaman en iyisi değildir. Önemli olan sizin ihtiyaçlarınıza ve Türkiye'deki yasalara ne kadar uyum sağladığıdır.
-      </p>
-
-      <h3>Satın Alma Öncesi 5 Kritik Soru</h3>
-      <ol class="list-decimal pl-6 space-y-2 mb-6">
-        <li>"Log miktarımız artarsa ek lisans ücreti ödeyecek miyiz?" (EPS Kotası).</li>
-        <li>"Yerli teknik destek ekibi 2 saat içinde müdahale edebiliyor mu?"</li>
-        <li>"Ürünün KVKK ve 5651 raporları mahkemede delil sayılıyor mu?"</li>
-        <li>"Kurulum sonrası kural yazmak için profesyonel hizmete bağımlı mıyız?"</li>
-        <li>"Donanım ihtiyacı rakip ürünlere göre ne kadar optimize?"</li>
-      </ol>
-
-      <p><strong>Hediye:</strong> İhale süreçlerinizde kullanabileceğiniz <strong>"SIEM Teknik Şartname Taslağı"</strong> dökümanımızı sitemizden talep edin.</p>
-
-      <p>
-        ACKLOG, <strong>SIEM satın alma rehberi</strong> maddelerinin tamamına "Evet" cevabı veren bir yerli başarı hikayesidir.
-      </p>
-    
-
-<h3 class="text-xl font-bold mt-8 mb-4">Sıkça Sorulan Sorular</h3>
-<p><strong>Soru:</strong> Kurulum süreci ne kadar zaman alır?<br/><strong>Cevap:</strong> Geleneksel sistemlerin aksine yeni nesil mimarilerde temel kurulum ve ilk log akışı aynı gün içinde tamamlanmaktadır.</p>
-<p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
-  },
-  "yerli-siem-mi-global-siem-mi": {
-    publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
-    title: "Yerli SIEM mi, Global SIEM mi? Gizli Maliyetleri Hesaplama Rehberi",
-    description: "Döviz kurları karşısında siber güvenlik bütçenizi koruyun. Yerli SIEM mi, global SIEM mi? performans ve maliyet analizi.",
-    content: `
-      <h2>Karar Vakti: Yerli SIEM mi, Global SIEM mi? Avantajlar ve Dezavantajlar</h2>
-      <p>
-        "Global marka olsun içimiz rahat etsin" mantığı, saniyede 10.000 loga çıktığınızda bütçenizi tüketebilir. <strong>Yerli SIEM mi, global SIEM mi?</strong> tartışmasında asıl konu sadece marka değil, "Türkiye vizyonudur". Global markaların <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> imzalama için ek cihaz istemesi, maliyeti 2 katına çıkarır.
-      </p>
-
-      <h3>Yerli SIEM (ACKLOG) Neden Önde?</h3>
-      <ul class="list-disc pl-6 space-y-2 mb-6 text-muted-foreground">
-        <li><strong>Fiyat İstikrarı:</strong> TL bazlı veya sabit kurlu lisanslama modelleri.</li>
-        <li><strong>Kutudan Çıkan Uyum:</strong> 5651 imzalama ve KVKK analizi için ek yazılım gerektirmez.</li>
-        <li><strong>Hızlı Adaptasyon:</strong> Türkiye'deki firewall ve switch markalarına tam uyumlu parserlar.</li>
-      </ul>
-
-      <p><strong>Vaka Analizi:</strong> Global bir SIEM'den ACKLOG'a geçen bir holdingin, yıllık bakım maliyetlerinden %70 tasarruf etme hikayesini okuyun.</p>
-
-      <p>
-        <strong>Yerli SIEM mi, global SIEM mi?</strong> sorusunun en rasyonel cevabı, global standartlarda teknolojiyi yerel imkanlarla sunan ACKLOG'dur.
-      </p>
-    
-
-<h3 class="text-xl font-bold mt-8 mb-4">Sıkça Sorulan Sorular</h3>
-<p><strong>Soru:</strong> Kurulum süreci ne kadar zaman alır?<br/><strong>Cevap:</strong> Geleneksel sistemlerin aksine yeni nesil mimarilerde temel kurulum ve ilk log akışı aynı gün içinde tamamlanmaktadır.</p>
-<p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "log-toplama-ve-analizinde-gizlilik-politikalari": {
     publishedAt: "2026-03-16",
@@ -347,37 +258,6 @@ export const generalPurchasingArticles = {
 <h3 class="text-xl font-bold mt-8 mb-4">Operasyonel SSS</h3>
 <p><strong>Soru:</strong> SIEM yönetimi için ayrı bir ekip kurmak şart mı?<br/><strong>Cevap:</strong> Hem in-house yönetebilir hem de MSSP (Yönetilen Hizmetler) modeliyle 7/24 Siber Tehdit Merkezi (SOC) desteği alabilirsiniz.</p>
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
-  },
-  "log-yonetimi-yazilimi-secerken-yapilan-5-hata": {
-    publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
-    title: "Log Yönetimi Yazılımı Seçerken Yapılan 5 Kritik Hata: Projenizi Kurtarın",
-    description: "Milyonluk yatırımlar neden çöpe gidiyor? Log yönetimi yazılımı seçerken yapılan 5 hata ve IT yöneticileri için uyarılar.",
-    content: `
-      <h2>Pişman Olmayın: Log Yönetimi Yazılımı Seçerken Yapılan 5 Hata ve Çözümler</h2>
-      <p>
-        "En büyük marka en iyisidir" yanılgısı, birçok siber güvenlik projesinin sonu oldu. <strong>Log yönetimi yazılımı seçerken yapılan 5 hata</strong> listesini bilmek, kurumunuzu hem finansal hem de prestij kaybından kurtaracaktır. Siber güvenlik bir ürün değil, bir süreçtir.
-      </p>
-
-      <h3>Bu Hatalardan Kaçının!</h3>
-      <ol class="list-decimal pl-6 space-y-2 mb-6">
-        <li><strong>EPS Kotasına Takılmak:</strong> Veri arttıkça lisansın durması veya faturanın katlanması.</li>
-        <li><strong>Performansı Es Geçmek:</strong> Dashboard açılırken 10 saniye beklemenin maliyetini hesaplamamak.</li>
-        <li><strong>Sadece <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> Odaklı Kalmak:</strong> Güvenliği unutup sadece yasal uyum için yazılım almak.</li>
-        <li><strong>Zor Arayüz Seçmek:</strong> Personelin kullanamadığı hiçbir araç sizi korumaz.</li>
-        <li><strong>Eksik Teknik Destek:</strong> Gece yarısı saldırı olduğunda muhatap bulamamak.</li>
-      </ol>
-
-      <p><strong>Magnet Blog:</strong> "Kullanamadığınız Yazılımın Toplam Sahip Olma Maliyeti (TCO)" analizimizi mutlaka okuyun.</p>
-
-      <p>
-        ACKLOG, <strong>log yönetimi yazılımı seçerken yapılan 5 hata</strong> arasında yer alan riskleri sıfıra indirir.
-      </p>
-    
-
-<h3 class="text-xl font-bold mt-8 mb-4">Sıkça Sorulan Sorular</h3>
-<p><strong>Soru:</strong> Kurulum süreci ne kadar zaman alır?<br/><strong>Cevap:</strong> Geleneksel sistemlerin aksine yeni nesil mimarilerde temel kurulum ve ilk log akışı aynı gün içinde tamamlanmaktadır.</p>
-<p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
   "hibrit-bulut-log-yonetimi-stratejileri": {
     publishedAt: "2026-03-16",

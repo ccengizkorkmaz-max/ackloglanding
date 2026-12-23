@@ -68,46 +68,6 @@ export const comparisonsAlternativesArticles = {
 <p><strong>Soru:</strong> Kurulum süreci ne kadar zaman alır?<br/><strong>Cevap:</strong> Geleneksel sistemlerin aksine yeni nesil mimarilerde temel kurulum ve ilk log akışı aynı gün içinde tamamlanmaktadır.</p>
 <p><strong>Soru:</strong> Her kaynaktan log alabiliyor musunuz?<br/><strong>Cevap:</strong> Evet, Firewall, Switch, Windows/Linux sunucular ve özel yazılımlardan Syslog, WMI veya Agent ile log toplanabilmektedir.</p>`
   },
-  "en-iyi-yerli-siem-yazilimi-hangisi": {
-    publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
-    title: "En İyi Yerli SIEM Yazılımı Hangisi? Karşılaştırmalı İnceleme",
-    description: "Türkiye pazarındaki yerli SIEM yazılımlarının (ACKLOG, Logsign, Berqnet vb.) artı ve eksi yönleri.",
-    content: `
-      <h2>Yerli Güç: SIEM Pazarı Analizi</h2>
-      <p>Türkiye'de <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> ve KVKK regülasyonları nedeniyle yerli SIEM kullanımı oldukça yaygındır. Ancak "En İyi" sorusunun cevabı sizin ihtiyacınıza bağlıdır.</p>
-      
-      <h3>Karşılaştırma Matrisi</h3>
-      <table class="w-full border-collapse border border-gray-700 my-6">
-        <thead>
-          <tr class="bg-gray-800">
-            <th class="border border-gray-700 p-2">Özellik</th>
-            <th class="border border-gray-700 p-2">Rakipler</th>
-            <th class="border border-gray-700 p-2 text-green-400">ACKLOG</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="border border-gray-700 p-2">Kurulum Hızı</td>
-            <td class="border border-gray-700 p-2">Saatler/Günler</td>
-            <td class="border border-gray-700 p-2">Dakikalar</td>
-          </tr>
-          <tr>
-            <td class="border border-gray-700 p-2">Yapay Zeka</td>
-            <td class="border border-gray-700 p-2">Kısıtlı</td>
-            <td class="border border-gray-700 p-2 text-green-400">Tam Entegre UEBA</td>
-          </tr>
-          <tr>
-            <td class="border border-gray-700 p-2">Arama Hızı</td>
-            <td class="border border-gray-700 p-2">Standart</td>
-            <td class="border border-gray-700 p-2 text-green-400">Anlık (Instant Search)</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <p><strong>ACKLOG Vizyonu:</strong> Biz sadece log tutmuyoruz, siber güvenliği bir "Sanat" olarak ele alıyoruz. Manuel kontrollerle vakit kaybetmeyin, Türkiye'nin en modern SIEM deneyimi için ACKLOG'u tercih edin.</p>
-    `
-  },
   "fortisiem-vs-manageengine-kiyaslamasi": {
     publishedAt: "2026-03-16",
     updatedAt: "2026-12-16",

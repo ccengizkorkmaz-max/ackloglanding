@@ -19,6 +19,7 @@ import { competitorMigrationPages } from '@/data/pseo/competitor-migrations';
 import { partnerPages } from '@/data/pseo/partner-pages';
 import { siemUseCasesData } from '@/data/siem-use-cases';
 import { REGULATION_PATH, regulationPage } from '@/data/siber-dayaniklilik';
+import { SELECTION_PATH, selectionPage } from '@/data/siem-secim';
 import { entryLastModified, type PageDateFields } from '@/lib/page-dates';
 
 function getAllRoutes(): MetadataRoute.Sitemap {
@@ -108,13 +109,16 @@ function getAllRoutes(): MetadataRoute.Sitemap {
         priority: 0.8,
     }));
 
-    // Kendi route'u olan mevzuat sayfası (programmaticRegulations içinde değil)
-    const flagshipRoutes = [{
-        url: `${baseUrl}${REGULATION_PATH}`,
-        lastModified: lastModifiedOf(regulationPage),
+    // Kendi route'u olan ana sayfalar (veri kümelerinin içinde değiller)
+    const flagshipRoutes = [
+        { path: REGULATION_PATH, page: regulationPage },
+        { path: SELECTION_PATH, page: selectionPage },
+    ].map(({ path, page }) => ({
+        url: `${baseUrl}${path}`,
+        lastModified: lastModifiedOf(page),
         changeFrequency: 'weekly' as const,
         priority: 0.95,
-    }];
+    }));
 
     const compRoutes = Object.entries(programmaticComparisons).map(([slug, data]) => ({
         url: `${baseUrl}/karsilastirma/${slug}`,

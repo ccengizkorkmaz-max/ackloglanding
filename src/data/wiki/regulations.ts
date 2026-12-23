@@ -180,7 +180,7 @@ export const regulationArticles = {
   },
   "kamu-kurumlari-icin-yerli-siem-zorunlulugu": {
     publishedAt: "2026-03-16",
-    updatedAt: "2026-12-22",
+    updatedAt: "2026-12-23",
     title: "Kamu Kurumları İçin Yerli SIEM Zorunluluğu: Milli Teknoloji Hamlesi",
     description: "Kamu kurumlarında yabancı yazılım riskleri ve yerli SIEM zorunluluğu. Cumhurbaşkanlığı genelgesi kapsamında siber güvenlik stratejileri.",
     content: `
@@ -190,6 +190,8 @@ export const regulationArticles = {
       </p>
 
       <p><a href="/regulasyon/siber-dayaniklilik-yonetmeligi" class="text-blue-400 hover:underline font-bold">Siber Dayanıklılık Yönetmeliği taslağı</a> bu konuyu yazılı hâle getiriyor: kamu kurumları ve SOME yükümlüleri siber güvenlik için öncelikle yerli ve milli ürün kullanacak (md. 28/3). Aralık 2026 itibarıyla taslak yürürlükte değil.</p>
+
+      <p>Yerli ürünlerin listesi, TRTEST belgeleri ve hangi belgenin neyi kanıtladığı: <a href="/karsilastirma/yerli-siem-yazilimlari#belgeler" class="text-blue-400 hover:underline font-bold">yerli SIEM karşılaştırması</a>.</p>
 
       <h3>Neden ACKLOG?</h3>
       <p>

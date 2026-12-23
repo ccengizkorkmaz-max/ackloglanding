@@ -1,7 +1,7 @@
 export const templatesChecklistsArticles = {
   "siem-sartnamesi-ornegi-indir": {
     publishedAt: "2026-03-16",
-    updatedAt: "2026-12-22",
+    updatedAt: "2026-12-23",
     title: "Ücretsiz SIEM Teknik Şartnamesi Örneği ve Hazırlama Rehberi",
     description: "Kurumunuz için SIEM alımı yaparken kullanabileceğiniz güncel ve kapsamlı teknik şartname taslağı.",
     content: `
@@ -9,6 +9,8 @@ export const templatesChecklistsArticles = {
       <p>Bir SIEM sistemi alırken doğru şartname yazmak, projenin başarısında belirleyicidir. Yanlış maddeler sizi işlevsiz ve pahalı ürünlere mecbur bırakabilir.</p>
 
       <p><strong>Şartname taslağını indirin:</strong> Markadan bağımsız 40 maddelik Word dosyasını <a href="/regulasyon/siber-dayaniklilik-yonetmeligi#sartname" class="text-blue-400 hover:underline font-bold">bu formdan</a> alabilirsiniz. Maddeler Siber Dayanıklılık Yönetmeliği taslağına bağlanmıştır; kapasite, eğitim ve kabul testi bölümleri de vardır.</p>
+
+      <p>Gelen teklifleri aynı ölçütlerle puanlamak için <a href="/karsilastirma/yerli-siem-yazilimlari#tablo" class="text-blue-400 hover:underline font-bold">teklif karşılaştırma tablosunu (Excel)</a> da alabilirsiniz.</p>
       
       <h3>Şartnamede Mutlaka Olması Gereken Maddeler</h3>
       <ul class="list-disc pl-6 space-y-4 mb-6">

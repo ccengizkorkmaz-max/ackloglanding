@@ -30,6 +30,7 @@ const toolsLinks = [
 ];
 
 const whyAcklogLinks = [
+    { name: "Yerli SIEM Yazılımları Rehberi", href: "/karsilastirma/yerli-siem-yazilimlari" },
     { name: "Neden Modern SIEM?", href: "/wiki/neden-modern-siem" },
     { name: "Bölüm 1: Neden Değişim Şart?", href: "/wiki/siem-dunyasinda-neden-degisim-sart" },
     { name: "Bölüm 2: Global Devlerden Geçiş", href: "/wiki/qradar-ve-global-devlerden-ackloga-gecis" },

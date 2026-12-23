@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { Resend } from "resend";
 import { attributionEmailHtml, escapeHtml, getLeadAttribution, type LeadAttribution } from "@/lib/lead-attribution";
 import { REGULATION_PATH, SPEC_FILE } from "@/data/siber-dayaniklilik";
+import { SCORE_FILE, SELECTION_PATH } from "@/data/siem-secim";
 
 // Initializing Resend with a fallback or conditionally to prevent build errors
 const resend = new Resend(process.env.RESEND_API_KEY || "re_123");
@@ -48,6 +49,18 @@ const REQUEST_COPY = new Map<string, RequestCopy>([
                     <p>Yönetmelik henüz taslak. Güncel durumu ve madde madde açıklamayı
                     <a href="https://logsiem.com${REGULATION_PATH}">bu sayfada</a> bulabilirsiniz.</p>
                     <p>Kontrol listesindeki eksikleriniz için ekibimiz sizinle iletişime geçecek.</p>`,
+    }],
+    ["siem-secim", {
+        leadTitle: "SIEM Karşılaştırma Tablosu Talebi",
+        source: "siem-secim",
+        adminSubject: "Yeni SIEM Karşılaştırma Tablosu Talebi",
+        customerSubject: "SIEM teklif karşılaştırma tablosu",
+        customerBody: `
+                    <p>İstediğiniz Excel dosyasını buradan indirebilirsiniz:
+                    <a href="https://logsiem.com${SCORE_FILE}">SIEM teklif karşılaştırma tablosu (Excel)</a></p>
+                    <p>Şartname hazırlıyorsanız <a href="https://logsiem.com${SPEC_FILE}">teknik şartname taslağı (Word)</a> da işinize yarar.</p>
+                    <p>Sorulacak 7 soru ve ürün listesi <a href="https://logsiem.com${SELECTION_PATH}">bu sayfada</a>.</p>
+                    <p>Tekliflerinizi birlikte değerlendirmek isterseniz bu e-postayı yanıtlayın.</p>`,
     }],
 ]);
 

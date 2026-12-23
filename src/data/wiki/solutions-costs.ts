@@ -1,111 +1,4 @@
 export const solutionsCostsArticles = {
-  "yerli-siem-yazilimlari-listesi": {
-    publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
-    title: "Yerli SIEM Yazılımları Listesi 2026: Özellik, Hız ve Maliyet Karşılaştırması",
-    description: "2026 Türkiye yerli SIEM yazılımları karşılaştırması: ACKLOG (MCP destekli), Logsign, Cryptosim ve diğer çözümlerin performans, 5651 uyumu ve lisans maliyeti analizi.",
-    content: `
-      <h2>Yerli SIEM Yazılımları Listesi ve Pazarın Yeni Oyuncuları</h2>
-      <p>
-        Türkiye'de siber güvenlik bilinci arttıkça, <strong>yerli SIEM yazılımları listesi</strong> de her geçen gün zenginleşiyor. Ancak her "yerli" yazılım, aynı teknolojik derinliğe sahip mi? Bir satın alma kararı vermeden önce, ürünün sadece pasaportuna değil, motor gücüne bakmalısınız.
-      </p>
-
-      <h3>Listenin Zirvesindeki Kriterler</h3>
-      <ul class="list-disc pl-6 space-y-2 mb-6">
-        <li><strong>Analiz Hızı:</strong> Milyarlarca log içinde 1 saniyede arama yapabiliyor mu?</li>
-        <li><strong>Adaptasyon:</strong> Sizin firewall veya switch markanıza özel parser (ayrıştırıcı) yazabiliyor mu?</li>
-        <li><strong>Maliyet:</strong> Dolar bazlı artışlardan etkileniyor mu?</li>
-      </ul>
-
-      <p><strong>Ücretsiz Kaynak:</strong> Sektördeki tüm ürünleri yan yana görmek için <strong>"Yerli SIEM Karşılaştırma Matrisi"</strong> dosyamızı indirebilirsiniz.</p>
-
-      <p>
-        <strong>ACKLOG</strong>, bu listede "Performans Lideri" olarak konumlanıyor. Klasik veritabanı yavaşlıklarını geride bırakan <strong>In-Memory</strong> mimarisiyle, en güncel <strong>yerli SIEM yazılımları listesi</strong> içinde fark yaratıyor.
-      </p>
-    
-
-<h3 class="text-xl font-bold mt-8 mb-4">Sektörel Sorular</h3>
-<p><strong>Soru:</strong> KVKK ve <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> için logların değiştirilemezliği nasıl ispatlanıyor?<br/><strong>Cevap:</strong> Toplanan loglar TÜBİTAK tabanlı zaman damgası (Time Stamp) ve SHA-256 Hashing algoritmaları ile mühürlenir.</p>
-<p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
-  },
-  "en-iyi-turk-siem-firmalari": {
-    publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
-    title: "En İyi Türk SIEM Firmaları: Sadece Yazılım Değil, Partner Seçimi",
-    description: "Siber güvenlikte çözüm ortağı ararken bakmanız gereken en iyi Türk SIEM firmaları ve sundukları profesyonel hizmetlerin analizi.",
-    content: `
-      <h2>Güven İlişkisi: En İyi Türk SIEM Firmaları Nasıl Belirlenir?</h2>
-      <p>
-        Bir SIEM projesinin başarısı, yazılımın kalitesi kadar, arkasındaki firmanın desteğine bağlıdır. <strong>En İyi Türk SIEM firmaları</strong>, sadece lisans satıp çekilmez; kurulumdan kural yazımına, olay müdahaleden (incident response) eğitimlere kadar yanınızda durur.
-      </p>
-
-      <h3>Firmadan Beklemeniz Gereken 3 Şey</h3>
-      <ol class="list-decimal pl-6 space-y-2 mb-6">
-        <li><strong>Yerinde Destek:</strong> Kritik bir siber olay anında mühendisin yanınızda olması.</li>
-        <li><strong>AR-GE Gücü:</strong> Yeni çıkan bir saldırı türüne (Zero-day) karşı 24 saat içinde kural yayınlaması.</li>
-        <li><strong>Milli Vizyon:</strong> Ülke savunmasına yönelik stratejik projelerde yer alması.</li>
-      </ol>
-
-      <p><strong>Magnet İçeriği:</strong> Firmanızın ihtiyacına göre üreticileri puanlayan <strong>"SIEM Tedarikçi Puanlama Kartı"</strong> aracımızı kullanın.</p>
-
-      <p>
-        ACKLOG, Türkiye'nin <strong>en iyi Türk SIEM firmaları</strong> arasında, mühendislik kökenli ekibi ve 7/24 kesintisiz destek garantisiyle "Trust & Authority" (Güven ve Otorite) sembolüdür.
-      </p>
-    
-
-<h3 class="text-xl font-bold mt-8 mb-4">Sektörel Sorular</h3>
-<p><strong>Soru:</strong> KVKK ve <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> için logların değiştirilemezliği nasıl ispatlanıyor?<br/><strong>Cevap:</strong> Toplanan loglar TÜBİTAK tabanlı zaman damgası (Time Stamp) ve SHA-256 Hashing algoritmaları ile mühürlenir.</p>
-<p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
-  },
-  "yerli-log-yonetimi-cozumleri": {
-    publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
-    title: "Yerli Log Yönetimi Çözümleri: 5651 ve KVKK Kabusundan Kurtulun",
-    description: "Log toplama ve imzalama süreçlerini otomatiğe bağlayın. Yerli log yönetimi çözümleri ile denetimlerden tam not almanın pratik yolları.",
-    content: `
-      <h2>Yasal Zırh: Yerli Log Yönetimi Çözümleri ile Kesintisiz Uyum</h2>
-      <p>
-        Birçok firma için log tutmak bir "angarya" olarak görülür. Ancak <strong>yerli log yönetimi çözümleri</strong>, bu süreci bir angaryadan çıkarıp kurumunuz için bir erken uyarı sistemine dönüştürebilir. Doğru bir yapılandırma ile hem yasaları karşılarsınız hem de ağınızdaki sızıntıları yakalarsınız.
-      </p>
-
-      <h3>Neden Yerli?</h3>
-      <p>
-        Global ürünler "Log Signing" veya "Time Stamping" kavramlarına yabancı kalabilirken, <strong>yerli log yönetimi çözümleri</strong> Türkiye'deki mevzuatın (5651) her bir maddesini kodlarına işlemiştir.
-      </p>
-
-      <blockquote>
-        <p><strong>Vaka Analizi:</strong> Bir fabrika, yerli bir firewall kullanmasına rağmen logları imzalamadığı için delil sunamadı. ACKLOG'un yerli log yönetimi çözümüne geçtikten sonra, otomatik imzalama sayesinde ilk denetimde tam puan aldı.</p>
-      </blockquote>
-
-      <p>
-        <strong>ACKLOG</strong>, düşük donanım gereksinimi ve yüksek sıkıştırma oranıyla <strong>yerli log yönetimi çözümleri</strong> arasında en ekonomik "compliance" (uyumluluk) sistemidir.
-      </p>
-    `
-  },
-  "milli-siem-projeleri": {
-    publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
-    title: "Milli SIEM Projeleri: Siber Vatan Savunmasında Yeni Nesil Teknolojiler",
-    description: "Türkiye'nin siber bağımsızlığı için yürütülen milli SIEM projeleri. Savunma sanayii ve kritik altyapılarda yerli yazılımın stratejik önemi.",
-    content: `
-      <h2>Stratejik Üstünlük: Milli SIEM Projeleri ve Savunma Vizyonu</h2>
-      <p>
-        Siber güvenlik, artık fiziksel sınırların ötesinde bir vatan savunmasıdır. <strong>Milli SIEM projeleri</strong>, devlet kurumlarımızın ve kritik şirketlerimizin verilerini, yabancı istihbarat servislerinin "arka kapı" açabileceği yazılımlardan korumayı hedefler.
-      </p>
-
-      <h3>Milli Güvenlikte 2 Önemli Kritik</h3>
-      <ul class="list-disc pl-6 space-y-2 mb-6 text-muted-foreground">
-        <li><strong>Kod Güvenliği:</strong> Yazılımın her satırının Türk mühendislerce yazılmış ve denetlenebilir olması.</li>
-        <li><strong>Veri Egemenliği:</strong> Hiçbir log verisinin, "bulut analizi" adı altında yurt dışına gitmemesi.</li>
-      </ul>
-
-      <p><strong>Sektörel Öneri:</strong> Milli teknoloji hamlesine nasıl katkı sağlarız? Sitemize eklediğimiz <strong>"Yerli Ürün Teşvik Rehberi"</strong> ile süreci hızlandırın.</p>
-
-      <p>
-        ACKLOG, Türkiye'nin <strong>milli SIEM projeleri</strong> vizyonuyla uyumlu, siber vatanın dijital uydusu gibi çalışan yüksek teknoloji ürünüdür.
-      </p>
-    `
-  },
   "turkiye-merkezli-siber-guvenlik-firmalari": {
     publishedAt: "2026-03-16",
     updatedAt: "2026-12-16",
@@ -132,31 +25,6 @@ export const solutionsCostsArticles = {
 <h3 class="text-xl font-bold mt-8 mb-4">Operasyonel SSS</h3>
 <p><strong>Soru:</strong> SIEM yönetimi için ayrı bir ekip kurmak şart mı?<br/><strong>Cevap:</strong> Hem in-house yönetebilir hem de MSSP (Yönetilen Hizmetler) modeliyle 7/24 Siber Tehdit Merkezi (SOC) desteği alabilirsiniz.</p>
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
-  },
-  "yerli-ve-milli-loglama-yazilimi": {
-    publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
-    title: "Neden Yerli ve Milli Loglama Yazılımı? Bir Güven ve Gelecek Meselesi",
-    description: "Yerli ve milli loglama yazılımı kullanmanın sadece yasal değil, stratejik ve teknik nedenleri. ACKLOG ile güvende kalın.",
-    content: `
-      <h2>Stratejik Analiz: Yerli ve Milli Loglama Yazılımı Seçimi</h2>
-      <p>
-        Bir yazılımın üzerine "yerli malı" etiketi asmak yetmez, o yazılımın "milli bir duruş" sergilemesi gerekir. <strong>Yerli ve milli loglama yazılımı</strong> kullanmak, veri sızıntılarını önlemenin yanı sıra, ülkemizdeki siber güvenlik sermayesinin içeride kalması demektir.
-      </p>
-
-      <h3>Yerli Yazılımın Pratik Faydaları</h3>
-      <ul class="list-disc pl-6 space-y-2 mb-6">
-        <li><strong>Türkçe Arayüz & Terimler:</strong> Analistlerin hata yapma riskini azaltır.</li>
-        <li><strong>Sabit Maliyet:</strong> Kur dalgalanmalarına karşı şirketinizi korur.</li>
-        <li><strong>Hızlı Adaptasyon:</strong> Türkiye'deki uygulamalara (Logo, Netsis vb.) hazır konnektörler.</li>
-      </ul>
-
-      <p><strong>Teknik Araç:</strong> Kendi log hacminizi ölçmek ve doğru paket seçmek için <strong>"ACKLOG EPS/GB Hesaplayıcı"</strong> aracımızı kullanın.</p>
-
-      <p>
-        ACKLOG, gerçek anlamda <strong>yerli ve milli loglama yazılımı</strong> arayan kurumlar için performans ve güvenin adresidir.
-      </p>
-    `
   },
   "siber-kumelenme-siem-uyeleri": {
     publishedAt: "2026-03-16",
@@ -214,31 +82,6 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> SIEM yönetimi için ayrı bir ekip kurmak şart mı?<br/><strong>Cevap:</strong> Hem in-house yönetebilir hem de MSSP (Yönetilen Hizmetler) modeliyle 7/24 Siber Tehdit Merkezi (SOC) desteği alabilirsiniz.</p>
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
-  "turk-muhendislerin-gelistirdigi-siem": {
-    publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
-    title: "Tamamen Türk Mühendislerin Geliştirdiği SIEM: Teknolojiye Hükmedin",
-    description: "Dışa bağımlılığa son. Türk mühendislerin geliştirdiği SIEM altyapısı ve yenilikçi in-memory teknolojisinin teknik analizi.",
-    content: `
-      <h2>Yarının Teknolojisi Bugün: Türk Mühendislerin Geliştirdiği SIEM Devrimi</h2>
-      <p>
-        Birçok yazılım "paketlenmiş" yabancı kütüphanelerden oluşurken, <strong>Türk mühendislerin geliştirdiği SIEM</strong> olan ACKLOG, çekirdekten itibaren özgün olarak inşa edilmiştir. Bu, kodun içine gömülü yabancı ajanlardan veya kontrol edilemez güncellemelerden uzak durmanızı sağlar.
-      </p>
-
-      <h3>In-Memory Teknolojisi Farkı</h3>
-      <p>
-        Klasik veritabanları (disk tabanlı) büyüdükçe hantallaşır. <strong>Türk mühendislerin geliştirdiği SIEM</strong> mimarisi ise veriyi RAM'de işleyerek size ışık hızında sonuç sunar. Bir bankada veya büyük bir kamu kurumunda saniyeler bile değerlidir.
-      </p>
-
-      <blockquote>
-        <p><strong>Vaka Analizi:</strong> Bir veri analisti, global bir SIEM'de 40 dakikada aldığı raporu, ACKLOG'un in-memory motoru sayesinde 22 saniyede görüntüledi.</p>
-      </blockquote>
-
-      <p>
-        Geleceği ithal etmek yerine inşa etmek için <strong>ACKLOG</strong>'u seçin.
-      </p>
-    `
-  },
   "kamu-ihale-mevzuatina-uygun-siem": {
     publishedAt: "2026-03-16",
     updatedAt: "2026-12-16",
@@ -266,7 +109,7 @@ export const solutionsCostsArticles = {
   },
   "siem-yazilim-fiyatlari-2026": {
     publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-23",
     title: "SIEM Yazılım Fiyatları 2026: Maliyeti Düşüren 5 Akıllı Strateji",
     description: "2026 yılı siber güvenlik bütçenizi yönetin. SIEM yazılım fiyatları araştırmasında gizli maliyetlerden korunmanın ve tasarruf etmenin yolları.",
     content: `
@@ -274,6 +117,8 @@ export const solutionsCostsArticles = {
       <p>
         Siber güvenlik araçları pahalı olmak zorunda değil. <strong>SIEM yazılım fiyatları 2026</strong> yılında teknolojik gelişmeler sayesinde daha erişilebilir hale geldi. Ancak "ucuz" ve "maliyet etkin" arasındaki farkı iyi anlamak gerekiyor. Bir sistemin alırken ucuz olması, kullanırken pahalıya gelmeyeceği anlamına gelmez (Storage, Eğitim vb.).
       </p>
+
+      <p>Teklifleri üç yıllık toplamla karşılaştırmak için <a href="/karsilastirma/yerli-siem-yazilimlari#tablo" class="text-blue-400 hover:underline font-bold">hazır Excel tablosunu</a> kullanabilirsiniz: lisans, disk, bakım, kurulum, eğitim ve işletme emeği aynı sayfada.</p>
 
       <h3>Maliyeti Düşürme Yolları</h3>
       <ol class="list-decimal pl-6 space-y-2 mb-6">
@@ -429,36 +274,6 @@ export const solutionsCostsArticles = {
 <p><strong>Soru:</strong> SIEM yönetimi için ayrı bir ekip kurmak şart mı?<br/><strong>Cevap:</strong> Hem in-house yönetebilir hem de MSSP (Yönetilen Hizmetler) modeliyle 7/24 Siber Tehdit Merkezi (SOC) desteği alabilirsiniz.</p>
 <p><strong>Soru:</strong> EPS lisanslamanın dezavantajı nedir?<br/><strong>Cevap:</strong> EPS bazlı modellerde kurumunuz büyüdükçe faturanız da büyür; sınırsız EPS destekleyen çözümler daha uzun vadeli ROI sunar.</p>`
   },
-  "kurumsal-siem-cozumleri-karsilastirma": {
-    publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
-    title: "Kurumsal SIEM Çözümleri Karşılaştırma 2026: Liderler vs. Yenilikçiler",
-    description: "Global SIEM devleri ile yerli ACKLOG karşı karşıya. Kurumsal SIEM çözümleri karşılaştırma raporu ve performans sonuçları.",
-    content: `
-      <h2>Bitmeyen Savaş: Kurumsal SIEM Çözümleri Karşılaştırma ve Trendler</h2>
-      <p>
-        Gartner rehberlerinde Splunk ve QRadar gibi devler görünüyor olabilir. Ancak Türkiye pazarının dinamikleri (5651, döviz kuru, yerel log kaynakları) dikkate alındığında <strong>kurumsal SIEM çözümleri karşılaştırma</strong> sonuçları oldukça farklılaşıyor.
-      </p>
-
-      <h3>Hangi Ürün Nerede Güçlü?</h3>
-      <table class="w-full text-sm my-6 border">
-        <tr class="bg-muted"><th>Kriter</th><th>Global Devler</th><th>ACKLOG</th></tr>
-        <tr><td>Veri Analiz Hızı</td><td>Yüksek (Veritabanı bağımlı)</td><td>Çok Yüksek (In-Memory)</td></tr>
-        <tr><td>Mevzuat Uyumu</td><td>Eklentilerle (Zor)</td><td>Yerleşik (Tek Tık)</td></tr>
-        <tr><td>Toplam Maliyet</td><td>Pahalı ($$$)</td><td>Ekonomik (₺₺)</td></tr>
-      </table>
-
-      <p><strong>Analist Raporu:</strong> "Neden Firmalar Global SIEM'den Yerli SIEM'e Geçiyor?" başlıklı 2026 araştırma raporumuzu sitemizden okuyabilirsiniz.</p>
-
-      <p>
-        ACKLOG, <strong>kurumsal SIEM çözümleri karşılaştırma</strong> listelerinde "Fiyat/Performans Kralı" olarak tahtını koruyor.
-      </p>
-    
-
-<h3 class="text-xl font-bold mt-8 mb-4">Sektörel Sorular</h3>
-<p><strong>Soru:</strong> KVKK ve <a href="/wiki/5651-log-yonetimi-rehberi" class="text-blue-400 hover:underline font-bold">5651</a> için logların değiştirilemezliği nasıl ispatlanıyor?<br/><strong>Cevap:</strong> Toplanan loglar TÜBİTAK tabanlı zaman damgası (Time Stamp) ve SHA-256 Hashing algoritmaları ile mühürlenir.</p>
-<p><strong>Soru:</strong> Özel raporlar oluşturabilir miyiz?<br/><strong>Cevap:</strong> Sistem içindeki sürükle-bırak dashboard yöneticisiyle dilediğiniz metriği saniyeler içinde görselleştirebilirsiniz.</p>`
-  },
   "kobiler-icin-loglama-cozumleri": {
     publishedAt: "2026-03-16",
     updatedAt: "2026-12-16",
@@ -571,7 +386,7 @@ export const solutionsCostsArticles = {
   },
   "siem-lisans-yenileme-ucretleri": {
     publishedAt: "2026-03-16",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-23",
     title: "SIEM Lisans Yenileme Ücretleri: Bütçe Şoklarına Son Verin",
     description: "SIEM projelerinde lisans yenileme süreçleri ve maliyet yönetimi. SIEM lisans yenileme ücretleri araştırmasında yerli yazılımın sabit fiyat gücü.",
     content: `
@@ -579,6 +394,8 @@ export const solutionsCostsArticles = {
       <p>
         SIEM projesini hayata geçirdikten bir yıl sonra gelen <strong>siem lisans yenileme ücretleri</strong> faturası birçok kurum için hayal kırıklığı olur. Özellikle döviz bazlı global ürünler, kur artışıyla birlikte bütçenizi tüketebilir. Bütçenizi korumak için "yerli lisans" tercih etmek stratejik bir zorunluluktur.
       </p>
+
+      <p>Yenileme bedelini en baştan görmek için <a href="/karsilastirma/yerli-siem-yazilimlari#maliyet" class="text-blue-400 hover:underline font-bold">üç yıllık maliyet tablosunu</a> teklif aşamasında doldurun.</p>
 
       <h3>Neden Lisans Yenilenmeli?</h3>
       <ul class="list-disc pl-6 space-y-2 mb-6">

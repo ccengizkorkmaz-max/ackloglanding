@@ -3,7 +3,7 @@ import type { PageDateFields } from "@/lib/page-dates";
 export const articles: Record<string, PageDateFields & { title: string; description?: string; content: string; author?: { name: string; title: string; initials: string } }> = {
   "siem-nedir": {
     publishedAt: "2026-01-19",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-23",
     title: "SIEM Nedir? Kapsamlı Rehber (2026)",
     description: "SIEM (Security Information and Event Management) nedir? Çalışma mantığı, bileşenleri, SOC ile ilişkisi ve KVKK uyumluluğu hakkında en kapsamlı Türkçe rehber.",
     author: {
@@ -154,6 +154,8 @@ export const articles: Record<string, PageDateFields & { title: string; descript
         Eğer hala Excel tablolarında log inceliyor veya hantal SIEM ürünlerine servet ödüyorsanız, değişim zamanı gelmiştir.
         Global devlere (<a href="/wiki/qradar-alternatifi" class="text-blue-400 hover:underline">QRadar Alternatifi</a>) kafa tutan ACKLOG performansını kendi gözlerinizle görün.
       </p>
+
+      <p>Ürün seçme aşamasındaysanız <a href="/karsilastirma/yerli-siem-yazilimlari" class="text-blue-400 hover:underline font-bold">yerli SIEM yazılımları karşılaştırmasında</a> Türkiye’de geliştirilen sekiz SIEM’i, TRTEST belgelerini ve teklif alırken sorulacak yedi soruyu bulabilirsiniz.</p>
     `
   },
   "5651-log-yonetimi-rehberi": {
@@ -487,7 +489,7 @@ export const articles: Record<string, PageDateFields & { title: string; descript
   },
   "siem-vs-log-yonetimi": {
     publishedAt: "2026-01-19",
-    updatedAt: "2026-12-22",
+    updatedAt: "2026-12-23",
     title: "SIEM vs. Log Yönetimi: Farklar Neler?",
     description: "SIEM ve Log Yönetimi arasındaki kritik farklar nelerdir? Kurumunuz için hangi çözüm daha uygun? Detaylı karşılaştırma rehberimizi okuyun.",
     content: `
@@ -497,6 +499,8 @@ export const articles: Record<string, PageDateFields & { title: string; descript
       </p>
 
       <p>Fark artık mevzuatta da görülüyor: <a href="/regulasyon/siber-dayaniklilik-yonetmeligi" class="text-blue-400 hover:underline font-bold">Siber Dayanıklılık Yönetmeliği taslağı</a> kamu kurumlarından ve SOME yükümlülerinden logları saklamasını, kritik altyapılardan ayrıca logları ilişkilendirip alarm üretmesini istiyor.</p>
+
+      <p>SIEM’e ihtiyacınız olduğuna karar verdiyseniz sıradaki adım ürün seçimi: <a href="/karsilastirma/yerli-siem-yazilimlari" class="text-blue-400 hover:underline font-bold">yerli ve yabancı SIEM karşılaştırması</a>.</p>
 
       <h3>Karşılaştırma Tablosu</h3>
       <div class="overflow-x-auto my-6 border rounded-lg">
@@ -546,7 +550,7 @@ export const articles: Record<string, PageDateFields & { title: string; descript
   },
   "qradar-alternatifi": {
     publishedAt: "2026-01-19",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-23",
     title: "Neden ACKLOG En İyi QRadar Alternatifidir?",
     description: "QRadar'dan ACKLOG'a geçmek için 5 neden: Karmaşıklıktan kurtulun, performansı artırın ve maliyetlerinizi optimize edin. En iyi yerli SIEM alternatifi.",
     content: `
@@ -555,6 +559,8 @@ export const articles: Record<string, PageDateFields & { title: string; descript
         Pazardaki en eski oyunculardan biri olan QRadar, günümüzün dinamik tehdit ortamında ve modern yazılım mimarisi beklentilerinde ciddi zorluklarla karşılaşmaktadır. 
         <strong>ACKLOG</strong>, QRadar'ın hantal yapısına karşı çevik, güçlü ve uygun maliyetli en iyi alternatif olarak öne çıkmaktadır.
       </p>
+
+      <p>Yalnız ACKLOG’a değil bütün seçeneklere bakmak isterseniz <a href="/karsilastirma/yerli-siem-yazilimlari" class="text-blue-400 hover:underline font-bold">yerli SIEM yazılımları karşılaştırmasına</a> göz atın. QRadar’ın hangi sürümünün kapandığını, hangisinin sürdüğünü de orada yazdık.</p>
 
       <h3>1. Karmaşıklık ve Kullanım Zorluğu</h3>
       <p>
@@ -1264,7 +1270,7 @@ export const articles: Record<string, PageDateFields & { title: string; descript
   },
   "yerli-siem-karsilastirmasi-ve-acklog-farki": {
     publishedAt: "2026-01-20",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-23",
     title: "Bölüm 3: Yerli SIEM Karşılaştırması ve ACKLOG Farkı",
     description: "Neden ACKLOG? Yerli Çözümler Arasında Neden 'Yeni Nesil' Olarak Anılıyoruz? Yerli rakiplerimizle aramızdaki keskin farklar ve karşılaştırma tablosu.",
     author: {
@@ -1280,6 +1286,8 @@ export const articles: Record<string, PageDateFields & { title: string; descript
       <p>
         ACKLOG olarak biz, kendimizi "geleneksel yerli SIEM" kategorisinde değil, "Yeni Nesil Birleşik Güvenlik Operasyonları (USO)" kategorisinde konumlandırıyoruz. İşte rakiplerimizle aramızdaki keskin farklar:
       </p>
+
+      <p>Bu yazı ACKLOG’un bakışını anlatır. Yerli ürünlerin hepsini belgeleri ve kaynaklarıyla görmek için <a href="/karsilastirma/yerli-siem-yazilimlari" class="text-blue-400 hover:underline font-bold">yerli SIEM yazılımları karşılaştırmasına</a> bakın.</p>
 
       <h3>1. No-Code Devrimi: Parser Yazmak Geçmişte Kaldı</h3>
       <p>

@@ -54,6 +54,7 @@ export function Footer({ }: FooterProps) {
                         <ul className="space-y-4 text-sm text-muted-foreground">
                             <li><Link href="/wiki/siem-nedir" className="hover:text-primary transition-colors">SIEM Nedir?</Link></li>
                             <li><Link href="/wiki/soc-kurulum-rehberi-maliyetler" className="hover:text-primary transition-colors">SOC Rehberi</Link></li>
+                            <li><Link href="/karsilastirma/yerli-siem-yazilimlari" className="hover:text-primary transition-colors">Yerli SIEM Yazılımları</Link></li>
                             <li><Link href="/regulasyon/siber-dayaniklilik-yonetmeligi" className="hover:text-primary transition-colors">Siber Dayanıklılık Yönetmeliği</Link></li>
                             <li><Link href="/wiki/5651-log-yonetimi-rehberi" className="hover:text-primary transition-colors">5651 Rehberi</Link></li>
                             <li><Link href="/wiki/kvkk-siem-log-yonetimi-rehberi" className="hover:text-primary transition-colors">KVKK Rehberi</Link></li>
