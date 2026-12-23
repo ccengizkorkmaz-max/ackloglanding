@@ -32,14 +32,14 @@ export const organizationSchema: WithContext<Organization> = {
     "alternateName": "BTPROSES",
     "url": "https://logsiem.com",
     "logo": "https://logsiem.com/logo.png",
-    "description": "Logsiem.com, ACKLOG yerli SIEM platformunun resmi ürün sitesidir. ACKLOG, BTPROSES tarafından geliştirilen yerli SIEM ve log yönetimi çözümüdür.",
+    "description": "Logsiem.com, ACKLOG premium partneri BTPROSES tarafından yayınlanır. ACKLOG, BTRİSK tarafından geliştirilen yerli SIEM ve log yönetimi çözümüdür.",
     "sameAs": [
         "https://twitter.com/acklog",
         "https://linkedin.com/company/acklog"
     ],
     "contactPoint": {
         "@type": "ContactPoint",
-        "telephone": "+90-850-123-4567",
+        "url": "https://logsiem.com/demo-talep",
         "contactType": "sales",
         "areaServed": "TR",
         "availableLanguage": "Turkish"
@@ -67,7 +67,7 @@ export const websiteSchema: WithContext<WebSite> = {
     "name": "ACKLOG SIEM & Log Yönetimi",
     "alternateName": "LogSIEM",
     "url": "https://logsiem.com",
-    "description": "Logsiem.com, ACKLOG yerli SIEM platformunun resmi ürün sitesidir. ACKLOG, BTPROSES tarafından geliştirilen yerli SIEM ve log yönetimi çözümüdür.",
+    "description": "Logsiem.com, ACKLOG premium partneri BTPROSES tarafından yayınlanır. ACKLOG, BTRİSK tarafından geliştirilen yerli SIEM ve log yönetimi çözümüdür.",
     "inLanguage": "tr",
     "potentialAction": {
         "@type": "SearchAction",
@@ -85,6 +85,11 @@ export const productSchema: WithContext<SoftwareApplication> = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "ACKLOG SIEM",
+    "creator": {
+        "@type": "Organization",
+        "name": "BTRİSK",
+        "url": "https://www.btrisk.com"
+    },
     "applicationCategory": "SecurityApplication",
     "applicationSubCategory": "SIEM & Log Management",
     "operatingSystem": "Linux, Windows Server",
@@ -95,13 +100,6 @@ export const productSchema: WithContext<SoftwareApplication> = {
         "priceCurrency": "TRY",
         "availability": "https://schema.org/InStock",
         "description": "Ücretsiz deneme sürümü"
-    },
-    "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "ratingCount": 120,
-        "bestRating": "5",
-        "worstRating": "1"
     },
     "featureList": "Native MCP (Model Context Protocol) Support, Natural Language Log Analytics, IT Operations Assistant (System Errors, Config Gaps, Backups, Performance), Real-time Threat Detection, No-Code Parsing, KVKK Compliance Log Signing, In-Memory Analysis, UEBA, SOAR Integration, MITRE ATT&CK Mapping"
 };

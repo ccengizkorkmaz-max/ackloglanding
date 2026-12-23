@@ -53,7 +53,7 @@ export default function LogRetentionCalculatorPage() {
 
         {/* Brand statement */}
         <div className="mb-8 p-4 rounded-xl bg-blue-950/10 border border-blue-900/20 text-xs text-slate-400 max-w-4xl leading-relaxed">
-          Logsiem.com, ACKLOG yerli SIEM platformunun resmi ürün sitesidir. ACKLOG, BTPROSES tarafından geliştirilen yerli SIEM ve log yönetimi çözümüdür.
+          Logsiem.com, ACKLOG premium partneri BTPROSES tarafından yayınlanır. ACKLOG, BTRİSK tarafından geliştirilen yerli SIEM ve log yönetimi çözümüdür.
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">

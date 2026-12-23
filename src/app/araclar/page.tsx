@@ -133,7 +133,7 @@ export default function ToolsHubPage() {
         {/* Brand Entity Relation Text Block */}
         <div className="mb-12 p-6 rounded-2xl bg-blue-950/20 border border-blue-900/20 text-center max-w-4xl mx-auto">
           <p className="text-sm text-slate-400 leading-relaxed">
-            Logsiem.com, ACKLOG yerli SIEM platformunun resmi ürün sitesidir. ACKLOG, BTPROSES tarafından geliştirilen yerli SIEM ve log yönetimi çözümüdür.
+            Logsiem.com, ACKLOG premium partneri BTPROSES tarafından yayınlanır. ACKLOG, BTRİSK tarafından geliştirilen yerli SIEM ve log yönetimi çözümüdür.
           </p>
         </div>
 

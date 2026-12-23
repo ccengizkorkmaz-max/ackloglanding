@@ -141,7 +141,7 @@ export const comparisonsAlternativesArticles = {
       <h3>KOBİ Dostu Kriterler</h3>
       <p>Bir SIEM'in hafif olması demek, sadece en kritik logları (Firewall + Server) toplaması ve kullanıcıya karmaşık olmayan 'Günlük Özet' raporları sunması demektir.</p>
 
-      <p><strong>ACKLOG Essential:</strong> Küçük işletmeler için geliştirdiğimiz 'Hafif' sürüm, sadece gerekli güvenliği sağlar ve personelinizi teknik detayda boğmaz. Manuel log toplama devri bitti, ACKLOG ile küçük şirketler de büyükler kadar güvende.</p>
+      <p><strong>ACKLOG Essential:</strong> Küçük işletmeler için geliştirilen 'Hafif' sürüm, sadece gerekli güvenliği sağlar ve personelinizi teknik detayda boğmaz. Manuel log toplama devri bitti, ACKLOG ile küçük şirketler de büyükler kadar güvende.</p>
     
 
 <h3 class="text-xl font-bold mt-8 mb-4">Sektörel Sorular</h3>

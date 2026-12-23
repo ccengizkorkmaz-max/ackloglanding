@@ -146,7 +146,7 @@ export function SeoTemplate({ data, updatedAt = LEGACY_PSEO_DATE, backUrl = "/wi
               <div>
                 <h4 className="text-sm font-bold text-white mb-1 uppercase tracking-wider">Marka ve Geliştirici Bilgisi</h4>
                 <p className="text-xs text-slate-400 leading-relaxed">
-                  Logsiem.com, ACKLOG yerli SIEM platformunun resmi ürün sitesidir. ACKLOG, BTPROSES tarafından geliştirilen yerli SIEM ve log yönetimi çözümüdür.
+                  Logsiem.com, ACKLOG premium partneri BTPROSES tarafından yayınlanır. ACKLOG, BTRİSK tarafından geliştirilen yerli SIEM ve log yönetimi çözümüdür.
                 </p>
               </div>
             </div>
